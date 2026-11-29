@@ -104,7 +104,7 @@ Die **innere** Schleife ist die Suche nach dem Minimum – das Muster aus Kapite
 
 ## In Java
 
-:::onlineide{height="620px" speed="1000000"}
+:::onlineide{height="620px" speed="1000000" dock="Java: In Java"}
 
 ```java Main.java
 void main() {
@@ -215,7 +215,7 @@ Deshalb quadratisch: Verdoppelt sich die Seitenlänge, vervierfacht sich die Fl�
 Ergänze die Methoden so, dass alle Tests grün werden.
 :::
 
-:::onlineide{height="640px" speed="1000000"}
+:::onlineide{height="640px" speed="1000000" dock="Java: Aufgabe: Selbst implementieren"}
 
 ```java Main.java
 void main() {

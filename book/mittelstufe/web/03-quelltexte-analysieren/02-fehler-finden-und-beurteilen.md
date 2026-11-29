@@ -12,7 +12,7 @@ Das ist bequem und gefährlich zugleich: Ein Fehler fällt nicht auf, wenn du da
 
 ## Der Browser repariert
 
-:::webide{id="web-3-2-repariert" height="300px"}
+:::webide{id="web-3-2-repariert" height="300px" dock="Web: Der Browser repariert"}
 
 ```html
 <!DOCTYPE html>
@@ -98,7 +98,7 @@ Der Browser entscheidet sich für eine Deutung, weil er muss. Aber die Vorschrif
 
 ## Wo dann der Fehler auffällt
 
-:::webide{id="web-3-2-liste" height="310px"}
+:::webide{id="web-3-2-liste" height="310px" dock="Web: Wo dann der Fehler auffällt"}
 
 ```html
 <!DOCTYPE html>

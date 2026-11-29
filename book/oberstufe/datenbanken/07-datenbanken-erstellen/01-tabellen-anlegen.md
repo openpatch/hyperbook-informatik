@@ -12,7 +12,7 @@ Dieses Kapitel gehört zum **Leistungskurs**.
 
 ## CREATE TABLE
 
-:::sqlide{db="/datenbanken/klangwiese-leer.sqlite" height="610px"}
+:::sqlide{db="/datenbanken/klangwiese-leer.sqlite" height="610px" dock="SQL: CREATE TABLE"}
 
 ```mysql Anlegen.sql
 CREATE TABLE verein (
@@ -120,7 +120,7 @@ ausleihe(ausleih_id, rahmennummer→fahrrad, kundin_id→kundin, start, ende, pr
 Die Reihenfolge ist wichtig: Eine Tabelle kann nur auf eine Tabelle verweisen, die es **schon gibt**. Also erst `station`, dann `fahrrad`.
 :::
 
-:::sqlide{db="/datenbanken/klangwiese-leer.sqlite" height="760px"}
+:::sqlide{db="/datenbanken/klangwiese-leer.sqlite" height="760px" dock="SQL: Ein vollständiges Schema umsetzen"}
 
 ```mysql Verleih.sql
 CREATE TABLE station (

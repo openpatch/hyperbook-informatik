@@ -68,7 +68,7 @@ c) Dann an allen **vier** Wänden.
 d) Dreh an den Reglern. Was passiert bei `TEMPO_X = 17`? Erklär, was du siehst.
 :::
 
-:::pyide{canvas height="700px"}
+:::pyide{canvas height="700px" dock="Python: Challenge 1: Der Ball, der nicht bleiben will"}
 
 ```python
 import pygame
@@ -177,7 +177,7 @@ c) Bau deinen abprallenden Ball aus Challenge 1 wieder ein.
 d) Denk dir eine zweite Steuerung aus: Soll der Schläger schneller werden, je länger man drückt? Soll er sich mit `K_UP` und `K_DOWN` auch hoch und runter bewegen?
 :::
 
-:::pyide{canvas height="700px"}
+:::pyide{canvas height="700px" dock="Python: Challenge 2: Etwas zu steuern"}
 
 ```python
 import pygame
@@ -266,7 +266,7 @@ c) Was soll passieren, wenn der Ball unten durchrutscht? Verliert man einen Punk
 d) **Der Wettbewerb:** Baue eine Regel ein, die dein Spiel schwerer macht, je besser man ist.
 :::
 
-:::pyide{canvas height="700px"}
+:::pyide{canvas height="700px" dock="Python: Challenge 3: Treffer zählen"}
 
 ```python
 import pygame

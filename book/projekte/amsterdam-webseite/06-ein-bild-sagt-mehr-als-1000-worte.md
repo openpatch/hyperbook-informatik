@@ -15,7 +15,7 @@ Auf deiner Startseite steht ein Bild mit einer Unterschrift – und du kannst sa
 
 Das Bild hier ist nur ein gezeichneter Platzhalter. Bei dir kommt an diese Stelle ein echtes Foto.
 
-:::webide{id="ams-06-bild" height="560px"}
+:::webide{id="ams-06-bild" height="560px" dock="Web: So könnte das aussehen"}
 
 ```html
 <!DOCTYPE html>

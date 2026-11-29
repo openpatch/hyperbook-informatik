@@ -196,7 +196,7 @@ Stapel kopie(pStapel) {
 ```
 :::
 
-:::onlineide{libraries="nrw" height="640px" speed="1000000" id="stapel-uebungen"}
+:::onlineide{libraries="nrw" height="640px" speed="1000000" id="stapel-uebungen" dock="Java: Stufe 4: Methoden schreiben"}
 
 ```java Main.java
 void main() {
@@ -454,7 +454,7 @@ Ausgewertet wird mit einem Stapel: Eine Zahl wird aufgelegt. Ein Rechenzeichen n
 Implementiere `int upn(String pAusdruck)` für einstellige Zahlen und die Zeichen `+`, `-` und `*`. Beispiele: `34+2*` ergibt 14, `52-` ergibt 3, `234*+` ergibt 14.
 :::
 
-:::onlineide{libraries="nrw" height="560px" speed="1000000" id="stapel-upn"}
+:::onlineide{libraries="nrw" height="560px" speed="1000000" id="stapel-upn" dock="Java: Stufe 5: Knobelaufgabe"}
 
 ```java Main.java
 void main() {

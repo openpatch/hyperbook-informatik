@@ -14,7 +14,7 @@ Die Schaltjahrregel war umständlich, weil du drei verschachtelte Fälle braucht
 
 Eine Bedingung ist nichts Besonderes – sie ist ein Ausdruck vom Typ `boolean`. Man kann sie in einer Variablen speichern.
 
-:::onlineide{height="400px"}
+:::onlineide{height="400px" dock="Java: Wahrheitswerte sind Werte"}
 
 ```java Main.java
 void main() {
@@ -54,7 +54,7 @@ Aus dem Unterricht kennst du vielleicht schon die Logikgatter UND, ODER und NICH
 Das ODER in der Informatik ist immer ein **einschließendes** Oder: „a oder b oder beides“.
 :::
 
-:::onlineide{height="470px"}
+:::onlineide{height="470px" dock="Java: Und, oder, nicht"}
 
 ```java Main.java
 void main() {
@@ -146,7 +146,7 @@ In welchen Zeilen der Tafel oben schaut Java sich `krank` gar nicht an? Begründ
 
 ## Die Schaltjahrregel in einer Zeile
 
-:::onlineide{height="420px"}
+:::onlineide{height="420px" dock="Java: Die Schaltjahrregel in einer Zeile"}
 
 ```java Main.java
 void main() {
@@ -196,7 +196,7 @@ Ein häufiger Fehler: Man will prüfen, ob eine Zahl zwischen 1 und 6 liegt, und
 Probiere es aus. Was meldet die IDE? Erkläre, warum die Schreibweise aus dem Matheunterricht hier nicht funktioniert.
 :::
 
-:::onlineide{height="360px"}
+:::onlineide{height="360px" dock="Java: Ein Bereich, zwei Bedingungen"}
 
 ```java Main.java
 // ABSICHTLICH FEHLERHAFT - die Fehlermeldung ist hier der Lerngegenstand.
@@ -240,7 +240,7 @@ Schreibe ein Programm, das Alter und Schülerausweis abfragt und den Preis ausgi
 Formuliere die Bedingungen mit logischen Operatoren.
 :::
 
-:::onlineide{height="470px"}
+:::onlineide{height="470px" dock="Java: Aufgabe: Eintrittspreis"}
 
 ```java Main.java
 void main() {

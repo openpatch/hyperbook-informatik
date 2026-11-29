@@ -43,7 +43,7 @@ classDiagram
 
 Und jetzt derselbe Bauplan in Java:
 
-:::onlineide{height="620px" speed="1000000"}
+:::onlineide{height="620px" speed="1000000" dock="Java: Die erste eigene Klasse"}
 
 ```java Main.java
 void main() {
@@ -156,7 +156,7 @@ d) Lösche die Referenz auf ein Objekt mit dem ×. Formuliere, was dabei verschw
 
 ## Objekte im Feld
 
-:::onlineide{height="560px" speed="1000000"}
+:::onlineide{height="560px" speed="1000000" dock="Java: Objekte im Feld"}
 
 ```java Main.java
 void main() {
@@ -227,7 +227,7 @@ a) Zeichne **zuerst auf Papier** das Implementationsdiagramm: Welche Attribute b
 b) Setze es dann um, sodass alle Tests grün werden.
 :::
 
-:::onlineide{height="620px" speed="1000000"}
+:::onlineide{height="620px" speed="1000000" dock="Java: Aufgabe 1: Klasse Schueler"}
 
 ```java Main.java
 void main() {
@@ -366,7 +366,7 @@ c) Setze die Klasse um und erzeuge im Hauptprogramm mindestens zwei Objekte davo
 d) Beurteile deinen eigenen Entwurf: Hast du Eigenschaften aufgenommen, die man gar nicht braucht? Fehlt etwas?
 :::
 
-:::onlineide{height="520px" speed="1000000"}
+:::onlineide{height="520px" speed="1000000" dock="Java: Aufgabe 2: Eine eigene Klasse modellieren"}
 
 ```java Main.java
 void main() {

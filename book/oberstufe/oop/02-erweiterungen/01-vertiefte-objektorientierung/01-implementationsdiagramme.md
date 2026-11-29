@@ -105,7 +105,7 @@ Geerbte Attribute und Methoden werden im Unterklassenkasten **nicht wiederholt**
 
 Das Diagramm oben ergibt Zeile für Zeile diesen Quelltext. Vergleiche beim Lesen jede Java-Zeile mit ihrer Entsprechung im Kasten.
 
-:::onlineide{height="620px" speed="1000000"}
+:::onlineide{height="620px" speed="1000000" dock="Java: Vom Diagramm zum Quelltext"}
 
 ```java Main.java
 void main() {
@@ -388,7 +388,7 @@ Was ein Diagramm nicht sagen kann und deshalb hier danebensteht:
 - `skaliere` multipliziert beide Seiten mit dem Faktor – aber nur, wenn dieser positiv ist.
 - `verdoppleSeiten` benutzt `skaliere` mit dem Faktor 2 und rechnet **nicht** selbst.
 
-:::onlineide{height="680px" speed="1000000"}
+:::onlineide{height="680px" speed="1000000" dock="Java: Aufgabe 3: Vom Diagramm zum Quelltext"}
 
 ```java Main.java
 void main() {

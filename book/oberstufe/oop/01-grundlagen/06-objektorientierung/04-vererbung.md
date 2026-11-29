@@ -38,7 +38,7 @@ classDiagram
 
 Der Pfeil mit dem leeren Dreieck zeigt **von der Unterklasse zur Oberklasse** und bedeutet „ist ein“: Ein Lehrer **ist eine** Person.
 
-:::onlineide{height="720px" speed="1000000"}
+:::onlineide{height="720px" speed="1000000" dock="Java: Die Oberklasse"}
 
 ```java Main.java
 void main() {
@@ -189,7 +189,7 @@ Ein **Girokonto** darf bis zu einem vereinbarten Dispolimit ins Minus gehen. Ein
 Beides sind Bankkonten. Setze die Vererbungshierarchie so um, dass alle Tests grün werden.
 :::
 
-:::onlineide{height="760px" speed="1000000"}
+:::onlineide{height="760px" speed="1000000" dock="Java: Aufgabe 1: Konten mit Vererbung"}
 
 ```java Main.java
 void main() {

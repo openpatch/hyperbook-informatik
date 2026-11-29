@@ -40,7 +40,7 @@ der Klasse `Vector2` aus der Scratch-Bibliothek:
 Alle Punkte zusammen stehen in einem zweidimensionalen Feld
 `Vector2[][] punkte` – eine Zeile im Feld ist eine Zeile auf der Leinwand.
 
-:::onlineide{libraries="scratch" height="640px" speed="1000000"}
+:::onlineide{libraries="scratch" height="640px" speed="1000000" dock="Java: Die Punkte"}
 
 ```java Main.java
 void main() {
@@ -142,7 +142,7 @@ Lücke bleibt. Ein Punkt auf der Strecke von B nach C ist
 
   B + (C − B) · anteil   mit anteil zwischen 0 und 1.
 
-:::onlineide{libraries="scratch" height="700px" speed="1000000"}
+:::onlineide{libraries="scratch" height="700px" speed="1000000" dock="Java: Die Dreiecke"}
 
 ```java Main.java
 void main() {

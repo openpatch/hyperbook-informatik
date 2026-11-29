@@ -14,7 +14,7 @@ permaid: java-modularisierung
 
 Zwei Methoden dürfen denselben Namen tragen, solange sie sich in ihrer **Parameterliste** unterscheiden. Das nennt man **Überladen**.
 
-:::onlineide{height="520px" speed="1000000"}
+:::onlineide{height="520px" speed="1000000" dock="Java: Überladen"}
 
 ```java Main.java
 void main() {
@@ -98,7 +98,7 @@ Dass ein Entwurf einen solchen Schwachpunkt hat, ist normal. Wichtig ist, ihn zu
 
 ::::
 
-:::onlineide{height="600px" speed="1000000"}
+:::onlineide{height="600px" speed="1000000" dock="Java: Ein größeres Problem zerlegen"}
 
 ```java Main.java
 void main() {
@@ -259,7 +259,7 @@ Setze die geprüften Methoden jetzt zu einem vollständigen Programm zusammen: E
 Beachte: Du hast die Methoden **einzeln getestet**. Wenn das Gesamtprogramm trotzdem nicht stimmt, liegt der Fehler im Zusammensetzen – nicht in den Bausteinen. Genau das ist der Vorteil dieses Vorgehens.
 :::
 
-:::onlineide{height="520px" speed="1000000"}
+:::onlineide{height="520px" speed="1000000" dock="Java: Aufgabe: Das Programm zusammensetzen"}
 
 ```java Main.java
 void main() {

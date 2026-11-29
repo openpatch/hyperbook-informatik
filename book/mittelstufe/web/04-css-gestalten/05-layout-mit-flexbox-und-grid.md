@@ -10,7 +10,7 @@ Bis hierher stand alles untereinander. Für alles andere gibt es zwei Werkzeuge 
 
 ## Flexbox: eine Reihe
 
-:::webide{id="web-4-5-flex" height="580px"}
+:::webide{id="web-4-5-flex" height="580px" dock="Web: Flexbox: eine Reihe"}
 
 ```html
 <!DOCTYPE html>
@@ -78,7 +78,7 @@ nav a {
 Wichtig: Die Eigenschaften stehen am **Container**, nicht an den Kindern.
 :::
 
-:::webide{id="web-4-5-justify" height="540px"}
+:::webide{id="web-4-5-justify" height="540px" dock="Web: Flexbox: eine Reihe (2)"}
 
 ```html
 <!DOCTYPE html>
@@ -173,7 +173,7 @@ Wenn sich bei `justify-content` gar nichts tut, ist meist kein Platz übrig: Die
 
 ## Grid: ein Raster
 
-:::webide{id="web-4-5-grid" height="560px"}
+:::webide{id="web-4-5-grid" height="560px" dock="Web: Grid: ein Raster"}
 
 ```html
 <!DOCTYPE html>
@@ -275,7 +275,7 @@ Beides lässt sich kombinieren – ein Grid-Feld darf innen eine Flexbox sein.
 
 ## Eine ganze Seite aufbauen
 
-:::webide{id="web-4-5-seite" height="640px"}
+:::webide{id="web-4-5-seite" height="640px" dock="Web: Eine ganze Seite aufbauen"}
 
 ```html
 <!DOCTYPE html>

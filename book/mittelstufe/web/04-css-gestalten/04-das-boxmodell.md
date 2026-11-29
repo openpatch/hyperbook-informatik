@@ -21,7 +21,7 @@ graph TD
     end
 ```
 
-:::webide{id="web-4-4-box" height="350px"}
+:::webide{id="web-4-4-box" height="350px" dock="Web: Die vier Schichten"}
 
 ```html
 <!DOCTYPE html>
@@ -93,7 +93,7 @@ Das überrascht die meisten: Man hat `width: 200px` geschrieben und bekommt 332.
 
 ## Die eine Zeile, die alles einfacher macht
 
-:::webide{id="web-4-4-borderbox" height="460px"}
+:::webide{id="web-4-4-borderbox" height="460px" dock="Web: Die eine Zeile, die alles einfacher macht"}
 
 ```html
 <!DOCTYPE html>
@@ -170,7 +170,7 @@ margin-inline: auto;              /* links und rechts */
 `margin-inline: auto` ist der übliche Weg, einen Kasten **waagerecht zu zentrieren** – er verteilt den übrigen Platz gleichmäßig auf beide Seiten. Das setzt voraus, dass der Kasten eine Breite hat.
 :::
 
-:::webide{id="web-4-4-zentrieren" height="500px"}
+:::webide{id="web-4-4-zentrieren" height="500px" dock="Web: Kurzschreibweisen"}
 
 ```html
 <!DOCTYPE html>
@@ -295,7 +295,7 @@ Die Klasse steht schon im HTML, du musst sie nur ansprechen.
 
 ::::
 
-:::webide{id="web-4-4-uebung" height="460px"}
+:::webide{id="web-4-4-uebung" height="460px" dock="Web: Aufgabe"}
 
 ```html
 <!DOCTYPE html>

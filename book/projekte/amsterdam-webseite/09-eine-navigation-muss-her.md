@@ -13,7 +13,7 @@ Auf **jeder** Seite steht oben dieselbe Navigation – und zum ersten Mal bekomm
 
 ## So könnte das aussehen
 
-:::webide{id="ams-09-navigation" height="620px"}
+:::webide{id="ams-09-navigation" height="620px" dock="Web: So könnte das aussehen"}
 
 ```html
 <!DOCTYPE html>

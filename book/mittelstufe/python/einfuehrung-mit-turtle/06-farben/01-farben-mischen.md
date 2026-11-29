@@ -74,7 +74,7 @@ Der Unterschied liegt nicht in der Farbfamilie, sondern in der **Helligkeit** un
 
 ## Farben ausgeben und vergleichen
 
-:::pyide{canvas}
+:::pyide{canvas dock="Python: Farben ausgeben und vergleichen"}
 
 ```python
 from turtle import *
@@ -179,7 +179,7 @@ Hier ist ein Beispiel, wie eine Palette ein ganzes Bild bestimmt. Fünf Farben, 
 
 ![Ein Beispielbild: eine Sonne über einem Hügel und fünf Häusern, alle aus einer Palette](./01-beispiel-bild.png)
 
-:::pyide{canvas height="650px"}
+:::pyide{canvas height="650px" dock="Python: Ein Bild mit Palette"}
 
 ```python
 from turtle import *
@@ -264,7 +264,7 @@ for farbe in farben:
 
 So wird die Liste zur Palette – und das Bild entsteht daraus von allein. Genau das hast du in den [Challenges](../03-logik/05-challenges-bedingungen) schon gesehen, jetzt weißt du, woher die Farben kommen.
 
-:::pyide{canvas}
+:::pyide{canvas dock="Python: Farben in Listen"}
 
 ```python
 from turtle import *
@@ -311,7 +311,7 @@ for i in range(20):
 
 ![Ein Farbverlauf von Rot über Braun zu Grün, 20 Stufen](./01-farbverlauf.png)
 
-:::pyide{canvas}
+:::pyide{canvas dock="Python: Farbverläufe"}
 
 ```python
 from turtle import *

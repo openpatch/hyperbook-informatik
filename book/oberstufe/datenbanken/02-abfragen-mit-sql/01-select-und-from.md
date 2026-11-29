@@ -10,7 +10,7 @@ Jede Abfrage besteht aus mindestens zwei Teilen: **was** du sehen willst und **w
 
 ## Die Projektion
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="530px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="530px" dock="SQL: Die Projektion"}
 
 ```mysql Auswahl.sql
 SELECT * FROM band;
@@ -60,7 +60,7 @@ Der Grund ist praktischer Natur: Doppelte zu entfernen kostet Rechenzeit, und me
 
 Die Spaltenüberschrift im Ergebnis lässt sich ändern:
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="530px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="530px" dock="SQL: Spalten benennen"}
 
 ```mysql Benennen.sql
 SELECT name AS bandname, gruendungsjahr AS gegruendet
@@ -88,7 +88,7 @@ Die **Semantik** legt fest, was eine gültige Anweisung **bedeutet**, also welch
 
 Der Unterschied wird an einem Beispiel klar:
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="420px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="420px" dock="SQL: Syntax und Semantik"}
 
 ```mysql Syntax.sql
 -- Diese Abfrage scheitert absichtlich. Lies die Meldung im Reiter Fehler.

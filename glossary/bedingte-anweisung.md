@@ -11,7 +11,7 @@ Eine bedingte Anweisung (if-Anweisung) erlaubt dem Programm, zwischen verschiede
 
 Hier ist eine einfache Analogie: Stell dir vor, du entscheidest, ob du einen Regenschirm mitnehmen möchtest, wenn du das Wetter draußen betrachtest. Wenn es regnet (eine Bedingung), nimmst du einen Regenschirm (eine Aktion); wenn es nicht regnet, lässt du den Regenschirm zu Hause. Die if-Anweisung in einem Programm funktioniert ähnlich.
 
-:::onlineide{id="229262"}
+:::onlineide{id="229262" dock="Java: Bedingte Anweisung"}
 
 ```java
 String wetter = "regnerisch";

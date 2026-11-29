@@ -10,7 +10,7 @@ Eine Aggregatfunktion allein liefert **eine** Zahl für die ganze Tabelle. Meist
 
 ## Die Idee
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="610px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="610px" dock="SQL: Die Idee"}
 
 ```mysql Gruppieren.sql
 SELECT COUNT(*) AS auftritte FROM auftritt;
@@ -54,7 +54,7 @@ Jede Spalte in der `SELECT`-Liste muss entweder
 Der Grund ist derselbe wie in der letzten Lektion: Eine Gruppe steht für viele Zeilen. Ein einzelner Spaltenwert daneben wäre nicht eindeutig – es sei denn, nach dieser Spalte wurde gerade gruppiert, dann ist er in der ganzen Gruppe gleich.
 :::
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Die goldene Regel"}
 
 ```mysql Regel.sql
 -- Erlaubt: buehne_id steht im GROUP BY, alles andere ist aggregiert.
@@ -112,7 +112,7 @@ Jetzt ist klar, was die Spalte bedeutet: der früheste Tag, an dem auf dieser B�
 
 ## Gruppieren nach mehreren Spalten
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="450px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="450px" dock="SQL: Gruppieren nach mehreren Spalten"}
 
 ```mysql Mehrfach.sql
 SELECT datum, buehne_id, COUNT(*) AS auftritte, SUM(dauer_min) AS minuten
@@ -131,7 +131,7 @@ Bei mehreren Spalten bildet jede **Kombination** von Werten eine eigene Gruppe. 
 
 Das ist der Regelfall: Erst verbinden, dann gruppieren.
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Gruppieren mit Verbund"}
 
 ```mysql MitVerbund.sql
 SELECT s.name AS buehne, COUNT(*) AS auftritte, SUM(a.zuschauer) AS zuschauer
@@ -157,7 +157,7 @@ SELECT g.name AS genre, COUNT(*) AS bands
 
 ## Aufgaben
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Aufgaben"}
 
 ```mysql Uebung.sql
 -- UNGEPRUEFT: Platz für deine Lösungen.

@@ -82,7 +82,7 @@ d) Jemand vertauscht die beiden Zeilen im Schleifenrumpf. Was wird dann ausgegeb
 
 ::::
 
-:::onlineide{height="420px" speed="1000000"}
+:::onlineide{height="420px" speed="1000000" dock="Java: Aufgabe 1: Was gibt das Programm aus?"}
 
 ```java Main.java
 void main() {
@@ -224,7 +224,7 @@ d) Was bewirkt `super(pName)` – und was passiert, wenn man die Zeile streicht?
 Führ das Programm erst danach aus.
 :::
 
-:::onlineide{height="720px" speed="1000000"}
+:::onlineide{height="720px" speed="1000000" dock="Java: Aufgabe 3: Objekte und Vererbung lesen"}
 
 ```java Main.java
 void main() {
@@ -329,7 +329,7 @@ Ab hier arbeitest du am Rechner. Jede Aufgabe bringt Tests mit: Schreib deine L�
 Ergänze die drei Methoden in `Zahlenspiele`, bis alle Tests grün sind. Die Kommentare über den Methoden sagen genau, was sie leisten sollen – auch für die Sonderfälle.
 :::
 
-:::onlineide{height="700px" speed="1000000"}
+:::onlineide{height="700px" speed="1000000" dock="Java: Aufgabe 4: Zahlenspiele"}
 
 ```java Main.java
 void main() {
@@ -483,7 +483,7 @@ Ergänze die vier Methoden der Klasse `Statistik`, bis alle Tests grün sind.
 Bei `mittelwert` lohnt sich ein zweiter Blick auf den Rückgabetyp.
 :::
 
-:::onlineide{height="700px" speed="1000000"}
+:::onlineide{height="700px" speed="1000000" dock="Java: Aufgabe 5: Statistik über einem Feld"}
 
 ```java Main.java
 void main() {
@@ -631,7 +631,7 @@ Ergänze beide Klassen, bis alle Tests grün sind. Denk an das Geheimnisprinzip:
 Der Konstruktor von `Profistand` ist schon fertig – er besteht aus einer einzigen Zeile. Beantworte nebenbei: **Warum steht dort keine Zuweisung, und warum ist das kein Versehen?**
 :::
 
-:::onlineide{height="760px" speed="1000000"}
+:::onlineide{height="760px" speed="1000000" dock="Java: Aufgabe 6: Eine Klasse und eine Unterklasse"}
 
 ```java Main.java
 void main() {

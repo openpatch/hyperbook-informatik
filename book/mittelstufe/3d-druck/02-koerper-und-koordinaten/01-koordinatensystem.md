@@ -35,7 +35,7 @@ Eine Position im Raum wird immer als `[x, y, z]` angegeben:
 
 Hier siehst du drei Kugeln, die jeweils entlang einer Achse verschoben sind. Beobachte, in welche Richtung sich die Kugel bewegt:
 
-:::openscad{height="500px"}
+:::openscad{height="500px" dock="OpenSCAD: Ausprobieren"}
 ```scad
 $fn = 32;
 
@@ -56,7 +56,7 @@ color("blue")  translate([0, 0, 30]) sphere(r=5);
 ::::snippet{#aufgabe}
 Verschiebe die blaue Kugel so, dass sie genau **über** der roten Kugel schwebt.
 
-:::openscad{height="500px"}
+:::openscad{height="500px" dock="OpenSCAD: Ausprobieren (2)"}
 ```scad
 $fn = 32;
 // Rote Kugel
@@ -79,7 +79,7 @@ Negative Werte verschieben in die entgegengesetzte Richtung:
 ::::snippet{#aufgabe}
 Ergänze zwei weitere Kugeln: eine 20 Einheiten nach vorne und eine 20 Einheiten nach hinten.
 
-:::openscad{height="600px"}
+:::openscad{height="600px" dock="OpenSCAD: Negative Werte"}
 ```scad
 $fn = 32;
 color("orange") translate([-20, 0, 0]) sphere(r=5);

@@ -127,7 +127,7 @@ d) `int position(List<String> pListe, String pGesucht)` liefert die Stelle des e
 e) `boolean istSortiert(List<String> pListe)` liefert, ob die Liste alphabetisch sortiert ist.
 :::
 
-:::onlineide{libraries="nrw" height="640px" speed="1000000" id="liste-werkzeug"}
+:::onlineide{libraries="nrw" height="640px" speed="1000000" id="liste-werkzeug" dock="Java: Aufgabe 3: Sortiert einfügen – erst das Struktogramm"}
 
 ```java Main.java
 void main() {

@@ -56,7 +56,7 @@ Wenn du dort auf ein Element klickst, wird es in der Seite hervorgehoben. Umgeke
 
 ## Den Baum lesen
 
-:::webide{id="web-3-1-baum" height="310px"}
+:::webide{id="web-3-1-baum" height="310px" dock="Web: Den Baum lesen"}
 
 ```html
 <!DOCTYPE html>
@@ -164,7 +164,7 @@ b) Probiere es aus.
 c) Ergänze `h2 { color: black; }` und erkläre das Ergebnis.
 :::
 
-:::webide{id="web-3-1-vererbung" height="300px"}
+:::webide{id="web-3-1-vererbung" height="300px" dock="Web: Warum der Baum wichtig ist"}
 
 ```html
 <!DOCTYPE html>

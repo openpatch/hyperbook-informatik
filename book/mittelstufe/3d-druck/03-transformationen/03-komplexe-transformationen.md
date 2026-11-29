@@ -12,7 +12,7 @@ Mit der Minkowski-Transformation kannst du die Form eines Objekts verändern, in
 
 Beispiel: Kanten abrunden
 
-:::openscad{height="600px"}
+:::openscad{height="600px" dock="OpenSCAD: Minkowkski"}
 ```scad
 minkowski() {
     cube([20, 20, 20]);
@@ -25,7 +25,7 @@ minkowski() {
 
 Die minimale Hülle eines Objekts ist die kleinste Form, die das Objekt vollständig umschließt. In OpenSCAD kannst du dies mit der hull-Operation erreichen:
 
-:::openscad{height="600px"}
+:::openscad{height="600px" dock="OpenSCAD: Minimale Hülle"}
 ```scad
 hull() {
     translate([0, 0, 0]) sphere(r=5);
@@ -46,7 +46,7 @@ Mit der rotierenden Extrusion kannst du ein 2D-Profil um eine Achse rotieren, um
 Sie werden erst durch Extrusion zu 3D-Objekten.
 :::
 
-:::openscad{height="600px"}
+:::openscad{height="600px" dock="OpenSCAD: Rotierende Extrusion (Rotationskörper)"}
 ```scad
 rotate_extrude() {
     translate([10, 0, 0]) circle(r=5);
@@ -58,7 +58,7 @@ rotate_extrude() {
 
 Mit der linearen Extrusion kannst du ein 2D-Profil entlang einer geraden Linie extrudieren, um ein 3D-Objekt zu erstellen. In OpenSCAD kannst du dies mit der `linear_extrude`-Operation erreichen:
 
-:::openscad{height="600px"}
+:::openscad{height="600px" dock="OpenSCAD: Linear Extrusion"}
 ```scad
 linear_extrude(height=20) {
     circle(r=5);
@@ -68,7 +68,7 @@ linear_extrude(height=20) {
 
 Die lineare Extrusion kann auch mit einem Twist versehen werden, um eine spiralförmige Extrusion zu erstellen:
 
-:::openscad{height="600px"}
+:::openscad{height="600px" dock="OpenSCAD: Linear Extrusion (2)"}
 ```scad
 linear_extrude(height=20, twist=60) {
     square(5);

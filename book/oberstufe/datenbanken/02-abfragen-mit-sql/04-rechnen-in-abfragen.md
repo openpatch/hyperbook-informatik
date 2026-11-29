@@ -10,7 +10,7 @@ In der `SELECT`-Liste dürfen nicht nur Spaltennamen stehen, sondern beliebige *
 
 ## Berechnete Spalten
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Berechnete Spalten"}
 
 ```mysql Rechnen.sql
 SELECT name, gruendungsjahr, 2026 - gruendungsjahr AS jahre_dabei
@@ -34,7 +34,7 @@ Nach einem Alias darf `ORDER BY` sortieren. Im `WHERE` verlässt man sich besser
 
 ## Ganzzahlig oder nicht?
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="420px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="420px" dock="SQL: Ganzzahlig oder nicht?"}
 
 ```mysql Teilen.sql
 SELECT dauer_min, dauer_min / 60 AS variante_a, dauer_min / 60.0 AS variante_b
@@ -70,7 +70,7 @@ Der Fehler fällt nicht auf, weil das Ergebnis nicht absurd aussieht. Genau solc
 
 ## Runden
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="530px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="530px" dock="SQL: Runden"}
 
 ```mysql Runden.sql
 SELECT dauer_min, ROUND(dauer_min / 60.0, 2) AS stunden
@@ -84,7 +84,7 @@ SELECT preis, ROUND(preis * 1.19, 2) AS brutto
 
 ## Texte verketten
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Texte verketten"}
 
 ```mysql Texte.sql
 SELECT vorname || ' ' || nachname AS voller_name
@@ -113,7 +113,7 @@ SELECT UPPER(name) AS gross, LOWER(name) AS klein, LENGTH(name) AS zeichen
 
 ## Aufgaben
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Aufgaben"}
 
 ```mysql Uebung.sql
 -- UNGEPRUEFT: Platz für deine Lösungen.

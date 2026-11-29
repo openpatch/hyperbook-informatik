@@ -106,7 +106,7 @@ In diesem Lernpfad kommt es deshalb nicht mehr vor.
 
 ## Ausprobieren
 
-:::webide{id="web-4-1-erste-regeln" height="370px"}
+:::webide{id="web-4-1-erste-regeln" height="370px" dock="Web: Ausprobieren"}
 
 ```html
 <!DOCTYPE html>

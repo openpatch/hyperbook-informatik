@@ -10,7 +10,7 @@ Eine Schleife darf im Rumpf einer anderen Schleife stehen. Das klingt harmlos, i
 
 ## Das Grundmuster
 
-:::onlineide{height="420px" speed="1000000"}
+:::onlineide{height="420px" speed="1000000" dock="Java: Das Grundmuster"}
 
 ```java Main.java
 void main() {
@@ -57,7 +57,7 @@ Aus 10 und 10 werden 100. Aus 1000 und 1000 werden eine Million. Diese Multiplik
 
 ## Ein Punktegitter
 
-:::onlineide{libraries="scratch" height="520px"}
+:::onlineide{libraries="scratch" height="520px" dock="Java: Ein Punktegitter"}
 
 ```java Main.java
 void main() {
@@ -165,7 +165,7 @@ Gib das kleine Einmaleins als Tabelle aus:
 ```
 :::
 
-:::onlineide{height="440px" speed="1000000"}
+:::onlineide{height="440px" speed="1000000" dock="Java: Aufgabe 1: Das kleine Einmaleins"}
 
 ```java Main.java
 void main() {
@@ -227,7 +227,7 @@ Gib folgendes Muster aus:
 Anschließend: Wie musst du das Programm ändern, damit das Dreieck **rechtsbündig** steht?
 :::
 
-:::onlineide{height="420px" speed="1000000"}
+:::onlineide{height="420px" speed="1000000" dock="Java: Aufgabe 2: Dreieck aus Sternen"}
 
 ```java Main.java
 void main() {

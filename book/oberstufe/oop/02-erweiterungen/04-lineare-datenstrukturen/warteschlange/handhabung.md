@@ -53,7 +53,7 @@ b) Ergänze am Ende eine Zeile, die ausgibt, ob `wartende` jetzt leer ist. Was i
 c) Vertausche die beiden Zeilen in der Schleife, sodass `dequeue()` vor `front()` steht. Sage voraus, was nun ausgegeben wird, und prüfe.
 :::
 
-:::onlineide{libraries="nrw" height="420px" id="schlange-abarbeiten"}
+:::onlineide{libraries="nrw" height="420px" id="schlange-abarbeiten" dock="Java: Aufgabe 1: Abarbeiten"}
 
 ```java Main.java
 void main() {
@@ -131,7 +131,7 @@ c) `String letztes(Queue<String> pSchlange)` liefert das hinterste Element, bei 
 d) `Queue<String> reissverschluss(Queue<String> pErste, Queue<String> pZweite)` liefert eine neue Schlange, in der die Elemente abwechselnd aus beiden Schlangen kommen – erst aus `pErste`, dann aus `pZweite`, dann wieder aus `pErste` usw. Ist eine der beiden leer, kommt der Rest der anderen hinten an. Die beiden übergebenen Schlangen dürfen dabei leer werden.
 :::
 
-:::onlineide{libraries="nrw" height="640px" speed="1000000" id="schlange-werkzeug"}
+:::onlineide{libraries="nrw" height="640px" speed="1000000" id="schlange-werkzeug" dock="Java: Aufgabe 3: Suchen – erst das Struktogramm"}
 
 ```java Main.java
 void main() {

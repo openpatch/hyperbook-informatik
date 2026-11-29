@@ -43,7 +43,7 @@ aus gehen darf, hängt von seiner Richtung ab: Ein waagerechter Strich stößt a
 den linken und rechten Rand, ein senkrechter an den oberen und unteren. Die
 Methode `strich` rechnet beides aus und nimmt das Kleinere.
 
-:::onlineide{libraries="scratch" height="680px" speed="1000000"}
+:::onlineide{libraries="scratch" height="680px" speed="1000000" dock="Java: 365 Tage im Gitter"}
 
 ```java Main.java
 void main() {
@@ -154,7 +154,7 @@ Dafür rechnen wir den Tag in einen Winkel `phi` um, der im Laufe des Jahres von
 
 Der Betrag des Kosinus bestimmt die **Dicke**, der Sinus die **Richtung**.
 
-:::onlineide{libraries="scratch" height="740px" speed="1000000"}
+:::onlineide{libraries="scratch" height="740px" speed="1000000" dock="Java: Das Jahr als Welle"}
 
 ```java Main.java
 void main() {

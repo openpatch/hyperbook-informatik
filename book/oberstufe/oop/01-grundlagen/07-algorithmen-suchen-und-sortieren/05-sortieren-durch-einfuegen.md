@@ -91,7 +91,7 @@ In der üblichen Umsetzung erledigt man beides gleichzeitig: Man wandert vom Ein
 
 ## In Java
 
-:::onlineide{height="620px" speed="1000000"}
+:::onlineide{height="620px" speed="1000000" dock="Java: In Java"}
 
 ```java Main.java
 void main() {
@@ -185,7 +185,7 @@ In der Praxis wird Sortieren durch Einfügen tatsächlich noch eingesetzt: Viele
 Ergänze die Methoden so, dass alle Tests grün werden.
 :::
 
-:::onlineide{height="660px" speed="1000000"}
+:::onlineide{height="660px" speed="1000000" dock="Java: Aufgabe: Selbst implementieren"}
 
 ```java Main.java
 void main() {

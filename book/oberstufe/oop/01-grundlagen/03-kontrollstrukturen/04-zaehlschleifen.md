@@ -12,7 +12,7 @@ Bei fast allen `while`-Schleifen der letzten Lektion sah es gleich aus: eine Zä
 
 ## Dasselbe in kurz
 
-:::onlineide{height="450px" speed="1000000"}
+:::onlineide{height="450px" speed="1000000" dock="Java: Dasselbe in kurz"}
 
 ```java Main.java
 void main() {
@@ -87,7 +87,7 @@ d) `while` – die Anzahl der Verdopplungen hängt vom Startwert ab und ist vorh
 
 ## Rückwärts und in Schritten
 
-:::onlineide{height="450px" speed="1000000"}
+:::onlineide{height="450px" speed="1000000" dock="Java: Rückwärts und in Schritten"}
 
 ```java Main.java
 void main() {
@@ -109,7 +109,7 @@ void main() {
 Sage voraus, was dieses Programm ausgibt. Achte genau auf den Kopf der Schleife.
 :::
 
-:::onlineide{height="380px" speed="1000000"}
+:::onlineide{height="380px" speed="1000000" dock="Java: Rückwärts und in Schritten (2)"}
 
 ```java Main.java
 void main() {
@@ -154,7 +154,7 @@ Die Tabelle hat genau fünf Zeilen. Woran im Schleifenkopf kannst du diese Zahl 
 
 ## Über eine Zeichenkette laufen
 
-:::onlineide{height="420px" speed="1000000"}
+:::onlineide{height="420px" speed="1000000" dock="Java: Über eine Zeichenkette laufen"}
 
 ```java Main.java
 void main() {
@@ -188,7 +188,7 @@ Schreibe ein Programm, das ein Wort einliest und zählt, wie viele Vokale (a, e,
 Erweiterung: Zähle auch, wie viele Konsonanten es sind.
 :::
 
-:::onlineide{height="450px" speed="1000000"}
+:::onlineide{height="450px" speed="1000000" dock="Java: Aufgabe 1: Vokale zählen"}
 
 ```java Main.java
 void main() {
@@ -255,7 +255,7 @@ a) Entwickle zuerst ein Flussdiagramm auf Papier.
 b) Setze es mit einer Zählschleife um.
 :::
 
-:::onlineide{libraries="scratch" height="520px"}
+:::onlineide{libraries="scratch" height="520px" dock="Java: Aufgabe 2: Treppe zeichnen"}
 
 ```java Main.java
 void main() {
@@ -345,7 +345,7 @@ $$x_k = r \cdot \cos\left(\frac{2\pi k}{n}\right), \qquad y_k = r \cdot \sin\lef
 für $k = 0, 1, \dots, n$.
 :::
 
-:::onlineide{libraries="scratch" height="540px"}
+:::onlineide{libraries="scratch" height="540px" dock="Java: Aufgabe 3: Vieleck"}
 
 ```java Main.java
 void main() {

@@ -38,7 +38,7 @@ Ein **Thread** ist ein Ausführungsstrang innerhalb eines Programms. Mehrere Thr
 
 ## Zwei Threads
 
-:::onlineide{height="600px" speed="1000000"}
+:::onlineide{height="600px" speed="1000000" dock="Java: Zwei Threads"}
 
 ```java Main.java
 void main() {
@@ -114,7 +114,7 @@ Zwei Threads erhöhen dieselbe Zählvariable je 10 000 Mal. Am Ende sollten 20 0
 Sage voraus, was herauskommt. Führe das Programm dann **mehrmals** aus.
 :::
 
-:::onlineide{height="640px" speed="1000000"}
+:::onlineide{height="640px" speed="1000000" dock="Java: Das Kernproblem: gemeinsame Daten"}
 
 ```java Main.java
 void main() {
@@ -228,7 +228,7 @@ Der Abschnitt, in dem auf gemeinsame Daten zugegriffen wird, heißt **kritischer
 
 ## Die Lösung
 
-:::onlineide{height="620px" speed="1000000"}
+:::onlineide{height="620px" speed="1000000" dock="Java: Die Lösung"}
 
 ```java Main.java
 void main() {

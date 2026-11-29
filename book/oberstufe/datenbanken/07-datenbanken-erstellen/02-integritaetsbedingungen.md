@@ -35,7 +35,7 @@ Achte darauf, **wo** die Meldung erscheint. Bei der dritten Anweisung merkt scho
 Der Unterschied hat einen Grund: Ob ein Wert fehlt, sieht man der Anweisung an. Ob die Bühnennummer 99 existiert, kann man nur nachsehen.
 :::
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Ausprobieren"}
 
 ```mysql Verstoesse.sql
 -- Scheitert absichtlich: die Buehne 99 gibt es nicht.
@@ -90,7 +90,7 @@ Dieselbe Unterscheidung wie zwischen Syntax und Semantik in [Kapitel 2](../02-ab
 
 Referenzielle Integrität wirkt in beide Richtungen. Sie verhindert nicht nur ungültige Verweise beim Einfügen, sondern auch beim Löschen des Verweisziels.
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="420px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="420px" dock="SQL: Was passiert beim Löschen?"}
 
 ```mysql Loeschen.sql
 -- Scheitert absichtlich: auf diese Buehne verweisen 14 Auftritte.
@@ -127,7 +127,7 @@ c) Dann entstünden **verwaiste Verweise**: Auftrittszeilen mit einer `buehne_id
 
 ## Was Integritätsbedingungen **nicht** leisten
 
-:::sqlide{db="/datenbanken/klangwiese-uebung.sqlite" height="450px"}
+:::sqlide{db="/datenbanken/klangwiese-uebung.sqlite" height="450px" dock="SQL: Was Integritätsbedingungen nicht leisten"}
 
 ```mysql Unsinn.sql
 INSERT INTO band (band_id, name, gruendungsjahr, herkunftsland)

@@ -65,7 +65,7 @@ c) Setze zurück und sortiere das bereits sortierte Feld noch einmal im Kopf: Wi
 
 ## Die einfache Fassung
 
-:::onlineide{height="600px" speed="1000000"}
+:::onlineide{height="600px" speed="1000000" dock="Java: Die einfache Fassung"}
 
 ```java Main.java
 void main() {
@@ -152,7 +152,7 @@ Bei einem bereits sortierten Feld braucht das Verfahren damit nur **einen** Durc
 
 ## Die verbesserte Fassung
 
-:::onlineide{height="640px" speed="1000000"}
+:::onlineide{height="640px" speed="1000000" dock="Java: Die verbesserte Fassung"}
 
 ```java Main.java
 void main() {
@@ -249,7 +249,7 @@ Dass es kein bestes Verfahren gibt, sondern nur passende, ist eine Erkenntnis, d
 Setze beide Verbesserungen um, sodass alle Tests grün werden.
 :::
 
-:::onlineide{height="640px" speed="1000000"}
+:::onlineide{height="640px" speed="1000000" dock="Java: Aufgabe: Selbst implementieren"}
 
 ```java Main.java
 void main() {

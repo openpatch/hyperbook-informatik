@@ -56,7 +56,7 @@ Einige wenige Elemente haben keinen Inhalt und deshalb auch keinen Endtag – zu
 
 ## Ausprobieren
 
-:::webide{id="web-2-1-geruest" height="350px"}
+:::webide{id="web-2-1-geruest" height="350px" dock="Web: Ausprobieren"}
 
 ```html
 <!DOCTYPE html>

@@ -21,7 +21,7 @@ Ein **Objektattribut** gibt es **einmal pro Objekt**. Jedes Objekt hat seinen ei
 Ein **Klassenattribut** gibt es **genau einmal**, unabhängig davon, wie viele Objekte existieren. Alle Objekte sehen denselben Wert. Gekennzeichnet wird es mit dem Schlüsselwort `static`.
 :::
 
-:::onlineide{height="620px" speed="1000000"}
+:::onlineide{height="620px" speed="1000000" dock="Java: Ein Wert für die ganze Klasse"}
 
 ```java Main.java
 void main() {
@@ -91,7 +91,7 @@ Umgekehrt geht es sehr wohl: Eine Objektmethode darf Klassenattribute lesen und 
 
 Manche Werte ändern sich nie: die Zahl π, die Höchstpunktzahl einer Arbeit, der größte erlaubte Radius. Für sie gibt es `final`.
 
-:::onlineide{height="560px" speed="1000000"}
+:::onlineide{height="560px" speed="1000000" dock="Java: Konstanten"}
 
 ```java Main.java
 void main() {
@@ -245,7 +245,7 @@ d) Wozu ist die Nummer, die dieser Konstruktor vergibt, brauchbar – und wozu n
 Prüf deine Vorhersage erst danach im Programmierbereich nach.
 :::
 
-:::onlineide{height="560px" speed="1000000"}
+:::onlineide{height="560px" speed="1000000" dock="Java: Aufgabe 1: Wer zählt was?"}
 
 ```java Main.java
 void main() {
@@ -412,7 +412,7 @@ Dazu, was das Diagramm nicht sagen kann:
 - `groesseres` liefert von zwei Rechtecken das mit der größeren Fläche; bei Gleichstand das erste.
 :::
 
-:::onlineide{height="720px" speed="1000000"}
+:::onlineide{height="720px" speed="1000000" dock="Java: Aufgabe 3: Ein Rechteck, das mitzählt"}
 
 ```java Main.java
 void main() {
@@ -622,7 +622,7 @@ c) Formuliere in einem Satz, **was genau** `final` bei einem Objekt- oder Feldve
 d) Wie müsste man vorgehen, wenn man wirklich verhindern will, dass jemand die Werte verändert?
 :::
 
-:::onlineide{height="560px" speed="1000000"}
+:::onlineide{height="560px" speed="1000000" dock="Java: Vertiefung 1: Was final wirklich schützt"}
 
 ```java Main.java
 void main() {

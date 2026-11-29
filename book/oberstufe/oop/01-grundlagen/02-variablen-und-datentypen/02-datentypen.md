@@ -23,7 +23,7 @@ Jede :t[Variable]{#variable} hat einen :t[Datentyp]{#datentyp}. Er legt fest, we
 Diese vier heißen **elementare** oder **primitive** Datentypen: Der Wert steckt direkt in der Variablen.
 :::
 
-:::onlineide{height="420px"}
+:::onlineide{height="420px" dock="Java: Die elementaren Datentypen"}
 
 ```java Main.java
 void main() {
@@ -54,7 +54,7 @@ Neben den elementaren Typen gibt es **Objekttypen** (auch: Referenzdatentypen). 
 
 `String` ist der Objekttyp, dem du am häufigsten begegnest. Auch `Sprite` und `Pen` aus dem letzten Kapitel sind Objekttypen.
 
-:::onlineide{height="360px"}
+:::onlineide{height="360px" dock="Java: Objekttypen"}
 
 ```java Main.java
 void main() {
@@ -83,7 +83,7 @@ Was dieser Unterschied praktisch bedeutet, wird in Kapitel 6 und im Lernpfad *Er
 Sage **ohne Rechner** voraus, was die vier Zeilen ausgeben. Achte besonders auf die letzte.
 :::
 
-:::onlineide{height="380px"}
+:::onlineide{height="380px" dock="Java: Was passiert bei gemischten Typen?"}
 
 ```java Main.java
 void main() {
@@ -123,7 +123,7 @@ Willst du 9 sehen, musst du klammern: `"Ergebnis: " + (ganz + 2)`.
 
 Manchmal musst du einen Wert von einem Typ in einen anderen überführen.
 
-:::onlineide{height="400px"}
+:::onlineide{height="400px" dock="Java: Typumwandlung"}
 
 ```java Main.java
 void main() {
@@ -155,7 +155,7 @@ Drei Klausuren wurden mit 11, 8 und 14 Notenpunkten bewertet. Berechne den Durch
 Achtung: Das naive Programm gibt 11 aus. Der richtige Wert ist 11,0 – aber prüfe selbst, ob dein Programm auch bei 11, 8 und 13 noch stimmt.
 :::
 
-:::onlineide{height="400px"}
+:::onlineide{height="400px" dock="Java: Aufgabe 1: Notendurchschnitt"}
 
 ```java Main.java
 void main() {

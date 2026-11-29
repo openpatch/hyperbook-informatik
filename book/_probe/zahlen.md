@@ -6,7 +6,7 @@ hide: true
 
 # Probe: Wie schreibt die Online-IDE Kommazahlen?
 
-:::onlineide{height="600px" speed="1000000"}
+:::onlineide{height="600px" speed="1000000" dock="Java: Probe: Wie schreibt die Online-IDE Kommazahlen?"}
 
 ```java Main.java
 void main() {

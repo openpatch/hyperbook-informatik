@@ -85,7 +85,7 @@ c) `person_id`
 d) `person_id`, `nachname`
 :::
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="420px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="420px" dock="SQL: Schlüssel"}
 
 ```mysql Personen.sql
 SELECT * FROM person ORDER BY nachname;
@@ -123,7 +123,7 @@ d) **Kein Schlüsselkandidat**, sondern nur ein Schlüssel im weiteren Sinn. Die
 
 Die Tabellen stehen nicht für sich. Sieh dir an, wie `auftritt` auf `buehne` verweist:
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="420px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="420px" dock="SQL: Fremdschlüssel"}
 
 ```mysql Verweis.sql
 SELECT auftritt_id, band_id, buehne_id, datum, beginn
@@ -143,7 +143,7 @@ Das Datenbanksystem sorgt dafür, dass jeder Fremdschlüsselwert dort auch wirkl
 
 Probiere aus, was passiert, wenn man dagegen verstößt:
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="420px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="420px" dock="SQL: Fremdschlüssel (2)"}
 
 ```mysql Verstoss.sql
 -- SCHEITERT ABSICHTLICH: die Bühne 99 gibt es nicht.

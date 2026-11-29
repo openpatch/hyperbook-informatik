@@ -15,7 +15,7 @@ Deine Seite bekommt Töne: eine eigene Seite mit zwei bis drei Aufnahmen, die ma
 
 Der Ton hier ist ein synthetischer Platzhalter. Bei dir stehen an dieser Stelle echte Aufnahmen.
 
-:::webide{id="ams-11-audio" height="620px"}
+:::webide{id="ams-11-audio" height="620px" dock="Web: So könnte das aussehen"}
 
 ```html
 <!DOCTYPE html>

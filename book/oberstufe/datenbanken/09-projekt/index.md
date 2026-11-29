@@ -100,7 +100,7 @@ Legt die Tabellen mit `CREATE TABLE` an und füllt sie mit Daten.
 Beachtet die Reihenfolge: Erst die Tabellen, auf die verwiesen wird.
 :::
 
-:::sqlide{db="/datenbanken/klangwiese-leer.sqlite" height="420px"}
+:::sqlide{db="/datenbanken/klangwiese-leer.sqlite" height="420px" dock="SQL: 4. Umsetzung"}
 
 ```mysql Schema.sql
 -- UNGEPRUEFT: Hier entsteht eure Datenbank.

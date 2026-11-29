@@ -46,7 +46,7 @@ ausschlagen, je näher er an der Mitte liegt. Ganz außen ist sein
 Die tatsächliche Höhe ist dann eine Zufallszahl zwischen 0 und dem halben
 Spielraum.
 
-:::onlineide{libraries="scratch" height="600px" speed="1000000"}
+:::onlineide{libraries="scratch" height="600px" speed="1000000" dock="Java: Die Linien als Gitter"}
 
 ```java Main.java
 void main() {
@@ -144,7 +144,7 @@ indem wir jeden Punkt durch den Mittelwert aus ihm und seinen beiden
 Nachbarn ersetzen. Dafür brauchen wir eine Kopie – sonst würde der zweite
 Punkt schon mit dem geänderten ersten rechnen.
 
-:::onlineide{libraries="scratch" height="700px" speed="1000000"}
+:::onlineide{libraries="scratch" height="700px" speed="1000000" dock="Java: Wer hinten liegt, wird verdeckt"}
 
 ```java Main.java
 void main() {

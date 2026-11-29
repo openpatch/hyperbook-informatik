@@ -52,7 +52,7 @@ Sigmoid(-1.74) = 1 / (1 + e^1.74) ≈ 1 / 6.70 ≈ **0.149**
 ReLU(-1.74) = max(0, -1.74) = **0**
 ::::
 
-:::onlineide{height="620px" speed="1000000"}
+:::onlineide{height="620px" speed="1000000" dock="Java: Aktivierungsfunktionen als Polymorphie"}
 
 ```java Main.java
 void main() {

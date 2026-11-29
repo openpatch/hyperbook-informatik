@@ -31,7 +31,7 @@ Der Name „Keller“ ist kein Zufall: Es ist derselbe Datentyp, den du als [Sta
 Sage **ohne Rechner** voraus, was ausgegeben wird. Achte dabei besonders auf die Variable `neuer` in `erzeuge`: Sie existiert nach dem `return` nicht mehr. Was ist dann mit dem Punkt?
 :::
 
-:::onlineide{height="640px" speed="1000000"}
+:::onlineide{height="640px" speed="1000000" dock="Java: Das Beispiel"}
 
 ```java Main.java
 void main() {

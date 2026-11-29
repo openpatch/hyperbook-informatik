@@ -72,7 +72,7 @@ d) Das Spiel soll **schneller** werden, je mehr Punkte man hat. Auch das geht mi
 e) **Der Wettbewerb:** Erfinde eine Regel, die einen Fehlklick bestraft. Wer in eurer Klasse baut die gemeinste?
 :::
 
-:::pyide{canvas height="650px"}
+:::pyide{canvas height="650px" dock="Python: Challenge 1: Fang die Turtle"}
 
 ```python
 from turtle import *
@@ -189,7 +189,7 @@ d) Mach einen der Steine **schneller** als die anderen – ohne `fallen` zu ver�
 e) Ab hier gilt die Regel nicht mehr: Ändere `fallen` so, dass jeder Stein, der unten ankommt, einen **Punkt** auf eine Punkteleiste setzt, wie in Challenge 1.
 :::
 
-:::pyide{canvas height="650px"}
+:::pyide{canvas height="650px" dock="Python: Challenge 2: Steinschlag"}
 
 ```python
 from turtle import *
@@ -324,7 +324,7 @@ d) Erfinde eine Regel, die das Spiel spannender macht: ein zweites Futter, eine 
 e) **Für drei:** Bau eine dritte Turtle ein. Wie viele Zeilen musst du dafür schreiben? Wie viele wären es ohne die Regel gewesen?
 :::
 
-:::pyide{canvas height="650px"}
+:::pyide{canvas height="650px" dock="Python: Challenge 3: Zu zweit"}
 
 ```python
 from turtle import *
@@ -473,7 +473,7 @@ Zum Abschluss: Bau aus einer der Challenges **dein eigenes** Spiel.
 4. Kann die Person die Regeln allein herausfinden?
 :::
 
-:::pyide{canvas height="650px"}
+:::pyide{canvas height="650px" dock="Python: Dein Spiel"}
 
 ```python
 from turtle import *

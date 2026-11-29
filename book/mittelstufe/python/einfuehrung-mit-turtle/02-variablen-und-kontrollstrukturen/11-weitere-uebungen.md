@@ -50,7 +50,7 @@ d) Was gäbe das erste Programm aus, wenn `produkt = 0` statt `produkt = 1` am A
 e) Teste deine Antworten, indem du die Quelltexte unten eingibst.
 :::
 
-:::pyide{height="400px"}
+:::pyide{height="400px" dock="Python: Werte verfolgen"}
 
 ```python
 produkt = 1
@@ -150,7 +150,7 @@ d) Im dritten Programm werden die beiden Bedingungen vertauscht: zuerst `tempera
 e) Teste deine Antworten, indem du die Quelltexte unten eingibst.
 :::
 
-:::pyide{height="400px"}
+:::pyide{height="400px" dock="Python: Werte verfolgen (2)"}
 
 ```python
 x = 7
@@ -241,7 +241,7 @@ c) Was wird ausgegeben, wenn am Anfang `zahl = 1` steht?
 d) Probiere am Computer andere Startwerte aus, zum Beispiel 6, 7 und 27. Was fällt dir auf?
 :::
 
-:::pyide{height="400px"}
+:::pyide{height="400px" dock="Python: Werte verfolgen (3)"}
 
 ```python
 zahl = 13
@@ -298,7 +298,7 @@ Danach gibt das Programm aus, wie viele Artikel gekauft wurden und was sie zusam
 **Implementiere das Programm in Python**
 :::
 
-:::pyide{id="e4a4a96d1a633279e841d9a575b2226fdf72e273bab277bb7641d70f6e910309"}
+:::pyide{id="e4a4a96d1a633279e841d9a575b2226fdf72e273bab277bb7641d70f6e910309" dock="Python: Programme schreiben"}
 
 ```python
 
@@ -359,7 +359,7 @@ Ein Beispiel für Zielstockwerk −2: Ausgegeben wird `Etage -1`, `Etage -2`, `D
 **Implementiere das Programm in Python**
 :::
 
-:::pyide{id="e4a4a96d1a633279e841d9a575b2226fdf72e273bab277bb7641d70f6e910309-2"}
+:::pyide{id="e4a4a96d1a633279e841d9a575b2226fdf72e273bab277bb7641d70f6e910309-2" dock="Python: Programme schreiben (2)"}
 
 ```python
 
@@ -424,7 +424,7 @@ Nach jeder Antwort gibt es „richtig“ aus oder „falsch, richtig wäre …�
 **Implementiere das Programm in Python**
 :::
 
-:::pyide{id="e4a4a96d1a633279e841d9a575b2226fdf72e273bab277bb7641d70f6e910309-3"}
+:::pyide{id="e4a4a96d1a633279e841d9a575b2226fdf72e273bab277bb7641d70f6e910309-3" dock="Python: Programme schreiben (3)"}
 
 ```python
 

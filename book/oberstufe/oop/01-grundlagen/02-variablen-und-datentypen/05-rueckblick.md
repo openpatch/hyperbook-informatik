@@ -58,7 +58,7 @@ Rechne stur von rechts nach links: Erst wird die rechte Seite ausgewertet, dann 
 
 ::::
 
-:::onlineide{height="500px"}
+:::onlineide{height="500px" dock="Java: Gemischte Aufgaben"}
 
 ```java Main.java
 void main() {
@@ -204,7 +204,7 @@ Verzweigungen kommen erst im nächsten Kapitel – hier darfst du das Muster ein
 
 ::::
 
-:::onlineide{height="420px"}
+:::onlineide{height="420px" dock="Java: Gemischte Aufgaben (2)"}
 
 ```java Main.java
 void main() {

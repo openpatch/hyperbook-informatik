@@ -10,7 +10,7 @@ Der Selektor entscheidet, **welche** Elemente eine Regel trifft. Und wenn mehrer
 
 ## Die wichtigsten Selektoren
 
-:::webide{id="web-4-2-selektoren" height="640px"}
+:::webide{id="web-4-2-selektoren" height="640px" dock="Web: Die wichtigsten Selektoren"}
 
 ```html
 <!DOCTYPE html>
@@ -150,7 +150,7 @@ Dasselbe Prinzip wie bei Variablennamen in Java: Der Name beschreibt die Bedeutu
 
 Mehrere Regeln treffen dasselbe Element. Was passiert?
 
-:::webide{id="web-4-2-kaskade" height="330px"}
+:::webide{id="web-4-2-kaskade" height="330px" dock="Web: Wer gewinnt?"}
 
 ```html
 <!DOCTYPE html>
@@ -235,7 +235,7 @@ Der bessere Weg ist fast immer: einen einfacheren Selektor nehmen.
 
 ## Vererbung
 
-:::webide{id="web-4-2-vererbung" height="300px"}
+:::webide{id="web-4-2-vererbung" height="300px" dock="Web: Vererbung"}
 
 ```html
 <!DOCTYPE html>
@@ -319,7 +319,7 @@ c) nur die Listeneinträge **direkt** in der Navigation nebeneinander stehen (Ti
 d) Links beim Überfahren mit der Maus die Farbe wechseln
 :::
 
-:::webide{id="web-4-2-uebung" height="460px"}
+:::webide{id="web-4-2-uebung" height="460px" dock="Web: Aufgabe"}
 
 ```html
 <!DOCTYPE html>

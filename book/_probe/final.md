@@ -8,7 +8,7 @@ hide: true
 
 ## A: nur Konstante
 
-:::onlineide{height="420px" speed="1000000"}
+:::onlineide{height="420px" speed="1000000" dock="Java: A: nur Konstante"}
 
 ```java Main.java
 void main() {
@@ -36,7 +36,7 @@ class ATest {
 
 ## B: Konstante ueber ein Objekt
 
-:::onlineide{height="420px" speed="1000000"}
+:::onlineide{height="420px" speed="1000000" dock="Java: B: Konstante ueber ein Objekt"}
 
 ```java Main.java
 void main() {
@@ -68,7 +68,7 @@ class BTest {
 Die Testklasse erbt von `VorratC` und liest das geschützte Attribut als
 Unterklasse. Damit braucht die Probe keinen Zugriff über ein gemeinsames Paket.
 
-:::onlineide{height="420px" speed="1000000"}
+:::onlineide{height="420px" speed="1000000" dock="Java: C: protected static"}
 
 ```java Main.java
 void main() {
@@ -102,7 +102,7 @@ class CTest extends VorratC {
 
 ## D: static final Feld
 
-:::onlineide{height="480px" speed="1000000"}
+:::onlineide{height="480px" speed="1000000" dock="Java: D: static final Feld"}
 
 ```java Main.java
 void main() {

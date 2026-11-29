@@ -13,7 +13,7 @@ Deine Startseite bekommt eine Gliederung: eine Hauptüberschrift, zwei oder drei
 
 ## So könnte das aussehen
 
-:::webide{id="ams-05-texte" height="520px"}
+:::webide{id="ams-05-texte" height="520px" dock="Web: So könnte das aussehen"}
 
 ```html
 <!DOCTYPE html>

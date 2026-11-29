@@ -24,7 +24,7 @@ flowchart TD
 Formuliere Vermutungen, wie das folgende Programm abläuft. Führe es danach aus und gib verschiedene Werte ein.
 :::
 
-:::pyide{canvas}
+:::pyide{canvas dock="Python: Eingaben mit input"}
 
 ```python
 from turtle import *
@@ -94,7 +94,7 @@ b) Danach kann man eingeben, **wie weit** die Punkte voneinander entfernt sein s
 c) Schließlich kann man auch eingeben, **wie viele** Punkte gezeichnet werden sollen.
 :::
 
-:::pyide{canvas}
+:::pyide{canvas dock="Python: Aufgabe 1: Die Punktekette wird einstellbar"}
 
 ```python
 from turtle import *
@@ -164,7 +164,7 @@ Modifiziere auch dein Treppen-Programm mit geeigneten Eingabeaufforderungen.
 Überlege dabei selbst: **Welche Werte sind hier sinnvoll einstellbar?**
 :::
 
-:::pyide{canvas}
+:::pyide{canvas dock="Python: Aufgabe 2: Die Treppe wird einstellbar"}
 
 ```python
 from turtle import *
@@ -194,7 +194,7 @@ Nach dem Start wird man aufgefordert, eine Zahl einzugeben. Nach der Eingabe wir
 Gibt man also zum Beispiel 5 ein, erhält man als Ausgabe 25.
 :::
 
-:::pyide
+:::pyide{dock="Python: Aufgabe 3: Ein Beispiel ohne Turtle"}
 
 ```python
 # Dein Code hier
@@ -226,7 +226,7 @@ In der letzten Lektion hast du regelmäßige Vielecke gezeichnet.
 Entwickle ein Programm, das Folgendes leistet: Nach dem Start gibt man ein, **was für ein Vieleck** man haben möchte. Gibt man zum Beispiel eine 5 ein, wird ein regelmäßiges Fünfeck gezeichnet.
 :::
 
-:::pyide{canvas}
+:::pyide{canvas dock="Python: Aufgabe 4: Vieleck nach Wunsch"}
 
 ```python
 from turtle import *
@@ -273,7 +273,7 @@ for i in range(ecken):
 
 Mit `input` kann man nicht nur Zahlen einlesen:
 
-:::pyide{canvas}
+:::pyide{canvas dock="Python: Zusatzaufgabe: Auch Farben einlesen"}
 
 ```python
 from turtle import *

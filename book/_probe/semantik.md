@@ -6,7 +6,7 @@ hide: true
 
 # Probe: Laufzeitverhalten per Testrunner
 
-:::onlineide{height="700px" speed="1000000"}
+:::onlineide{height="700px" speed="1000000" dock="Java: Probe: Laufzeitverhalten per Testrunner"}
 
 ```java Main.java
 void main() {

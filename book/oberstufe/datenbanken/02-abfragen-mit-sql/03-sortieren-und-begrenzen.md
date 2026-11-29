@@ -14,7 +14,7 @@ Ohne `ORDER BY` ist die Reihenfolge des Ergebnisses **nicht garantiert**. Dass s
 
 ## ORDER BY
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="690px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="690px" dock="SQL: ORDER BY"}
 
 ```mysql Sortieren.sql
 SELECT name, gruendungsjahr FROM band ORDER BY name;
@@ -63,7 +63,7 @@ Der erste Auftritt beginnt am 16. Juli um 17:30 Uhr auf der Waldbühne.
 
 ## Doppelte entfernen
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="690px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="690px" dock="SQL: Doppelte entfernen"}
 
 ```mysql Verschieden.sql
 SELECT herkunftsland FROM band;
@@ -107,7 +107,7 @@ c) 16 statt 46 Zeilen. Jede Kombination aus Tag und Bühne kommt nur einmal vor 
 
 ## Die Ausgabe begrenzen
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="530px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="530px" dock="SQL: Die Ausgabe begrenzen"}
 
 ```mysql Begrenzen.sql
 SELECT name, gruendungsjahr FROM band ORDER BY gruendungsjahr LIMIT 3;
@@ -133,7 +133,7 @@ Das ist typisch für SQL: Der Kern ist überall gleich, an den Rändern untersch
 
 ## Aufgaben
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Aufgaben"}
 
 ```mysql Uebung.sql
 -- UNGEPRUEFT: Platz für deine Lösungen.

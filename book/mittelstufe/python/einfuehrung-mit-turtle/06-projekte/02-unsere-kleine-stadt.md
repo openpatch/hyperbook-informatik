@@ -62,7 +62,7 @@ Falls euch nichts einfällt, hier ein paar Anregungen für Phase 1:
 
 Nutzt diesen Bereich in Phase 2, um **eine** Funktion in Ruhe zu entwickeln und zu testen.
 
-:::pyide{canvas height="600px"}
+:::pyide{canvas height="600px" dock="Python: Arbeitsbereich: Eine einzelne Funktion entwickeln"}
 
 ```python
 from turtle import *
@@ -101,7 +101,7 @@ Wird das Objekt **zweimal nebeneinander** korrekt gezeichnet, dann hat eure Funk
 
 Nutzt diesen Bereich in Phase 4. Fügt oben alle gesammelten Funktionen ein und baut unten euer Bild zusammen.
 
-:::pyide{canvas height="700px"}
+:::pyide{canvas height="700px" dock="Python: Arbeitsbereich: Das Stadtbild"}
 
 ```python
 from turtle import *

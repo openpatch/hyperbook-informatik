@@ -18,7 +18,7 @@ Eine Methode darf sich selbst aufrufen. Das klingt nach einem Trick oder nach ei
 Sage **ohne Rechner** voraus, was das Programm ausgibt. Verfolge den Ablauf auf Papier.
 :::
 
-:::onlineide{height="480px" speed="1000000"}
+:::onlineide{height="480px" speed="1000000" dock="Java: Der Einstieg"}
 
 ```java Main.java
 void main() {
@@ -107,7 +107,7 @@ Setze die Schritte im Diagramm um.
 
 ## Rekursiv oder iterativ?
 
-:::onlineide{height="560px" speed="1000000"}
+:::onlineide{height="560px" speed="1000000" dock="Java: Rekursiv oder iterativ?"}
 
 ```java Main.java
 void main() {
@@ -181,7 +181,7 @@ Bei solchen Strukturen ist die iterative Fassung deutlich umständlicher – man
 
 Ein Bild sagt hier mehr als jede Erklärung.
 
-:::onlineide{libraries="scratch" height="640px"}
+:::onlineide{libraries="scratch" height="640px" dock="Java: Rekursion in der Grafik"}
 
 ```java Main.java
 void main() {
@@ -262,7 +262,7 @@ Ergänze die Methoden so, dass alle Tests grün werden. Alle sollen **rekursiv**
 Formuliere dir vor jeder Methode zwei Sätze: „Der Basisfall ist …“ und „Sonst gilt: …“.
 :::
 
-:::onlineide{height="720px" speed="1000000"}
+:::onlineide{height="720px" speed="1000000" dock="Java: Aufgabe 1: Klassische Rekursionen"}
 
 ```java Main.java
 void main() {
@@ -464,7 +464,7 @@ Der Baum für `fib(5)` hat 15 Knoten, der Kellerstapel wird aber nur 5 Rahmen ho
 Erkläre diesen Unterschied – und was daraus für den Speicherbedarf der Rekursion folgt.
 :::
 
-:::onlineide{height="600px" speed="1000000"}
+:::onlineide{height="600px" speed="1000000" dock="Java: Aufgabe 2: Fibonacci ist eine Falle"}
 
 ```java Main.java
 void main() {

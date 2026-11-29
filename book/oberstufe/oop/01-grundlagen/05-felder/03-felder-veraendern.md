@@ -10,7 +10,7 @@ Bisher hast du Felder nur **gelesen**. Jetzt schreibst du hinein – füllst sie
 
 ## Ein Feld füllen
 
-:::onlineide{height="470px" speed="1000000"}
+:::onlineide{height="470px" speed="1000000" dock="Java: Ein Feld füllen"}
 
 ```java Main.java
 void main() {
@@ -50,7 +50,7 @@ Mit der erweiterten for-Schleife geht das **nicht**: Sie gibt dir eine Kopie des
 
 Das brauchst du in Kapitel 7 beim Sortieren ständig.
 
-:::onlineide{height="470px" speed="1000000"}
+:::onlineide{height="470px" speed="1000000" dock="Java: Zwei Werte tauschen"}
 
 ```java Main.java
 void main() {
@@ -86,7 +86,7 @@ Weil man das so oft braucht, lohnt sich eine eigene Methode dafür.
 
 Manchmal gehören mehrere Informationen zusammen. Solange du noch keine eigenen Klassen kennst, hilft ein Trick: **zwei Felder mit gleicher Länge**, bei denen derselbe Index zusammengehörige Daten trifft.
 
-:::onlineide{height="500px" speed="1000000"}
+:::onlineide{height="500px" speed="1000000" dock="Java: Parallele Felder"}
 
 ```java Main.java
 void main() {
@@ -136,7 +136,7 @@ Würfle 6000-mal und zähle, wie oft jede Augenzahl vorkommt. Gib die Statistik 
 Der Trick: Benutze ein Feld mit sechs Plätzen, bei dem der **Index** die Augenzahl darstellt.
 :::
 
-:::onlineide{height="500px" speed="1000000"}
+:::onlineide{height="500px" speed="1000000" dock="Java: Aufgabe 1: Würfelstatistik"}
 
 ```java Main.java
 void main() {
@@ -193,7 +193,7 @@ Erwartet werden ungefähr 1000 pro Augenzahl. Führe das Programm mehrfach aus u
 Ergänze die drei Methoden so, dass alle Tests grün werden.
 :::
 
-:::onlineide{height="620px" speed="1000000"}
+:::onlineide{height="620px" speed="1000000" dock="Java: Aufgabe 2: Getestete Methoden"}
 
 ```java Main.java
 void main() {

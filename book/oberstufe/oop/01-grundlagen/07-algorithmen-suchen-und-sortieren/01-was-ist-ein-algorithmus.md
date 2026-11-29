@@ -130,7 +130,7 @@ gib maximum zurück
 
 **Als Java-Programm** – ausführbar:
 
-:::onlineide{height="480px" speed="1000000"}
+:::onlineide{height="480px" speed="1000000" dock="Java: Drei Darstellungsformen"}
 
 ```java Main.java
 void main() {
@@ -237,7 +237,7 @@ b) Warum wird der Fall `anzahl = 0` gesondert behandelt?
 c) Setze ihn um, sodass die Tests grün werden.
 :::
 
-:::onlineide{height="600px" speed="1000000"}
+:::onlineide{height="600px" speed="1000000" dock="Java: Aufgabe 2: Vom Pseudocode zum Programm"}
 
 ```java Main.java
 void main() {

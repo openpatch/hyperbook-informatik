@@ -26,7 +26,7 @@ Eine **abstrakte Klasse** kann nicht instanziiert werden – von ihr lässt sich
 Eine **abstrakte Methode** hat **keinen Rumpf**, sondern endet nach dem Kopf mit einem Semikolon. Sie legt fest, dass es die Methode geben **muss**, und verpflichtet jede nicht-abstrakte Unterklasse, sie zu überschreiben.
 :::
 
-:::onlineide{height="740px" speed="1000000"}
+:::onlineide{height="740px" speed="1000000" dock="Java: Zwei neue Schlüsselwörter"}
 
 ```java Main.java
 void main() {
@@ -363,7 +363,7 @@ classDiagram
     Firma "1" --> "0..*" Mitarbeiter : beschäftigt
 ```
 
-:::onlineide{height="800px" speed="1000000"}
+:::onlineide{height="800px" speed="1000000" dock="Java: Aufgabe 3: Die Firma"}
 
 ```java Main.java
 void main() {
@@ -664,7 +664,7 @@ b) Zeichne das Implementationsdiagramm.
 c) Setze es im Programmierbereich um und schreib eine Testklasse mit mindestens **sechs** Testfällen, darunter mindestens zwei **Sonderfälle**.
 :::
 
-:::onlineide{height="620px" speed="1000000"}
+:::onlineide{height="620px" speed="1000000" dock="Java: Aufgabe 4: Die Eisdiele"}
 
 ```java Main.java
 void main() {
@@ -873,7 +873,7 @@ c) Was passierte, wenn `fuehreAus()` **nicht** in der Oberklasse stünde, sonder
 d) `fuehreAus()` ist bewusst **nicht** abstrakt und soll auch nicht überschrieben werden. Java kennt dafür das Schlüsselwort `final` vor einer Methode. Erkläre, warum das hier passt – und welchen Nachteil es hat.
 :::
 
-:::onlineide{height="680px" speed="1000000"}
+:::onlineide{height="680px" speed="1000000" dock="Java: Vertiefung 1: Die Oberklasse gibt den Ablauf vor"}
 
 ```java Main.java
 void main() {

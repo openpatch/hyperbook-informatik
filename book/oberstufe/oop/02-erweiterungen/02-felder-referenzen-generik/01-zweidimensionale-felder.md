@@ -19,7 +19,7 @@ lässt sich statt dieses Kapitels oder danach bearbeiten.
 
 ## Anlegen und zugreifen
 
-:::onlineide{height="560px" speed="1000000"}
+:::onlineide{height="560px" speed="1000000" dock="Java: Anlegen und zugreifen"}
 
 ```java Main.java
 void main() {
@@ -80,7 +80,7 @@ Setze die Schritte im Diagramm um.
 
 ## Direkt mit Werten anlegen
 
-:::onlineide{height="520px" speed="1000000"}
+:::onlineide{height="520px" speed="1000000" dock="Java: Direkt mit Werten anlegen"}
 
 ```java Main.java
 void main() {
@@ -129,7 +129,7 @@ Es gibt keine Abkürzung dafür – Java kennt `brett[1]` als ganze **Zeile**, a
 
 ## Ein Spielbrett
 
-:::onlineide{height="640px" speed="1000000"}
+:::onlineide{height="640px" speed="1000000" dock="Java: Ein Spielbrett"}
 
 ```java Main.java
 void main() {
@@ -211,7 +211,7 @@ c) Beide Diagonalen laufen durch die Mitte. Ist die Mitte leer, kann keine Diago
 Ergänze die Methoden so, dass alle Tests grün werden.
 :::
 
-:::onlineide{height="700px" speed="1000000"}
+:::onlineide{height="700px" speed="1000000" dock="Java: Aufgabe 1: Rechnen im Gitter"}
 
 ```java Main.java
 void main() {
@@ -404,7 +404,7 @@ a) Zeichne jede Zelle als Punkt: Wände dunkel, freie Felder hell, Start grün, 
 b) Berechne die Bildschirmkoordinate aus Zeile und Spalte. Achte darauf, dass die y-Achse **nach oben** zeigt, die Zeilennummern aber nach unten wachsen.
 :::
 
-:::onlineide{libraries="scratch" height="640px"}
+:::onlineide{libraries="scratch" height="640px" dock="Java: Aufgabe 2: Ein Labyrinth"}
 
 ```java Main.java
 void main() {

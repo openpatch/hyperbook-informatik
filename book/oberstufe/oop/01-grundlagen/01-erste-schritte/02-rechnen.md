@@ -10,7 +10,7 @@ Ein Rechner heißt Rechner, weil er rechnet. Java kennt die vier Grundrechenarte
 
 ## Ganze Zahlen
 
-:::onlineide{height="360px"}
+:::onlineide{height="360px" dock="Java: Ganze Zahlen"}
 
 ```java Main.java
 void main() {
@@ -62,7 +62,7 @@ Es gilt Punkt vor Strich. Mit runden Klammern erzwingst du eine andere Reihenfol
 
 Sobald **eine** der beiden Zahlen eine Kommazahl ist, rechnet Java normal weiter.
 
-:::onlineide{height="360px"}
+:::onlineide{height="360px" dock="Java: Kommazahlen"}
 
 ```java Main.java
 void main() {
@@ -107,7 +107,7 @@ c) Die **letzte Ziffer** der Zahl. `1234 % 10` ergibt 4.
 Ergänze das Programm so, dass es die Ergebnisse der folgenden Rechnungen ausgibt. Sage bei jeder Zeile **zuerst** voraus, was herauskommt.
 :::
 
-:::onlineide{height="420px"}
+:::onlineide{height="420px" dock="Java: Aufgabe 1: Rechnungen nachbauen"}
 
 ```java Main.java
 void main() {
@@ -170,7 +170,7 @@ Schreibe ein Programm, das eine Anzahl von Sekunden in Stunden, Minuten und Seku
 Verwende dafür nur Ganzzahldivision und Modulo.
 :::
 
-:::onlineide{height="420px"}
+:::onlineide{height="420px" dock="Java: Aufgabe 2: Sekunden umrechnen"}
 
 ```java Main.java
 void main() {

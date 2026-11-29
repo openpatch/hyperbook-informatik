@@ -10,7 +10,7 @@ Ein Text ohne Auszeichnung ist für den Browser ein einziger langer Buchstabensa
 
 ## Überschriften und Absätze
 
-:::webide{id="web-2-2-text" height="420px"}
+:::webide{id="web-2-2-text" height="420px" dock="Web: Überschriften und Absätze"}
 
 ```html
 <!DOCTYPE html>
@@ -67,7 +67,7 @@ b) Füge zwischen den beiden Sätzen ein `<br>` ein und beobachte, was passiert.
 c) Erkläre den Unterschied zwischen zwei `<p>`-Elementen und einem `<br>`.
 :::
 
-:::webide{id="web-2-2-umbruch" height="300px"}
+:::webide{id="web-2-2-umbruch" height="300px" dock="Web: Überschriften und Absätze (2)"}
 
 ```html
 <!DOCTYPE html>
@@ -106,7 +106,7 @@ Man braucht `<br>` selten: bei Gedichten, Liedtexten und Anschriften. Wer damit 
 
 ## Betonen
 
-:::webide{id="web-2-2-betonung" height="330px"}
+:::webide{id="web-2-2-betonung" height="330px" dock="Web: Betonen"}
 
 ```html
 <!DOCTYPE html>
@@ -180,7 +180,7 @@ Der folgende Text steht ohne jede Auszeichnung im Übungsbereich. Zeichne ihn si
 Verwende dabei: ein `<h1>`, mindestens zwei `<h2>`, mehrere `<p>`, mindestens ein `<strong>` und ein `<em>`.
 :::
 
-:::webide{id="web-2-2-uebung" height="300px"}
+:::webide{id="web-2-2-uebung" height="300px" dock="Web: Aufgabe: einen Text auszeichnen"}
 
 ```html
 <!DOCTYPE html>

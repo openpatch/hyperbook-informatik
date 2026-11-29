@@ -54,7 +54,7 @@ a) Sage voraus, was das Programm ausgibt. Notiere nach jeder Zeile, welche Namen
 b) Welche Namen stehen am Ende in der Liste? Ergänze am Ende des Programms eine Schleife, die sie alle ausgibt.
 :::
 
-:::onlineide{libraries="nrw" height="460px" id="liste-ausprobieren"}
+:::onlineide{libraries="nrw" height="460px" id="liste-ausprobieren" dock="Java: Erst einmal ausprobieren"}
 
 ```java Main.java
 void main() {

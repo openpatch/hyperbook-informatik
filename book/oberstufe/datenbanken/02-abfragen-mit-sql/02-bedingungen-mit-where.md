@@ -20,7 +20,7 @@ permaid: datenbanken-bedingungen-where
 Texte stehen in einfachen Anführungszeichen (`'Indie'`), Zahlen nicht (`2015`). Ein Datum wird in dieser Datenbank als Text im Format `JJJJ-MM-TT` gespeichert und deshalb wie Text behandelt: `'2026-07-18'`.
 :::
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="690px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="690px" dock="SQL: Vergleiche"}
 
 ```mysql Vergleiche.sql
 SELECT name, gruendungsjahr FROM band WHERE gruendungsjahr > 2015;
@@ -52,7 +52,7 @@ Bei `TT.MM.JJJJ` wäre das nicht so: `01.12.2026` käme alphabetisch vor `02.01.
 `AND` bindet stärker als `OR` – genau wie Mal stärker bindet als Plus. Wo beides vorkommt, **immer klammern**.
 :::
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Bedingungen verknüpfen"}
 
 ```mysql Verknuepfen.sql
 SELECT name, gruendungsjahr, herkunftsland
@@ -88,7 +88,7 @@ b) Führe beide aus und prüfe deine Vorhersage.
 c) Formuliere für jede der beiden in einem deutschen Satz, wonach sie sucht.
 :::
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="530px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="530px" dock="SQL: Bedingungen verknüpfen (2)"}
 
 ```mysql Klammern.sql
 SELECT name FROM band
@@ -124,7 +124,7 @@ c)
 | `_` | genau ein beliebiges Zeichen |
 :::
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="690px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="690px" dock="SQL: Muster suchen mit LIKE"}
 
 ```mysql Muster.sql
 SELECT name FROM band WHERE name LIKE 'B%';
@@ -149,7 +149,7 @@ SELECT email FROM besucherin WHERE email LIKE 'm%';
 `IN` ist die kurze Schreibweise für viele `OR`-Verknüpfungen, `BETWEEN` für ein `AND` aus zwei Vergleichen.
 :::
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Mengen und Bereiche"}
 
 ```mysql Mengen.sql
 SELECT name, herkunftsland FROM band
@@ -186,7 +186,7 @@ Beim zweiten Beispiel sieht man gut, dass `BETWEEN` die Grenzen **einschließt**
 
 ## Aufgaben
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Aufgaben"}
 
 ```mysql Uebung.sql
 -- UNGEPRUEFT: Platz für deine Lösungen.

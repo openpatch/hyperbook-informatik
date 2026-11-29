@@ -76,7 +76,7 @@ Daraus folgt etwas Praktisches: **Jede Datei, die von einem fremden Server kommt
 
 ## Der unsichtbare Datenabfluss
 
-:::webide{id="web-5-2-fremd" height="300px"}
+:::webide{id="web-5-2-fremd" height="300px" dock="Web: Der unsichtbare Datenabfluss"}
 
 ```html
 <!DOCTYPE html>

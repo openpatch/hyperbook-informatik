@@ -61,7 +61,7 @@ c) Woran entscheidet Java, welche der beiden `rechne`-Methoden aufgerufen wird?
 d) Was passierte, wenn die zweite `rechne`-Methode `int rechne(int pA, int pB)` mit `double`-Rückgabe hieße?
 :::
 
-:::onlineide{height="720px"}
+:::onlineide{height="720px" dock="Java: Gemischte Aufgaben"}
 
 ```java Main.java
 void main() {
@@ -224,7 +224,7 @@ void zeigeTrennlinie() { ... }
 
 ::::
 
-:::onlineide{height="520px"}
+:::onlineide{height="520px" dock="Java: Gemischte Aufgaben (2)"}
 
 ```java Main.java
 void main() {

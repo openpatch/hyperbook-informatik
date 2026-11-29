@@ -128,7 +128,7 @@ Leg jeden Buchstaben sowohl auf den Stapel als auch in die Schlange. Danach komm
 
 ::::
 
-:::onlineide{libraries="nrw" height="640px" speed="1000000" id="rueckblick-kombinieren"}
+:::onlineide{libraries="nrw" height="640px" speed="1000000" id="rueckblick-kombinieren" dock="Java: Gemischte Aufgaben"}
 
 ```java Main.java
 void main() {

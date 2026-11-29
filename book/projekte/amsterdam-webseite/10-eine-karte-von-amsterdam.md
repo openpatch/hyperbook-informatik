@@ -15,7 +15,7 @@ Auf deiner Seite liegt eine Karte, und darauf sitzen Marker an den richtigen Ste
 
 Zieh den Übungsbereich schmaler – die Marker bleiben an ihrem Platz auf der Karte.
 
-:::webide{id="ams-10-karte" height="640px"}
+:::webide{id="ams-10-karte" height="640px" dock="Web: So könnte das aussehen"}
 
 ```html
 <!DOCTYPE html>

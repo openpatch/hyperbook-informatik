@@ -37,7 +37,7 @@ Der entscheidende Schritt ist Nummer 4 – das **Zurücknehmen**. Er gibt der St
 
 Das Labyrinth aus dem Kapitel über zweidimensionale Felder – jetzt suchen wir einen Weg hindurch.
 
-:::onlineide{libraries="scratch" height="720px" speed="1000000"}
+:::onlineide{libraries="scratch" height="720px" speed="1000000" dock="Java: Das Labyrinth"}
 
 ```java Main.java
 void main() {
@@ -204,7 +204,7 @@ b) Beantworte die drei Fragen des Musters: Was ist eine Lösung, was ist ungült
 c) Setze es um, sodass die Tests grün werden.
 :::
 
-:::onlineide{height="720px" speed="1000000"}
+:::onlineide{height="720px" speed="1000000" dock="Java: Aufgabe 1: Das Acht-Damen-Problem"}
 
 ```java Main.java
 void main() {
@@ -418,7 +418,7 @@ b) Backtracking probiert weit weniger, weil es Zweige früh abschneidet. Zähle 
 c) Beurteile: Ist Backtracking damit ein schnelles Verfahren?
 :::
 
-:::onlineide{height="640px" speed="1000000"}
+:::onlineide{height="640px" speed="1000000" dock="Java: Aufgabe 2: Wie viel wird ausprobiert?"}
 
 ```java Main.java
 void main() {

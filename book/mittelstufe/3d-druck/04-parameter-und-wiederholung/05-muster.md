@@ -134,7 +134,7 @@ Erstelle einen symmetrischen Schmetterling mit zwei Flügeln (ein Flügel + Spie
 ## 5. Kombination: Komplexe Muster
 
 **Beispiel: Zahnrad mit 8 Zähnen und Mittelbohrung**
-:::openscad{height="440px" id="openscad-5"}
+:::openscad{height="440px" id="openscad-5" dock="OpenSCAD: 5. Kombination: Komplexe Muster"}
 
 ```scad
 // Mittelbohrung

@@ -61,7 +61,7 @@ Der Unterschied wirkt klein – bei 10 Einträgen ist er das auch. Bei einer Mil
 
 ## Die Umsetzung
 
-:::onlineide{height="700px" speed="1000000"}
+:::onlineide{height="700px" speed="1000000" dock="Java: Die Umsetzung"}
 
 ```java Main.java
 void main() {
@@ -171,7 +171,7 @@ Das ist der dramatischste Unterschied, den du in diesem Lernpfad siehst. Und er 
 Ergänze beide Fassungen so, dass alle Tests grün werden.
 :::
 
-:::onlineide{height="720px" speed="1000000"}
+:::onlineide{height="720px" speed="1000000" dock="Java: Aufgabe 1: Selbst implementieren"}
 
 ```java Main.java
 void main() {
@@ -381,7 +381,7 @@ c) Trage die Vergleichszahlen in eine Tabelle ein. Wie verhält sich jede der be
 d) Beurteile: Ab welcher Feldgröße lohnt sich der Aufwand, die Daten vorher zu sortieren?
 :::
 
-:::onlineide{height="640px" speed="1000000"}
+:::onlineide{height="640px" speed="1000000" dock="Java: Aufgabe 2: Messen"}
 
 ```java Main.java
 void main() {

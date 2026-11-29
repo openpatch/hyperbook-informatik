@@ -20,7 +20,7 @@ c) Begründe, warum das zweite Beispiel besser umgesetzt ist.
 
 **Erstes Beispiel – mit einzelnen Variablen**
 
-:::pyide{canvas}
+:::pyide{canvas dock="Python: Aufgabe 1: Zwei Wege zum selben Bild"}
 
 ```python
 from turtle import *
@@ -80,7 +80,7 @@ backward(hoehe4)
 
 **Zweites Beispiel – mit einer Liste**
 
-:::pyide{canvas}
+:::pyide{canvas dock="Python: Aufgabe 1: Zwei Wege zum selben Bild (2)"}
 
 ```python
 from turtle import *
@@ -149,7 +149,7 @@ Zeichne mithilfe einer Schleife Punkte mit den entsprechenden Durchmessern neben
 
 ![Fünf Punkte mit unterschiedlichen Durchmessern](./01-punkte-aus-liste.png)
 
-:::pyide{canvas}
+:::pyide{canvas dock="Python: Aufgabe 2: Punkte aus einer Liste"}
 
 ```python
 from turtle import *
@@ -216,7 +216,7 @@ Zeichne damit Bäume wie unten abgebildet. Der erste Baum hat also eine Krone mi
 
 ![Fünf Bäume mit unterschiedlichen Stammhöhen und Kronengrößen](./01-baeume-aus-liste.png)
 
-:::pyide{canvas height="600px"}
+:::pyide{canvas height="600px" dock="Python: Aufgabe 3: Zwei Listen gleichzeitig"}
 
 ```python
 from turtle import *
@@ -286,7 +286,7 @@ Beschreibe, wie man die folgenden Punkte in einem Programm jeweils umsetzen kann
 - Ein Eintrag soll einen **neuen Wert** erhalten.
 :::
 
-:::pyide
+:::pyide{dock="Python: Aufgabe 4: Mit Listen arbeiten"}
 
 ```python
 zahlen = [40, 60, 20, 100, 80]
@@ -325,7 +325,7 @@ Zeichne mithilfe dieser Liste verschiedenfarbige Punkte wie unten abgebildet.
 
 ![Fünf große Punkte in verschiedenen Farben](./01-punkte-bunt-aus-liste.png)
 
-:::pyide{canvas}
+:::pyide{canvas dock="Python: Aufgabe 5: Texte in Listen"}
 
 ```python
 from turtle import *
@@ -358,7 +358,7 @@ Entwickle ein geeignetes Programm.
 
 ![Eine Baumreihe mit Lücken](./01-baeume-mit-luecken.png)
 
-:::pyide{canvas height="600px"}
+:::pyide{canvas height="600px" dock="Python: Aufgabe 6: Wahrheitswerte in Listen"}
 
 ```python
 from turtle import *
@@ -403,7 +403,7 @@ Gegeben ist die folgende Vorlage. Ergänze den fehlenden Programmtext so, dass a
 Teste deine Lösung mit verschiedenen Werten in der Liste.
 :::
 
-:::pyide{id="0910dd9c1bf5efb9b0036be5d63c1a45d79591d81df36de8478dc2c75831af04"}
+:::pyide{id="0910dd9c1bf5efb9b0036be5d63c1a45d79591d81df36de8478dc2c75831af04" dock="Python: Aufgabe 7: Das Maximum finden"}
 
 ```python
 def maximum(zahlen):

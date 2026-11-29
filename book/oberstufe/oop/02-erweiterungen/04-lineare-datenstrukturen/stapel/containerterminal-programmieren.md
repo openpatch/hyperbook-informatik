@@ -30,7 +30,7 @@ Die Befehle des Krans heißen in Java genauso – du schreibst nur `terminal.` d
 
 Du programmierst nur in der Klasse **`Disponent`**. Die anderen Klassen (`Terminal`, `Container`, `Spiel`) sind fertig und laufen unsichtbar im Hintergrund mit.
 
-:::onlineide{libraries="nrw" height="680px" speed="1000000" id="stapel-containerterminal"}
+:::onlineide{libraries="nrw" height="680px" speed="1000000" id="stapel-containerterminal" dock="Java: Containerterminal: Programmieren"}
 
 ```java Main.java
 void main() {

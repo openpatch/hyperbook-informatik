@@ -8,7 +8,7 @@ permaid: 3d-druck-text
 
 Der Text-Befehl `text()` erstellt eine 2D-Form. Da OpenSCAD nur 3D-Objekte darstellen kann, **musst du Text immer mit `linear_extrude()` extrudieren**, um ihn sichtbar zu machen.
 
-:::openscad{height="600px"}
+:::openscad{height="600px" dock="OpenSCAD: Text"}
 ```scad
 mein_text = "Hallo Welt!";
 linear_extrude(height=5) 
@@ -26,7 +26,7 @@ Von OpenSCAD können TrueType Fonts (.ttf) und OpenType Fonts (.otf) verwendet
 werden. Du kannst eigene Schriftarten in dein Projekt einbinden, indem du sie
 in den Projektordner kopierst (online als Binärdatei hinzufügst) und mit dem `use`-Befehl einbindest.
 
-:::openscad{id="153df59e6d92af88f87688629568892b14414b7a2791b80eae5f0f6f0608499e" height="600px"}
+:::openscad{id="153df59e6d92af88f87688629568892b14414b7a2791b80eae5f0f6f0608499e" height="600px" dock="OpenSCAD: Eigene Schriftarten"}
 
 ::file{path="Super Bouncer.ttf" src="./Super Bouncer.ttf"}
 

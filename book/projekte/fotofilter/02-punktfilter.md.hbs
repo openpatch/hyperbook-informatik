@@ -32,7 +32,7 @@ Spalten**. `new int[72][96]` legt also ein Bild an, das 96 Bildpunkte breit und
 Das folgende Programm legt ein solches Gitter an, füllt es mit den zwei
 geschachtelten Schleifen und zeigt es an. Ein Foto braucht es dafür nicht.
 
-:::onlineide{height="600px" speed="1000000"}
+:::onlineide{height="600px" speed="1000000" dock="Java: Ein neues Gitter anlegen"}
 
 ```java Main.java
 void main() {
@@ -143,7 +143,7 @@ Bauplan eines Filters.
 Starte das Programm zuerst unverändert: Beide Bilder sehen gleich aus. Ergänze
 dann in der markierten Zeile `+ pStufen` und starte es erneut.
 
-:::onlineide{height="700px" speed="1000000"}
+:::onlineide{height="700px" speed="1000000" dock="Java: Dein erster Filter"}
 @file dest="fotofilter.png" src="/images/fotofilter.png"
 
 ```java Main.java
@@ -220,7 +220,7 @@ aus `pGrau[zeile][spalte]` **lesen**, einen neuen **ausrechnen** und ihn nach
 Dunkler ist dasselbe wie heller, nur mit einer negativen Zahl. Das Programm
 zeigt beides neben dem Original.
 
-:::onlineide{height="660px" speed="1000000"}
+:::onlineide{height="660px" speed="1000000" dock="Java: Heller und dunkler"}
 @file dest="fotofilter.png" src="/images/fotofilter.png"
 
 ```java Main.java
@@ -307,7 +307,7 @@ die Umrisse der LED übrig bleiben? Du hast auf der vorigen Seite ausgerechnet,
 dass die mittlere Helligkeit bei 115 liegt.
 :::
 
-:::onlineide{height="720px" speed="1000000"}
+:::onlineide{height="720px" speed="1000000" dock="Java: Aufgabe 1: Invertieren und Schwellenwert"}
 @file dest="fotofilter.png" src="/images/fotofilter.png"
 
 ```java Main.java
@@ -437,7 +437,7 @@ b) Schreibe die Methode `kontrast(int[][] pGrau, int pFaktor)` und probiere die
 c) Was passiert bei `faktor = 0`? Sage es vorher, dann probiere es.
 :::
 
-:::onlineide{height="700px" speed="1000000"}
+:::onlineide{height="700px" speed="1000000" dock="Java: Aufgabe 2: Kontrast"}
 @file dest="fotofilter.png" src="/images/fotofilter.png"
 
 ```java Main.java

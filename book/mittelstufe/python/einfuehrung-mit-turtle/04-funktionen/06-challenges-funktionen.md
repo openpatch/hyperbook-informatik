@@ -81,7 +81,7 @@ c) Erfinde ein **eigenes Motiv**: ein Sechseck, eine Spirale, ein Dreieck mit Pu
 d) Stemple das Motiv nicht in ein Raster, sondern in einer **Reihe**, einer **Diagonale** oder an **zufälligen** Positionen.
 :::
 
-:::pyide{canvas height="650px"}
+:::pyide{canvas height="650px" dock="Python: Challenge 1: Der parametrisierte Stempel"}
 
 ```python
 from turtle import *
@@ -201,7 +201,7 @@ c) Verändere die `ANZAHL` der Bäume. Ab wann wirkt der Wald dicht? Ab wann wir
 d) Füge eine **zweite Motivfunktion** hinzu: einen Busch, einen Pilz, einen Stein. Streue sie zwischen die Bäume.
 :::
 
-:::pyide{canvas height="650px"}
+:::pyide{canvas height="650px" dock="Python: Challenge 2: Der Zufallswald"}
 
 ```python
 from turtle import *
@@ -315,7 +315,7 @@ c) Verändere die Anzahl der Sterne: Was passiert bei 20 Sternen? Was bei 200?
 d) **Der Wettbewerb:** Findet eine Farbedingung, die ein Sternenfeld ergibt, das niemand sonst in der Klasse hat.
 :::
 
-:::pyide{canvas height="650px"}
+:::pyide{canvas height="650px" dock="Python: Challenge 3: Sternenfeld"}
 
 ```python
 from turtle import *
@@ -419,7 +419,7 @@ Baue eine eigene Komposition. Du brauchst dafür nur Funktionen, `randint`, `got
 Experimentiere: Was passiert, wenn du **drei** Motive verwendest? Wenn die Motive sich überlappen? Wenn du ein Motiv groß und selten machst, ein anderes klein und häufig?
 :::
 
-:::pyide{canvas}
+:::pyide{canvas dock="Python: Die Kür: Komposition"}
 
 ```python
 from turtle import *
@@ -537,7 +537,7 @@ Zum Abschluss: Such dir **eine** der Challenges aus und mach daraus eine **Serie
 4. Hängt die Serien in der Klasse auf. Könnt ihr bei den Bildern der anderen erraten, welche Funktion dahintersteckt?
 :::
 
-:::pyide{canvas}
+:::pyide{canvas dock="Python: Deine Serie"}
 ```python
 from turtle import *
 from random import randint

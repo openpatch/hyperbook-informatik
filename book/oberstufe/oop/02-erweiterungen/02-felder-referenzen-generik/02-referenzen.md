@@ -18,7 +18,7 @@ Jetzt klären wir, warum.
 Sage **ohne Rechner** voraus, was ausgegeben wird. Nimm dir Zeit – die zweite Ausgabe überrascht die meisten.
 :::
 
-:::onlineide{height="600px" speed="1000000"}
+:::onlineide{height="600px" speed="1000000" dock="Java: Das Experiment"}
 
 ```java Main.java
 void main() {
@@ -70,7 +70,7 @@ Setze die Schritte im Diagramm um.
 
 ## Zwei Namen, ein Objekt
 
-:::onlineide{height="560px" speed="1000000"}
+:::onlineide{height="560px" speed="1000000" dock="Java: Zwei Namen, ein Objekt"}
 
 ```java Main.java
 void main() {
@@ -143,7 +143,7 @@ In dieser Umgebung gibt es **kein** `Arrays.equals` und **kein** `Arrays.copyOf`
 
 Bei Feldern von Objekten wird es doppelt referenziell.
 
-:::onlineide{height="640px" speed="1000000"}
+:::onlineide{height="640px" speed="1000000" dock="Java: Objekte in Feldern"}
 
 ```java Main.java
 void main() {
@@ -214,7 +214,7 @@ Bei Feldern elementarer Typen fallen beide zusammen – dort gibt es keine Objek
 Ergänze die Methoden so, dass alle Tests grün werden. Achte besonders auf den Unterschied zwischen flacher und tiefer Kopie.
 :::
 
-:::onlineide{height="740px" speed="1000000"}
+:::onlineide{height="740px" speed="1000000" dock="Java: Aufgabe: Kopieren und vergleichen"}
 
 ```java Main.java
 void main() {

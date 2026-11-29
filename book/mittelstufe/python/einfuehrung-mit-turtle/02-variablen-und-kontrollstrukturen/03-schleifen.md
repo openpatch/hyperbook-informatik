@@ -64,7 +64,7 @@ Die wichtigsten Symbole im Flussdiagramm:
 
 In Python setzt man eine Wiederholung mit einer `for`-Schleife um:
 
-:::pyide{canvas}
+:::pyide{canvas dock="Python: Die for-Schleife"}
 
 ```python
 from turtle import *
@@ -117,7 +117,7 @@ b) Überführe dein Flussdiagramm anschließend in ein Programm.
 
 ![Zehn gleich große Punkte nebeneinander](./03-punktekette.png)
 
-:::pyide{canvas}
+:::pyide{canvas dock="Python: a) Die Punktekette"}
 
 ```python
 from turtle import *
@@ -168,7 +168,7 @@ for i in range(10):
 
 ![Eine Treppe aus sechs Stufen](./03-treppe.png)
 
-:::pyide{canvas}
+:::pyide{canvas dock="Python: b) Die Treppe"}
 
 ```python
 from turtle import *
@@ -226,7 +226,7 @@ for i in range(6):
 Zeichne ein Quadrat mit der Seitenlänge 100 – diesmal mit einer Schleife statt mit acht einzelnen Befehlen.
 :::
 
-:::pyide{canvas}
+:::pyide{canvas dock="Python: c) Das Quadrat"}
 
 ```python
 from turtle import *
@@ -259,7 +259,7 @@ flowchart TD
     P -- fertig --> E([Ende])
 ```
 
-:::pyide{canvas}
+:::pyide{canvas dock="Python: Aufgabe 2: Erst zeichnen, dann programmieren"}
 
 ```python
 from turtle import *
@@ -319,7 +319,7 @@ Schreibe das Programm mit einer Schleife neu, sodass **fünf gleich hohe** Säul
 Überlege danach: Warum lassen sich die **unterschiedlich hohen** Säulen mit den Mitteln dieser Lektion noch nicht elegant zeichnen?
 :::
 
-:::pyide{canvas}
+:::pyide{canvas dock="Python: Aufgabe 3: Das Säulendiagramm – noch einmal"}
 
 ```python
 from turtle import *
@@ -355,7 +355,7 @@ Entwickle Programme, in denen die Turtle jeweils eine dieser Zeichnungen erstell
 
 ![Zehn Punkte, die von links nach rechts immer größer werden](./03-punkte-groesser.png)
 
-:::pyide{canvas}
+:::pyide{canvas dock="Python: a) Wachsende Punkte"}
 
 ```python
 from turtle import *
@@ -377,7 +377,7 @@ Das funktioniert wie bei der Spirale: Führe eine Variable `groesse` ein, verwen
 
 ![Acht ineinanderliegende Quadrate mit gemeinsamem Mittelpunkt](./03-quadrate-ineinander.png)
 
-:::pyide{canvas}
+:::pyide{canvas dock="Python: b) Quadrate ineinander"}
 
 ```python
 from turtle import *

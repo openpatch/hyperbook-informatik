@@ -283,7 +283,7 @@ Was das Diagramm nicht sagen kann:
 - `endpreisInCent()` ist Porto plus Versicherung und steht **nur** in `Sendung`.
 - `schwerste()` liefert den Empfänger der schwersten Sendung, bei leerem Zentrum die leere Zeichenkette.
 
-:::onlineide{height="820px" speed="1000000"}
+:::onlineide{height="820px" speed="1000000" dock="Java: Aufgabe 3: Der Versand"}
 
 ```java Main.java
 void main() {

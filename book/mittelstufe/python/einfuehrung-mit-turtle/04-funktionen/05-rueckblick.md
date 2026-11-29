@@ -59,7 +59,7 @@ c) Die letzte Zeile gibt `None` aus. Erkläre, warum.
 d) Worin unterscheiden sich `doppelt` und `dreifach`? Welche der beiden kannst du in einer Rechnung weiterverwenden?
 :::
 
-:::pyide{height="450px"}
+:::pyide{height="450px" dock="Python: Gemischte Aufgaben"}
 
 ```python
 def gruss():
@@ -202,7 +202,7 @@ Ein `return` beendet die Funktion sofort – deshalb braucht es hier gar kein `e
 
 ::::
 
-:::pyide{canvas}
+:::pyide{canvas dock="Python: Gemischte Aufgaben (2)"}
 
 ```python
 from turtle import *
@@ -284,7 +284,7 @@ b) Bäume, die mindestens 120 hoch sind, bekommen eine dunkelgrüne Krone (`dark
 c) Warum ist es sinnvoll, die Farbe in einer eigenen Funktion zu bestimmen, statt sie in `baum` festzulegen?
 :::
 
-:::pyide{canvas compare pass=95 height="600px"}
+:::pyide{canvas compare pass=95 height="600px" dock="Python: Gemischte Aufgaben (3)"}
 
 ```python
 from turtle import *

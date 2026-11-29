@@ -7,7 +7,7 @@ lang: de
 
 In der Informatik ist ein "integer" (abgekürzt "int") ein numerischer Datentyp, der verwendet wird, um ganze Zahlen darzustellen, also Zahlen ohne Dezimalstellen.
 
-:::onlineide{id="177853"}
+:::onlineide{id="177853" dock="Java: Integer (Datentyp)"}
 
 ```java Beispiel.java
 int anzahlSchweine = 21;

@@ -39,7 +39,7 @@ das alte Rechteck an seinem Platz, und der zweite Teil wird hinten angehängt.
 Die Schleife läuft dabei nur über die Rechtecke, die es **vor** dem Teilen
 schon gab – die Anzahl merkt sie sich am Anfang in `bisher`.
 
-:::onlineide{libraries="scratch" height="700px" speed="1000000"}
+:::onlineide{libraries="scratch" height="700px" speed="1000000" dock="Java: Rechtecke teilen"}
 
 ```java Main.java
 void main() {
@@ -219,7 +219,7 @@ Gefüllt wird wieder mit vielen Linien: Für jede Höhe von unten nach oben zieh
 der Stift eine waagerechte Linie durch das ganze Rechteck. Erst wenn alle
 Rechtecke gefüllt sind, kommen die schwarzen Ränder darüber.
 
-:::onlineide{libraries="scratch" height="700px" speed="1000000"}
+:::onlineide{libraries="scratch" height="700px" speed="1000000" dock="Java: Farbe ins Bild"}
 
 ```java Main.java
 void main() {

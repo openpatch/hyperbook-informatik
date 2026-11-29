@@ -20,7 +20,7 @@ Jetzt baust du ein Bigramm-Modell in Java. Es trainiert auf einem kleinen Korpus
 Bevor du das Programm ausführst: Lies den Korpus im Programm unten. Welche Wörter kommen nach „die"? Welches ist am häufigsten? Schreibe deine Vermutung auf.
 :::
 
-:::onlineide{height="780px" speed="1000000"}
+:::onlineide{height="780px" speed="1000000" dock="Java: Die Idee"}
 
 ```java Main.java
 void main() {

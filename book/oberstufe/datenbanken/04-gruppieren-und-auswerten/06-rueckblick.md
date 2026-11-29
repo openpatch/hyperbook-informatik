@@ -18,7 +18,7 @@ Dieses Kapitel hat die Blickrichtung geändert: Bisher ging es um **einzelne Zei
 
 ## Gemischte Aufgaben
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Gemischte Aufgaben"}
 
 ```mysql Uebung.sql
 -- UNGEPRUEFT: Platz für deine Lösungen.

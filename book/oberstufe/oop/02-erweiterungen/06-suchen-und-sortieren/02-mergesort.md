@@ -68,7 +68,7 @@ Notiere jeden Schritt. Wie viele Vergleiche brauchst du?
 
 ## Das Verfahren
 
-:::onlineide{height="760px" speed="1000000"}
+:::onlineide{height="760px" speed="1000000" dock="Java: Das Verfahren"}
 
 ```java Main.java
 void main() {
@@ -222,7 +222,7 @@ Ergänze die Methoden so, dass alle Tests grün werden.
 Fang mit `verschmelze` an – das ist der schwierige Teil. `sortiere` ist danach in vier Zeilen geschrieben.
 :::
 
-:::onlineide{height="760px" speed="1000000"}
+:::onlineide{height="760px" speed="1000000" dock="Java: Aufgabe 1: Selbst implementieren"}
 
 ```java Main.java
 void main() {

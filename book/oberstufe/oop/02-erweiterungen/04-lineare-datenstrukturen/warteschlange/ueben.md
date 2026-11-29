@@ -176,7 +176,7 @@ funktion vordraengeln(pSchlange, pName):
 ```
 :::
 
-:::onlineide{libraries="nrw" height="640px" speed="1000000" id="schlange-uebungen"}
+:::onlineide{libraries="nrw" height="640px" speed="1000000" id="schlange-uebungen" dock="Java: Stufe 4: Methoden schreiben"}
 
 ```java Main.java
 void main() {
@@ -421,7 +421,7 @@ Bei `kopie` ist der dritte Test der wichtigste: `return pSchlange;` würde die e
 Implementiere `String abzaehlen(Queue<String> pKinder, int pSilben)`. Für die Kinder Anna, Ben, Cem, Dora, Emil und einen Reim mit 3 Silben scheiden Cem, Anna, Emil und Ben aus – übrig bleibt **Dora**. Bei einer leeren Schlange liefert die Methode `null`.
 :::
 
-:::onlineide{libraries="nrw" height="560px" speed="1000000" id="schlange-abzaehlen"}
+:::onlineide{libraries="nrw" height="560px" speed="1000000" id="schlange-abzaehlen" dock="Java: Stufe 5: Knobelaufgabe"}
 
 ```java Main.java
 void main() {

@@ -10,7 +10,7 @@ Sobald mehrere gleichartige Dinge zusammengehören, ist eine Liste oder eine Tab
 
 ## Listen
 
-:::webide{id="web-2-3-listen" height="540px"}
+:::webide{id="web-2-3-listen" height="540px" dock="Web: Listen"}
 
 ```html
 <!DOCTYPE html>
@@ -117,7 +117,7 @@ Die Folgen: Ein Vorleseprogramm sagt nicht „Liste mit drei Einträgen" an. Man
 
 ## Tabellen
 
-:::webide{id="web-2-3-tabelle" height="640px"}
+:::webide{id="web-2-3-tabelle" height="640px" dock="Web: Tabellen"}
 
 ```html
 <!DOCTYPE html>
@@ -210,7 +210,7 @@ a) Eine **geordnete** Liste mit deinen drei nächsten Terminen.
 b) Eine **Tabelle** mit drei Spalten (Fach, Lehrkraft, Raum) und mindestens drei Zeilen. Sie braucht eine `<caption>` und eine richtige Kopfzeile mit `<th>`.
 :::
 
-:::webide{id="web-2-3-uebung" height="300px"}
+:::webide{id="web-2-3-uebung" height="300px" dock="Web: Aufgabe"}
 
 ```html
 <!DOCTYPE html>

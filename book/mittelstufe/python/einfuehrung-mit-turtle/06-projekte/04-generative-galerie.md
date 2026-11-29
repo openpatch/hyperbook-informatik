@@ -163,7 +163,7 @@ Vier verschiedene Listen – vier verschiedene Städte. Das ist die Idee: Das Bi
 
 Entwickelt hier eure Serie. Kopiert den Code aus der Challenge, die ihr gewählt habt, und variiert ihn.
 
-:::pyide{canvas height="700px" packages="perlin-noise"}
+:::pyide{canvas height="700px" packages="perlin-noise" dock="Python: Arbeitsbereich"}
 
 ```python
 from turtle import *

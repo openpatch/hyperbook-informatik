@@ -20,7 +20,7 @@ Analysiere das gegebene Beispiel. Gehe insbesondere auf die für uns **neuen** A
 Probiere danach alle acht Kombinationen der drei Variablen durch.
 :::
 
-:::pyide
+:::pyide{dock="Python: Aufgabe 1: Eis oder kein Eis?"}
 
 ```python
 heute_ist_montag = False
@@ -66,7 +66,7 @@ Analysiere das folgende Beispiel und beschreibe, welches Bild sich ergibt – **
 Achte besonders auf die vorletzte Zeile.
 :::
 
-:::pyide{canvas}
+:::pyide{canvas dock="Python: Aufgabe 2: Eine boolesche Variable in der Schleife"}
 
 ```python
 from turtle import *
@@ -114,7 +114,7 @@ a) Überlege dir mindestens **drei** Bedingungen, von denen deine Entscheidung a
 b) Entwickle daraus ein Programm.
 :::
 
-:::pyide
+:::pyide{dock="Python: Aufgabe 3: Lernen oder Basketball?"}
 
 ```python
 # Deine booleschen Variablen hier
@@ -151,7 +151,7 @@ Erweitere das Beispiel aus Aufgabe 2 so, dass sich ein Bild wie unten ergibt: Di
 
 ![Vierzehn Punkte, abwechselnd groß und rot sowie klein und blau](./02-boolean-turtle-erweitert.png)
 
-:::pyide{canvas}
+:::pyide{canvas dock="Python: Aufgabe 4: Das Bild erweitern"}
 
 ```python
 from turtle import *

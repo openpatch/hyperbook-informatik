@@ -9,7 +9,7 @@ Ein boolescher Ausdruck ist ein Ausdruck, der zu `true` oder `false` ausgewertet
 
 Zum Beispiel werden boolesche Ausdrücke für :t[bedingte Anweisungen]{#bedingte-anweisung} verwendet:
 
-:::onlineide{id="380623"}
+:::onlineide{id="380623" dock="Java: Boolesche Ausdrücke"}
 
 ```Bool.java
 boolean b = true;
@@ -25,7 +25,7 @@ Boolesche Ausdrücke werden häufig zusammengesetzt, um komplexere Zusammenhäng
 
 Dafür können boolesche Ausdrücke mit `&& (und)` oder mit `|| (oder)` verknüpft werden. Zusammengesetzte boolesche Ausdrücke werden von links nach rechts ausgewertet.
 
-:::onlineide{id="615227"}
+:::onlineide{id="615227" dock="Java: Boolesche Ausdrücke (2)"}
 
 ```Bool.java
 boolean a = false;

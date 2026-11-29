@@ -15,7 +15,7 @@ Aus deiner Liste werden **eigene Seiten**: für jeden Ort eine Datei, verlinkt v
 
 So ist eine Unterseite aufgebaut – eine Überschrift, ein Bild, ein paar Absätze und ein Rückweg:
 
-:::webide{id="ams-08-unterseite" height="600px"}
+:::webide{id="ams-08-unterseite" height="600px" dock="Web: So könnte das aussehen"}
 
 ```html
 <!DOCTYPE html>

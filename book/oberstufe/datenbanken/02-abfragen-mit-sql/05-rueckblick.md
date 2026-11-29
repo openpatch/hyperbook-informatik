@@ -19,7 +19,7 @@ Vier Lektionen, ein Satzbau: `SELECT … FROM … WHERE … ORDER BY … LIMIT`.
 
 ## Gemischte Aufgaben
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Gemischte Aufgaben"}
 
 ```mysql Uebung.sql
 -- UNGEPRUEFT: Platz für deine Lösungen.

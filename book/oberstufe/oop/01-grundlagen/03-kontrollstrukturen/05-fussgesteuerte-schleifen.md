@@ -32,7 +32,7 @@ flowchart TD
 
 ## Die do-while-Schleife
 
-:::onlineide{height="420px" speed="1000000"}
+:::onlineide{height="420px" speed="1000000" dock="Java: Die do-while-Schleife"}
 
 ```java Main.java
 void main() {
@@ -66,7 +66,7 @@ do {
 Beide Schleifen haben dieselbe Bedingung und denselben Rumpf. Sage voraus, wie oft jede von ihnen etwas ausgibt.
 :::
 
-:::onlineide{height="440px" speed="1000000"}
+:::onlineide{height="440px" speed="1000000" dock="Java: Der Unterschied in Zahlen"}
 
 ```java Main.java
 void main() {
@@ -131,7 +131,7 @@ Schreibe ein Zahlenratespiel:
 Entwickle zuerst ein Flussdiagramm auf Papier.
 :::
 
-:::onlineide{height="480px" speed="1000000"}
+:::onlineide{height="480px" speed="1000000" dock="Java: Aufgabe 1: Zahlenraten"}
 
 ```java Main.java
 void main() {
@@ -197,7 +197,7 @@ In Kapitel 2 ist dein Programm abgestürzt, als jemand statt einer Zahl ein Wort
 Schreibe ein Programm, das so lange nach einer Zahl zwischen 1 und 6 fragt, bis eine gültige Eingabe kommt. Nicht-Zahlen musst du dabei noch nicht behandeln, nur Zahlen außerhalb des Bereichs.
 :::
 
-:::onlineide{height="440px" speed="1000000"}
+:::onlineide{height="440px" speed="1000000" dock="Java: Aufgabe 2: Robuste Eingabe"}
 
 ```java Main.java
 void main() {

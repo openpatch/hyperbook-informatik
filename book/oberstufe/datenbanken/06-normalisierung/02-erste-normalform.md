@@ -22,7 +22,7 @@ Verstöße sind:
 
 ## Der Verstoß in der Auftrittsliste
 
-:::sqlide{db="/datenbanken/klangwiese-roh.sqlite" height="420px"}
+:::sqlide{db="/datenbanken/klangwiese-roh.sqlite" height="420px" dock="SQL: Der Verstoß in der Auftrittsliste"}
 
 ```mysql Verstoss.sql
 SELECT band, genres FROM auftrittsliste ORDER BY band;
@@ -32,7 +32,7 @@ SELECT band, genres FROM auftrittsliste ORDER BY band;
 
 In `genres` steht bei vielen Bands mehr als ein Wert. Was daran praktisch stört, merkt man beim Abfragen:
 
-:::sqlide{db="/datenbanken/klangwiese-roh.sqlite" height="530px"}
+:::sqlide{db="/datenbanken/klangwiese-roh.sqlite" height="530px" dock="SQL: Der Verstoß in der Auftrittsliste (2)"}
 
 ```mysql Probleme.sql
 -- Versuch: alle Indie-Bands finden
@@ -121,7 +121,7 @@ Zähle für jeden Auftritt, wie viele Genres seine Band hat, und summiere.
 
 ::::
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="450px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="450px" dock="SQL: Die Überführung"}
 
 ```mysql Nachzaehlen.sql
 -- Zaehlt, wie viele Zeilen die Auftrittsliste in 1NF haette

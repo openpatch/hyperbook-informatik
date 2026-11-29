@@ -20,7 +20,7 @@ Der Reiter *Fehler* meldet deshalb Dinge wie *webseite ist kein Bezeichner einer
 
 ## Spalten hinzufügen
 
-:::sqlide{db="/datenbanken/klangwiese-uebung.sqlite" height="530px"}
+:::sqlide{db="/datenbanken/klangwiese-uebung.sqlite" height="530px" dock="SQL: Spalten hinzufügen"}
 
 ```mysql Erweitern.sql
 ALTER TABLE band ADD COLUMN webseite VARCHAR(120);
@@ -68,7 +68,7 @@ Merke: Ein Schemaumbau ist fast nie eine einzelne Anweisung, sondern eine **Folg
 
 ## Tabellen löschen
 
-:::sqlide{db="/datenbanken/klangwiese-uebung.sqlite" height="610px"}
+:::sqlide{db="/datenbanken/klangwiese-uebung.sqlite" height="610px" dock="SQL: Tabellen löschen"}
 
 ```mysql Loeschen.sql
 CREATE TABLE probe (
@@ -93,7 +93,7 @@ Der Unterschied zu `DELETE FROM tabelle;` ist wichtig: `DELETE` leert die Tabell
 Eine **Sicht** (englisch *view*) ist eine gespeicherte Abfrage, die sich wie eine Tabelle ansprechen lässt. Sie speichert keine Daten – bei jedem Zugriff läuft die hinterlegte Abfrage neu.
 :::
 
-:::sqlide{db="/datenbanken/klangwiese-uebung.sqlite" height="760px"}
+:::sqlide{db="/datenbanken/klangwiese-uebung.sqlite" height="760px" dock="SQL: Sichten"}
 
 ```mysql Sicht.sql
 CREATE VIEW spielplan AS

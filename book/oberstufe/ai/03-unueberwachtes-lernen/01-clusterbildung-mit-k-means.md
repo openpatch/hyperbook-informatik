@@ -49,7 +49,7 @@ Schau dir die Koordinaten an:
 
 ::::
 
-:::onlineide{height="780px" speed="1000000"}
+:::onlineide{height="780px" speed="1000000" dock="Java: Der Algorithmus in Java"}
 
 ```java Main.java
 void main() {

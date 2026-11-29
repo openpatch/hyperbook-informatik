@@ -23,7 +23,7 @@ Das Tag `"remove"` markiert ein Objekt zum Abziehen. Die Reihenfolge im Block sp
 
 ## Vergleich: difference() vs. diff()
 
-:::openscad{height="400px" library="BOSL2"}
+:::openscad{height="400px" library="BOSL2" dock="OpenSCAD: Vergleich: difference() vs. diff()"}
 ```scad
 include <BOSL2/std.scad>
 // OpenSCAD difference() – Reihenfolge ist entscheidend
@@ -45,7 +45,7 @@ diff() {
 ::::snippet{#aufgabe}
 Erstelle mit `diff()` einen Quader mit drei Löchern: je eines von oben, von vorne und von der Seite.
 
-:::openscad{height="500px" library="BOSL2"}
+:::openscad{height="500px" library="BOSL2" dock="OpenSCAD: Vergleich: difference() vs. diff() (2)"}
 ```scad
 include <BOSL2/std.scad>
 diff() {
@@ -61,7 +61,7 @@ diff() {
 
 `diff()` und `position()` lassen sich kombinieren – so kannst du Aussparungen präzise platzieren:
 
-:::openscad{height="400px" library="BOSL2"}
+:::openscad{height="400px" library="BOSL2" dock="OpenSCAD: Kombination mit position()"}
 ```scad
 include <BOSL2/std.scad>
 diff() {
@@ -78,7 +78,7 @@ diff() {
 ::::snippet{#aufgabe}
 Modelliere eine einfache Dose (Zylinder) mit einem Deckel (flacher Quader mit Loch in der Mitte). Nutze `diff()` für das Loch im Deckel.
 
-:::openscad{height="500px" library="BOSL2"}
+:::openscad{height="500px" library="BOSL2" dock="OpenSCAD: Kombination mit position() (2)"}
 ```scad
 include <BOSL2/std.scad>
 // Dose

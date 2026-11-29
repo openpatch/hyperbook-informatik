@@ -10,7 +10,7 @@ Spike fuer die Ueberarbeitung von "Vertiefte Objektorientierung".
 
 ## 1. Klassenattribut, Klassenmethode, Konstante
 
-:::onlineide{height="600px" speed="1000000"}
+:::onlineide{height="600px" speed="1000000" dock="Java: 1. Klassenattribut, Klassenmethode, Konstante"}
 
 ```java Main.java
 void main() {
@@ -69,7 +69,7 @@ public class Rechteck {
 
 ## 2. instanceof, Typumwandlung, toString, Ueberladen
 
-:::onlineide{height="600px" speed="1000000"}
+:::onlineide{height="600px" speed="1000000" dock="Java: 2. instanceof, Typumwandlung, toString, Ueberladen"}
 
 ```java Main.java
 void main() {
@@ -149,7 +149,7 @@ public class Rechteck2 extends Form {
 
 ## 3. Schnittstelle mit Konstante, mehrere Schnittstellen, @Override
 
-:::onlineide{height="600px" speed="1000000"}
+:::onlineide{height="600px" speed="1000000" dock="Java: 3. Schnittstelle mit Konstante, mehrere Schnittstellen, @Override"}
 
 ```java Main.java
 void main() {
@@ -208,7 +208,7 @@ public class Notiz implements Speicherbar, Vergleichbar {
 
 ## 4. Konstruktor ruft ueberschreibbare Methode
 
-:::onlineide{height="520px" speed="1000000"}
+:::onlineide{height="520px" speed="1000000" dock="Java: 4. Konstruktor ruft ueberschreibbare Methode"}
 
 ```java Main.java
 void main() {

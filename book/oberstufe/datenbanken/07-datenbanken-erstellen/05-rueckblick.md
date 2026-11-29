@@ -69,7 +69,7 @@ Ein Fremdschlüssel kann nur auf eine Tabelle verweisen, die es schon gibt. Sort
 
 ::::
 
-:::sqlide{db="/datenbanken/klangwiese-leer.sqlite" height="760px"}
+:::sqlide{db="/datenbanken/klangwiese-leer.sqlite" height="760px" dock="SQL: Gemischte Aufgaben"}
 
 ```mysql Uebung.sql
 -- UNGEPRUEFT: Schreibe hier deine CREATE-TABLE-Anweisungen.
@@ -193,7 +193,7 @@ d) Formuliere die Anweisung aus b) einmal **ohne** `WHERE`. Was würde sie anric
 e) Lege eine Sicht `grosse_buehnen` an, die Name und Kapazität aller Bühnen mit mehr als 1000 Plätzen enthält. Frage sie danach ab.
 :::
 
-:::sqlide{db="/datenbanken/klangwiese-uebung.sqlite" height="760px"}
+:::sqlide{db="/datenbanken/klangwiese-uebung.sqlite" height="760px" dock="SQL: Gemischte Aufgaben (2)"}
 
 ```mysql Uebung.sql
 -- UNGEPRUEFT: Platz für deine Anweisungen.

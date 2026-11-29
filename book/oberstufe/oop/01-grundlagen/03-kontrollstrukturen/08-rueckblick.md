@@ -49,7 +49,7 @@ c) Ändere die Bedingung in `i % 2 == 1`. Was gibt das Programm dann aus? Sag es
 d) Was ändert sich, wenn `i <= 5` durch `i < 5` ersetzt wird?
 :::
 
-:::onlineide{height="480px" speed="1000000"}
+:::onlineide{height="480px" speed="1000000" dock="Java: Gemischte Aufgaben"}
 
 ```java Main.java
 void main() {
@@ -189,7 +189,7 @@ IO.println(zeile);
 
 ::::
 
-:::onlineide{height="480px" speed="1000000"}
+:::onlineide{height="480px" speed="1000000" dock="Java: Gemischte Aufgaben (2)"}
 
 ```java Main.java
 void main() {

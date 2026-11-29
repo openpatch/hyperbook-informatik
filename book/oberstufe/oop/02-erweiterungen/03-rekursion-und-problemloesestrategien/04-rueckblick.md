@@ -51,7 +51,7 @@ Die Wurzel ist `fib(5)`. Sie hat zwei Kinder: `fib(4)` und `fib(3)`. Zeichne so 
 
 ::::
 
-:::onlineide{height="520px" speed="1000000"}
+:::onlineide{height="520px" speed="1000000" dock="Java: Gemischte Aufgaben"}
 
 ```java Main.java
 int aufrufe = 0;
@@ -126,7 +126,7 @@ Fehlt Punkt 1, läuft die Rekursion endlos und das Programm bricht mit einem Üb
 
 ::::
 
-:::onlineide{height="640px" speed="1000000"}
+:::onlineide{height="640px" speed="1000000" dock="Java: Gemischte Aufgaben (2)"}
 
 ```java Main.java
 void main() {

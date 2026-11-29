@@ -43,7 +43,7 @@ Im Datenbankbaum links in der IDE siehst du dasselbe: alle Tabellen, ihre Spalte
 
 ## Umsehen
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="690px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="690px" dock="SQL: Umsehen"}
 
 ```mysql Umsehen.sql
 SELECT * FROM band;
@@ -97,7 +97,7 @@ SELECT  spalten        -- was soll im Ergebnis stehen?
 Das Ergebnis einer Abfrage ist selbst wieder eine **Tabelle**. Die ursprüngliche Tabelle bleibt unverändert.
 :::
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="450px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="450px" dock="SQL: Eine erste eigene Abfrage"}
 
 ```mysql Aufgabe.sql
 -- Vorlage. Ersetze die Platzhalter.

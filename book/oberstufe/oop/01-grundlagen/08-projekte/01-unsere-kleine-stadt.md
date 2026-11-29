@@ -30,7 +30,7 @@ Diese fünf Punkte sind eure **Schnittstellenvereinbarung**. Wer sich daran häl
 
 ## Das Gerüst
 
-:::onlineide{libraries="scratch" height="700px"}
+:::onlineide{libraries="scratch" height="700px" dock="Java: Das Gerüst"}
 
 ```java Main.java
 void main() {

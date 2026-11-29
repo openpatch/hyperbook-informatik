@@ -94,7 +94,7 @@ Du brauchst drei Positionen: eine im linken Feld, eine im rechten und eine im Er
 
 ::::
 
-:::onlineide{height="600px" speed="1000000"}
+:::onlineide{height="600px" speed="1000000" dock="Java: Gemischte Aufgaben"}
 
 ```java Main.java
 void main() {

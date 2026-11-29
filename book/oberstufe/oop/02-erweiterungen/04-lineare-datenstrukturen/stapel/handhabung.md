@@ -49,7 +49,7 @@ a) Sage voraus, was das Programm ausgibt. Führe es dann aus.
 b) Vertausche die beiden Zeilen in der Schleife, sodass `pop()` vor `top()` steht. Sage voraus, was nun ausgegeben wird, und prüfe.
 :::
 
-:::onlineide{libraries="nrw" height="420px" id="stapel-abarbeiten"}
+:::onlineide{libraries="nrw" height="420px" id="stapel-abarbeiten" dock="Java: Aufgabe 1: Abarbeiten"}
 
 ```java Main.java
 void main() {
@@ -154,7 +154,7 @@ e) `Stack<String> umgedreht(Stack<String> pStapel)` liefert einen **neuen** Stap
 f) `void einfuegenUnten(Stack<String> pStapel, String pWert)` legt `pWert` ganz **unten** in den Stapel.
 :::
 
-:::onlineide{libraries="nrw" height="640px" speed="1000000" id="stapel-werkzeug"}
+:::onlineide{libraries="nrw" height="640px" speed="1000000" id="stapel-werkzeug" dock="Java: Aufgabe 3: Klammern prüfen – erst das Struktogramm"}
 
 ```java Main.java
 void main() {

@@ -21,7 +21,7 @@ Formuliere dann Vermutungen darüber, was die einzelnen Anweisungen bedeuten. Ha
 
 ## Ein gewöhnliches Programm
 
-:::pyide
+:::pyide{dock="Python: Ein gewöhnliches Programm"}
 
 ```python
 # Addition
@@ -34,7 +34,7 @@ print(10 + 5)
 
 Klicke nach dem Ausführen auf den Reiter **Canvas**, um der Turtle zuzusehen.
 
-:::pyide{canvas height="500px"}
+:::pyide{canvas height="500px" dock="Python: Ein Turtle-Programm"}
 
 ```python
 from turtle import *

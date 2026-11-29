@@ -8,7 +8,7 @@ permaid: datenbanken-kreuzprodukt-verbund
 
 In der Tabelle `auftritt` steht nicht, welche Band spielt – dort steht nur eine Nummer:
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="420px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="420px" dock="SQL: Kreuzprodukt und Verbund"}
 
 ```mysql Nummern.sql
 SELECT auftritt_id, band_id, buehne_id, datum, beginn FROM auftritt LIMIT 10;
@@ -22,7 +22,7 @@ Um aus `band_id = 16` den Namen *Elster* zu machen, muss die Datenbank in `band`
 
 Was passiert, wenn man einfach zwei Tabellen im `FROM` aufzählt?
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="420px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="420px" dock="SQL: Erst der Umweg: das Kreuzprodukt"}
 
 ```mysql Kreuzprodukt.sql
 SELECT auftritt.auftritt_id, auftritt.band_id, band.band_id, band.name
@@ -57,7 +57,7 @@ Für sich genommen ist es selten nützlich – aber es ist die Grundlage, aus de
 
 ## Der Verbund
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="450px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="450px" dock="SQL: Der Verbund"}
 
 ```mysql Verbund.sql
 SELECT band.name, auftritt.datum, auftritt.beginn
@@ -78,7 +78,7 @@ Aus dem Kreuzprodukt bleiben genau die Zeilen übrig, in denen die Bedingung erf
 
 Dieselbe Abfrage lässt sich auf zwei Arten formulieren:
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Zwei Schreibweisen"}
 
 ```mysql Schreibweisen.sql
 -- Alte Schreibweise: Verbundbedingung im WHERE
@@ -107,7 +107,7 @@ Im Lernpfad wird ab hier `JOIN` verwendet. Die alte Schreibweise solltest du tro
 
 Bei mehreren Tabellen wird es schnell lang. Auch Tabellen dürfen einen Alias bekommen:
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="530px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="530px" dock="SQL: Tabellen abkürzen"}
 
 ```mysql Kurz.sql
 SELECT b.name, a.datum, a.beginn, a.zuschauer
@@ -127,7 +127,7 @@ Gewöhne dir an, den Tabellennamen immer davorzuschreiben, auch wenn es nicht n�
 
 ## Aufgaben
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Aufgaben"}
 
 ```mysql Uebung.sql
 -- UNGEPRUEFT: Platz für deine Lösungen.

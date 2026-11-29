@@ -21,7 +21,7 @@ graph TD
     MAIN --> ASIDE["aside: Randbemerkung"]
 ```
 
-:::webide{id="web-2-5-struktur" height="640px"}
+:::webide{id="web-2-5-struktur" height="640px" dock="Web: Der Bauplan einer Seite"}
 
 ```html
 <!DOCTYPE html>
@@ -141,7 +141,7 @@ c) Die **Bedeutung**. Für den Browser sind sechs `<div>` sechs namenlose Kisten
 
 ## div und span
 
-:::webide{id="web-2-5-div-span" height="310px"}
+:::webide{id="web-2-5-div-span" height="310px" dock="Web: div und span"}
 
 ```html
 <!DOCTYPE html>
@@ -208,7 +208,7 @@ Der Übungsbereich enthält eine Seite ohne jede Gliederung – alles hängt dir
 Gliedere sie mit `<header>`, `<nav>`, `<main>`, `<article>`, `<aside>` und `<footer>`. Am Text selbst änderst du nichts.
 :::
 
-:::webide{id="web-2-5-uebung" height="460px"}
+:::webide{id="web-2-5-uebung" height="460px" dock="Web: Aufgabe: eine Seite gliedern"}
 
 ```html
 <!DOCTYPE html>

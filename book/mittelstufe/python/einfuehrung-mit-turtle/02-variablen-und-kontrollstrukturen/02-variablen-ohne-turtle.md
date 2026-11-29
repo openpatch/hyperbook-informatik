@@ -8,7 +8,7 @@ permaid: turtle-variablen-ohne-turtle
 
 Variablen sind nicht nur beim Zeichnen nützlich. Wir betrachten wieder ein Beispiel:
 
-:::pyide
+:::pyide{dock="Python: Variablen ohne Turtle"}
 
 ```python
 meine_zahl = 23
@@ -47,7 +47,7 @@ Ermittle **zunächst ohne Rechner**, welche Ausgaben das folgende Programm liefe
 Überprüfe danach am Rechner, ob deine Angaben stimmen.
 :::
 
-:::pyide
+:::pyide{dock="Python: Aufgabe 1: Ausgaben vorhersagen"}
 
 ```python
 meine_zahl = 10
@@ -90,7 +90,7 @@ Diese Technik heißt **Schreibtischtest** und hilft dir bei jedem Programm, das 
 Ermittle **ohne Rechner**, welchen Wert die Variable `meine_zahl` am Ende des Programms hat. Überprüfe dein Ergebnis danach am Rechner, indem du eine `print`-Anweisung ergänzt.
 :::
 
-:::pyide
+:::pyide{dock="Python: Aufgabe 2: Was steht am Ende drin?"}
 
 ```python
 meine_zahl = 5
@@ -115,7 +115,7 @@ Am Ende steht in `meine_zahl` der Wert **4**, denn `14 // 3` ergibt 4 (Rest 2 f�
 Ermittle auch hier **ohne Rechner**, welche Werte die Variablen `meine_zahl` und `deine_zahl` am Ende haben. Überprüfe dein Ergebnis danach am Rechner.
 :::
 
-:::pyide
+:::pyide{dock="Python: Aufgabe 3: Zwei Variablen"}
 
 ```python
 meine_zahl = 2
@@ -163,7 +163,7 @@ a) Simuliere diesen Ablauf mithilfe einer oder mehrerer Variablen in Python. Las
 b) Berechne mit Python, wie viel Geld jeder der 30 Schülerinnen und Schüler am Ende ausgezahlt bekommt, wenn das Geld gleichmäßig aufgeteilt wird, aber nur **ganze Eurobeträge** ausgezahlt werden. Ermittle auch, wie viel dann in der Kasse übrig bleibt.
 :::
 
-:::pyide
+:::pyide{dock="Python: Aufgabe 4: Die Klassenkasse"}
 
 ```python
 kasse = 0
@@ -213,7 +213,7 @@ print(kasse % 30)          # 3 Euro bleiben in der Kasse
 Ermittle, welche Ausgaben das folgende Programm liefert. Erkläre dann, was die verschiedenen **Vergleichsoperatoren** bedeuten.
 :::
 
-:::pyide
+:::pyide{dock="Python: Vergleichsoperatoren"}
 
 ```python
 erste_zahl = 23

@@ -22,7 +22,7 @@ Im Projekt arbeitest du abwechselnd an zwei Stellen. Das ist Absicht:
 
 Links die Vorschau, rechts der Quelltext. Die Vorschau aktualisiert sich, sobald du etwas änderst.
 
-:::webide{id="ams-02-demo" height="480px"}
+:::webide{id="ams-02-demo" height="480px" dock="Web: So sieht der Übungsbereich aus"}
 
 ```html
 <!DOCTYPE html>

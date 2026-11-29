@@ -10,7 +10,7 @@ Links sind das, was aus einzelnen Seiten ein **Netz** macht. Bilder sind das, wa
 
 ## Links
 
-:::webide{id="web-2-4-links" height="350px"}
+:::webide{id="web-2-4-links" height="350px" dock="Web: Links"}
 
 ```html
 <!DOCTYPE html>
@@ -108,7 +108,7 @@ Statt „Mehr Informationen findest du [hier](#)" schreibe „Mehr Informationen
 
 ## Bilder
 
-:::webide{id="web-2-4-bilder" height="390px"}
+:::webide{id="web-2-4-bilder" height="390px" dock="Web: Bilder"}
 
 ```html
 <!DOCTYPE html>
@@ -228,7 +228,7 @@ Baue eine kleine Seite über deinen Lieblingsort:
 Als Bild kannst du `/images/willkommen-banner.jpg` verwenden.
 :::
 
-:::webide{id="web-2-4-uebung" height="460px"}
+:::webide{id="web-2-4-uebung" height="460px" dock="Web: Aufgabe"}
 
 ```html
 <!DOCTYPE html>

@@ -14,7 +14,7 @@ Bisher haben deine Methoden etwas **getan** – gezeichnet oder ausgegeben. Jetz
 Lies das Programm und beschreibe, was daran unpraktisch ist. Denk daran, was du mit den drei Ergebnissen anschließend noch machen könntest.
 :::
 
-:::onlineide{height="470px" speed="1000000"}
+:::onlineide{height="470px" speed="1000000" dock="Java: Wieder ein schlechtes Beispiel"}
 
 ```java Main.java
 void main() {
@@ -48,7 +48,7 @@ Die Methode legt außerdem gleich zwei Dinge fest: **wie gerechnet** wird *und* 
 
 ## Die Lösung: return
 
-:::onlineide{height="470px" speed="1000000"}
+:::onlineide{height="470px" speed="1000000" dock="Java: Die Lösung: return"}
 
 ```java Main.java
 void main() {
@@ -124,7 +124,7 @@ Wer beides in einer Methode vermischt, macht sie schwerer wiederverwendbar.
 
 ## Methoden, die Wahrheitswerte liefern
 
-:::onlineide{height="500px" speed="1000000"}
+:::onlineide{height="500px" speed="1000000" dock="Java: Methoden, die Wahrheitswerte liefern"}
 
 ```java Main.java
 void main() {
@@ -181,7 +181,7 @@ Ergänze die drei Methoden so, dass alle Tests grün werden.
 Wechsle dazu unten in den Reiter **Testrunner** und klicke auf *Alle Tests*.
 :::
 
-:::onlineide{height="560px" speed="1000000"}
+:::onlineide{height="560px" speed="1000000" dock="Java: Aufgabe 1: Methoden mit Tests prüfen"}
 
 ```java Main.java
 void main() {
@@ -323,7 +323,7 @@ Ergänze außerdem die Testklasse um **eigene** Testfälle. Denk dabei besonders
 - ein Wort mit gerader Buchstabenzahl
 :::
 
-:::onlineide{height="540px" speed="1000000"}
+:::onlineide{height="540px" speed="1000000" dock="Java: Aufgabe 2: Eigene Tests schreiben"}
 
 ```java Main.java
 void main() {

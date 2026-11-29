@@ -30,7 +30,7 @@ body { max-width: 70rem; margin-inline: auto; padding: 1rem; }
 
 ## Mit der Größe rechnen
 
-:::webide{id="web-4-6-clamp" height="330px"}
+:::webide{id="web-4-6-clamp" height="330px" dock="Web: Mit der Größe rechnen"}
 
 ```html
 <!DOCTYPE html>
@@ -81,7 +81,7 @@ Damit wächst die Schrift mit dem Bildschirm, ohne auf dem Handy unlesbar klein 
 
 Manches lässt sich nicht rechnen. Dann fragt man nach der Fensterbreite.
 
-:::webide{id="web-4-6-media" height="640px"}
+:::webide{id="web-4-6-media" height="640px" dock="Web: Fallunterscheidungen: Media Queries"}
 
 ```html
 <!DOCTYPE html>
@@ -196,7 +196,7 @@ Das ist aus drei Gründen schlechter:
 
 ## Was der Browser sonst noch weiß
 
-:::webide{id="web-4-6-schema" height="640px"}
+:::webide{id="web-4-6-schema" height="640px" dock="Web: Was der Browser sonst noch weiß"}
 
 ```html
 <!DOCTYPE html>
@@ -285,7 +285,7 @@ c) Die Überschrift soll zwischen 1.5rem und 2.5rem mitwachsen.
 d) Ab 50rem Fensterbreite soll die Seite höchstens 60rem breit und zentriert sein.
 :::
 
-:::webide{id="web-4-6-uebung" height="350px"}
+:::webide{id="web-4-6-uebung" height="350px" dock="Web: Aufgabe"}
 
 ```html
 <!DOCTYPE html>

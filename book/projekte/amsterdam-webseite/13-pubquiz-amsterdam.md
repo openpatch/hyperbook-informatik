@@ -13,7 +13,7 @@ Zum Schluss die Seite, die deine Besucherinnen am längsten festhält: ein Quiz 
 
 ## So könnte das aussehen
 
-:::webide{id="ams-13-quiz" height="640px"}
+:::webide{id="ams-13-quiz" height="640px" dock="Web: So könnte das aussehen"}
 
 ```html
 <!DOCTYPE html>

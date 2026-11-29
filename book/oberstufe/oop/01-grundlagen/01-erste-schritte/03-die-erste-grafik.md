@@ -10,7 +10,7 @@ Text auf der Konsole ist praktisch, aber man sieht wenig. Für alles Grafische v
 
 ## Die Bühne
 
-:::onlineide{libraries="scratch" height="520px"}
+:::onlineide{libraries="scratch" height="520px" dock="Java: Die Bühne"}
 
 ```java Main.java
 void main() {
@@ -70,7 +70,7 @@ b) Der Hase rutscht nach **unten**, denn negative y-Werte liegen unterhalb der M
 
 ## Mehrere Figuren
 
-:::onlineide{libraries="scratch" height="520px"}
+:::onlineide{libraries="scratch" height="520px" dock="Java: Mehrere Figuren"}
 
 ```java Main.java
 void main() {
@@ -117,7 +117,7 @@ Die Bibliothek bringt über 1700 fertige Kostüme mit – du brauchst keine eige
 
 Neben Figuren gibt es einen **Stift** (`Pen`). Er zeichnet eine Linie, solange er abgesenkt ist.
 
-:::onlineide{libraries="scratch" height="520px"}
+:::onlineide{libraries="scratch" height="520px" dock="Java: Zeichnen mit dem Stift"}
 
 ```java Main.java
 void main() {
@@ -167,7 +167,7 @@ a) Zeichne das Haus **zuerst auf Papier** in ein Koordinatensystem und trage die
 b) Setze es danach im Programm um.
 :::
 
-:::onlineide{libraries="scratch" height="520px"}
+:::onlineide{libraries="scratch" height="520px" dock="Java: Aufgabe 1: Ein Haus"}
 
 ```java Main.java
 void main() {
@@ -241,7 +241,7 @@ Stelle **fünf** Münzen nebeneinander auf die Bühne, mit gleichem Abstand, all
 Was fällt dir beim Schreiben des Programms auf? Notiere, was dich daran stört.
 :::
 
-:::onlineide{libraries="scratch" height="520px"}
+:::onlineide{libraries="scratch" height="520px" dock="Java: Aufgabe 2: Figuren anordnen"}
 
 ```java Main.java
 void main() {

@@ -100,7 +100,7 @@ Die 4 in der Höhe ist die Dicke der Grundplatte – die Noppe sitzt oben darauf
 
 ::::
 
-:::openscad{height="550px"}
+:::openscad{height="550px" dock="OpenSCAD: Gemischte Aufgaben"}
 
 ```scad
 spalten = 4;

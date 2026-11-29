@@ -12,7 +12,7 @@ Das Ergebnis einer Abfrage ist wieder eine Tabelle. Also kann man eine Abfrage �
 
 Welche Auftritte hatten überdurchschnittlich viele Zuschauer? Den Durchschnitt kennt man vorher nicht.
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Ein Wert aus einer Unterabfrage"}
 
 ```mysql Skalar.sql
 -- Schritt 1: Wie hoch ist der Durchschnitt?
@@ -42,7 +42,7 @@ Weil sie sich ändert. Sobald ein Auftritt dazukommt, stimmt sie nicht mehr. Die
 
 ## Eine Wertemenge aus einer Unterabfrage
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Eine Wertemenge aus einer Unterabfrage"}
 
 ```mysql Menge.sql
 -- Alle Bands, die mindestens einmal auf der Hauptbühne gespielt haben
@@ -101,7 +101,7 @@ c) Beides ist vertretbar. Als Faustregel:
 
 ## Eine Unterabfrage in der SELECT-Liste
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="450px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="450px" dock="SQL: Eine Unterabfrage in der SELECT-Liste"}
 
 ```mysql InSelect.sql
 SELECT b.name AS band,
@@ -120,7 +120,7 @@ Das ist bequem, aber teuer. Bei 22 Bands merkt man nichts; bei 22 Millionen Zeil
 
 ## Eine Unterabfrage im FROM
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="450px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="450px" dock="SQL: Eine Unterabfrage im FROM"}
 
 ```mysql ImFrom.sql
 SELECT AVG(auftritte) AS mittlere_auftritte
@@ -141,7 +141,7 @@ Eine Unterabfrage im `FROM` braucht immer einen **Aliasnamen**, hier `je_band`.
 
 Damit lässt sich endlich sauber lösen, was in [Lektion 1](./01-aggregatfunktionen) offengeblieben ist:
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="450px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="450px" dock="SQL: Das größte Element finden"}
 
 ```mysql Maximum.sql
 SELECT b.name AS band, a.datum, a.zuschauer
@@ -162,7 +162,7 @@ Welche Variante richtig ist, hängt von der Frage ab: „Zeig mir einen Rekordha
 
 ## Aufgaben
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Aufgaben"}
 
 ```mysql Uebung.sql
 -- UNGEPRUEFT: Platz für deine Lösungen.

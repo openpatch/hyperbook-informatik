@@ -10,7 +10,7 @@ Jetzt kommt alles zusammen. `Sprite` ist eine Klasse aus der Bibliothek – und 
 
 ## Eine Figur mit eigenem Verhalten
 
-:::onlineide{libraries="scratch" height="560px"}
+:::onlineide{libraries="scratch" height="560px" dock="Java: Eine Figur mit eigenem Verhalten"}
 
 ```java Main.java
 void main() {
@@ -82,7 +82,7 @@ b) Der Hase erscheint, bewegt sich aber nicht mehr. `run()` ist in `Sprite` bere
 
 ## Mehrere Figuren derselben Klasse
 
-:::onlineide{libraries="scratch" height="580px"}
+:::onlineide{libraries="scratch" height="580px" dock="Java: Mehrere Figuren derselben Klasse"}
 
 ```java Main.java
 void main() {
@@ -164,7 +164,7 @@ classDiagram
     Sammelbar <|-- Edelstein
 ```
 
-:::onlineide{libraries="scratch" height="700px"}
+:::onlineide{libraries="scratch" height="700px" dock="Java: Vererbung in der Grafik"}
 
 ```java Main.java
 void main() {
@@ -253,7 +253,7 @@ Baue aus den Bausteinen ein kleines Spiel:
 4. Die Punktzahl wird auf der Bühne angezeigt.
 :::
 
-:::onlineide{libraries="scratch" height="700px"}
+:::onlineide{libraries="scratch" height="700px" dock="Java: Aufgabe 1: Ein Sammelspiel"}
 
 ```java Main.java
 void main() {

@@ -33,7 +33,7 @@ wie die Kachel, beim letzten nur noch `ENDGROESSE`. Damit das innere Quadrat
 mittig sitzt, muss es um die Hälfte des Größenunterschieds nach rechts und
 oben rücken.
 
-:::onlineide{libraries="scratch" height="640px" speed="1000000"}
+:::onlineide{libraries="scratch" height="640px" speed="1000000" dock="Java: Quadrate in Quadraten"}
 
 ```java Main.java
 void main() {
@@ -129,7 +129,7 @@ Dann legen wir 7 × 7 solcher Kacheln nebeneinander, jede mit zufälliger
 Richtung und zufälliger Anzahl von Stufen. Die Anzahl der Stufen muss sich
 `zeichne` jetzt merken können, deshalb steht sie in einem Attribut.
 
-:::onlineide{libraries="scratch" height="720px" speed="1000000"}
+:::onlineide{libraries="scratch" height="720px" speed="1000000" dock="Java: Der Tunnel kippt"}
 
 ```java Main.java
 void main() {

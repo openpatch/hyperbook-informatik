@@ -83,7 +83,7 @@ c) Tausche die Figur aus: ein Dreieck, ein Sechseck, ein Kreis, eine Linie mit P
 d) Such dir **drei** Einstellungen, die dir gefallen, und notiere sie in der Tabelle unten.
 :::
 
-:::pyide{canvas height="650px"}
+:::pyide{canvas height="650px" dock="Python: Challenge 1: Die Rosette"}
 
 ```python
 from turtle import *
@@ -168,7 +168,7 @@ b) Finde einen Winkel, der ein **fünfzackiges** Muster ergibt.
 c) Dreh auch an `WACHSTUM` und `SCHRITTE`. Welcher der drei Regler verändert das Bild am stärksten?
 :::
 
-:::pyide{canvas height="650px"}
+:::pyide{canvas height="650px" dock="Python: Challenge 2: Die entgleiste Spirale"}
 
 ```python
 from turtle import *
@@ -220,7 +220,7 @@ b) Erfinde eine Regel für die Farbe. Im Beispielbild ist es `spalte < zeile` �
 c) **Der Wettbewerb:** Finde eine Farbregel, auf die niemand sonst in der Klasse kommt.
 :::
 
-:::pyide{canvas height="650px"}
+:::pyide{canvas height="650px" dock="Python: Challenge 3: Das lebendige Raster"}
 
 ```python
 from turtle import *
@@ -277,7 +277,7 @@ Baue den Fächer nach. Du brauchst dafür nur `goto`, `setheading` und `forward`
 Dann experimentiere: Was passiert, wenn die Mittelpunkte weiter auseinanderrücken? Wenn du **drei** Fächer zeichnest? Wenn der zweite Fächer einen minimal anderen Winkelabstand hat als der erste?
 :::
 
-:::pyide{canvas}
+:::pyide{canvas dock="Python: Die Kür: Der Moiré-Fächer"}
 ```python
 import turtle
 
@@ -312,7 +312,7 @@ Zum Abschluss: Such dir **eine** der Challenges aus und mach daraus eine **Serie
 4. Hängt die Serien in der Klasse auf. Könnt ihr bei den Bildern der anderen erraten, welche Regel dahintersteckt?
 :::
 
-:::pyide{canvas}
+:::pyide{canvas dock="Python: Deine Serie"}
 ```python
 from turtle import *
 

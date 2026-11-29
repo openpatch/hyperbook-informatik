@@ -182,7 +182,7 @@ funktion vertauschen(pListe, pPos1, pPos2):
 ```
 :::
 
-:::onlineide{libraries="nrw" height="640px" speed="1000000" id="liste-uebungen"}
+:::onlineide{libraries="nrw" height="640px" speed="1000000" id="liste-uebungen" dock="Java: Stufe 4: Methoden schreiben"}
 
 ```java Main.java
 void main() {
@@ -435,7 +435,7 @@ public void vertauschen(List<String> pListe, int pPos1, int pPos2) {
 Die Schwierigkeit: Die Liste hat nur **ein** aktuelles Element. Wer beim Prüfen „kam der Name schon vor?“ in derselben Liste sucht, verliert die eigene aktuelle Position in der Liste.
 :::
 
-:::onlineide{libraries="nrw" height="560px" speed="1000000" id="liste-doppelte"}
+:::onlineide{libraries="nrw" height="560px" speed="1000000" id="liste-doppelte" dock="Java: Stufe 5: Knobelaufgabe"}
 
 ```java Main.java
 void main() {

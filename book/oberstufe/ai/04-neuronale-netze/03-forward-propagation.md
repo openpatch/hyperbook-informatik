@@ -14,7 +14,7 @@ Jetzt verbindest du Neuronen zu Schichten und Schichten zu einem Netz. **:t[Forw
 
 Eine Schicht ist eine Sammlung von Neuronen. Sie empfängt ein Feld von Eingaben und gibt ein Feld von Ausgaben zurück — eine pro Neuron.
 
-:::onlineide{height="680px" speed="1000000"}
+:::onlineide{height="680px" speed="1000000" dock="Java: Die Schicht-Klasse"}
 
 ```java Main.java
 void main() {

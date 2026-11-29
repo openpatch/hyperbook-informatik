@@ -41,7 +41,7 @@ c) Warum liefern die dritte und die vierte Zeile dasselbe? Welche der beiden wü
 d) Wie kommst du an das **zweite** Element?
 :::
 
-:::pyide{height="350px"}
+:::pyide{height="350px" dock="Python: Gemischte Aufgaben"}
 
 ```python
 noten = [2, 1, 3, 2, 5, 4, 2]
@@ -200,7 +200,7 @@ Erst musst du wissen, **welcher** der höchste Wert ist – und das weißt du er
 
 ::::
 
-:::pyide{canvas}
+:::pyide{canvas dock="Python: Gemischte Aufgaben (2)"}
 
 ```python
 from turtle import *

@@ -32,7 +32,7 @@ Als Struktogramm:
 └──────────────────────────────────────────────┘
 ```
 
-:::onlineide{height="540px" speed="1000000"}
+:::onlineide{height="540px" speed="1000000" dock="Java: Das Verfahren"}
 
 ```java Main.java
 void main() {
@@ -91,7 +91,7 @@ c) Im Mittel etwa **50**. Wenn der Wert gleich wahrscheinlich an jeder Stelle st
 
 Wie schnell ein Programm läuft, hängt vom Rechner ab. Wie viele **Vergleiche** ein Algorithmus macht, hängt nur vom Algorithmus ab. Deshalb zählt man in der Informatik Operationen, nicht Sekunden.
 
-:::onlineide{height="580px" speed="1000000"}
+:::onlineide{height="580px" speed="1000000" dock="Java: Vergleiche zählen statt Sekunden messen"}
 
 ```java Main.java
 void main() {
@@ -140,7 +140,7 @@ c) Was ändert sich, wenn der gesuchte Wert **enthalten** ist? Probiere es aus, 
 Erweitere die lineare Suche so, dass alle Tests grün werden. Beachte besonders die Sonderfälle.
 :::
 
-:::onlineide{height="640px" speed="1000000"}
+:::onlineide{height="640px" speed="1000000" dock="Java: Aufgabe 1: Suche mit Rückmeldung"}
 
 ```java Main.java
 void main() {

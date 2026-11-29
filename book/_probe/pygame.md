@@ -14,7 +14,7 @@ Geprüft werden soll, ob ein Pygame-Spiel als Challenge-Format taugt:
 4. Wie flüssig läuft es? (FPS-Anzeige)
 5. Funktionieren `pygame.draw` und Kollisionsprüfung über `Rect.colliderect`?
 
-:::pyide{canvas height="700px"}
+:::pyide{canvas height="700px" dock="Python: Probe: Was kann pygame im pyide?"}
 
 ```python
 import pygame
@@ -81,7 +81,7 @@ while laeuft:
 Wie groß ist die sichtbare Fläche wirklich? Der gelbe Rahmen liegt auf dem Rand
 der 480x360-Flaeche, der rote Punkt in ihrer unteren rechten Ecke.
 
-:::pyide{canvas height="700px"}
+:::pyide{canvas height="700px" dock="Python: Geometrie-Test"}
 
 ```python
 import pygame

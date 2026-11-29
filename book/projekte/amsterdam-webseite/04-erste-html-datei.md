@@ -15,7 +15,7 @@ Am Ende dieses Schritts hast du einen Projektordner, darin eine Datei `index.htm
 
 Das hier ist das **Grundgerüst**, mit dem jede HTML-Datei anfängt. Änder ruhig etwas daran – rechts siehst du sofort, was passiert.
 
-:::webide{id="ams-04-geruest" height="440px"}
+:::webide{id="ams-04-geruest" height="440px" dock="Web: So könnte das aussehen"}
 
 ```html
 <!DOCTYPE html>

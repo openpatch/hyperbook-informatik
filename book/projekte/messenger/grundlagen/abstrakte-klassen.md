@@ -151,7 +151,7 @@ In der Klasse Kuehlware hingegen nicht, da diese Klasse selbst abstrakt ist. Das
 3. Implementiere die Methode istVoll der Klasse Warensystem. Diese Methode soll ermitteln, ob das Array `waren` voll ist.
 4. Implementiere die Methode gibWert der Klasse Warensystem. Diese Methode soll die Preise aller waren zusammenrechnen und somit den Wert aller Waren ermitteln.
 
-:::onlineide
+:::onlineide{dock="Java: Aufgabe: Warensystem"}
 
 ```java Warensystem.java
 

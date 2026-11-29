@@ -56,7 +56,7 @@ $\sqrt{2516} \approx 50{,}16$
 
 Wir erweitern die `Datenpunkt`-Klasse um eine Methode, die die Distanz zu einem anderen Datenpunkt berechnet.
 
-:::onlineide{height="520px" speed="1000000"}
+:::onlineide{height="520px" speed="1000000" dock="Java: Schritt 2: Die Distanz als Methode"}
 
 ```java Main.java
 void main() {
@@ -134,7 +134,7 @@ Bevor du das Programm ausführst: Der Testpunkt ist (170, 7). Welches Label erwa
 Es zählt nicht der eine nächste Nachbar, sondern die **Mehrheit unter den drei nächsten**. Rechne die Distanzen von (170, 7) zu allen sechs Trainingspunkten aus und ordne sie der Größe nach.
 ::::
 
-:::onlineide{height="680px" speed="1000000"}
+:::onlineide{height="680px" speed="1000000" dock="Java: Schritt 3: Den Klassifikator bauen"}
 
 ```java Main.java
 void main() {

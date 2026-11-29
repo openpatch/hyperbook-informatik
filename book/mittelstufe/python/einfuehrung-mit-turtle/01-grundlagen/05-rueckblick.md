@@ -42,7 +42,7 @@ b) Zwei Zeilen liefern eine Zahl mit Komma, die anderen ganze Zahlen. Welche, un
 c) 100 Bonbons werden auf 7 Kinder verteilt. Welche Rechnung sagt, wie viele jedes Kind bekommt? Welche sagt, wie viele übrig bleiben?
 :::
 
-:::pyide{height="300px"}
+:::pyide{height="300px" dock="Python: Gemischte Aufgaben"}
 
 ```python
 print(7 + 3 * 2)
@@ -119,7 +119,7 @@ Zeichne Schritt für Schritt und dreh dein Blatt dabei nicht mit.
 
 ::::
 
-:::pyide{canvas}
+:::pyide{canvas dock="Python: Gemischte Aufgaben (2)"}
 
 ```python
 from turtle import *
@@ -198,7 +198,7 @@ Zum Schornstein kommst du mit `penup()`, `goto(x, y)` und `pendown()`. Vergiss `
 
 ::::
 
-:::pyide{canvas}
+:::pyide{canvas dock="Python: Gemischte Aufgaben (3)"}
 
 ```python
 from turtle import *

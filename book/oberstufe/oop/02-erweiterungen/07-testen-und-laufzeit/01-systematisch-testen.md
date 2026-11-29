@@ -140,7 +140,7 @@ b) Sage **anhand der Meldungen** voraus, wo die Fehler stecken – ohne den Quel
 c) Repariere sie und prüfe, dass alle Tests grün werden.
 :::
 
-:::onlineide{height="760px" speed="1000000"}
+:::onlineide{height="760px" speed="1000000" dock="Java: Aufgabe 1: Fehler durch Tests finden"}
 
 ```java Main.java
 void main() {
@@ -313,7 +313,7 @@ c) Die Implementierung enthält genau einen Fehler. Finde ihn mit deinen Tests.
 *(Nur Leistungskurs: Lösch das Gerüst und entwirf die Testklasse selbst – welche Testmethoden es gibt und wie du sie schneidest, entscheidest dann du.)*
 :::
 
-:::onlineide{height="760px" speed="1000000"}
+:::onlineide{height="760px" speed="1000000" dock="Java: Aufgabe 2: Testfälle selbst entwerfen"}
 
 ```java Main.java
 void main() {

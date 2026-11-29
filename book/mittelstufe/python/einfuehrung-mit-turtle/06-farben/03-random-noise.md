@@ -37,7 +37,7 @@ Die einfachste Form von Noise: viele Punkte an zufälligen Positionen. Nichts re
 
 ![400 zufällige Punkte in Türkis auf weißem Hintergrund](./03-punkte-noise.png)
 
-:::pyide{canvas height="650px"}
+:::pyide{canvas height="650px" dock="Python: Noise-Level 1: Pure Zufallspunkte"}
 
 ```python
 from turtle import *
@@ -88,7 +88,7 @@ Wenn du nicht nur die Position, sondern auch die **Dichte** per Zufall steuerst,
 
 ![Dichte Zufallspunkte, die zur Mitte hin dichter werden](./03-dichte-noise.png)
 
-:::pyide{canvas height="650px"}
+:::pyide{canvas height="650px" dock="Python: Noise-Level 2: Dichte-Variation"}
 
 ```python
 from turtle import *
@@ -153,7 +153,7 @@ Jeder Punkt bekommt eine zufällige Farbe aus einer Palette. Wenn die Palette zu
 
 ![Ein 20x20-Raster aus Punkten, jede Zelle in einer zufälligen Farbe aus einer Palette](./03-farbnoise.png)
 
-:::pyide{canvas height="650px"}
+:::pyide{canvas height="650px" dock="Python: Noise-Level 3: Farb-Rauschen"}
 
 ```python
 from turtle import *
@@ -210,7 +210,7 @@ Ein glatter Farbverlauf ist schön – aber ein bisschen langweilig. Wenn du den
 
 ![Ein diagonaler Farbverlauf von Blaugrün zu Gelb, gestört durch zufälliges Rauschen](./03-verlauf-noise.jpg)
 
-:::pyide{canvas height="650px"}
+:::pyide{canvas height="650px" dock="Python: Noise-Level 4: Verlauf mit Rauschen"}
 
 ```python
 from turtle import *
@@ -330,7 +330,7 @@ Der Vergleich zeigt den Unterschied sofort: Links reiner Zufall (`random()`), re
 
 ![Links: reine Zufallspunkte wie Salat. Rechts: Perlin-Noise-gesteuerte Punktgrößen, die zu benachbarten Werten passen](./03-perlin-vergleich.png)
 
-:::pyide{canvas height="650px" packages="perlin-noise"}
+:::pyide{canvas height="650px" packages="perlin-noise" dock="Python: Perlin Noise vs. reiner Zufall"}
 
 ```python
 from turtle import *
@@ -383,7 +383,7 @@ Wenn du Perlin Noise als Höhe interpretierst, entsteht eine Berglandschaft – 
 
 ![Eine Berglandschaft aus Perlin Noise: Hügel und Täler in Türkis- und Gelbtönen](./03-perlin-landschaft.png)
 
-:::pyide{canvas height="650px" packages="perlin-noise"}
+:::pyide{canvas height="650px" packages="perlin-noise" dock="Python: Perlin Noise als Höhenkarte: Berglandschaft"}
 
 ```python
 from turtle import *
@@ -464,7 +464,7 @@ Wenn du Perlin Noise auf eine Farbpalette abbildest, entsteht eine glatte Textur
 
 ![Eine glatte Farbtextur aus Perlin Noise: fließende Übergänge von Dunkelblau über Türkis zu Gelb](./03-perlin-textur.png)
 
-:::pyide{canvas height="650px" packages="perlin-noise"}
+:::pyide{canvas height="650px" packages="perlin-noise" dock="Python: Perlin Noise als Farbtextur"}
 
 ```python
 from turtle import *
@@ -527,7 +527,7 @@ Mit vielen Oktaven wird Perlin Noise zu einer Wolkentextur: helle und dunkle Ber
 
 ![Eine graue Wolkentextur aus Perlin Noise mit 6 Oktaven: helle und dunkle Bereiche wie echte Wolken](./03-perlin-wolken.png)
 
-:::pyide{canvas height="650px" packages="perlin-noise"}
+:::pyide{canvas height="650px" packages="perlin-noise" dock="Python: Perlin Noise als Wolken"}
 
 ```python
 from turtle import *
@@ -585,7 +585,7 @@ Mehrere Zentren, um die herum Punktewolken entstehen. Jede Wolke hat ihre eigene
 
 ![Vier farbige Punktewolken in Blau- und Türkistönen, wie Nebel aus verschiedenen Richtungen](./03-kunstwerk-1.png)
 
-:::pyide{canvas height="650px"}
+:::pyide{canvas height="650px" dock="Python: Kunstwerk 1: Nebel"}
 
 ```python
 from turtle import *
@@ -643,7 +643,7 @@ Geschichtete Horizonte, jeder mit Noise erzeugt. Die unteren Schichten sind hell
 
 ![Vier geschichtete Horizonte in Blau- und Türkistönen, wie eine Berglandschaft im Nebel](./03-kunstwerk-2.png)
 
-:::pyide{canvas height="650px"}
+:::pyide{canvas height="650px" dock="Python: Kunstwerk 2: Landschaft"}
 
 ```python
 from turtle import *
@@ -696,7 +696,7 @@ Perlin Noise bestimmt, wo Land entsteht und wo Wasser bleibt. Tiefe Noise-Werte 
 
 ![Eine Inselwelt aus Perlin Noise: dunkelblaues Wasser, helleres Wasser an den Küsten, gelber Sand, grünes Land und braune Berge](./03-kunstwerk-3.png)
 
-:::pyide{canvas height="650px" packages="perlin-noise"}
+:::pyide{canvas height="650px" packages="perlin-noise" dock="Python: Kunstwerk 3: Inselwelt"}
 
 ```python
 from turtle import *
@@ -795,7 +795,7 @@ Mit `seed` ist es genau umgekehrt: Jeder Seed erzeugt eine andere Textur, aber d
 
 ## Deine Noise-Serie
 
-:::pyide{canvas}
+:::pyide{canvas dock="Python: Deine Noise-Serie"}
 
 ```python
 from turtle import *

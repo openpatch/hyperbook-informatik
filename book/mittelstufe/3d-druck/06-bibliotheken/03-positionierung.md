@@ -77,7 +77,7 @@ Du kannst auch Kombinationen verwenden, z.B. `TOP+LEFT` für die obere linke Kan
 ::::snippet{#aufgabe}
 Platziere mithilfe von `position()` einen kleineren Würfel auf der Vorderseite (`FRONT`) eines größeren Würfels.
 
-:::openscad{height="400px" library="BOSL2"}
+:::openscad{height="400px" library="BOSL2" dock="OpenSCAD: Das anchor-Attribut – eigener Ankerpunkt eines Objekts"}
 ```scad
 include <BOSL2/std.scad>
 cuboid([40, 40, 40]) {
@@ -92,7 +92,7 @@ cuboid([40, 40, 40]) {
 
 Mit `orient(Richtung)` richtest du ein Objekt entlang einer Achse aus:
 
-:::openscad{height="400px" library="BOSL2"}
+:::openscad{height="400px" library="BOSL2" dock="OpenSCAD: orient() – Objekte ausrichten"}
 ```scad
 include <BOSL2/std.scad>
 cuboid([40, 40, 40]) {
@@ -105,7 +105,7 @@ cuboid([40, 40, 40]) {
 
 Hier siehst du, wie `position()` das Modellieren vereinfacht – ein Zylinder als Schaft mit einem flachen Quader als Kopf:
 
-:::openscad{height="400px" library="BOSL2"}
+:::openscad{height="400px" library="BOSL2" dock="OpenSCAD: Beispiel: Schraube mit Kopf"}
 ```scad
 include <BOSL2/std.scad>
 // Schaft
@@ -119,7 +119,7 @@ cyl(h=40, r=4) {
 ::::snippet{#aufgabe}
 Erstelle einen einfachen Pilz: Ein Zylinder als Stiel, eine flachgedrückte Kugel (`scale([1,1,0.5]) sphere(r=20)`) als Hut. Nutze `position(TOP)`, um den Hut auf dem Stiel zu platzieren.
 
-:::openscad{height="500px" library="BOSL2"}
+:::openscad{height="500px" library="BOSL2" dock="OpenSCAD: Beispiel: Schraube mit Kopf (2)"}
 ```scad
 include <BOSL2/std.scad>
 cyl(h=40, r=8) {

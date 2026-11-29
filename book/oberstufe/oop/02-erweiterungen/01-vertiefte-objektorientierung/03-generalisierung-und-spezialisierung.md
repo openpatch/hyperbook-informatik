@@ -37,7 +37,7 @@ Beim Zusammenziehen entstehen drei Sorten von Bestandteilen. Sie werden verschie
 Die häufigste Verschlimmbesserung ist, alles in die Oberklasse zu ziehen, was in mindestens zwei Klassen vorkommt. Dann bekommt jede Zeitschrift eine Spieldauer, weil DVD und Hörbuch eine haben. Eine Oberklasse ist kein Sammelbecken – sie ist die Antwort auf die Frage: *Was gilt für **jedes** dieser Objekte?*
 :::
 
-:::onlineide{height="740px" speed="1000000"}
+:::onlineide{height="740px" speed="1000000" dock="Java: Was gehört nach oben?"}
 
 ```java Main.java
 void main() {
@@ -379,7 +379,7 @@ Die Regeln:
 - Was nur eine Klasse hat, bleibt dort.
 :::
 
-:::onlineide{height="780px" speed="1000000"}
+:::onlineide{height="780px" speed="1000000" dock="Java: Aufgabe 3: Drei Klassen zusammenziehen"}
 
 ```java Main.java
 void main() {
@@ -655,7 +655,7 @@ d) Formuliere die Regel, die hier verletzt wird, als Erweiterung des „ist ein"
 e) Nenne zwei Entwürfe, die das Problem vermeiden, und beurteile sie.
 :::
 
-:::onlineide{height="640px" speed="1000000"}
+:::onlineide{height="640px" speed="1000000" dock="Java: Vertiefung 1: Wenn „ist ein nicht genügt"}
 
 ```java Main.java
 void main() {

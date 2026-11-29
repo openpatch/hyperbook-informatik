@@ -34,7 +34,7 @@ flowchart TD
 
 ## Die if-else-Anweisung
 
-:::onlineide{height="420px"}
+:::onlineide{height="420px" dock="Java: Die if-else-Anweisung"}
 
 ```java Main.java
 void main() {
@@ -86,7 +86,7 @@ Bei Zeichenketten gilt weiterhin: `equals` statt `==`.
 Sage **ohne Rechner** voraus, was das folgende Programm ausgibt. Erkläre danach, warum die Ausgabe so aussieht.
 :::
 
-:::onlineide{height="400px"}
+:::onlineide{height="400px" dock="Java: Vergleichsoperatoren"}
 
 ```java Main.java
 void main() {
@@ -121,7 +121,7 @@ Es handelt sich um **drei einzelne, voneinander unabhängige** Verzweigungen. Je
 
 ## Mehrere Fälle: else if
 
-:::onlineide{height="470px"}
+:::onlineide{height="470px" dock="Java: Mehrere Fälle: else if"}
 
 ```java Main.java
 void main() {
@@ -177,7 +177,7 @@ Beide Fassungen sind korrekt. Die erste liest sich für die meisten natürlicher
 
 Wenn du **einen Wert** gegen mehrere feste Möglichkeiten prüfst, gibt es eine kompaktere Schreibweise.
 
-:::onlineide{height="470px"}
+:::onlineide{height="470px" dock="Java: Die switch-Anweisung"}
 
 ```java Main.java
 void main() {
@@ -239,7 +239,7 @@ a) Entwickle **zuerst auf Papier** ein Flussdiagramm.
 b) Setze es danach um.
 :::
 
-:::onlineide{height="440px"}
+:::onlineide{height="440px" dock="Java: Aufgabe 1: Größte von drei Zahlen"}
 
 ```java Main.java
 void main() {
@@ -306,7 +306,7 @@ Schreibe ein Programm, das ein Jahr einliest und ausgibt, ob es ein Schaltjahr i
 Teste mit 2024 (ja), 1900 (nein), 2000 (ja) und 2023 (nein).
 :::
 
-:::onlineide{height="440px"}
+:::onlineide{height="440px" dock="Java: Aufgabe 2: Schaltjahr"}
 
 ```java Main.java
 void main() {

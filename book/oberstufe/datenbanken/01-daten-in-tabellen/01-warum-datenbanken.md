@@ -22,7 +22,7 @@ So sah der Spielplan im ersten Jahr aus:
 
 Das lässt sich lesen, sortieren und ausdrucken. Und es geht trotzdem schief.
 
-:::sqlide{db="/datenbanken/klangwiese-roh.sqlite" height="420px"}
+:::sqlide{db="/datenbanken/klangwiese-roh.sqlite" height="420px" dock="SQL: Eine Tabelle für alles"}
 
 ```mysql Spielplan.sql
 SELECT * FROM auftrittsliste;
@@ -97,7 +97,7 @@ Ein **Datenbanksystem** ist ein Programm, das Daten verwaltet und dabei mehr lei
 
 Die Sprache, mit der man mit einem relationalen Datenbanksystem redet, heißt **SQL**. Ein Vorgeschmack:
 
-:::sqlide{db="/datenbanken/klangwiese-roh.sqlite" height="450px"}
+:::sqlide{db="/datenbanken/klangwiese-roh.sqlite" height="450px" dock="SQL: Was ein Datenbanksystem anders macht"}
 
 ```mysql Erste_Abfrage.sql
 SELECT band, buehne, beginn

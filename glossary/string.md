@@ -14,7 +14,7 @@ Hier sind einige wichtige Merkmale und Konzepte in Bezug auf Strings:
 1. Unveränderlich: In den meisten Programmiersprachen sind Strings unveränderlich, das bedeutet, dass sie nach der Erstellung nicht mehr geändert werden können. Wenn du den Inhalt eines Strings ändern möchtest, erstellst du normalerweise einen neuen String mit den gewünschten Änderungen.
 1. Verwendungszweck: Strings werden in Programmen für viele Zwecke verwendet, wie die Speicherung von Benutzereingaben, das Ausgeben von Text auf dem Bildschirm, das Lesen und Schreiben von Dateien und vieles mehr.
 
-:::onlineide{id="024625"}
+:::onlineide{id="024625" dock="Java: String (Datentyp)"}
 
 ```java Beispiel.java
 

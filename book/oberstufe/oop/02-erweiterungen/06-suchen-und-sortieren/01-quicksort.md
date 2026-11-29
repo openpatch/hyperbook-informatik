@@ -67,7 +67,7 @@ c) Lies am Ende die Zahl der Vergleiche ab. Bubblesort bräuchte für sieben Ele
 
 ## Das Verfahren
 
-:::onlineide{height="720px" speed="1000000"}
+:::onlineide{height="720px" speed="1000000" dock="Java: Das Verfahren"}
 
 ```java Main.java
 void main() {
@@ -196,7 +196,7 @@ Die Aufgabe lohnt sich trotzdem, wenn du Zeit hast: Nirgends merkt man deutliche
 Ergänze die Methoden so, dass alle Tests grün werden.
 :::
 
-:::onlineide{height="740px" speed="1000000"}
+:::onlineide{height="740px" speed="1000000" dock="Java: Aufgabe 1: Selbst implementieren"}
 
 ```java Main.java
 void main() {
@@ -434,7 +434,7 @@ c) Absteigend sortiert
 Erkläre die Unterschiede. Bei welcher Ausgangslage tritt der schlechteste Fall ein, und warum?
 :::
 
-:::onlineide{height="700px" speed="1000000"}
+:::onlineide{height="700px" speed="1000000" dock="Java: Aufgabe 2: Der schlechteste Fall"}
 
 ```java Main.java
 void main() {

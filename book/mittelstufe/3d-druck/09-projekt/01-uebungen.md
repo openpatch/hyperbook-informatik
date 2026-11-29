@@ -15,7 +15,7 @@ Bilde die jeweiligen Objekte in OpenSCAD nach. Lies dir die Tipps durch, wenn du
 ::::snippet{#aufgabe}
 Baue die Spielfigur nach. Sie besteht aus einfachen 3D-Körpern.
 
-:::openscad{height="500px"}
+:::openscad{height="500px" dock="OpenSCAD: Modell: Spielfigur"}
 ```scad
 // Beispiel: Grundgerüst
 // Rumpf
@@ -39,7 +39,7 @@ Verwende `sphere` für Kopf und Gelenke, `cylinder` für Rumpf und Beine. Nutze 
 ::::snippet{#aufgabe}
 Baue das Rad nach. Es besteht aus einem flachen Zylinder, aus dem mehrere Löcher ausgespart sind.
 
-:::openscad{height="500px"}
+:::openscad{height="500px" dock="OpenSCAD: Modell: Rad mit Aussparungen"}
 ```scad
 // Beispiel: Grundform
 cylinder(h=5, r=30, center=true);
@@ -60,7 +60,7 @@ Nutze `difference()`. Das Rad ist ein flacher Zylinder (`cylinder`). Die Speiche
 ::::snippet{#aufgabe}
 Baue den Tetraeder nach. Er hat abgerundete Kanten und Ecken.
 
-:::openscad{height="500px"}
+:::openscad{height="500px" dock="OpenSCAD: Modell: Tetraeder mit abgerundeten Kanten"}
 ```scad
 // Beispiel: Tetraeder-Grundform
 polyhedron(
@@ -84,7 +84,7 @@ Nutze die Minkowski-Summe aus [Komplexe Transformationen](../03-transformationen
 ::::snippet{#aufgabe}
 Baue das Podest nach. Es ist ein Quader, der innen hohl ist – wie eine Box ohne Deckel.
 
-:::openscad{height="500px"}
+:::openscad{height="500px" dock="OpenSCAD: Modell: Podest, innen hohl"}
 ```scad
 // Beispiel: Äußerer Quader
 cube([50, 50, 20]);
@@ -105,7 +105,7 @@ Nutze `difference()`. Ziehe einen kleineren Quader von einem größeren ab. Der 
 ::::snippet{#aufgabe}
 Baue den Schlüsselanhänger nach. Er hat eine abgerundete Form und ein Loch für den Schlüsselring.
 
-:::openscad{height="500px"}
+:::openscad{height="500px" dock="OpenSCAD: Modell: Schlüsselanhänger"}
 ```scad
 // Beispiel: Zwei Zylinder für hull()
 cylinder(h=3, r=10, center=true);

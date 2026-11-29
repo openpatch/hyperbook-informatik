@@ -64,7 +64,7 @@ summe = 0.36
 
 ::::
 
-:::onlineide{height="500px" speed="1000000"}
+:::onlineide{height="500px" speed="1000000" dock="Java: Die Neuron-Klasse"}
 
 ```java Main.java
 void main() {

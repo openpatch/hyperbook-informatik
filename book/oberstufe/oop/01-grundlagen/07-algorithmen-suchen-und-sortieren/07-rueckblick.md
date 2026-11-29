@@ -113,7 +113,7 @@ Das `return -1` steht **nach** der Schleife – es wird nur erreicht, wenn die S
 
 ::::
 
-:::onlineide{height="600px" speed="1000000"}
+:::onlineide{height="600px" speed="1000000" dock="Java: Gemischte Aufgaben"}
 
 ```java Main.java
 void main() {
@@ -200,7 +200,7 @@ Achte darauf, dass das `vergleiche++` **vor** dem `if` steht – der Vergleich f
 
 ::::
 
-:::onlineide{height="600px" speed="1000000"}
+:::onlineide{height="600px" speed="1000000" dock="Java: Gemischte Aufgaben (2)"}
 
 ```java Main.java
 void main() {

@@ -38,7 +38,7 @@ Analysiere das Verhalten des folgenden Programms durch **systematisches Testen**
 Beschreibe aufgrund deiner Beobachtungen die Funktionsweise einer `if`-Abfrage.
 :::
 
-:::pyide
+:::pyide{dock="Python: Die if-Abfrage"}
 
 ```python
 zahl = int(input("Bitte eine Zahl eingeben: "))
@@ -85,7 +85,7 @@ b) Erläutere, ob sich dein Programm von deinem Entwurf aus Aufgabe 1 unterschei
 
 ![Zehn Punkte, abwechselnd rot und blau](./07-punkte-rot-blau.png)
 
-:::pyide{canvas}
+:::pyide{canvas dock="Python: Aufgabe 2: Die Punkte einfärben"}
 
 ```python
 from turtle import *
@@ -143,7 +143,7 @@ Ist **genug Geld** auf dem Konto vorhanden, wird der gewünschte Betrag vom Guth
 Implementiere ein geeignetes Programm.
 :::
 
-:::pyide
+:::pyide{dock="Python: Aufgabe 3: Das Konto"}
 
 ```python
 konto = 0
@@ -196,7 +196,7 @@ Entwickle ein geeignetes Programm. Stelle deine Lösung zusätzlich als Flussdia
 
 ![Zwölf wachsende Punkte, die ersten sechs rot, die letzten sechs blau](./07-punkte-wachsend-zweifarbig.png)
 
-:::pyide{canvas}
+:::pyide{canvas dock="Python: Aufgabe 4: Wachsende Punkte in zwei Farben"}
 
 ```python
 from turtle import *
@@ -282,7 +282,7 @@ flowchart TD
     P -- fertig --> E([Ende])
 ```
 
-:::pyide{canvas}
+:::pyide{canvas dock="Python: Verschachtelte Verzweigungen"}
 
 ```python
 from turtle import *
@@ -366,7 +366,7 @@ Implementiere es danach.
 
 ![Zwölf Punkte in wiederkehrender Folge rot, grün, blau](./07-punkte-rgb.png)
 
-:::pyide{canvas}
+:::pyide{canvas dock="Python: Zusatzaufgabe: Rot, Grün und Blau"}
 
 ```python
 from turtle import *

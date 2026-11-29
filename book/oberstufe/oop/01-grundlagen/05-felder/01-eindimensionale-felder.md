@@ -41,7 +41,7 @@ Das ist nicht nur mühsam. Es ist prinzipiell falsch gedacht: Sobald 31 Personen
 
 ## Ein Feld anlegen
 
-:::onlineide{height="470px" speed="1000000"}
+:::onlineide{height="470px" speed="1000000" dock="Java: Ein Feld anlegen"}
 
 ```java Main.java
 void main() {
@@ -86,7 +86,7 @@ punkte
 
 ## Kürzer anlegen
 
-:::onlineide{height="440px" speed="1000000"}
+:::onlineide{height="440px" speed="1000000" dock="Java: Kürzer anlegen"}
 
 ```java Main.java
 void main() {
@@ -114,7 +114,7 @@ Diese Form geht nur bei der **Deklaration**. Später kannst du einem Feld nicht 
 Sage voraus, was das Programm macht. Führe es dann aus und lies die Fehlermeldung genau.
 :::
 
-:::onlineide{height="400px" speed="1000000"}
+:::onlineide{height="400px" speed="1000000" dock="Java: Die häufigste Fehlermeldung"}
 
 ```java Main.java
 void main() {
@@ -143,7 +143,7 @@ Merke: Der größte gültige Index ist immer `length - 1`.
 Verfolge das Programm **auf Papier**. Zeichne die Kiste mit den vier Fächern und trage nach jeder Zeile ein, was wo steht.
 :::
 
-:::onlineide{height="440px" speed="1000000"}
+:::onlineide{height="440px" speed="1000000" dock="Java: Erst denken, dann Rechner"}
 
 ```java Main.java
 void main() {
@@ -191,7 +191,7 @@ Schreibe ein Programm, das eine Zahl von 1 bis 7 einliest und den zugehörigen W
 Löse es **ohne** `if` und **ohne** `switch` – nur mit einem Feld.
 :::
 
-:::onlineide{height="440px" speed="1000000"}
+:::onlineide{height="440px" speed="1000000" dock="Java: Aufgabe: Wochentage"}
 
 ```java Main.java
 void main() {

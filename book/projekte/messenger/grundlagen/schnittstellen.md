@@ -166,7 +166,7 @@ classDiagram
 3. Implementiere die Klassen Kreis und Quadrat und die beiden Schnittstellen Flaecheninhalt und Umfang.
 4. Ergänze die for-Schleife in der datei Grafikanwendung.java so, dass der Flächeninhalt von allen Objekte im Array f berechnet wird. Befülle dazu das Array f.
 
-:::onlineide
+:::onlineide{dock="Java: Aufgabe: Grafikanwendung"}
 
 ```java Grafikanwendung.java
 

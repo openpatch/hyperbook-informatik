@@ -14,7 +14,7 @@ Diese drei Anweisungen bilden zusammen mit `SELECT` die **Datenmanipulationsspra
 
 ## INSERT
 
-:::sqlide{db="/datenbanken/klangwiese-uebung.sqlite" height="760px"}
+:::sqlide{db="/datenbanken/klangwiese-uebung.sqlite" height="760px" dock="SQL: INSERT"}
 
 ```mysql Einfuegen.sql
 -- Ausführliche Form: Spalten werden benannt
@@ -48,7 +48,7 @@ Die Kurzform ist nur für schnelle Versuche gedacht.
 
 ## UPDATE
 
-:::sqlide{db="/datenbanken/klangwiese-uebung.sqlite" height="760px"}
+:::sqlide{db="/datenbanken/klangwiese-uebung.sqlite" height="760px" dock="SQL: UPDATE"}
 
 ```mysql Aendern.sql
 -- Eine einzelne Zeile ändern
@@ -135,7 +135,7 @@ d) Alle 46 Auftritte wären 15 Minuten länger geworden – auch die auf den and
 
 ## DELETE
 
-:::sqlide{db="/datenbanken/klangwiese-uebung.sqlite" height="760px"}
+:::sqlide{db="/datenbanken/klangwiese-uebung.sqlite" height="760px" dock="SQL: DELETE"}
 
 ```mysql Loeschen.sql
 -- Eine bestimmte Zeile
@@ -169,7 +169,7 @@ Merke dir den Unterschied trotzdem: Eine Datenbank ohne Integritätsbedingungen 
 
 ## Aufgaben
 
-:::sqlide{db="/datenbanken/klangwiese-uebung.sqlite" height="760px"}
+:::sqlide{db="/datenbanken/klangwiese-uebung.sqlite" height="760px" dock="SQL: Aufgaben"}
 
 ```mysql Uebung.sql
 -- UNGEPRUEFT: Platz für deine Lösungen.

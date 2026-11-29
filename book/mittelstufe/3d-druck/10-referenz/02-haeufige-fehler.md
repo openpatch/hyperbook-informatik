@@ -291,7 +291,7 @@ cube(seite);
 **Lösung:**
 Korrigiere die Fehler im Quelltext.
 
-:::openscad{height="400px"}
+:::openscad{height="400px" dock="OpenSCAD: 🎯 Fehler-Detektiv: Übung"}
 ```scad
 // Dieser Quelltext ist absichtlich fehlerhaft - finde die fuenf Fehler.
 color(red) cube[30,30,30]

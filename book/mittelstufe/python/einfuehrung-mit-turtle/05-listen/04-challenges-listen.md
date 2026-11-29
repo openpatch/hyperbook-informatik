@@ -79,7 +79,7 @@ c) Füge eine zweite Liste `farben` hinzu und bestimme damit die Farbe jedes Hau
 d) Füge eine dritte Liste `fenster` mit Wahrheitswerten hinzu: `True` bedeutet, das Haus bekommt Fenster, `False` bedeutet, es hat keine. Wie zeichnest du die Fenster?
 :::
 
-:::pyide{canvas height="650px"}
+:::pyide{canvas height="650px" dock="Python: Challenge 1: Die Stadtsilhouette"}
 
 ```python
 from turtle import *
@@ -180,7 +180,7 @@ c) Füge eine zweite Liste `farben` hinzu, so dass jede Note ihre eigene Farbe b
 d) Erfinde eine eigene Melodie und schreib sie als Liste auf. Was siehst du, wenn du sie zeichnest?
 :::
 
-:::pyide{canvas height="650px"}
+:::pyide{canvas height="650px" dock="Python: Challenge 2: Die Bachpartitur"}
 
 ```python
 from turtle import *
@@ -273,7 +273,7 @@ c) Ersetze `(zeile + spalte) % len(farben)` durch `zeile % len(farben)`. Wie ver
 d) **Der Wettbewerb:** Findet eine Berechnung für den Farbindex, die ein Muster ergibt, das niemand sonst in der Klasse hat.
 :::
 
-:::pyide{canvas height="650px"}
+:::pyide{canvas height="650px" dock="Python: Challenge 3: Das Kartenmuster"}
 
 ```python
 from turtle import *
@@ -341,7 +341,7 @@ Baue deine eigene Stadt bei Nacht. Du brauchst dafür nur Listen, Schleifen, `go
 Experimentiere: Was passiert, wenn du mehr Sterne zeichnest? Wenn die Fenster ein Muster bilden? Wenn du einen zweiten Mond hinzufügst?
 :::
 
-:::pyide{canvas}
+:::pyide{canvas dock="Python: Die Kür: Stadt bei Nacht"}
 
 ```python
 from turtle import *
@@ -470,7 +470,7 @@ Zum Abschluss: Such dir **eine** der Challenges aus und mach daraus eine **Serie
 4. Hängt die Serien in der Klasse auf. Könnt ihr bei den Bildern der anderen erraten, welche Liste dahintersteckt?
 :::
 
-:::pyide{canvas}
+:::pyide{canvas dock="Python: Deine Serie"}
 ```python
 from turtle import *
 from random import randint

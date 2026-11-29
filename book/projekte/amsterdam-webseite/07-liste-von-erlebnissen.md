@@ -13,7 +13,7 @@ Auf deiner Startseite steht eine Liste – Dinge, die man bei deinem Thema erleb
 
 ## So könnte das aussehen
 
-:::webide{id="ams-07-listen" height="600px"}
+:::webide{id="ams-07-listen" height="600px" dock="Web: So könnte das aussehen"}
 
 ```html
 <!DOCTYPE html>

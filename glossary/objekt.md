@@ -8,7 +8,7 @@ Ein Objekt ist ein grundlegendes Konzept in der Programmierung und in der objekt
 Ein Objekt ist eine Instanz (eine konkrete Realisierung) einer :t[Klasse]{#klasse} in der Programmierung. Es kann als ein "Ding" oder eine "Sache" betrachtet werden, die bestimmte Eigenschaften und Verhaltensweisen hat. Diese Eigenschaften werden als :t[Attribute]{#attribut} bezeichnet, und das Verhalten wird durch :t[Methoden]{#methode} definiert.
 
 
-:::onlineide{id="955888"}
+:::onlineide{id="955888" dock="Java: Objekt"}
 
 ```java
 // Instanz der Klasse String

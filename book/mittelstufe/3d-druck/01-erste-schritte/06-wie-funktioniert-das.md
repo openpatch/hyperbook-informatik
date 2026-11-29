@@ -123,7 +123,7 @@ color("red") cylinder(h=20, r=5);  // 3. Erstelle einen roten Zylinder
 
 ### Wichtig: Transformationen gelten nur für das nächste Objekt
 
-:::openscad{height="400px"}
+:::openscad{height="400px" dock="OpenSCAD: Wichtig: Transformationen gelten nur für das nächste Objekt"}
 
 ```scad
 color("blue") cube(20); // Nur dieser Würfel ist blau
@@ -135,7 +135,7 @@ color("red") translate([30,0,0]) cube(20); // Nur dieser Würfel ist rot
 
 Wenn du mehrere Objekte in `{ }` setzt, gelten Befehle wie `color()` oder `translate()` für **alle Objekte in der Gruppe**:
 
-:::openscad{height="400px"}
+:::openscad{height="400px" dock="OpenSCAD: Ausnahme: Gruppierung mit"}
 
 ```scad
 color("green") {
@@ -187,7 +187,7 @@ Kommentare sind nützlich, um:
 **Aufgabe:**
 Kommentiere die `sphere`-Zeile im folgenden Code ein und aus. Beobachte, wie sich das Modell verändert.
 
-:::openscad{height="400px"}
+:::openscad{height="400px" dock="OpenSCAD: Kommentare – Notizen für dich"}
 
 ```scad
 cube([30, 30, 10]);

@@ -8,7 +8,7 @@ permaid: turtle-erster-einsatz-turtle
 
 Wir betrachten noch einmal unser erstes Beispiel zum Einsatz der Turtle – diesmal etwas ausführlicher:
 
-:::pyide{canvas id="pyide-1"}
+:::pyide{canvas id="pyide-1" dock="Python: Erster Einsatz der Turtle"}
 
 ```python
 from turtle import *
@@ -57,7 +57,7 @@ Stelle die nachfolgenden Zeichnungen mit der Turtle nach. Nutze für jede Zeichn
 
 ![Eine treppenförmige Zick-Zack-Linie](./03-zeichnung-zickzack.png)
 
-:::pyide{canvas id="pyide-2"}
+:::pyide{canvas id="pyide-2" dock="Python: a) Zick-Zack"}
 
 ```python
 from turtle import *
@@ -133,7 +133,7 @@ forward(50)
 
 ![Eine Reihe von Punkten, die zur Mitte hin größer werden](./03-zeichnung-punktekette.png)
 
-:::pyide{canvas id="pyide-3"}
+:::pyide{canvas id="pyide-3" dock="Python: b) Punktekette"}
 
 ```python
 from turtle import *
@@ -189,7 +189,7 @@ Jetzt versuche dich am Haus vom Nikolaus. Es soll – wie beim Zeichnen auf Papi
 
 ![Das Haus vom Nikolaus](./03-haus-vom-nikolaus.png)
 
-:::pyide{canvas id="pyide-4"}
+:::pyide{canvas id="pyide-4" dock="Python: c) Das Haus vom Nikolaus"}
 
 ```python
 from turtle import *

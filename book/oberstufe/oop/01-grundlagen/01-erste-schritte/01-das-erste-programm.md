@@ -12,7 +12,7 @@ Alles, was du in diesem Lernpfad brauchst, läuft direkt im Browser. Du musst ni
 
 ## So sieht ein Java-Programm aus
 
-:::onlineide{height="320px"}
+:::onlineide{height="320px" dock="Java: So sieht ein Java-Programm aus"}
 
 ```java Main.java
 void main() {
@@ -101,7 +101,7 @@ a) Öffne den Reiter *Fehler* unter dem Editor. Vergleiche die Meldungen mit dei
 b) Repariere das Programm. Beobachte dabei, wie sich die Fehlerliste verändert.
 :::
 
-:::onlineide{height="360px"}
+:::onlineide{height="360px" dock="Java: Jetzt die IDE"}
 
 ```java Main.java
 void main() {
@@ -127,7 +127,7 @@ Drei Dinge helfen dabei:
 
 Mit Kommentaren erklärst du dein Programm für Menschen. Der Rechner ignoriert sie vollständig.
 
-:::onlineide{height="340px"}
+:::onlineide{height="340px" dock="Java: Kommentare"}
 
 ```java Main.java
 void main() {

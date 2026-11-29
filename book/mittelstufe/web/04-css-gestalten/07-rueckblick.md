@@ -52,7 +52,7 @@ c) Beim ersten Absatz passen zwei Regeln mit **gleicher** Stärke. Welche gewinn
 d) Ergänze `main { color: purple; }`. Ändert sich etwas? Begründe mit dem Wort *Vererbung*.
 :::
 
-:::webide{id="web-4-7-kaskade" height="420px"}
+:::webide{id="web-4-7-kaskade" height="420px" dock="Web: Gemischte Aufgaben"}
 
 ```html
 <!DOCTYPE html>
@@ -238,7 +238,7 @@ Das ist die eine Zeile aus [Lektion 4.5](./05-layout-mit-flexbox-und-grid), die 
 
 ::::
 
-:::webide{id="web-4-7-projekt" height="640px"}
+:::webide{id="web-4-7-projekt" height="640px" dock="Web: Gemischte Aufgaben (2)"}
 
 ```html
 <!DOCTYPE html>

@@ -24,7 +24,7 @@ Der Pfeil von `zaehler = zaehler + 1` zurück zur Raute macht die Schleife aus. 
 
 ## Die while-Schleife
 
-:::onlineide{height="400px" speed="1000000"}
+:::onlineide{height="400px" speed="1000000" dock="Java: Die while-Schleife"}
 
 ```java Main.java
 void main() {
@@ -79,7 +79,7 @@ Sage für jedes der drei Programme voraus, was ausgegeben wird. Notiere deine Vo
 Bei einem der drei musst du aufpassen.
 :::
 
-:::onlineide{height="470px" speed="1000000"}
+:::onlineide{height="470px" speed="1000000" dock="Java: Erst denken, dann Rechner"}
 
 ```java Main.java
 void main() {
@@ -138,7 +138,7 @@ Bei **C** wächst der Zähler multiplikativ. Nach 81 wäre der nächste Wert 243
 
 Jetzt lösen wir das Münzproblem endgültig.
 
-:::onlineide{libraries="scratch" height="520px"}
+:::onlineide{libraries="scratch" height="520px" dock="Java: Schleifen in der Grafik"}
 
 ```java Main.java
 void main() {
@@ -215,7 +215,7 @@ b) die Fakultät von `n` ausgibt, also das Produkt aller Zahlen von 1 bis `n`.
 Entwickle für a) zuerst ein Flussdiagramm auf Papier.
 :::
 
-:::onlineide{height="450px" speed="1000000"}
+:::onlineide{height="450px" speed="1000000" dock="Java: Aufgabe 1: Summe und Produkt"}
 
 ```java Main.java
 void main() {
@@ -288,7 +288,7 @@ Schreibe ein Programm, das ein Wort einliest und ausgibt, ob es ein Palindrom is
 Teste mit `otto`, `rentner`, `informatik` und `a`.
 :::
 
-:::onlineide{height="470px" speed="1000000"}
+:::onlineide{height="470px" speed="1000000" dock="Java: Aufgabe 2: Palindromtest"}
 
 ```java Main.java
 void main() {

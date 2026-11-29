@@ -57,7 +57,7 @@ c) Was genau vergleicht `feld1 == feld2`? Was müsste man schreiben, um die **In
 d) Der dritte Block erzeugt eine Kopie. Ist es eine flache oder eine tiefe? Und wann fällt dieser Unterschied überhaupt auf?
 :::
 
-:::onlineide{height="700px" speed="1000000"}
+:::onlineide{height="700px" speed="1000000" dock="Java: Gemischte Aufgaben"}
 
 ```java Main.java
 void main() {
@@ -144,7 +144,7 @@ Bau jede Zeile in einer Zeichenkette zusammen und gib sie erst danach aus – ge
 
 ::::
 
-:::onlineide{height="600px" speed="1000000"}
+:::onlineide{height="600px" speed="1000000" dock="Java: Gemischte Aufgaben (2)"}
 
 ```java Main.java
 void main() {

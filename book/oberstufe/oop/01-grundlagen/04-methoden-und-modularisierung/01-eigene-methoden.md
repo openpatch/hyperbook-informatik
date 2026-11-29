@@ -20,7 +20,7 @@ b) Erkläre, was man an dieser Umsetzung **in erster Linie** kritisieren sollte.
 c) Stell dir vor, alle Bäume sollen braune statt schwarze Stämme bekommen. Wie viele Stellen musst du ändern?
 :::
 
-:::onlineide{libraries="scratch" height="540px"}
+:::onlineide{libraries="scratch" height="540px" dock="Java: Ein schlechtes Beispiel"}
 
 ```java Main.java
 void main() {
@@ -97,7 +97,7 @@ c) An **drei** Stellen. Bei zwanzig Bäumen an zwanzig Stellen. Und wenn man ein
 
 ## Die Lösung: eine eigene Methode
 
-:::onlineide{libraries="scratch" height="540px"}
+:::onlineide{libraries="scratch" height="540px" dock="Java: Die Lösung: eine eigene Methode"}
 
 ```java Main.java
 void main() {
@@ -181,7 +181,7 @@ Das ist der Kern der Problemlösestrategie **Modularisierung**: Ein Sachverhalt 
 
 Auch außerhalb der Bühne schreibst du Methoden. In einer Datei mit `void main()` stehen sie einfach daneben:
 
-:::onlineide{height="470px" speed="1000000"}
+:::onlineide{height="470px" speed="1000000" dock="Java: Methoden ohne Grafik"}
 
 ```java Main.java
 void main() {
@@ -231,7 +231,7 @@ Schreibe eine Methode `zeichneRahmen(String pText)`, die einen Text eingerahmt a
 Die Breite des Rahmens soll sich nach der Länge des Textes richten.
 :::
 
-:::onlineide{height="470px" speed="1000000"}
+:::onlineide{height="470px" speed="1000000" dock="Java: Aufgabe 1: Rahmen"}
 
 ```java Main.java
 void main() {
@@ -300,7 +300,7 @@ void zeichneRandzeile(int pTextlaenge) {
 Erinnerst du dich an das Haus aus Kapitel 1? Baue es zu einer Methode `zeichneHaus(int pXKoord)` um und stelle damit vier Häuser nebeneinander – mit einer Schleife.
 :::
 
-:::onlineide{libraries="scratch" height="540px"}
+:::onlineide{libraries="scratch" height="540px" dock="Java: Aufgabe 2: Eine Häuserzeile"}
 
 ```java Main.java
 void main() {

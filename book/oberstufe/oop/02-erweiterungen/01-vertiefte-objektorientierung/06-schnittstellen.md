@@ -52,7 +52,7 @@ Eine **Schnittstelle** (englisch *interface*) legt fest, welche Methoden eine Kl
 Eine Klasse kann von **einer** Klasse erben, aber **beliebig viele** Schnittstellen erfüllen.
 :::
 
-:::onlineide{height="740px" speed="1000000"}
+:::onlineide{height="740px" speed="1000000" dock="Java: Die Lösung"}
 
 ```java Main.java
 void main() {
@@ -333,7 +333,7 @@ Setze die Schnittstelle und die beiden erfüllenden Klassen so um, dass alle Tes
 Die Sortiermethode in `Sortierer` soll **beliebige** vergleichbare Objekte sortieren können – ohne zu wissen, worum es sich handelt. Sie darf deshalb weder `Buch` noch `Person` erwähnen.
 :::
 
-:::onlineide{height="800px" speed="1000000"}
+:::onlineide{height="800px" speed="1000000" dock="Java: Aufgabe 3: Vergleichbar"}
 
 ```java Main.java
 void main() {
@@ -595,7 +595,7 @@ c) Ergänze eine Klasse `Termin`, die nur `Speicherbar` erfüllt. Was ändert si
 d) Beurteile: Warum ist es besser, zwei kleine Schnittstellen mit je einer Methode zu haben, als eine große mit beiden?
 :::
 
-:::onlineide{height="700px" speed="1000000"}
+:::onlineide{height="700px" speed="1000000" dock="Java: Vertiefung 1: Zwei Fähigkeiten auf einmal"}
 
 ```java Main.java
 void main() {

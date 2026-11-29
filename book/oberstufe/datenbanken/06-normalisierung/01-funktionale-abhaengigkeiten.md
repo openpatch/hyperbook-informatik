@@ -12,7 +12,7 @@ Bevor man eine Tabelle zerlegen kann, muss man wissen, **welche Angabe von welch
 
 Wir arbeiten mit der unnormalisierten Auftrittsliste aus [Kapitel 1](../01-daten-in-tabellen/01-warum-datenbanken):
 
-:::sqlide{db="/datenbanken/klangwiese-roh.sqlite" height="420px"}
+:::sqlide{db="/datenbanken/klangwiese-roh.sqlite" height="420px" dock="SQL: Die Ausgangstabelle"}
 
 ```mysql Roh.sql
 SELECT * FROM auftrittsliste ORDER BY band, datum, beginn;
@@ -44,7 +44,7 @@ Prüfen kann man das so: Suche zwei Zeilen mit demselben Bandnamen und **verschi
 Umgekehrt gilt `herkunftsland → band` **nicht**: Zu `Deutschland` gehören 15 verschiedene Bands.
 :::
 
-:::sqlide{db="/datenbanken/klangwiese-roh.sqlite" height="760px"}
+:::sqlide{db="/datenbanken/klangwiese-roh.sqlite" height="760px" dock="SQL: Der Begriff"}
 
 ```mysql Pruefen.sql
 -- Gibt es einen Bandnamen mit mehr als einem Herkunftsland?

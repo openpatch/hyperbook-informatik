@@ -8,7 +8,7 @@ permaid: datenbanken-aggregatfunktionen
 
 Eine **Aggregatfunktion** fasst viele Werte zu einem einzigen zusammen.
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Aggregatfunktionen"}
 
 ```mysql Aggregate.sql
 SELECT COUNT(*) AS anzahl_bands FROM band;
@@ -40,7 +40,7 @@ Eine Abfrage mit Aggregatfunktion liefert **eine einzige Zeile** – egal wie vi
 
 ## Zählen ist nicht gleich zählen
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="450px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="450px" dock="SQL: Zählen ist nicht gleich zählen"}
 
 ```mysql Zaehlen.sql
 SELECT COUNT(*) AS zeilen,
@@ -83,7 +83,7 @@ SELECT COUNT(*) AS eintraege,
 
 `WHERE` wirkt **vor** der Aggregation – es entscheidet, welche Zeilen überhaupt eingerechnet werden.
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Aggregatfunktionen mit WHERE"}
 
 ```mysql MitFilter.sql
 SELECT COUNT(*) AS auftritte_am_freitag
@@ -103,7 +103,7 @@ SELECT SUM(preis) AS umsatz_camping
 
 ## Aggregatfunktionen mit Verbund
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Aggregatfunktionen mit Verbund"}
 
 ```mysql MitVerbund.sql
 SELECT COUNT(*) AS auftritte_ueberdacht
@@ -154,7 +154,7 @@ Der saubere Weg führt über eine Unterabfrage – die lernst du in [Lektion 4](
 
 ## Aufgaben
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Aufgaben"}
 
 ```mysql Uebung.sql
 -- UNGEPRUEFT: Platz für deine Lösungen.

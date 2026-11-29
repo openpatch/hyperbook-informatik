@@ -51,7 +51,7 @@ Das Pluszeichen bedeutet zweierlei: **Addition** bei Zahlen und **Aneinanderhän
 
 ::::
 
-:::onlineide{height="440px"}
+:::onlineide{height="440px" dock="Java: Gemischte Aufgaben"}
 
 ```java Main.java
 void main() {
@@ -128,7 +128,7 @@ Sieh dir die Variable `preis` an. Was passiert, wenn ein Artikel 3,50 Euro koste
 
 ::::
 
-:::onlineide{height="400px"}
+:::onlineide{height="400px" dock="Java: Gemischte Aufgaben (2)"}
 
 ```java Main.java
 void main() {
@@ -200,7 +200,7 @@ Rechne in dieser Reihenfolge:
 
 ::::
 
-:::onlineide{height="440px"}
+:::onlineide{height="440px" dock="Java: Gemischte Aufgaben (3)"}
 
 ```java Main.java
 void main() {

@@ -25,7 +25,7 @@ Wir betrachten eine Modifikation des Beispiels aus der letzten Lektion.
 Analysiere, wie die hier neu eingeführte Art von Schleife funktioniert. Vergleiche sie Zeile für Zeile mit der Version mit Zähler.
 :::
 
-:::pyide{canvas}
+:::pyide{canvas dock="Python: Aufgabe 1: Eine neue Art von Schleife"}
 
 ```python
 from turtle import *
@@ -103,7 +103,7 @@ Modifiziere die Maximum-Funktion aus der letzten Lektion so, dass sie die neue S
 Denke daran, das Problem mit den negativen Zahlen gleich mit zu lösen.
 :::
 
-:::pyide{id="71a23b60d299fd5db21299f580e1a32b569c32faa79bfb88abb97e17d0e750c0"}
+:::pyide{id="71a23b60d299fd5db21299f580e1a32b569c32faa79bfb88abb97e17d0e750c0" dock="Python: Aufgabe 3: Das Maximum – noch einmal"}
 
 ```python
 def maximum(zahlen):
@@ -159,7 +159,7 @@ def maximum(zahlen):
 Entwickle eine Funktion `minimum(zahlen)`, die die **kleinste** Zahl einer Liste bestimmt.
 :::
 
-:::pyide{id="f8cdca12ee722dd8d0117334c92fdaaa4bf0db9e52f0e6ce18272682d9b3fb5c"}
+:::pyide{id="f8cdca12ee722dd8d0117334c92fdaaa4bf0db9e52f0e6ce18272682d9b3fb5c" dock="Python: Aufgabe 4: Das Minimum"}
 
 ```python
 def minimum(zahlen):
@@ -202,7 +202,7 @@ Entwickle eine Funktion `mittelwert(zahlen)`, die den Mittelwert der Zahlen eine
 **Hinweis:** Sind in der Liste zum Beispiel die Zahlen 10, 20 und 60 gespeichert, ist das Ergebnis 30.
 :::
 
-:::pyide{id="cb630301a5804d9cca26c6cc70be613a8e9e96d7d322055af95640d04c6b4290"}
+:::pyide{id="cb630301a5804d9cca26c6cc70be613a8e9e96d7d322055af95640d04c6b4290" dock="Python: Aufgabe 5: Der Mittelwert"}
 
 ```python
 def mittelwert(zahlen):
@@ -275,7 +275,7 @@ In einer Liste sind positive Werte vorgegeben. Die Turtle zeichnet dazu ein Säu
 
 ![Ein Säulendiagramm, bei dem die höchsten Säulen rot markiert sind](./02-saeulen-maximum-markiert.png)
 
-:::pyide{canvas height="600px"}
+:::pyide{canvas height="600px" dock="Python: Zusatzaufgabe 1: Das Maximum hervorheben"}
 
 ```python
 from turtle import *

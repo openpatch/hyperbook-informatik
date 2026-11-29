@@ -42,7 +42,7 @@ Das ist keine Kuriosität, sondern erklärt drei Dinge, die vorher wie willkürl
 
 ## Warum COUNT im WHERE nicht funktioniert
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="530px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="530px" dock="SQL: Warum COUNT im WHERE nicht funktioniert"}
 
 ```mysql Aggregat.sql
 -- Diese Abfrage scheitert absichtlich. Lies die Meldung im Reiter Ausgabe.
@@ -89,7 +89,7 @@ HAVING COUNT(*) > 1;
 
 Dieselbe Erklärung, nur eine Stufe subtiler. Der Alias wird in Schritt 6 vergeben, `WHERE` ist Schritt 2 – zu diesem Zeitpunkt kennt die Abfrage den Namen noch nicht. Nach dem SQL-Standard ist das deshalb verboten, und die meisten Systeme lehnen es ab.
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="420px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="420px" dock="SQL: Warum Aliasnamen im WHERE heikel sind"}
 
 ```mysql Alias.sql
 SELECT name, 2026 - gruendungsjahr AS alter_jahre
@@ -121,7 +121,7 @@ Solche Abweichungen gibt es bei jedem Datenbanksystem. Wer portablen Code schrei
 
 ## Warum DISTINCT und GROUP BY sich ähneln
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="420px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="420px" dock="SQL: Warum DISTINCT und GROUP BY sich ähneln"}
 
 ```mysql Aehnlich.sql
 SELECT DISTINCT herkunftsland FROM band ORDER BY herkunftsland;
@@ -167,7 +167,7 @@ HAVING COUNT(*) >= 3
 ```
 :::
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Eine Abfrage vorlesen"}
 
 ```mysql Vorlesen.sql
 SELECT s.name AS buehne, COUNT(*) AS lange_auftritte

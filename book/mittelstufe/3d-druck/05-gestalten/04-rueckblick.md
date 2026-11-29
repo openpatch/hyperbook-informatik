@@ -85,7 +85,7 @@ Erhaben heißt: Der Text kommt **dazu**. Vertieft heißt: Der Text wird **abgezo
 
 ::::
 
-:::openscad{height="500px"}
+:::openscad{height="500px" dock="OpenSCAD: Gemischte Aufgaben"}
 
 ```scad
 // Dein Namensschild:

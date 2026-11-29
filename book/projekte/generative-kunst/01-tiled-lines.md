@@ -32,7 +32,7 @@ von A nach B braucht man davon gleich vier Anweisungen. Weil wir in diesem
 Projekt Tausende Linien ziehen, packen wir die vier in eine Methode `linie` –
 die wirst du auf jeder Seite wiedersehen.
 
-:::onlineide{libraries="scratch" height="500px" speed="1000000"}
+:::onlineide{libraries="scratch" height="500px" speed="1000000" dock="Java: Eine Linie"}
 
 ```java Main.java
 void main() {
@@ -102,7 +102,7 @@ flowchart LR
 Damit die ganze Leinwand voll wird, laufen zwei geschachtelte Schleifen über
 alle Zellen: die äußere von links nach rechts, die innere von unten nach oben.
 
-:::onlineide{libraries="scratch" height="560px" speed="1000000"}
+:::onlineide{libraries="scratch" height="560px" speed="1000000" dock="Java: Der Zufall entscheidet"}
 
 ```java Main.java
 void main() {

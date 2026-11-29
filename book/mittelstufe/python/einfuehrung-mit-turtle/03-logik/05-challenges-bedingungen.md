@@ -83,7 +83,7 @@ c) Erfinde **eigene** Bedingungen. Was ergibt `zeile < 5 and spalte > 7`? Was pa
 d) Such dir **drei** Bedingungen, die dir gefallen, und notiere sie in der Tabelle unten.
 :::
 
-:::pyide{canvas height="650px"}
+:::pyide{canvas height="650px" dock="Python: Challenge 1: Drei Farben statt zwei"}
 
 ```python
 from turtle import *
@@ -175,7 +175,7 @@ c) Ersetze die Farbe durch die **Größe**: große Punkte, wo der Schalter wahr 
 d) Was passiert, wenn du die beiden Schalter mit `and` oder `or` verknüpfst, statt sie abwechseln zu lassen?
 :::
 
-:::pyide{canvas height="650px"}
+:::pyide{canvas height="650px" dock="Python: Challenge 2: Der Schalter im Raster"}
 
 ```python
 from turtle import *
@@ -258,7 +258,7 @@ b) Tausche `and` gegen `or` in der ersten Bedingung. Wie verändert sich das Bil
 c) **Der Wettbewerb:** Finde eine Kombination aus zwei Bedingungen, die ein Bild ergibt, auf das niemand sonst in der Klasse kommt.
 :::
 
-:::pyide{canvas height="650px"}
+:::pyide{canvas height="650px" dock="Python: Challenge 3: Die bedingte Form"}
 
 ```python
 from turtle import *
@@ -316,7 +316,7 @@ Baue ein eigenes Territorium. Du brauchst dafür nur verschachtelte Schleifen, `
 Experimentiere: Was passiert, wenn du die Grenzen enger ziehst? Wenn du eine Diagonalbedingung hinzufügst? Wenn du drei Farben statt zwei verwendest?
 :::
 
-:::pyide{canvas}
+:::pyide{canvas dock="Python: Die Kür: Das boolesche Territorium"}
 
 ```python
 from turtle import *
@@ -402,7 +402,7 @@ Zum Abschluss: Such dir **eine** der Challenges aus und mach daraus eine **Serie
 4. Hängt die Serien in der Klasse auf. Könnt ihr bei den Bildern der anderen erraten, welche Bedingung dahintersteckt?
 :::
 
-:::pyide{canvas}
+:::pyide{canvas dock="Python: Deine Serie"}
 ```python
 from turtle import *
 

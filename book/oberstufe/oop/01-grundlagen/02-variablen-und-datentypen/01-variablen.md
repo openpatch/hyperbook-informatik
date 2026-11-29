@@ -12,7 +12,7 @@ Eine :t[Variable]{#variable} ist ein benannter Speicherplatz. Sie hat einen **Be
 
 ## Deklarieren und zuweisen
 
-:::onlineide{height="360px"}
+:::onlineide{height="360px" dock="Java: Deklarieren und zuweisen"}
 
 ```java Main.java
 void main() {
@@ -43,7 +43,7 @@ Mit diesem Bild löst du die nächste Aufgabe.
 Sage **ohne Rechner** voraus, was ausgegeben wird. Erkläre besonders die dritte Zeile.
 :::
 
-:::onlineide{height="340px"}
+:::onlineide{height="340px" dock="Java: Ein Bild für die Variable"}
 
 ```java Main.java
 void main() {
@@ -69,7 +69,7 @@ Die Zeile `a = a + 1;` ist als Gleichung gelesen unsinnig – keine Zahl ist um 
 
 ## Abkürzungen
 
-:::onlineide{height="400px"}
+:::onlineide{height="400px" dock="Java: Abkürzungen"}
 
 ```java Main.java
 void main() {
@@ -135,7 +135,7 @@ Beurteile die folgenden Bezeichner. Welche sind in Java überhaupt erlaubt, welc
 
 Jetzt lösen wir das Problem vom Ende des letzten Kapitels – zumindest halb.
 
-:::onlineide{libraries="scratch" height="520px"}
+:::onlineide{libraries="scratch" height="520px" dock="Java: Variablen in der Grafik"}
 
 ```java Main.java
 void main() {
@@ -193,7 +193,7 @@ Schreibe ein Programm, das zu einem Radius den Umfang und den Flächeninhalt ein
 Der Radius soll in **einer** Variablen stehen, sodass sich das Programm mit einer einzigen Änderung auf einen anderen Kreis umstellen lässt.
 :::
 
-:::onlineide{height="400px"}
+:::onlineide{height="400px" dock="Java: Aufgabe: Kreisberechnung"}
 
 ```java Main.java
 void main() {

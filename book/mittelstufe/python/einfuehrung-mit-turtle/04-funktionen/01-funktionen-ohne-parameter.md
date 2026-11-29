@@ -22,7 +22,7 @@ c) Modifiziere es nun so, dass die Baumkronen dunkler gefärbt sind (`darkgreen`
 d) Erläutere Vorteile, die dir bei der Verwendung von Funktionen auffallen.
 :::
 
-:::pyide{canvas height="600px"}
+:::pyide{canvas height="600px" dock="Python: Aufgabe 1: Ein Dorf entsteht"}
 
 ```python
 from turtle import *
@@ -146,7 +146,7 @@ Entwickle eine weitere Funktion zum Zeichnen einer **Wolke** und verwende sie im
 Beachte dabei die Regel: Funktionen werden vor dem Hauptprogramm festgelegt.
 :::
 
-:::pyide{canvas height="600px"}
+:::pyide{canvas height="600px" dock="Python: Aufgabe 2: Eine eigene Funktion"}
 
 ```python
 from turtle import *
@@ -201,7 +201,7 @@ Ideen: Sonne, Blume, Zaun, Auto, Straße, Berg, Vogel, Teich …
 Achte darauf, dass sich alle Funktionen an die Regel aus Tipp 2 halten.
 :::
 
-:::pyide{canvas height="600px"}
+:::pyide{canvas height="600px" dock="Python: Aufgabe 3: Ein ganzes Bild"}
 
 ```python
 from turtle import *

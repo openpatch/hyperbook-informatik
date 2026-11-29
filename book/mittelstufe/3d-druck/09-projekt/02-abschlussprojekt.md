@@ -33,7 +33,7 @@ Wähle ein Projekt aus (oder erfinde dein eigenes) und setze es in OpenSCAD um. 
 {c{color()}}
 :::
 
-:::openscad{height="500px"}
+:::openscad{height="500px" dock="OpenSCAD: Aufgabe"}
 ```scad
 // Hier dein eigenes 3D-Projekt erstellen
 // Beispiel: cube([20, 20, 20]);
@@ -86,7 +86,7 @@ Ein technisches Bauteil, z. B. ein Rohr mit Flanschen oder ein Halter.
 
 ## Dein Arbeitsbereich
 
-:::openscad{height="700px"}
+:::openscad{height="700px" dock="OpenSCAD: Dein Arbeitsbereich"}
 ```scad
 // Hier ist Platz für dein Abschlussprojekt!
 // Beginne mit einem Kommentar, der dein Vorhaben beschreibt.

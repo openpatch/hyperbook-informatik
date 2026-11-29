@@ -23,7 +23,7 @@ modulname(wert);
 
 ## Beispiel: Einfache Box als Modul
 
-:::openscad{height="600px"}
+:::openscad{height="600px" dock="OpenSCAD: Beispiel: Einfache Box als Modul"}
 ```scad
 module box(breite, tiefe, hoehe) {
     cube([breite, tiefe, hoehe]);
@@ -46,7 +46,7 @@ module modulname(parameter = Standardwert) {
 }
 ```
 
-:::openscad{height="500px"}
+:::openscad{height="500px" dock="OpenSCAD: Standardwerte für Parameter"}
 ```scad
 module zylinder_mit_kugel(hoehe=30, radius=10, kugelradius=8) {
     cylinder(h=hoehe, r=radius);
@@ -67,7 +67,7 @@ translate([90, 0, 0]) zylinder_mit_kugel(hoehe=20, radius=15, kugelradius=12);
 ::::snippet{#aufgabe}
 Erstelle ein Modul `tisch`, das einen einfachen Tisch aus einem flachen Quader (Tischplatte) und vier Zylindern (Beinen) zusammensetzt. Gib allen Parametern sinnvolle Standardwerte. Rufe das Modul anschließend zweimal auf – einmal mit Standardwerten, einmal mit eigenen Werten.
 
-:::openscad{height="600px"}
+:::openscad{height="600px" dock="OpenSCAD: Standardwerte für Parameter (2)"}
 ```scad
 // Beispiel: Modul-Definition
 module tisch(platten_breite=50, platten_tiefe=30, platten_hoehe=2, bein_hoehe=40, bein_radius=2) {

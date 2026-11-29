@@ -46,7 +46,7 @@ Bei B wird der Würfel also erst verschoben und dann **samt seiner neuen Positio
 
 ::::
 
-:::openscad{height="450px"}
+:::openscad{height="450px" dock="OpenSCAD: Gemischte Aufgaben"}
 
 ```scad
 // A
@@ -111,7 +111,7 @@ Bei 4 Millimetern Materialstärke ist ein Zylinder mit Höhe 6, der 1 Millimeter
 
 ::::
 
-:::openscad{height="500px"}
+:::openscad{height="500px" dock="OpenSCAD: Gemischte Aufgaben (2)"}
 
 ```scad
 // Dein Schluesselanhaenger:

@@ -37,7 +37,7 @@ Zehn Kreuze bei n = 5 – genau die Zahl, die wir ausgerechnet haben. Und man si
 
 ## Zugang 3: Messen
 
-:::onlineide{height="640px" speed="1000000"}
+:::onlineide{height="640px" speed="1000000" dock="Java: Zugang 3: Messen"}
 
 ```java Main.java
 void main() {
@@ -197,7 +197,7 @@ b) Wiederhole die Messung mit einem **bereits sortierten** Feld. Was ändert sic
 c) Beurteile: Welches Verfahren würdest du wofür empfehlen?
 :::
 
-:::onlineide{height="620px" speed="1000000"}
+:::onlineide{height="620px" speed="1000000" dock="Java: Aufgabe 2: Die drei Verfahren messen"}
 
 ```java Main.java
 void main() {

@@ -91,7 +91,7 @@ String in Java werden vom Compiler stark optimiert, sodass zum Beispiel nicht im
 
 Damit dieses Problem nicht auftritt, sollte man **immer** die Methode `equals` verwenden, um zwei String-Objekt miteinander zu vergleichen.
 
-:::onlineide{height=250}
+:::onlineide{height=250 dock="Java: String ist nicht gleich String"}
 
 ```java String.java
 String a = "Hallo";
@@ -111,7 +111,7 @@ System.out.println(a.equals(c));
 
 Jetzt, da wir verstehen, wie die Klasse String aufgebaut ist, schauen wir uns alle abiturrelevante Methoden an.
 
-:::onlineide
+:::onlineide{dock="Java: Abiturrelevante Methoden"}
 
 ```java String.java
 

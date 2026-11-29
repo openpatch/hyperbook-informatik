@@ -37,7 +37,7 @@ Die Testdaten werden beim Training **nicht** verwendet. Erst wenn das Modell fer
 
 Wir brauchen zuerst eine Klasse für einen einzelnen Datenpunkt. Jeder Datenpunkt hat **Merkmale** (hier: zwei Zahlen, z.B. Gewicht und Süßigkeit einer Frucht) und ein **Label** (z.B. „Apfel" oder „Birne").
 
-:::onlineide{height="500px" speed="1000000"}
+:::onlineide{height="500px" speed="1000000" dock="Java: Eine Datenpunkt-Klasse"}
 
 ```java Main.java
 void main() {

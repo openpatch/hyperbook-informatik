@@ -101,7 +101,7 @@ ausgabe(erg)
 ```
 :::
 
-:::onlineide{height="400px" speed="1000000"}
+:::onlineide{height="400px" speed="1000000" dock="Java: Aufgabe 1: Struktogramm lesen"}
 
 ```java Main.java
 void main() {
@@ -161,7 +161,7 @@ Entwickle **auf Papier** ein Struktogramm für den folgenden Algorithmus:
 Setze es danach in Java um.
 :::
 
-:::onlineide{height="420px" speed="1000000"}
+:::onlineide{height="420px" speed="1000000" dock="Java: Aufgabe 2: Struktogramm entwickeln"}
 
 ```java Main.java
 void main() {
@@ -244,7 +244,7 @@ flowchart TD
     G --> ENDE([Ende])
 ```
 
-:::onlineide{height="440px" speed="1000000"}
+:::onlineide{height="440px" speed="1000000" dock="Java: Aufgabe 3: Darstellungen überführen"}
 
 ```java Main.java
 void main() {

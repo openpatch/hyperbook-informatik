@@ -61,7 +61,7 @@ Wo man Rechte nicht auf Spalten vergeben kann, hilft eine **Sicht**:
 Der Editor kennt die Sichten noch nicht, solange du sie nicht angelegt hast, und markiert die `SELECT`-Anweisungen darauf als Fehler. Führe die Anweisungen der Reihe nach aus – danach ist der Reiter *Fehler* leer.
 :::
 
-:::sqlide{db="/datenbanken/klangwiese-uebung.sqlite" height="760px"}
+:::sqlide{db="/datenbanken/klangwiese-uebung.sqlite" height="760px" dock="SQL: Rechte und Sichten"}
 
 ```mysql Sichten.sql
 -- Was die Einlasskontrolle braucht

@@ -98,7 +98,7 @@ c) Prüfe deine Vorhersage: Öffne die Entwicklerwerkzeuge, Reiter *Elemente*.
 d) Diese Seite sieht am Ende richtig aus. Nenne trotzdem zwei Gründe, warum der Quelltext ein Problem ist.
 :::
 
-:::webide{id="web-3-3-repariert" height="330px"}
+:::webide{id="web-3-3-repariert" height="330px" dock="Web: Gemischte Aufgaben"}
 
 ```html
 <!DOCTYPE html>

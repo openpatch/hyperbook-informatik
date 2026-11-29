@@ -18,7 +18,7 @@ Generische Klassen lösen dasselbe Problem – und behalten dabei den Typ.
 Die Klasse `Behaelter` speichert genau ein Objekt. Sage voraus, was das Programm ausgibt – und wo es Ärger geben wird.
 :::
 
-:::onlineide{height="580px" speed="1000000"}
+:::onlineide{height="580px" speed="1000000" dock="Java: Das Problem"}
 
 ```java Main.java
 void main() {
@@ -86,7 +86,7 @@ Zwei Nachteile also:
 Eine **generische Klasse** bekommt einen **Typparameter**, der erst bei der Verwendung festgelegt wird. Die Klasse arbeitet mit diesem Platzhalter, als wäre er ein echter Typ.
 :::
 
-:::onlineide{height="600px" speed="1000000"}
+:::onlineide{height="600px" speed="1000000" dock="Java: Die Lösung"}
 
 ```java Main.java
 void main() {
@@ -160,7 +160,7 @@ Dasselbe Argument wie beim Geheimnisprinzip in der Einführungsphase: Je mehr di
 
 ## Eine generische Sammlung
 
-:::onlineide{height="700px" speed="1000000"}
+:::onlineide{height="700px" speed="1000000" dock="Java: Eine generische Sammlung"}
 
 ```java Main.java
 void main() {
@@ -243,7 +243,7 @@ Ein **Stapel** funktioniert wie ein Stapel Teller: Man legt oben auf und nimmt o
 Setze die generische Klasse so um, dass alle Tests grün werden.
 :::
 
-:::onlineide{height="720px" speed="1000000"}
+:::onlineide{height="720px" speed="1000000" dock="Java: Aufgabe: Ein generischer Stapel"}
 
 ```java Main.java
 void main() {

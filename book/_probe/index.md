@@ -15,7 +15,7 @@ Bühne bei 480 × 360 und der rechte Hase fehlte.
 Der Hase sitzt bei (350, 150). Sichtbar ist er nur, wenn die Bühne wirklich 800 × 400 groß ist
 (x bis ±400, y bis ±200). Bei 480 × 360 (x bis ±240, y bis ±180) liegt er außerhalb.
 
-:::onlineide{libraries="scratch" height="560px"}
+:::onlineide{libraries="scratch" height="560px" dock="Java: Fenstergröße in der Online-IDE"}
 
 ```java Main.java
 void main() {

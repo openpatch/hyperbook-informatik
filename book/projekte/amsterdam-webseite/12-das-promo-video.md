@@ -31,7 +31,7 @@ Mehr dazu: [Impressum und Datenschutz](/mittelstufe/web/05-recht-und-verantwortu
 
 Die einfache Lösung: **erst fragen, dann laden.** Statt des Videos steht ein Vorschaubild mit Abspielknopf. Ein Klick öffnet das Video bei YouTube – vorher fließen keine Daten.
 
-:::webide{id="ams-12-video" height="620px"}
+:::webide{id="ams-12-video" height="620px" dock="Web: So könnte das aussehen"}
 
 ```html
 <!DOCTYPE html>

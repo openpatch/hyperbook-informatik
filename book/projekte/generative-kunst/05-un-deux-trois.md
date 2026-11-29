@@ -41,7 +41,7 @@ Die Methode `zeichne` bekommt das passende Feld als Parameter und zieht für
 jede Position einen senkrechten Strich durch die Zelle. Sie muss dafür nicht
 wissen, wie viele Striche es sind – `pPositionen.length` verrät es ihr.
 
-:::onlineide{libraries="scratch" height="640px" speed="1000000"}
+:::onlineide{libraries="scratch" height="640px" speed="1000000" dock="Java: Striche in Zellen"}
 
 ```java Main.java
 void main() {
@@ -133,7 +133,7 @@ Diesmal stecken die beiden Formeln in eigenen Methoden `drehX` und `drehY`.
 Der Winkel ist schon im Bogenmaß: `Math.random() * 5` ergibt einen Winkel
 zwischen 0 und 5, und 5 im Bogenmaß sind fast eine volle Umdrehung.
 
-:::onlineide{libraries="scratch" height="700px" speed="1000000"}
+:::onlineide{libraries="scratch" height="700px" speed="1000000" dock="Java: Jede Zelle dreht sich"}
 
 ```java Main.java
 void main() {

@@ -191,7 +191,7 @@ Weil es die Zielseiten noch nicht gibt, darfst du `href="#"` schreiben.
 
 ::::
 
-:::webide{id="web-2-6-projekt" height="500px"}
+:::webide{id="web-2-6-projekt" height="500px" dock="Web: Gemischte Aufgaben"}
 
 ```html
 <!DOCTYPE html>

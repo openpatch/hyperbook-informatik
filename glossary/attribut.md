@@ -13,7 +13,7 @@ Vorsicht bei der Rückübersetzung: Das englische *field* meint ein Attribut –
 
 Attribute können mit einem :t[Zugriffsmodifikator]{#zugriffsmodifikator} deklariert werden. Damit kann eingeschränkt werden, welche anderen Objekte Zugriff auf die Eigenschaften der Objekte dieser Klasse haben sollen.
 
-:::onlineide{id="348934"}
+:::onlineide{id="348934" dock="Java: Attribut"}
 
 ```java Beispiel.java
 public class Hund {

@@ -12,7 +12,7 @@ Im unten dargestellten Programm wird ein einfaches **Memory-Spiel** simuliert. A
 
 ## Das Spiel
 
-:::pyide{canvas height="700px"}
+:::pyide{canvas height="700px" dock="Python: Das Spiel"}
 
 ```python
 from random import randint
@@ -205,7 +205,7 @@ Falls euch nichts einfällt: Achtet beim Spielen besonders auf diese Punkte.
 
 Kopiert euch das Programm von oben hierher und entwickelt es weiter.
 
-:::pyide{canvas height="700px"}
+:::pyide{canvas height="700px" dock="Python: Arbeitsbereich"}
 
 ```python
 from random import randint

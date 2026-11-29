@@ -30,7 +30,7 @@ translate([10, 20, 30]) {
 }
 ```
 
-:::openscad{height="600px"}
+:::openscad{height="600px" dock="OpenSCAD: Verschieben"}
 ```scad
 translate([0, 0, 0])  cube([10, 20, 30]);
 translate([40, 0, 0]) cube([10, 20, 30]);
@@ -40,7 +40,7 @@ translate([40, 0, 0]) cube([10, 20, 30]);
 ::::snippet{#aufgabe}
 Verschiebe den zweiten Würfel so, dass beide Würfel sich berühren, aber nicht überlappen.
 
-:::openscad{height="400px"}
+:::openscad{height="400px" dock="OpenSCAD: Verschieben (2)"}
 
 ```scad
 translate([0, 0, 0])  cube([10, 20, 30]);
@@ -63,7 +63,7 @@ rotate([0, 0, 45]) Anweisung; // Dreht das Objekt um 45 Grad um die Z-Achse
 ::::snippet{#aufgabe}
 Experimentiere mit dem `rotate`-Befehl, um verschiedene Drehungen an deinen Modellen auszuprobieren. Versuche zum Beispiel, ein Objekt um die X-Achse oder um die Y-Achse zu drehen.
 
-:::openscad{height="600px"}
+:::openscad{height="600px" dock="OpenSCAD: Drehen"}
 ```scad
 rotate([0, 0, 45]) cube([10, 20, 30]);
 ```
@@ -84,7 +84,7 @@ scale([2, 1, 1]) Anweisung; // Verdoppelt die Größe des Objekts in X-Richtung
 ::::snippet{#aufgabe}
 Experimentiere mit dem `scale`-Befehl, um verschiedene Skalierungen an deinen Modellen auszuprobieren. Versuche zum Beispiel, ein Objekt in einer Richtung zu skalieren und in einer anderen Richtung zu verkleinern.
 
-:::openscad{height="600px"}
+:::openscad{height="600px" dock="OpenSCAD: Skalieren"}
 ```scad
 scale([2, 1, 1]) cube([10, 20, 30]);
 ```
@@ -113,7 +113,7 @@ Eine gute Eselsbrücke: Lies den Code von rechts nach links (oder von unten nach
 ::::snippet{#aufgabe}
 Beobachte, wie sich die Reihenfolge der Transformationen auf das Ergebnis auswirkt. Der gelbe und der rote Würfel verwenden dieselben Transformationen in unterschiedlicher Reihenfolge.
 
-:::openscad{height="600px"}
+:::openscad{height="600px" dock="OpenSCAD: Kombinieren von Transformationen"}
 ```scad
 color("yellow")
 translate([40, 0, 0]) 

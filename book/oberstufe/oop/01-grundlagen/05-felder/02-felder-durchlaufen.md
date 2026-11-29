@@ -10,7 +10,7 @@ Felder und Schleifen gehören zusammen. Fast alles, was du mit einem Feld tust, 
 
 ## Das Grundmuster
 
-:::onlineide{height="440px" speed="1000000"}
+:::onlineide{height="440px" speed="1000000" dock="Java: Das Grundmuster"}
 
 ```java Main.java
 void main() {
@@ -40,7 +40,7 @@ Diesen Kopf schreibst du von jetzt an ständig. Er beginnt bei 0 und läuft mit 
 
 Wenn du den Index gar nicht brauchst, sondern nur die Werte, gibt es eine kürzere Schreibweise.
 
-:::onlineide{height="440px" speed="1000000"}
+:::onlineide{height="440px" speed="1000000" dock="Java: Die verkürzte Form"}
 
 ```java Main.java
 void main() {
@@ -78,7 +78,7 @@ Fast jede Feldaufgabe ist eine Abwandlung von einer dieser drei.
 
 ### 1. Summieren (Akkumulator)
 
-:::onlineide{height="440px" speed="1000000"}
+:::onlineide{height="440px" speed="1000000" dock="Java: 1. Summieren (Akkumulator)"}
 
 ```java Main.java
 void main() {
@@ -98,7 +98,7 @@ void main() {
 
 ### 2. Extremwert suchen
 
-:::onlineide{height="470px" speed="1000000"}
+:::onlineide{height="470px" speed="1000000" dock="Java: 2. Extremwert suchen"}
 
 ```java Main.java
 void main() {
@@ -137,7 +137,7 @@ b) Bei einem Feld mit lauter negativen Werten, etwa `{-5, -3, -9}`. Dann bliebe 
 
 ### 3. Zählen
 
-:::onlineide{height="470px" speed="1000000"}
+:::onlineide{height="470px" speed="1000000" dock="Java: 3. Zählen"}
 
 ```java Main.java
 void main() {
@@ -158,7 +158,7 @@ void main() {
 
 ## Felder in der Grafik
 
-:::onlineide{libraries="scratch" height="540px"}
+:::onlineide{libraries="scratch" height="540px" dock="Java: Felder in der Grafik"}
 
 ```java Main.java
 void main() {
@@ -259,7 +259,7 @@ public class Buehne extends Stage {
 Ergänze die vier Methoden so, dass alle Tests grün werden. Sie sind die Werkzeuge, die du im Rest des Lernpfads immer wieder brauchst.
 :::
 
-:::onlineide{height="620px" speed="1000000"}
+:::onlineide{height="620px" speed="1000000" dock="Java: Aufgabe: Getestete Feldmethoden"}
 
 ```java Main.java
 void main() {

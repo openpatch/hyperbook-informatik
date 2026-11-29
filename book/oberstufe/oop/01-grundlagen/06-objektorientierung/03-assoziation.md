@@ -40,7 +40,7 @@ Setze die Schritte im Diagramm um.
 
 ::jmp{id="fahrrad" src="fahrrad.jmp" height="520px"}
 
-:::onlineide{height="680px" speed="1000000"}
+:::onlineide{height="680px" speed="1000000" dock="Java: Ein Fahrrad hat Reifen"}
 
 ```java Main.java
 void main() {
@@ -189,7 +189,7 @@ Setze die Klasse `Kurs` so um, dass alle Tests grün werden.
 Das ist die Aufgabe aus Kapitel 5 – nur dass Name und Punktzahl jetzt nicht mehr auseinanderlaufen können.
 :::
 
-:::onlineide{height="720px" speed="1000000"}
+:::onlineide{height="720px" speed="1000000" dock="Java: Aufgabe: Der Kurs"}
 
 ```java Main.java
 void main() {

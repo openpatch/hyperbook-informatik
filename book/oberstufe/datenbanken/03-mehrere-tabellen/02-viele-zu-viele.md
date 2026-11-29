@@ -36,7 +36,7 @@ Alle drei Versuche scheitern an derselben Stelle: Eine viele-zu-viele-Beziehung 
 
 ## Die Lösung: eine eigene Tabelle
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="420px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="420px" dock="SQL: Die Lösung: eine eigene Tabelle"}
 
 ```mysql Zuordnung.sql
 SELECT * FROM band_genre ORDER BY band_id, genre_id;
@@ -52,7 +52,7 @@ Jede Zeile bedeutet: „Dieses Paar gehört zusammen."
 
 Eine Zeile `(1, 2)` in `band_genre` heißt also: Die Band mit `band_id = 1` gehört zum Genre mit `genre_id = 2`. Um daraus Namen zu machen, braucht man **beide** Verbunde:
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="530px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="530px" dock="SQL: Die Lösung: eine eigene Tabelle (2)"}
 
 ```mysql Genres.sql
 SELECT b.name AS band, g.name AS genre
@@ -118,7 +118,7 @@ SELECT b.name AS band, b.gruendungsjahr
 
 Sieh dir `mitgliedschaft` an:
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="530px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="530px" dock="SQL: Eine Zuordnungstabelle mit eigenen Attributen"}
 
 ```mysql Mitglieder.sql
 SELECT p.vorname, p.nachname, b.name AS band, m.instrument, m.seit
@@ -142,7 +142,7 @@ Prüfe an der Datenbank nach: Findest du eine Person, die in zwei Bands verschie
 
 ## Aufgaben
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Aufgaben"}
 
 ```mysql Uebung.sql
 -- UNGEPRUEFT: Platz für deine Lösungen.

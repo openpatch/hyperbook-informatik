@@ -10,7 +10,7 @@ permaid: java-zeichenketten
 
 ## Methoden aufrufen
 
-:::onlineide{height="420px"}
+:::onlineide{height="420px" dock="Java: Methoden aufrufen"}
 
 ```java Main.java
 void main() {
@@ -66,7 +66,7 @@ Der Punkt zwischen `wort` und `length()` bedeutet: „Rufe auf dem Objekt `wort`
 Sage voraus, was das Programm ausgibt. Diese Aufgabe ist eine Falle – nimm dir Zeit.
 :::
 
-:::onlineide{height="420px"}
+:::onlineide{height="420px" dock="Java: Die wichtigste Falle: gleich ist nicht gleich"}
 
 ```java Main.java
 void main() {
@@ -126,7 +126,7 @@ Initialen: A.L.
 ```
 :::
 
-:::onlineide{height="420px"}
+:::onlineide{height="420px" dock="Java: Aufgabe 1: Initialen"}
 
 ```java Main.java
 void main() {
@@ -166,7 +166,7 @@ Schreibe ein Programm, das ein Wort einliest und das **erste** und das **letzte*
 Den vollständigen Palindromtest baust du in Kapitel 3, wenn du Schleifen kennst.
 :::
 
-:::onlineide{height="440px"}
+:::onlineide{height="440px" dock="Java: Aufgabe 2: Palindrom-Vorbereitung"}
 
 ```java Main.java
 void main() {

@@ -31,7 +31,7 @@ keywords:
 Da in der Online-IDE bereits eine Klasse Stack existiert, benennen wir die Klasse in NRWStack um.
 :::
 
-:::onlineide
+:::onlineide{dock="Java: Aufgaben"}
 ```java Main.java
 void main() {
     NRWStack<Message> notifications = new NRWStack<Message>();

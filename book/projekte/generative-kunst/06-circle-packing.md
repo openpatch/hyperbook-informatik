@@ -37,7 +37,7 @@ die Koordinaten
 
   x = mx + r · cos(winkel)  und  y = my + r · sin(winkel).
 
-:::onlineide{libraries="scratch" height="640px" speed="1000000"}
+:::onlineide{libraries="scratch" height="640px" speed="1000000" dock="Java: Kreise als Objekte"}
 
 ```java Main.java
 void main() {
@@ -155,7 +155,7 @@ Der Ablauf für jeden neuen Kreis ist dann:
    `MAX_RADIUS` erreicht. Dann nimm den letzten Radius, bei dem noch Platz war.
 3. Lege ihn ins Feld und zeichne ihn.
 
-:::onlineide{libraries="scratch" height="720px" speed="1000000"}
+:::onlineide{libraries="scratch" height="720px" speed="1000000" dock="Java: Wachsen, bis es eng wird"}
 
 ```java Main.java
 void main() {

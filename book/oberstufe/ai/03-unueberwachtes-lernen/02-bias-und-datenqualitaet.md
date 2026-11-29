@@ -33,7 +33,7 @@ Ein Beispiel: Ein Spam-Filter wird nur mit englischen E-Mails trainiert. Wenn er
 Bevor du das Programm ausführst: Die Daten haben 7 Punkte nahe (10–16, 19–22) und 2 Punkte nahe (50–51, 60–61). Wie werden sich die 2 Cluster aufteilen?
 :::
 
-:::onlineide{height="520px" speed="1000000"}
+:::onlineide{height="520px" speed="1000000" dock="Java: Bias im k-Means-Beispiel"}
 
 ```java Main.java
 void main() {

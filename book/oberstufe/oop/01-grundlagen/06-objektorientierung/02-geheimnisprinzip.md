@@ -18,7 +18,7 @@ Betrachte die Klasse `AutoOffen`. Ihre Attribute sind `public` statt `private`.
 Sage voraus, was das Hauptprogramm ausgibt. Beurteile danach, ob die Absicherung in `macheProbefahrt` überhaupt etwas nützt.
 :::
 
-:::onlineide{height="580px" speed="1000000"}
+:::onlineide{height="580px" speed="1000000" dock="Java: Der Angriff"}
 
 ```java Main.java
 void main() {
@@ -94,7 +94,7 @@ Die Schlüsselwörter `private` und `public` heißen :t[Zugriffsmodifikatoren]{#
 **Faustregel:** Attribute sind `private`. Methoden, die andere benutzen sollen, sind `public`.
 :::
 
-:::onlineide{height="620px" speed="1000000"}
+:::onlineide{height="620px" speed="1000000" dock="Java: Die Lösung: private"}
 
 ```java Main.java
 void main() {
@@ -211,7 +211,7 @@ Setze die Klasse so um, dass alle Tests grün werden. Achte besonders auf die Re
 - Die PIN wird **niemals** nach außen gegeben.
 :::
 
-:::onlineide{height="680px" speed="1000000"}
+:::onlineide{height="680px" speed="1000000" dock="Java: Aufgabe 1: Bankkonto"}
 
 ```java Main.java
 void main() {

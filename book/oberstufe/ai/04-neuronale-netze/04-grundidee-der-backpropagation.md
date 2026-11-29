@@ -56,7 +56,7 @@ Nach der Anpassung ist die Ausgabe $y_{neu} = 0.6 \cdot 2.0 = 1.2$ — näher an
 Bevor du das Programm ausführst: Nach wie vielen Schritten ist die Ausgabe näher als 0.01 an 1.5? Schreibe deine Vermutung auf.
 :::
 
-:::onlineide{height="480px" speed="1000000"}
+:::onlineide{height="480px" speed="1000000" dock="Java: Ein einfaches Beispiel am einzelnen Neuron"}
 
 ```java Main.java
 void main() {

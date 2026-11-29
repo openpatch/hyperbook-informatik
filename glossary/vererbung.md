@@ -13,7 +13,7 @@ Hier sind die grundlegenden Konzepte und Merkmale der Vererbung:
 
 Beispiel: Ein einfaches Beispiel für Vererbung könnte die Beziehung zwischen einer Basisklasse "Tier" und abgeleiteten Klassen wie "Hund" und "Katze" sein. Die Basisklasse "Tier" könnte allgemeine Eigenschaften wie "Name" und Methoden wie "Fressen" haben, während die abgeleiteten Klassen spezifischere Eigenschaften wie "Rasse" und Methoden wie "Bellen" oder "Miauen" hinzufügen könnten.
 
-:::onlineide{id="042567"}
+:::onlineide{id="042567" dock="Java: Vererbung"}
 
 ```java Beispiel.java
 Tier fido = new Hund("Fido");

@@ -33,7 +33,7 @@ Die Bedingung „mindestens 20 Bewertungen" ist eine Aussage über eine fertige 
 
 ## HAVING
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: HAVING"}
 
 ```mysql Having.sql
 SELECT b.name AS band,
@@ -62,7 +62,7 @@ HAVING COUNT(*) >= 20
 
 Oft braucht man beide – und sie tun verschiedene Dinge:
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="690px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="690px" dock="SQL: Beides zusammen"}
 
 ```mysql Beides.sql
 SELECT b.name AS band, COUNT(*) AS auftritte, SUM(a.zuschauer) AS zuschauer
@@ -119,7 +119,7 @@ Wenn eine Auswertung merkwürdige Zahlen liefert, ist die Frage fast immer: Was 
 
 ## Aufgaben
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px"}
+:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Aufgaben"}
 
 ```mysql Uebung.sql
 -- UNGEPRUEFT: Platz für deine Lösungen.

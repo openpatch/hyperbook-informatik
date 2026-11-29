@@ -29,7 +29,7 @@ $$\text{Trefferquote} = \frac{\text{richtige Klassifizierungen}}{\text{alle Test
 Bevor du das Programm ausführst: In den Trainingsdaten steht ein ungewöhnlich kleiner Apfel bei (115, 4) — direkt zwischen den Birnen. Der fünfte Testpunkt (116, 4) liegt dicht daneben und ist in Wirklichkeit eine Birne. Wird er richtig klassifiziert? Schreibe deine Vermutung auf.
 :::
 
-:::onlineide{height="720px" speed="1000000"}
+:::onlineide{height="720px" speed="1000000" dock="Java: Trefferquote berechnen"}
 
 ```java Main.java
 void main() {

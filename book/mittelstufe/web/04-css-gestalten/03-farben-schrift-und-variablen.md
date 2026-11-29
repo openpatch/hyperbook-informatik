@@ -8,7 +8,7 @@ permaid: web-farben-schrift-variablen
 
 ## Farben angeben
 
-:::webide{id="web-4-3-farben" height="310px"}
+:::webide{id="web-4-3-farben" height="310px" dock="Web: Farben angeben"}
 
 ```html
 <!DOCTYPE html>
@@ -77,7 +77,7 @@ Probier es aus: Baue aus `hsl(248 39% 39%)` eine helle Variante für einen Hinte
 
 Sobald dieselbe Farbe an fünf Stellen steht, wird das Ändern lästig. :t[CSS]{#css} kann sich Werte merken:
 
-:::webide{id="web-4-3-variablen" height="640px"}
+:::webide{id="web-4-3-variablen" height="640px" dock="Web: Eigene Werte"}
 
 ```html
 <!DOCTYPE html>
@@ -188,7 +188,7 @@ c) Beides gibt einem Wert einen **Namen** und benutzt danach den Namen statt des
 
 ## Schrift
 
-:::webide{id="web-4-3-schrift" height="520px"}
+:::webide{id="web-4-3-schrift" height="520px" dock="Web: Schrift"}
 
 ```html
 <!DOCTYPE html>
@@ -287,7 +287,7 @@ c) Der Hinweiskasten bekommt die helle Variante als Hintergrund und links einen 
 d) Die Seite bekommt eine serifenlose Schrift, einen Zeilenabstand von 1.6 und eine Höchstbreite von 65 Zeichen.
 :::
 
-:::webide{id="web-4-3-uebung" height="460px"}
+:::webide{id="web-4-3-uebung" height="460px" dock="Web: Aufgabe"}
 
 ```html
 <!DOCTYPE html>
