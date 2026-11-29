@@ -135,7 +135,7 @@ Die Eingänge müssen dann `A, B, C` heißen.
 :::
 
 :::alert{info}
-Größere Schaltungen baust du bequemer in einem Simulator mit Maus: [CircuitVerse](https://circuitverse.org/simulator) läuft im Browser, [Logisim-evolution](https://github.com/logisim-evolution/logisim-evolution) ist ein kostenloses Programm zum Installieren. Frag deine Lehrkraft, welchen ihr verwendet.
+Größere Schaltungen baust du bequemer mit der Maus: Im [Logiksimulator](./04-logiksimulator) ziehst du Gatter auf eine Fläche, verdrahtest sie selbst und machst aus fertigen Schaltungen eigene Bausteine.
 :::
 
 ---

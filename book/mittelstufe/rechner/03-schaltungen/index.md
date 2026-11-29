@@ -21,6 +21,7 @@ Du kannst Binärzahlen addieren. Aber wie macht das ein Prozessor, der nur aus S
 - zu prüfen, ob eine Schaltung tut, was sie soll
 - wie ein **Halbaddierer** und ein **Volladdierer** zwei Bits addieren
 - wie aus Volladdierern ein **Addierwerk** für ganze Zahlen entsteht
+- in einem **Logiksimulator** eigene Schaltungen zu bauen und als **Bausteine** wiederzuverwenden
 
 :::alert{info}
 Alle Schaltungen in diesem Kapitel kannst du direkt hier bedienen: Ein Klick auf einen Schalter links ändert den Eingang, die Lampe rechts zeigt den Ausgang. Leitungen mit dem Signal 1 sind farbig und dick.

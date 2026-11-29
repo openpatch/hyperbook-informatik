@@ -47,11 +47,20 @@ class LogikSchaltung extends HTMLElement {
 
   // --- Zustand ------------------------------------------------------------
 
+  // Der Speicher liegt je nach Hyperbook-Version unter hyperbook.store.db (aktuell)
+  // oder als globales store-Objekt (früher).
+  datenbank() {
+    if (typeof hyperbook !== "undefined" && hyperbook.store && hyperbook.store.db) return hyperbook.store.db;
+    if (typeof store !== "undefined" && store) return store.db || (store.custom ? store : null);
+    return null;
+  }
+
   async ladeZustand() {
     const id = this.getAttribute("id");
-    if (!id || typeof store === "undefined") return;
+    const db = this.datenbank();
+    if (!id || !db) return;
     try {
-      const data = await store.custom.get(id);
+      const data = await db.custom.get(id);
       if (!data) return;
       const z = JSON.parse(data.payload);
       this.werte = z.werte || {};
@@ -69,7 +78,8 @@ class LogikSchaltung extends HTMLElement {
 
   async speichereZustand() {
     const id = this.getAttribute("id");
-    if (!id || typeof store === "undefined") return;
+    const db = this.datenbank();
+    if (!id || !db) return;
     const z = { werte: this.werte, gewaehlt: this.gewaehlt, tabellenEingabe: this.tabellenEingabe };
     if (this.editierbar) {
       Object.assign(z, {
@@ -79,7 +89,7 @@ class LogikSchaltung extends HTMLElement {
       });
     }
     try {
-      await store.custom.put({ id, payload: JSON.stringify(z) });
+      await db.custom.put({ id, payload: JSON.stringify(z) });
     } catch (e) {
       console.error("logik-schaltung: Zustand nicht speicherbar", e);
     }
@@ -251,13 +261,20 @@ class LogikSchaltung extends HTMLElement {
   // --- Zeichnen -----------------------------------------------------------
 
   svg() {
+    // Zeichenstil wie im Logiksimulator (logik-simulator.js): Gatterkörper mit Anschluss-
+    // stummeln und Pins, Schalter als Kippschalter, Ausgänge als LEDs.
     const w = this.rechne(this.werte);
     const G = 26; // halbe Gatterhöhe
     const teile = [];
-    const farbe = (v) => (v === 1 ? "var(--ls-an)" : v === 0 ? "var(--ls-aus)" : "var(--ls-unbestimmt)");
-    const ausgangX = (name) => (this.eingaenge.includes(name) ? this.pos[name].x + 22 : this.pos[name].x + 30 + (this.istNegiert(name) ? 8 : 0));
+    const sig = (v) => (v === 1 ? "s1" : v === 0 ? "s0" : "su");
+    const pin = (x, y, v) => `<circle class="pin ${sig(v)}" cx="${x}" cy="${y}" r="3.5"/>`;
+    const ausgangX = (name) => (this.eingaenge.includes(name) ? this.pos[name].x + 22 : this.pos[name].x + 40);
+    const eingangY = (g, i) => {
+      const p = this.pos[g.name], n = g.args.length;
+      return n === 1 ? p.y : p.y - G + 10 + (i * (2 * G - 20)) / (n - 1);
+    };
 
-    // Leitungen zuerst, damit Gatter darüber liegen.
+    // Leitungen zuerst, damit die Bauteile darüber liegen.
     const leitungen = [];
     // Je Spalte bekommt jede Quelle eine eigene senkrechte Spur.
     const spuren = {};
@@ -270,15 +287,11 @@ class LogikSchaltung extends HTMLElement {
     });
     this.gatter.forEach((g) => {
       const p = this.pos[g.name];
-      const n = g.args.length;
       g.args.forEach((a, i) => {
-        const q = this.pos[a];
-        const x1 = ausgangX(a);
-        const y1 = q.y;
-        const x2 = p.x - 30;
-        const y2 = n === 1 ? p.y : p.y - G + 10 + (i * (2 * G - 20)) / (n - 1);
+        const x1 = ausgangX(a), y1 = this.pos[a].y;
+        const x2 = p.x - 38, y2 = eingangY(g, i);
         const spur = spuren[this.tiefe[g.name]].indexOf(a);
-        const xm = x2 - 14 - (spur % 7) * 9;
+        const xm = x2 - 12 - (spur % 7) * 9;
         leitungen.push({ d: `M ${x1} ${y1} H ${xm} V ${y2} H ${x2}`, v: w[a] });
       });
     });
@@ -286,62 +299,74 @@ class LogikSchaltung extends HTMLElement {
       const q = this.pos[a];
       const ly = this.lampeY[a];
       const xm = this.ausgabeX - 30 - i * 9;
+      const ende = this.ausgabeX - 22;
       const d = this.umweg[a] !== undefined
-        ? `M ${ausgangX(a)} ${q.y} H ${ausgangX(a) + 14 + i * 6} V ${this.umweg[a]} H ${xm} V ${ly} H ${this.ausgabeX - 16}`
-        : `M ${ausgangX(a)} ${q.y} H ${xm} V ${ly} H ${this.ausgabeX - 16}`;
+        ? `M ${ausgangX(a)} ${q.y} H ${ausgangX(a) + 14 + i * 6} V ${this.umweg[a]} H ${xm} V ${ly} H ${ende}`
+        : `M ${ausgangX(a)} ${q.y} H ${xm} V ${ly} H ${ende}`;
       leitungen.push({ d, v: w[a] });
     });
-    for (const l of leitungen) {
-      teile.push(`<path d="${l.d}" fill="none" stroke="${farbe(l.v)}" stroke-width="${l.v === 1 ? 4 : 2.5}" stroke-linejoin="round"/>`);
-    }
+    for (const l of leitungen) teile.push(`<path class="wire ${sig(l.v)}" d="${l.d}"/>`);
+
     // Abzweigpunkte an Quellen mit mehreren Zielen.
     const ziele = {};
     this.gatter.forEach((g) => g.args.forEach((a) => (ziele[a] = (ziele[a] || 0) + 1)));
     this.ausgaenge.forEach((a) => (ziele[a] = (ziele[a] || 0) + 1));
+    Object.entries(ziele).forEach(([a, z]) => {
+      if (z > 1) teile.push(`<circle class="jn ${sig(w[a])}" cx="${ausgangX(a) + 8}" cy="${this.pos[a].y}" r="4"/>`);
+    });
 
-    // Eingänge als Schalter.
+    // Eingänge als Kippschalter.
     this.eingaenge.forEach((e) => {
       const p = this.pos[e];
       const v = w[e];
       teile.push(`
-        <g class="schalter" data-eingang="${e}" tabindex="0" role="switch" aria-checked="${v === 1}" aria-label="Eingang ${e}">
-          <rect x="${p.x - 40}" y="${p.y - 18}" width="62" height="36" rx="18" fill="${v ? "var(--ls-an)" : "var(--ls-aus-flaeche)"}" stroke="var(--ls-rand)" stroke-width="2"/>
-          <circle cx="${v ? p.x + 4 : p.x - 22}" cy="${p.y}" r="13" fill="var(--ls-knopf)" stroke="var(--ls-rand)" stroke-width="1.5"/>
-          <text x="${v ? p.x - 22 : p.x + 4}" y="${p.y + 6}" text-anchor="middle" class="bit">${v}</text>
-          <text x="${p.x - 50}" y="${p.y + 6}" text-anchor="end" class="name">${e}</text>
+        <g class="schalter${v ? " an" : ""}" data-eingang="${e}" tabindex="0" role="switch" aria-checked="${v === 1}" aria-label="Eingang ${e}">
+          <line class="lead ${sig(v)}" x1="${p.x + 8}" y1="${p.y}" x2="${p.x + 22}" y2="${p.y}"/>
+          <rect class="sw-aussen" x="${p.x - 40}" y="${p.y - 20}" width="48" height="40" rx="9"/>
+          <rect class="sw-innen" x="${p.x - 34}" y="${p.y - 13}" width="36" height="33" rx="6"/>
+          <text class="sw-bit" x="${p.x - 16}" y="${p.y + 4}">${v}</text>
+          ${pin(p.x + 22, p.y, v)}
+          <text class="lbl" x="${p.x - 48}" y="${p.y}" text-anchor="end">${e}</text>
         </g>`);
     });
 
-    // Gatter als Rechtecke.
+    // Gatter als Rechtecke mit Anschlussstummeln.
     this.gatter.forEach((g) => {
       const p = this.pos[g.name];
       const art = this.artVon(g);
       const info = art ? LS_ARTEN[art] : null;
-      const zeichen = info ? info.zeichen : "?";
       const klickbar = g.waehlbar;
+      const neg = info && info.neg;
+      const stummel = g.args
+        .map((a, i) => {
+          const y = eingangY(g, i);
+          return `<line class="lead ${sig(w[a])}" x1="${p.x - 38}" y1="${y}" x2="${p.x - 25}" y2="${y}"/>${pin(p.x - 38, y, w[a])}`;
+        })
+        .join("");
+      const vo = w[g.name];
       teile.push(`
-        <g class="gatter ${klickbar ? "waehlbar" : ""}" ${klickbar ? `data-gatter="${g.name}" tabindex="0" role="button" aria-label="Gatter ${g.name}: ${info ? info.name : "noch nicht festgelegt"}. Klicken zum Ändern."` : ""}>
-          <rect x="${p.x - 30}" y="${p.y - G}" width="60" height="${2 * G}" rx="3" fill="${klickbar ? "var(--ls-waehlbar)" : "var(--ls-flaeche)"}" stroke="var(--ls-rand)" stroke-width="2" ${klickbar ? 'stroke-dasharray="6 3"' : ""}/>
-          <text x="${p.x}" y="${p.y + 7}" text-anchor="middle" class="zeichen">${zeichen}</text>
-          ${info && info.neg ? `<circle cx="${p.x + 34}" cy="${p.y}" r="4.5" fill="var(--ls-flaeche)" stroke="var(--ls-rand)" stroke-width="2"/>` : ""}
-          <text x="${p.x}" y="${p.y - G - 6}" text-anchor="middle" class="gname">${g.name}</text>
+        <g class="gatter${klickbar ? " waehlbar" : ""}" ${klickbar ? `data-gatter="${g.name}" tabindex="0" role="button" aria-label="Gatter ${g.name}: ${info ? info.name : "noch nicht festgelegt"}. Klicken zum Ändern."` : ""}>
+          ${stummel}
+          <line class="lead ${sig(vo)}" x1="${p.x + (neg ? 33 : 25)}" y1="${p.y}" x2="${p.x + 40}" y2="${p.y}"/>
+          <rect class="body" x="${p.x - 25}" y="${p.y - G}" width="50" height="${2 * G}" rx="2"/>
+          ${neg ? `<circle class="body" cx="${p.x + 29}" cy="${p.y}" r="4"/>` : ""}
+          <text class="sym" x="${p.x}" y="${p.y}">${info ? info.zeichen : "?"}</text>
+          ${pin(p.x + 40, p.y, vo)}
+          <text class="gname" x="${p.x}" y="${p.y - G - 6}">${g.name}</text>
         </g>`);
     });
 
-    // Abzweigpunkte
-    Object.entries(ziele).forEach(([a, z]) => {
-      if (z > 1) teile.push(`<circle cx="${ausgangX(a) + 8}" cy="${this.pos[a].y}" r="4" fill="${farbe(w[a])}"/>`);
-    });
-
-    // Ausgänge als Lampen.
+    // Ausgänge als LEDs.
     this.ausgaenge.forEach((a) => {
-      const y = this.lampeY[a];
-      const v = w[a];
+      const x = this.ausgabeX, y = this.lampeY[a], v = w[a];
       teile.push(`
-        <g aria-label="Ausgang ${a}: ${v === null ? "unbestimmt" : v}">
-          <circle cx="${this.ausgabeX}" cy="${y}" r="16" fill="${v === 1 ? "var(--ls-lampe)" : "var(--ls-aus-flaeche)"}" stroke="var(--ls-rand)" stroke-width="2"/>
-          <text x="${this.ausgabeX}" y="${y + 6}" text-anchor="middle" class="bit">${v === null ? "?" : v}</text>
-          <text x="${this.ausgabeX + 24}" y="${y + 6}" class="name">${a}</text>
+        <g class="led ${sig(v)}" role="img" aria-label="Ausgang ${a}: ${v === null ? "unbestimmt" : v}">
+          <line class="lead ${sig(v)}" x1="${x - 22}" y1="${y}" x2="${x - 13}" y2="${y}"/>
+          ${v === 1 ? `<circle class="glow" cx="${x}" cy="${y}" r="19"/>` : ""}
+          <circle class="lampe" cx="${x}" cy="${y}" r="13"/>
+          ${v === 1 ? `<circle class="glanz" cx="${x - 4}" cy="${y - 4}" r="4"/>` : ""}
+          <text class="led-bit" x="${x}" y="${y + 1}">${v === null ? "?" : v}</text>
+          <text class="lbl" x="${x + 22}" y="${y}">${a}</text>
         </g>`);
     });
 
@@ -370,7 +395,7 @@ class LogikSchaltung extends HTMLElement {
         const zellen = this.ausgaenge
           .map((a, i) => {
             const trenn = i === 0 ? "trenn" : "";
-            if (!ausfuellen) return `<td class="${trenn}">${w[a] === null ? "?" : w[a]}</td>`;
+            if (!ausfuellen) return `<td class="${trenn}${w[a] === 1 ? " v1" : ""}">${w[a] === null ? "?" : w[a]}</td>`;
             const eingabe = this.tabellenEingabe[`${a}:${schluessel}`] ?? "";
             let zustand = "";
             if (this.geprueft === "tabelle") zustand = String(w[a]) === eingabe ? "richtig" : "falsch";
@@ -378,7 +403,7 @@ class LogikSchaltung extends HTMLElement {
           })
           .join("");
         return `<tr class="${schluessel === aktuell ? "aktiv" : ""}" data-zeile="${schluessel}">${this.eingaenge
-          .map((e) => `<td>${b[e]}</td>`)
+          .map((e) => `<td class="${b[e] ? "v1" : ""}">${b[e]}</td>`)
           .join("")}${zellen}</tr>`;
       })
       .join("");
@@ -386,7 +411,7 @@ class LogikSchaltung extends HTMLElement {
       <div class="tabelle">
         <table><thead>${kopf}</thead><tbody>${koerper}</tbody></table>
         <div class="klein">${ausfuellen ? "Klicke in die Ausgabespalte: leer → 0 → 1. Ein Klick auf die Eingänge einer Zeile stellt sie in der Schaltung ein." : "Ein Klick auf eine Zeile stellt diese Eingänge in der Schaltung ein."}</div>
-        ${ausfuellen ? `<button class="knopf" data-aktion="tabelle-pruefen">Tabelle prüfen</button>` : ""}
+        ${ausfuellen ? `<button class="knopf primaer" data-aktion="tabelle-pruefen">Tabelle prüfen</button>` : ""}
       </div>`;
   }
 
@@ -425,63 +450,107 @@ class LogikSchaltung extends HTMLElement {
     const sollTabelle = hatSoll && !this.fehler ? this.sollTabelleHtml() : "";
     this.shadowRoot.innerHTML = `
       <style>
+        /* Farben und Formen wie im Logiksimulator (logik-simulator.js), aus dem Hyperbook-Thema */
         :host {
           display: block; margin: 1em 0;
-          --ls-an: var(--color-brand, #ba7720);
-          --ls-aus: #9ca3af;
-          --ls-unbestimmt: #d1d5db;
-          --ls-rand: var(--color-text, #222);
-          --ls-flaeche: var(--color-background, #fff);
-          --ls-aus-flaeche: var(--color-nav, #eee);
-          --ls-waehlbar: color-mix(in srgb, var(--color-brand, #ba7720) 15%, var(--color-background, #fff));
-          --ls-knopf: var(--color-background, #fff);
-          --ls-lampe: #facc15;
+          --bg: var(--color-background, #fff); --panel: var(--color-background, #fff); --panel-2: var(--color-nav, #f4f7fb);
+          --ink: var(--color-text, #1e293b); --line: var(--color-nav-border, #d7dde5);
+          --muted: color-mix(in srgb, var(--color-text-deactivated, #64748b) 70%, var(--ink));
+          --accent: var(--color-brand, #2563eb); --accent-weak: color-mix(in srgb, var(--accent) 18%, transparent);
+          --one: #16a34a; --one-weak: #dcfce7; --one-text: color-mix(in srgb, #16a34a 65%, var(--ink));
+          --zero: color-mix(in srgb, #9aa5b4 70%, var(--ink));
+          --unbestimmt: var(--zero);
+          --ok: color-mix(in srgb, #16a34a 70%, var(--ink)); --falsch: color-mix(in srgb, #dc2626 75%, var(--ink));
         }
-        .rahmen {
-          border: 2px solid var(--color-nav-border, #ccc); border-radius: 12px; padding: 16px;
-          background: var(--color-background, #fff); color: var(--color-text, #000);
+        .rahmen { border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--bg); color: var(--ink); }
+        .aufgabe { padding: 10px 14px; border-bottom: 1px solid var(--line); background: var(--panel-2); }
+        .flaeche {
+          display: flex; gap: 20px; flex-wrap: wrap; align-items: flex-start; justify-content: center; padding: 16px;
+          background-color: var(--bg);
+          background-image: radial-gradient(circle, color-mix(in srgb, var(--line) 45%, var(--bg)) 1.1px, transparent 1.3px);
+          background-size: 20px 20px;
         }
-        .aufgabe { margin-bottom: 10px; }
-        .flaeche { display: flex; gap: 24px; flex-wrap: wrap; align-items: flex-start; justify-content: center; }
         .zeichnung { overflow-x: auto; max-width: 100%; }
-        svg text { fill: var(--color-text, #000); font-family: inherit; }
-        svg .zeichen { font-size: 20px; font-weight: bold; }
-        svg .name { font-size: 18px; font-weight: bold; }
-        svg .gname { font-size: 12px; opacity: 0.65; }
-        svg .bit { font-size: 15px; font-weight: bold; }
+        svg text { font-family: inherit; fill: var(--ink); }
+        svg .wire { fill: none; stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
+        svg .wire.s1 { stroke-width: 3.6; }
+        svg .lead { stroke-width: 2.5; stroke-linecap: round; }
+        svg .s0 { stroke: var(--zero); } svg .s1 { stroke: var(--one); } svg .su { stroke: var(--unbestimmt); stroke-dasharray: 5 4; }
+        svg .jn { stroke: none; } svg .jn.s0 { fill: var(--zero); } svg .jn.s1 { fill: var(--one); } svg .jn.su { fill: var(--unbestimmt); }
+        svg .pin { fill: var(--panel); stroke: var(--ink); stroke-width: 1.6; stroke-dasharray: none; }
+        svg .pin.s1 { fill: var(--one); stroke: var(--one); }
+        svg .body { fill: var(--panel); stroke: var(--ink); stroke-width: 2; }
+        svg .sym { font-weight: 750; font-size: 19px; text-anchor: middle; dominant-baseline: central; pointer-events: none; }
+        svg .gname { font-size: 11px; font-weight: 600; fill: var(--muted); text-anchor: middle; }
+        svg .lbl { font-size: 15px; font-weight: 750; dominant-baseline: central; }
+        svg .waehlbar .body { fill: var(--accent-weak); stroke: var(--accent); stroke-dasharray: 6 3; }
+        svg .waehlbar:hover .body { stroke-width: 3; }
+        svg .sw-aussen { fill: #f1f5f9; stroke: #475569; stroke-width: 2; }
+        svg .sw-innen { fill: #cbd5e1; }
+        svg .sw-bit { font-size: 18px; font-weight: 750; text-anchor: middle; dominant-baseline: central; fill: #334155; }
+        svg .schalter.an .sw-aussen { fill: var(--one-weak); stroke: var(--one); }
+        svg .schalter.an .sw-innen { fill: #15803d; }
+        svg .schalter.an .sw-bit { fill: #fff; }
+        svg .schalter:hover .sw-aussen { stroke-width: 3; }
+        svg .lampe { fill: #e2e8f0; stroke: #475569; stroke-width: 2; }
+        svg .led.s1 .lampe { fill: #22c55e; stroke: #22c55e; }
+        svg .led.su .lampe { stroke-dasharray: 4 3; }
+        svg .glow { fill: #22c55e; opacity: .25; }
+        svg .glanz { fill: #fff; opacity: .6; }
+        svg .led-bit { font-size: 13px; font-weight: 750; text-anchor: middle; dominant-baseline: central; fill: #334155; }
+        svg .led.s1 .led-bit { fill: #052e16; }
         svg .schalter, svg .waehlbar { cursor: pointer; }
         svg .schalter:focus, svg .waehlbar:focus { outline: none; }
-        svg .schalter:focus rect, svg .waehlbar:focus rect { stroke-width: 4; }
-        table { border-collapse: collapse; font-family: monospace; font-size: 1.05em; }
-        th, td { border: 1px solid var(--color-nav-border, #ccc); padding: 4px 12px; text-align: center; }
-        th.trenn, td.trenn { border-left: 3px solid var(--color-text, #000); }
+        svg .schalter:focus-visible .sw-aussen, svg .waehlbar:focus-visible .body { stroke: var(--accent); stroke-width: 4; }
+        /* Tabellen wie die Wertetabelle des Simulators */
+        table {
+          border-collapse: separate; border-spacing: 0; font-variant-numeric: tabular-nums; font-size: 14px;
+          background: var(--panel); border: 1px solid var(--line); border-radius: 8px; overflow: hidden;
+        }
+        th, td { padding: 4px 12px; text-align: center; border-bottom: 1px solid var(--line); }
+        tbody tr:last-child td { border-bottom: none; }
+        th { background: var(--panel-2); font-weight: 700; color: color-mix(in srgb, var(--accent) 45%, var(--ink)); }
+        th.trenn ~ th, th.trenn { color: color-mix(in srgb, #ea580c 55%, var(--ink)); }
+        th.trenn, td.trenn { border-left: 2px solid var(--line); }
+        td { color: var(--muted); }
+        td.v1 { color: var(--one-text); font-weight: 750; }
         tbody tr { cursor: pointer; }
-        tr.aktiv td { background: color-mix(in srgb, var(--color-brand, #ba7720) 25%, transparent); }
+        tbody tr:hover td { background: var(--panel-2); }
+        tr.aktiv td { background: color-mix(in srgb, #facc15 35%, transparent) !important; color: var(--ink); }
+        .soll caption { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); padding-bottom: 4px; }
         button.tz {
-          width: 30px; height: 26px; border: 2px dashed var(--color-brand, #ba7720); border-radius: 4px;
-          background: var(--color-background, #fff); color: var(--color-text, #000); font: inherit; cursor: pointer;
+          width: 30px; height: 26px; border: 1.5px dashed var(--accent); border-radius: 6px;
+          background: var(--panel); color: var(--ink); font: inherit; font-weight: 700; cursor: pointer;
         }
-        button.tz.richtig { border-style: solid; border-color: #15803d; background: #dcfce7; color: #000; }
-        button.tz.falsch { border-style: solid; border-color: #b91c1c; background: #fee2e2; color: #000; }
-        .klein { font-size: 0.8em; opacity: 0.75; margin: 6px 0; max-width: 22em; }
+        button.tz.richtig { border-style: solid; border-color: var(--ok); background: color-mix(in srgb, #16a34a 15%, var(--panel)); }
+        button.tz.falsch { border-style: solid; border-color: var(--falsch); background: color-mix(in srgb, #dc2626 15%, var(--panel)); }
+        .tabelle { display: grid; gap: 6px; justify-items: start; }
+        .klein { font-size: 12.5px; color: var(--muted); max-width: 22em; line-height: 1.4; }
+        /* Knöpfe wie im Simulator */
         .knopf {
-          border: none; border-radius: 6px; padding: 7px 14px; cursor: pointer; font: inherit;
-          background: var(--color-brand, #ba7720); color: var(--color-brand-text, #fff);
+          display: inline-flex; align-items: center; height: 32px; padding: 0 12px; border: 1px solid var(--line); border-radius: 6px;
+          background: var(--panel); color: var(--ink); font: inherit; font-size: 14px; cursor: pointer;
         }
-        .knopf.zweit { background: var(--color-spacer, #a4a4a4); color: var(--color-text, #000); }
-        .knoepfe { display: flex; gap: 10px; justify-content: center; margin-top: 10px; flex-wrap: wrap; }
-        .meldung { text-align: center; margin-top: 10px; }
-        .meldung.ok { color: #15803d; }
-        .meldung.falsch { color: #b91c1c; }
-        .legende { font-size: 0.8em; opacity: 0.8; text-align: center; margin-top: 8px; }
-        .editor { margin-top: 14px; display: grid; gap: 6px; }
-        .editor label { font-size: 0.85em; font-weight: bold; }
+        .knopf:hover { background: var(--panel-2); }
+        .knopf.primaer { background: color-mix(in srgb, var(--accent) 75%, var(--ink)); border-color: transparent; color: var(--bg); }
+        .knopf.primaer:hover { filter: brightness(1.08); }
+        .leiste {
+          display: flex; gap: 8px 12px; align-items: center; flex-wrap: wrap; padding: 6px 10px;
+          border-top: 1px solid var(--line); background: var(--panel-2);
+        }
+        .legende { font-size: 12.5px; color: var(--muted); flex: 1; min-width: 14em; }
+        .meldung { padding: 8px 14px; border-top: 1px solid var(--line); font-weight: 600; }
+        .meldung.ok { color: var(--ok); }
+        .meldung.falsch { color: var(--falsch); }
+        .editor { padding: 10px 14px 14px; display: grid; gap: 6px; border-top: 1px solid var(--line); }
+        .editor label { font-size: 13px; font-weight: 600; color: var(--muted); }
         .editor input, .editor textarea {
-          font-family: monospace; font-size: 1em; padding: 6px; border-radius: 6px;
-          border: 1px solid var(--color-nav-border, #ccc); background: var(--color-background, #fff); color: var(--color-text, #000);
+          font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 16px; padding: 6px 8px; border-radius: 6px;
+          border: 1px solid var(--line); background: var(--panel); color: var(--ink);
         }
-        .fehler { color: #b91c1c; margin-top: 8px; }
-        .soll caption { font-size: 0.85em; font-weight: bold; padding-bottom: 4px; }
+        .editor .knoepfe { display: flex; gap: 8px; flex-wrap: wrap; }
+        .fehler { color: var(--falsch); padding: 12px 14px; }
+        @media (pointer: coarse) { .knopf { height: 40px; } button.tz { width: 38px; height: 34px; } }
       </style>
       <div class="rahmen">
         ${this.aufgabe ? `<div class="aufgabe">${this.aufgabe}</div>` : ""}
@@ -493,11 +562,13 @@ class LogikSchaltung extends HTMLElement {
                 ${this.tabelleHtml()}
                 ${sollTabelle}
               </div>
-              <div class="legende">Klicke auf einen Schalter, um den Eingang umzuschalten.${
-                this.gatter.some((g) => g.waehlbar) ? " Klicke auf ein gestricheltes Gatter, um seine Art zu wechseln." : ""
-              }</div>`
+              <div class="leiste">
+                <div class="legende">Klicke auf einen Schalter, um den Eingang umzuschalten.${
+                  this.gatter.some((g) => g.waehlbar) ? " Klicke auf ein gestricheltes Gatter, um seine Art zu wechseln." : ""
+                }</div>
+                ${hatSoll ? `<button class="knopf primaer" data-aktion="soll-pruefen">Schaltung prüfen</button>` : ""}
+              </div>`
         }
-        ${hatSoll && !this.fehler ? `<div class="knoepfe"><button class="knopf" data-aktion="soll-pruefen">Schaltung prüfen</button></div>` : ""}
         ${this.meldungHtml()}
         ${
           this.editierbar
@@ -507,8 +578,8 @@ class LogikSchaltung extends HTMLElement {
                 <label for="sch">Schaltung – eine Zeile je Gatter, z. B. <code>Y = und(A, B)</code></label>
                 <textarea id="sch" rows="5">${this.schaltungText.replace(/;\s*/g, "\n").replace(/</g, "&lt;")}</textarea>
                 <div class="knoepfe">
-                  <button class="knopf" data-aktion="uebernehmen">Schaltung zeichnen</button>
-                  <button class="knopf zweit" data-aktion="zuruecksetzen">Zurücksetzen</button>
+                  <button class="knopf primaer" data-aktion="uebernehmen">Schaltung zeichnen</button>
+                  <button class="knopf" data-aktion="zuruecksetzen">Zurücksetzen</button>
                 </div>
               </div>`
             : ""
@@ -529,7 +600,7 @@ class LogikSchaltung extends HTMLElement {
           (b, k) =>
             `<tr data-zeile="${this.eingaenge.map((e) => b[e]).join("")}">${this.eingaenge
               .map((e) => `<td>${b[e]}</td>`)
-              .join("")}${namen.map((a, i) => `<td class="${i === 0 ? "trenn" : ""}">${this.soll[a][k] ?? ""}</td>`).join("")}</tr>`,
+              .join("")}${namen.map((a, i) => `<td class="${i === 0 ? "trenn" : ""}${this.soll[a][k] === "1" ? " v1" : ""}">${this.soll[a][k] ?? ""}</td>`).join("")}</tr>`,
         )
         .join("")}</tbody></table>`;
   }

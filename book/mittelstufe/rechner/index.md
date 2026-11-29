@@ -45,17 +45,17 @@ UV-INF-SEK1-09-03). Die Zuordnung der Kompetenzerwartungen steht am Ende dieser 
 | [4. Von der Hardware zur Software](./04-software) | Wie wird aus Hardware ein nützliches Gerät? | Software einordnen und eine Kaufberatung erstellen |
 
 :::alert{info}
-Für Kapitel 1 brauchst du einen **echten Computer zum Aufschrauben** – deine Lehrkraft stellt dafür Rechner aus der Sammlung bereit. Für Kapitel 3 genügt dieses Buch; wer größere Schaltungen bauen möchte, kann zusätzlich einen Schaltungssimulator wie [CircuitVerse](https://circuitverse.org/simulator) oder [Logisim-evolution](https://github.com/logisim-evolution/logisim-evolution) verwenden.
+Für Kapitel 1 brauchst du einen **echten Computer zum Aufschrauben** – deine Lehrkraft stellt dafür Rechner aus der Sammlung bereit. Für Kapitel 3 genügt dieses Buch – auch größere Schaltungen baust du im [Logiksimulator](./03-schaltungen/04-logiksimulator).
 :::
 
 <!--
 Lehrplanbezug (SILP UV 9.3):
 - beschreiben das EVA-Prinzip als grundlegendes Prinzip der Datenverarbeitung (DI): 1.1, 1.3
 - erläutern die logische und arithmetische Arbeitsweise von Informatiksystemen auf Grundlage
-  des Binärsystems (A): 2.1, 3.1–3.3, 4.2
+  des Binärsystems (A): 2.1, 3.1–3.4, 4.2
 - wenden Zahlendarstellungen und Grundrechenarten im Binärsystem an (MI/DI): 2.2–2.5
   (2.4 Bitshift und 2.5 Zweierkomplement erweitern die Zahlendarstellung über das SILP hinaus)
-- simulieren logische Schaltungen mit geeigneter Software (MI): 3.1–3.3
+- simulieren logische Schaltungen mit geeigneter Software (MI): 3.1–3.4
 Verbindliche Absprachen: Rechnermodelle aus dem Sammlungsraum zerlegen (1.3);
 Stellenwert-/Binärsystem mit Mathematik (2.2, als Wiederholung aus Jg. 6);
 Verbraucherbildung Computerkauf (4.4).

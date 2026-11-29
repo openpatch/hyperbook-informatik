@@ -15,6 +15,7 @@ scripts:
   - /wc/ki-neuron.js
   - /wc/ki-punktwolke.js
   - /wc/logik-schaltung.js
+  - /wc/logik-simulator.js
   - /wc/memory-game.js
   - /wc/mini-prozessor.js
   - /wc/oop-aufrufbaum.js
@@ -158,6 +159,71 @@ Simulator für logische Schaltungen mit Schaltzeichen nach DIN EN 60617. Die Sch
 ```
 
 <logik-schaltung id="wc-logik" eingaenge="A, B, Cin" schaltung="X = xor(A, B); S = xor(X, Cin); U1 = und(A, B); U2 = und(X, Cin); Cout = oder(U1, U2)" ausgaenge="S, Cout" tabelle="zeigen"></logik-schaltung>
+
+---
+
+## Logiksimulator
+
+Freier Logiksimulator: Bauteile (Schalter, LED, UND, ODER, NICHT, Takt, Zahlenanzeige) aus der Leiste ziehen, verdrahten, Wertetabelle anzeigen, Schaltungen als eigene Bausteine speichern, Teilen-Code erzeugen und einfügen. Der Zustand (Schaltung, eigene Bausteine) liegt im Hyperbook-Store. **Zurücksetzen** stellt die Vorlage wieder her, ohne Vorlage eine leere Fläche.
+
+Die Komponente wird erzeugt: Quelle ist `quellen/logiksimulator/Logiksimulator.html`, Generator `python3 tools/logiksimulator/erzeuge_webcomponent.py`.
+
+| Attribute | Type   | Description |
+|-----------|--------|-------------|
+| `id`      | String | Eindeutiger Bezeichner zum Speichern des Zustands; ohne `id` wird nichts gespeichert |
+| `vorlage` | String | Ausgangszustand als Teilen-Code (`LS1.…`, im Simulator über **Datei → Schaltung teilen**) – statt der Textform im Element |
+| `hoehe`   | String | Höhe der Komponente, Zahl in Pixeln oder CSS-Länge, höchstens 85 % der Bildschirmhöhe. Standard: `600` |
+| `dock`    | String | Lernende können den Simulator an den Bildschirmrand andocken (wie bei den Hyperbook-Direktiven). Der Wert ist der Reitername, Schema „Logiksimulator: Wofür“ |
+
+**Vorlage in Textform:** Die Schaltung steht als Text im Element, eine Anweisung pro Zeile – dieselbe Schreibweise wie bei `logik-schaltung`. Die Anordnung entsteht automatisch, das Signal fließt von oben nach unten.
+
+| Zeile | Bedeutung |
+|-------|-----------|
+| `eingaenge: A, B=1` | Schalter; `=1` heißt eingeschaltet |
+| `Y = und(A, B)` | Gatter: `und`, `oder` (2–8 Eingänge), `nicht`, `xor`, `nand`, `nor` |
+| `T = takt(2)` | Takt mit 0.5, 1, 2, 4 oder 8 Hz |
+| `Zahl = anzeige(C, S)` | Zahlenanzeige, höchstwertiges Bit zuerst |
+| `ausgaenge: S, C` | LEDs; ohne Angabe alle Gatter, die nichts weiter speisen |
+| `# …` | Kommentar |
+
+Ein Signal muss definiert sein, bevor es verwendet wird. XOR, NAND und NOR kennt der Simulator nicht als Gatter: Sie erscheinen als Bausteine aus UND, ODER und NICHT, die Lernende öffnen können. Im Element darf **keine Leerzeile** stehen, und das Öffnungs-Tag muss auf einer Zeile bleiben – sonst zerlegt Markdown den Block. Fehler in der Vorlage zeigt der Simulator beim Laden an.
+
+Wird die Vorlage später geändert, behalten Lernende mit gespeichertem Stand ihre Fassung, bis sie **Zurücksetzen** drücken – eine neue `id` setzt alle zurück. Eine im Simulator gebaute Schaltung lässt sich auch als Teilen-Code ins Attribut `vorlage` übernehmen.
+
+Farben und Schrift kommen aus dem Hyperbook-Thema (hell und dunkel). Auf schmalen Bildschirmen wird die Bauteilleiste schmaler.
+
+**Beispiel:**
+```html
+<logik-simulator id="wc-volladdierer" hoehe="560" dock="Logiksimulator: Volladdierer">
+eingaenge: A, B, Cin
+# erster Halbaddierer
+X = xor(A, B)
+U1 = und(A, B)
+# zweiter Halbaddierer
+S = xor(X, Cin)
+U2 = und(X, Cin)
+Cout = oder(U1, U2)
+Summe = anzeige(Cout, S)
+ausgaenge: S, Cout
+</logik-simulator>
+```
+
+<logik-simulator id="wc-volladdierer" hoehe="560" dock="Logiksimulator: Volladdierer">
+eingaenge: A, B, Cin
+# erster Halbaddierer
+X = xor(A, B)
+U1 = und(A, B)
+# zweiter Halbaddierer
+S = xor(X, Cin)
+U2 = und(X, Cin)
+Cout = oder(U1, U2)
+Summe = anzeige(Cout, S)
+ausgaenge: S, Cout
+</logik-simulator>
+
+Ohne Vorlage beginnt der Simulator mit einer leeren Fläche:
+
+<logik-simulator id="wc-logiksimulator" hoehe="500"></logik-simulator>
 
 ---
 

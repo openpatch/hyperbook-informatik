@@ -9,6 +9,7 @@ genauso, nur mit `--offline` in der Sandbox).
 | `python3 tools/spielwerkstatt/erzeuge_checkpoints.py` | `book/projekte/spielwerkstatt/checkpoints/*.json` und die Studio-Einstellungen in `archives/spielwerkstatt/.scratch4j` |
 | `python3 tools/spielwerkstatt/erzeuge_assetliste.py` | `book/projekte/spielwerkstatt/assets-liste.json` (Asset-Suche) |
 | `python3 tools/datenbank-lernpfad/erzeuge_datenbanken.py` | die SQLite-Dateien unter `public/datenbanken/` |
+| `python3 tools/logiksimulator/erzeuge_webcomponent.py` | `public/wc/logik-simulator.js` aus `quellen/logiksimulator/Logiksimulator.html` |
 
 Nach Änderungen an den jeweiligen Quellen den Generator ausführen und die
 erzeugten Dateien mit committen. `erzeuge_checkpoints.py --check` meldet
