@@ -349,7 +349,7 @@ class LogikSchaltung extends HTMLElement {
           ${stummel}
           <line class="lead ${sig(vo)}" x1="${p.x + (neg ? 33 : 25)}" y1="${p.y}" x2="${p.x + 40}" y2="${p.y}"/>
           <rect class="body" x="${p.x - 25}" y="${p.y - G}" width="50" height="${2 * G}" rx="2"/>
-          ${neg ? `<circle class="body" cx="${p.x + 29}" cy="${p.y}" r="4"/>` : ""}
+          ${neg ? `<circle class="body neg" cx="${p.x + 29}" cy="${p.y}" r="4"/>` : ""}
           <text class="sym" x="${p.x}" y="${p.y}">${info ? info.zeichen : "?"}</text>
           ${pin(p.x + 40, p.y, vo)}
           <text class="gname" x="${p.x}" y="${p.y - G - 6}">${g.name}</text>
@@ -484,6 +484,7 @@ class LogikSchaltung extends HTMLElement {
         svg .gname { font-size: 11px; font-weight: 600; fill: var(--muted); text-anchor: middle; }
         svg .lbl { font-size: 15px; font-weight: 750; dominant-baseline: central; }
         svg .waehlbar .body { fill: var(--accent-weak); stroke: var(--accent); stroke-dasharray: 6 3; }
+        svg .waehlbar .neg { stroke-dasharray: none; fill: var(--panel); }
         svg .waehlbar:hover .body { stroke-width: 3; }
         svg .sw-aussen { fill: #f1f5f9; stroke: #475569; stroke-width: 2; }
         svg .sw-innen { fill: #cbd5e1; }
