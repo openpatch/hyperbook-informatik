@@ -135,147 +135,7 @@ Das zweite Beispiel ist aus mehreren Gründen besser:
 
 ::::
 
-## Aufgabe 2: Punkte aus einer Liste
-
-:::snippet{#aufgabe}
-In einem Programm wird diese Liste vorgegeben:
-
-```python
-durchmesser = [50, 80, 40, 100, 40]
-```
-
-Zeichne mithilfe einer Schleife Punkte mit den entsprechenden Durchmessern nebeneinander.
-:::
-
-![Fünf Punkte mit unterschiedlichen Durchmessern](./01-punkte-aus-liste.png)
-
-:::pyide{canvas dock="Python: Aufgabe 2: Punkte aus einer Liste"}
-
-```python
-from turtle import *
-shape("turtle")
-screensize(600, 260)
-
-durchmesser = [50, 80, 40, 100, 40]
-
-penup()
-goto(-180, 0)
-
-# Dein Code hier
-```
-
-:::
-
-::::collapsible{title="Tipp: Der Aufbau der Schleife"}
-
-Übernimm den Aufbau aus dem Säulen-Beispiel:
-
-```python
-zaehler = 0
-while zaehler < len(durchmesser):
-    dot(durchmesser[zaehler])
-    forward(90)
-    zaehler = zaehler + 1
-```
-
-::::
-
-:::protect{password="turtle-5-1-1" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft."}
-
-```python
-from turtle import *
-shape("turtle")
-screensize(600, 260)
-
-durchmesser = [50, 80, 40, 100, 40]
-
-penup()
-goto(-180, 0)
-
-zaehler = 0
-while zaehler < len(durchmesser):
-    dot(durchmesser[zaehler])
-    forward(90)
-    zaehler = zaehler + 1
-```
-
-:::
-
-## Aufgabe 3: Zwei Listen gleichzeitig
-
-:::snippet{#aufgabe}
-Nun werden gleich **zwei** Listen vorgegeben:
-
-```python
-durchmesser = [50, 80, 40, 80, 40]
-hoehen = [40, 60, 20, 100, 80]
-```
-
-Zeichne damit Bäume wie unten abgebildet. Der erste Baum hat also eine Krone mit Durchmesser 50 auf einem 40 Pixel hohen Stamm.
-:::
-
-![Fünf Bäume mit unterschiedlichen Stammhöhen und Kronengrößen](./01-baeume-aus-liste.png)
-
-:::pyide{canvas height="600px" dock="Python: Aufgabe 3: Zwei Listen gleichzeitig"}
-
-```python
-from turtle import *
-shape("turtle")
-screensize(700, 340)
-speed(0)
-
-durchmesser = [50, 80, 40, 80, 40]
-hoehen = [40, 60, 20, 100, 80]
-
-penup()
-goto(-240, -120)
-
-# Dein Code hier
-```
-
-:::
-
-::::collapsible{title="Tipp: Ein Zähler für beide Listen"}
-
-Beide Listen sind gleich lang und gehören zusammen: Der Baum Nummer `zaehler` hat die Krone `durchmesser[zaehler]` und den Stamm `hoehen[zaehler]`.
-
-Du brauchst also nur **einen** Zähler für beide Listen.
-
-::::
-
-:::protect{password="turtle-5-1-2" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft."}
-
-```python
-from turtle import *
-shape("turtle")
-screensize(700, 340)
-speed(0)
-
-durchmesser = [50, 80, 40, 80, 40]
-hoehen = [40, 60, 20, 100, 80]
-
-penup()
-goto(-240, -120)
-
-zaehler = 0
-while zaehler < len(hoehen):
-    setheading(90)
-    pensize(12)
-    pencolor("brown")
-    pendown()
-    forward(hoehen[zaehler])
-    pencolor("green")
-    dot(durchmesser[zaehler])
-    penup()
-    backward(hoehen[zaehler])
-    setheading(0)
-    forward(110)
-    zaehler = zaehler + 1
-```
-
-:::
-
-## Aufgabe 4: Mit Listen arbeiten
+## Aufgabe 2: Mit Listen arbeiten
 
 :::snippet{#aufgabe}
 Beschreibe, wie man die folgenden Punkte in einem Programm jeweils umsetzen kann. Teste es im Zweifel am Rechner.
@@ -286,7 +146,7 @@ Beschreibe, wie man die folgenden Punkte in einem Programm jeweils umsetzen kann
 - Ein Eintrag soll einen **neuen Wert** erhalten.
 :::
 
-:::pyide{dock="Python: Aufgabe 4: Mit Listen arbeiten"}
+:::pyide{dock="Python: Aufgabe 2: Mit Listen arbeiten"}
 
 ```python
 zahlen = [40, 60, 20, 100, 80]
@@ -311,198 +171,176 @@ print(zahlen)
 
 :::
 
-## Aufgabe 5: Texte in Listen
+## Aufgabe 3: Das erste und das letzte Element
 
 :::snippet{#aufgabe}
-Man kann auch Texte in Listen speichern:
+a) Vervollständige die Funktion `erstes(liste)`. Sie soll das **erste** Element der Liste zurückgeben.
 
-```python
-farben = ["red", "green", "red", "blue", "magenta"]
-```
+b) Vervollständige die Funktion `letztes(liste)`. Sie soll das **letzte** Element zurückgeben – und zwar bei Listen **jeder** Länge.
 
-Zeichne mithilfe dieser Liste verschiedenfarbige Punkte wie unten abgebildet.
+Klicke auf **Testen**, um deine Funktionen mit weiteren Listen zu prüfen.
 :::
 
-![Fünf große Punkte in verschiedenen Farben](./01-punkte-bunt-aus-liste.png)
-
-:::pyide{canvas dock="Python: Aufgabe 5: Texte in Listen"}
+:::pyide{height="450px" dock="Python: Aufgabe 3: Das erste und das letzte Element"}
 
 ```python
-from turtle import *
-shape("turtle")
-screensize(600, 220)
-
-farben = ["red", "green", "red", "blue", "magenta"]
-
-penup()
-goto(-160, 0)
-
-# Dein Code hier
-```
-
-:::
-
-## Aufgabe 6: Wahrheitswerte in Listen
-
-:::snippet{#aufgabe}
-In dieser Aufgabe wird eine Liste mit Wahrheitswerten vorgegeben:
-
-```python
-baum = [True, True, False, True, True, False, False, True]
-```
-
-Damit soll eine Reihe von Bäumen gezeichnet werden. `True` steht für einen Baum, `False` für eine **Lücke** in der Reihe.
-
-Entwickle ein geeignetes Programm.
-:::
-
-![Eine Baumreihe mit Lücken](./01-baeume-mit-luecken.png)
-
-:::pyide{canvas height="600px" dock="Python: Aufgabe 6: Wahrheitswerte in Listen"}
-
-```python
-from turtle import *
-shape("turtle")
-screensize(760, 300)
-speed(0)
-
-baum = [True, True, False, True, True, False, False, True]
-
-penup()
-goto(-300, -100)
-
-# Dein Code hier
-```
-
-:::
-
-::::collapsible{title="Tipp 1: Zwei Konzepte kombinieren"}
-
-Hier kommen Listen und Verzweigungen zusammen: In der Schleife fragst du ab, ob an dieser Stelle ein Baum stehen soll.
-
-```python
-if baum[zaehler]:
-    # Baum zeichnen
-```
-
-::::
-
-::::collapsible{title="Tipp 2: Die Lücke nicht vergessen"}
-
-Wichtig: Die Turtle muss **immer** weiterrücken – auch dann, wenn kein Baum gezeichnet wurde. Sonst rutschen die folgenden Bäume zusammen.
-
-Das Weiterrücken gehört also **außerhalb** der `if`-Abfrage, aber innerhalb der Schleife.
-
-::::
-
-## Aufgabe 7: Das Maximum finden
-
-:::snippet{#aufgabe}
-Gegeben ist die folgende Vorlage. Ergänze den fehlenden Programmtext so, dass am Ende in der Variablen `maximum` immer die **größte** Zahl der Liste steht.
-
-Teste deine Lösung mit verschiedenen Werten in der Liste.
-:::
-
-:::pyide{id="0910dd9c1bf5efb9b0036be5d63c1a45d79591d81df36de8478dc2c75831af04" dock="Python: Aufgabe 7: Das Maximum finden"}
-
-```python
-def maximum(zahlen):
-    groesstes = 0
-    zaehler = 0
-    while zaehler < len(zahlen):
-        # Hier fehlt etwas!
-        zaehler = zaehler + 1
-    return groesstes
+def erstes(liste):
+    # Dein Code hier
+    return 0
 
 
-print(maximum([40, 60, 20, 100, 80]))
+def letztes(liste):
+    # Dein Code hier
+    return 0
+
+
+print(erstes([40, 60, 20, 100, 80]))
+print(letztes([40, 60, 20, 100, 80]))
 ```
 
 ```python file="test_1.py" role="test" hidden
 #SCRIPT#
-if maximum([40, 60, 20, 100, 80]) == 100:
-    print("Bestanden: Das Maximum ist 100")
+if erstes([40, 60, 20, 100, 80]) == 40:
+    print("Bestanden: Das erste Element ist 40")
 else:
-    print("Nicht bestanden: erwartet 100, erhalten", maximum([40, 60, 20, 100, 80]))
+    print("Nicht bestanden: erwartet 40, erhalten", erstes([40, 60, 20, 100, 80]))
 ```
 
 ```python file="test_2.py" role="test" hidden
 #SCRIPT#
-if maximum([7]) == 7:
-    print("Bestanden: Bei einer einelementigen Liste ist das Maximum das Element selbst")
+if erstes(["red", "green", "blue"]) == "red":
+    print("Bestanden: Auch bei Texten stimmt das erste Element")
 else:
-    print("Nicht bestanden: erwartet 7, erhalten", maximum([7]))
+    print("Nicht bestanden: erwartet red, erhalten", erstes(["red", "green", "blue"]))
 ```
 
 ```python file="test_3.py" role="test" hidden
 #SCRIPT#
-if maximum([5, 5, 5]) == 5:
-    print("Bestanden: Auch bei gleichen Werten stimmt das Ergebnis")
+if letztes([40, 60, 20, 100, 80]) == 80:
+    print("Bestanden: Das letzte Element ist 80")
 else:
-    print("Nicht bestanden: erwartet 5, erhalten", maximum([5, 5, 5]))
+    print("Nicht bestanden: erwartet 80, erhalten", letztes([40, 60, 20, 100, 80]))
 ```
 
-:::
-
-::::collapsible{title="Tipp 1: Die Idee"}
-
-Stell dir vor, du gehst mit einem Zettel an einer Reihe von Personen entlang und willst die größte finden.
-
-Auf dem Zettel steht immer die bisher größte Körpergröße. Bei jeder neuen Person vergleichst du – und schreibst nur dann etwas Neues auf, wenn sie größer ist.
-
-::::
-
-::::collapsible{title="Tipp 2: Als Code"}
-
-```python
-if zahlen[zaehler] > groesstes:
-    groesstes = zahlen[zaehler]
+```python file="test_4.py" role="test" hidden
+#SCRIPT#
+if letztes([3, 9]) == 9:
+    print("Bestanden: Auch bei einer kürzeren Liste stimmt das letzte Element")
+else:
+    print("Nicht bestanden: Bei [3, 9] erwartet 9, erhalten", letztes([3, 9]))
 ```
 
-::::
-
-:::protect{password="turtle-5-1-4" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft."}
-
-```python
-def maximum(zahlen):
-    groesstes = 0
-    zaehler = 0
-    while zaehler < len(zahlen):
-        if zahlen[zaehler] > groesstes:
-            groesstes = zahlen[zaehler]
-        zaehler = zaehler + 1
-    return groesstes
+```python file="test_5.py" role="test" hidden
+#SCRIPT#
+if letztes([7]) == 7:
+    print("Bestanden: Bei einer einelementigen Liste ist das letzte auch das erste Element")
+else:
+    print("Nicht bestanden: Bei [7] erwartet 7, erhalten", letztes([7]))
 ```
 
-:::
-
-## Zusatzaufgabe: Ein Problem mit negativen Zahlen
-
-:::snippet{#aufgabe}
-Das Programm aus Aufgabe 7 liefert möglicherweise **falsche Werte**, wenn die Liste ausschließlich negative Zahlen enthält.
-
-a) Probiere es aus: Was liefert deine Lösung für `[-5, -20, -3]`? Was wäre richtig?
-
-b) Erkläre, woran das liegt.
-
-c) Modifiziere das Programm so, dass es auch dann das korrekte Ergebnis liefert.
 :::
 
 ::::collapsible{title="Tipp zu b)"}
 
-Die Startbelegung `groesstes = 0` behauptet im Grunde: „Ich habe schon eine Zahl gesehen, nämlich die 0." Das ist aber gar nicht wahr – und die 0 ist größer als jede negative Zahl.
+Mit `liste[4]` klappt es nur bei Listen mit genau fünf Elementen – die Tests prüfen aber auch kürzere Listen.
+
+Der letzte gültige Index hängt von der Länge der Liste ab. Schau noch einmal in den Merkkasten oben.
 
 ::::
 
-::::collapsible{title="Tipp zu c)"}
-
-Belege `groesstes` nicht mit 0, sondern mit dem **ersten Element der Liste**. Das ist garantiert eine Zahl, die wirklich vorkommt.
+:::protect{password="turtle-5-1-5" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft."}
 
 ```python
-groesstes = zahlen[0]
+def erstes(liste):
+    return liste[0]
+
+
+def letztes(liste):
+    return liste[len(liste) - 1]
 ```
 
+:::
+
+## Aufgabe 4: Alle Elemente zusammenzählen
+
+:::snippet{#aufgabe}
+a) Die Funktion `summe(zahlen)` soll alle Zahlen der Liste zusammenzählen. Die Schleife ist schon da – ergänze die fehlende Zeile.
+
+b) Ein Test prüft die **leere Liste** `[]`. Erkläre, warum deine Funktion dafür 0 liefert, obwohl du dafür nichts extra programmiert hast.
+:::
+
+:::pyide{height="450px" dock="Python: Aufgabe 4: Alle Elemente zusammenzählen"}
+
+```python
+def summe(zahlen):
+    ergebnis = 0
+    zaehler = 0
+    while zaehler < len(zahlen):
+        # Hier fehlt eine Zeile
+        zaehler = zaehler + 1
+    return ergebnis
+
+
+print(summe([40, 60, 20, 100, 80]))
+```
+
+```python file="test_1.py" role="test" hidden
+#SCRIPT#
+if summe([40, 60, 20, 100, 80]) == 300:
+    print("Bestanden: Die Summe ist 300")
+else:
+    print("Nicht bestanden: erwartet 300, erhalten", summe([40, 60, 20, 100, 80]))
+```
+
+```python file="test_2.py" role="test" hidden
+#SCRIPT#
+if summe([7]) == 7:
+    print("Bestanden: Bei einer einelementigen Liste ist die Summe das Element selbst")
+else:
+    print("Nicht bestanden: Bei [7] erwartet 7, erhalten", summe([7]))
+```
+
+```python file="test_3.py" role="test" hidden
+#SCRIPT#
+if summe([3, -1]) == 2:
+    print("Bestanden: Auch negative Zahlen werden richtig gezählt")
+else:
+    print("Nicht bestanden: Bei [3, -1] erwartet 2, erhalten", summe([3, -1]))
+```
+
+```python file="test_4.py" role="test" hidden
+#SCRIPT#
+if summe([]) == 0:
+    print("Bestanden: Die leere Liste hat die Summe 0")
+else:
+    print("Nicht bestanden: Bei [] erwartet 0, erhalten", summe([]))
+```
+
+:::
+
+::::collapsible{title="Tipp zu a)"}
+
+In jedem Durchlauf kommt **ein** Element zum bisherigen Ergebnis dazu. Welches Element gerade dran ist, verrät dir der Zähler: `zahlen[zaehler]`.
+
 ::::
+
+:::protect{password="turtle-5-1-6" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft."}
+
+a)
+
+```python
+def summe(zahlen):
+    ergebnis = 0
+    zaehler = 0
+    while zaehler < len(zahlen):
+        ergebnis = ergebnis + zahlen[zaehler]
+        zaehler = zaehler + 1
+    return ergebnis
+```
+
+b) Bei `[]` ist `len(zahlen)` gleich 0. Die Bedingung `0 < 0` ist sofort falsch, die Schleife läuft also kein einziges Mal. Zurückgegeben wird der Startwert von `ergebnis` – und der ist 0.
+
+:::
 
 ---
 
@@ -554,16 +392,5 @@ groesstes = zahlen[0]
 
 {h{Denke daran, ab wo gezählt wird.}}
 {H{Richtig!}}
-
-**6. Warum ist groesstes = 0 als Startwert beim Maximum problematisch?**
-
-{r2{Weil 0 keine Zahl ist}}
-
-{r2{!Weil 0 größer ist als alle negativen Zahlen der Liste}}
-
-{r2{Weil die Liste leer sein könnte}}
-
-{h{Was passiert bei einer Liste, die nur negative Zahlen enthält?}}
-{H{Richtig! Dann bliebe fälschlicherweise die 0 als Ergebnis stehen.}}
 
 ::::

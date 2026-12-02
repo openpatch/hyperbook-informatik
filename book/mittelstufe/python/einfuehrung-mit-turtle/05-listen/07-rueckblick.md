@@ -1,6 +1,6 @@
 ---
 title: Rückblick
-index: 3
+index: 7
 permaid: turtle-listen-rueckblick
 ---
 
@@ -13,9 +13,18 @@ Mit Listen kannst du zum ersten Mal **viele** Werte unter einem Namen verwalten 
 - [ ] Ich kann eine Liste anlegen und auf einzelne Elemente zugreifen. ([5.1](./01-einfuehrung))
 - [ ] Ich weiß, dass ab **0** gezählt wird, und kann den letzten gültigen Index angeben. ([5.1](./01-einfuehrung))
 - [ ] Ich kann die Länge einer Liste mit `len` bestimmen. ([5.1](./01-einfuehrung))
-- [ ] Ich kann mit einer `for-in`-Schleife durch eine Liste laufen. ([5.2](./02-for-in-schleifen))
-- [ ] Ich kann Summe, Mittelwert, Maximum und Anzahl in einem Durchlauf bestimmen. ([5.2](./02-for-in-schleifen))
-- [ ] Ich kann entscheiden, wann `for-in` passt und wann ich den Index brauche. ([5.2](./02-for-in-schleifen))
+- [ ] Ich kann mit einer `for-in`-Schleife durch eine Liste laufen. ([5.5](./05-for-in-schleifen))
+- [ ] Ich kann Summe, Mittelwert, Maximum und Anzahl in einem Durchlauf bestimmen. ([5.4](./04-maximum), [5.6](./06-auswerten-mit-for-in))
+- [ ] Ich kann entscheiden, wann `for-in` passt und wann ich den Index brauche. ([5.5](./05-for-in-schleifen))
+
+:::snippet{#challenge}
+**Lust auf mehr?** Es gibt zwei Seiten, auf denen du deine Listen einmal ohne Zielvorgabe benutzt. Such dir eine aus – oder mach beide.
+
+- [Challenge: Kunst aus Listen](./08-challenges-listen) – die Liste enthält das Bild, die Schleife zeichnet es.
+- [Challenge: Spiele aus Listen](./09-challenges-spiele) – viele Figuren in einer Liste, Levels aus Daten.
+
+Beide Seiten sind freiwillig, für den Rest des Lernpfads brauchst du sie nicht.
+:::
 
 ## Gemischte Aufgaben
 
@@ -157,11 +166,13 @@ noten = [2, 1, 3, 2, 5, 4, 2]
 
 a) Überleg zuerst: Was muss **je Säule** passieren? Was muss nur **einmal** am Anfang passieren?
 
-b) Schreib das Programm. Die Höhe einer Säule soll dem Wert mal 40 entsprechen, die Breite 50 betragen.
+b) Schreib das Programm. Die Höhe einer Säule soll dem Wert mal 40 entsprechen, die Breite 50 betragen, die Lücke 15.
 
 c) Bestimme zusätzlich das **Maximum** der Liste und gib es aus.
 
-d) Färbe die höchste Säule anders als die übrigen. Warum brauchst du dafür **zwei** Durchläufe durch die Liste?
+d) Färbe die höchste Säule orange (`"orange"`), die übrigen stahlblau (`"steelblue"`). Warum brauchst du dafür **zwei** Durchläufe durch die Liste?
+
+Das Zielbild zeigt das fertige Diagramm aus d). Bis dahin passt dein Bild nur teilweise – fahr mit der Maus über die Prozentzahl: Umriss und Fläche stimmen schon nach b), die Farbe erst nach d).
 :::
 
 ::::collapsible{title="Tipp 1: Eine Säule"}
@@ -200,18 +211,71 @@ Erst musst du wissen, **welcher** der höchste Wert ist – und das weißt du er
 
 ::::
 
-:::pyide{canvas dock="Python: Gemischte Aufgaben (2)"}
+:::pyide{canvas compare pass=95 height="600px" dock="Python: Gemischte Aufgaben (2)"}
 
 ```python
 from turtle import *
 
 shape("turtle")
 speed(0)
+hideturtle()
+pensize(2)
 
 noten = [2, 1, 3, 2, 5, 4, 2]
 
+# an den Startpunkt
+penup()
+goto(-250, -150)
+setheading(0)
+pendown()
+
 # Dein Diagramm:
 
+```
+
+```python file="solution.py" role="solution" hidden
+from turtle import *
+
+shape("turtle")
+speed(0)
+hideturtle()
+pensize(2)
+
+noten = [2, 1, 3, 2, 5, 4, 2]
+
+# Maximum suchen
+groesste = noten[0]
+for note in noten:
+    if note > groesste:
+        groesste = note
+print("Maximum:", groesste)
+
+# an den Startpunkt
+penup()
+goto(-250, -150)
+setheading(0)
+pendown()
+
+# zeichnen
+for note in noten:
+    if note == groesste:
+        fillcolor("orange")
+    else:
+        fillcolor("steelblue")
+
+    begin_fill()
+    left(90)
+    forward(note * 40)
+    right(90)
+    forward(50)
+    right(90)
+    forward(note * 40)
+    left(90)
+    end_fill()
+
+    penup()
+    forward(15)
+    pendown()
 ```
 
 :::
@@ -223,6 +287,7 @@ from turtle import *
 
 shape("turtle")
 speed(0)
+hideturtle()
 pensize(2)
 
 noten = [2, 1, 3, 2, 5, 4, 2]

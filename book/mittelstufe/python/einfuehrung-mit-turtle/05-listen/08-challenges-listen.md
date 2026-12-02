@@ -1,6 +1,6 @@
 ---
 title: Challenge – Kunst aus Listen
-index: 4
+index: 8
 permaid: turtle-challenges-listen
 ---
 
@@ -9,6 +9,8 @@ permaid: turtle-challenges-listen
 Bisher hast du Listen benutzt, um **Werte** zu speichern: Höhen, Durchmesser, Farben. Jetzt benutzt du Listen, um Bilder zu **komponieren**: Eine Liste aus Gebäudehöhen wird zur Skyline, eine Liste aus Notennamen zur Partitur, eine Liste aus Farben zum Kartenmuster.
 
 Diese Seite ist ein **Zusatzangebot**. Du brauchst sie nicht, um im Lernpfad weiterzukommen. Aber wenn du Lust hast, das Gelernte einmal ohne Zielvorgabe zu benutzen, bist du hier richtig.
+
+Lieber Spiele als Bilder? Die Alternative zu dieser Seite ist [Spiele aus Listen](./09-challenges-spiele).
 
 ## Was generative Kunst mit Listen ist
 
@@ -55,7 +57,7 @@ Drei Hebel hast du, und sie wirken ganz unterschiedlich:
 
 **Die Schleife.** `for hoehe in hoehen:` läuft über jede Höhe. Ob 4 oder 40 Elemente – die Schleife bleibt gleich. Nur die Liste ändert sich.
 
-**Mehrere Listen.** Brauchst du Höhe **und** Farbe, nimmst du zwei Listen und greifst mit dem Index auf beide zu: `hoehen[i]` und `farben[i]`. Das ist genau das Muster aus [Lektion 1](./01-einfuehrung) – jetzt mit eigenen Daten.
+**Mehrere Listen.** Brauchst du Höhe **und** Farbe, nimmst du zwei Listen und greifst mit dem Index auf beide zu: `hoehen[i]` und `farben[i]`. Das ist genau das Muster aus [Lektion 5.3](./03-mehrere-listen) – jetzt mit eigenen Daten.
 :::
 
 ## Challenge 1: Die Stadtsilhouette
@@ -135,7 +137,7 @@ for i in range(len(hoehen)):
     # Haus zeichnen mit hoehen[i]
 ```
 
-Genau das Muster aus der [Baum-Aufgabe](./01-einfuehrung) in Lektion 1 – nur mit Häusern statt Bäumen.
+Genau das Muster aus der [Baum-Aufgabe](./03-mehrere-listen) in Lektion 5.3 – nur mit Häusern statt Bäumen.
 ::::
 
 ::::collapsible{title="Tipp 2: Fenster zeichnen"}
