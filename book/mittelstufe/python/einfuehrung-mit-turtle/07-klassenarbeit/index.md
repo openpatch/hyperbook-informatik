@@ -35,7 +35,7 @@ Wer sofort ausprobiert, lernt den Editor kennen – aber nicht das Programmieren
 | Ausgabe vorhersagen | ein Programm Zeile für Zeile im Kopf ausführen, oft mit einer Tabelle | auf allen Übungsseiten |
 | Zeichnung vorhersagen | skizzieren, was die Turtle zeichnet | [Turtle und Variablen](./02-turtle-und-variablen), [Schleifen](./03-schleifen-und-verzweigungen) |
 | Fehler finden | erklären, was falsch ist, und es verbessern | [Schleifen](./03-schleifen-und-verzweigungen), [Listen](./06-listen) |
-| Bedingungen formulieren | eine Regel aus Worten in `and`, `or` und `not` übersetzen | [Logik](./04-logik) |
+| Bedingungen formulieren | eine Regel aus Worten in `and`, `or` und `not` übersetzen | [Logik](./04-logik), [Aufgabensammlung](./08-aufgabensammlung) |
 | Programm schreiben | eine Funktion oder Zeichnung nach Vorgabe entwickeln | auf allen Übungsseiten |
 | Begriffe erklären | Fachbegriffe mit eigenen Worten und einem Beispiel erklären | [Checkliste](./01-checkliste) |
 
@@ -48,3 +48,4 @@ Wer sofort ausprobiert, lernt den Editor kennen – aber nicht das Programmieren
 5. [Üben: Funktionen](./05-funktionen) – Kapitel 4
 6. [Üben: Listen](./06-listen) – Kapitel 5
 7. [Probe-Klassenarbeit](./07-probearbeit) – alles gemischt
+8. [Aufgabensammlung: Logik und Funktionen](./08-aufgabensammlung) – Kapitel 3 und 4, ohne Listen
