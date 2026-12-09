@@ -161,7 +161,7 @@ Was passiert, wenn du **alle** Spieler aus der Reihe auf einen Stapel legst und 
 
 ::::
 
-Arbeite b) zuerst auf Papier – `Main` spielt genau die Lage aus b) durch und gibt nach jedem Aufruf alles aus. Vollständig stimmt die Ausgabe erst, wenn `mischeNach` und `kehreUm` fertig sind. Die Tests prüfen diese beiden Methoden.
+`Main` spielt genau die Lage aus b) durch und gibt nach jedem Aufruf alles aus. Vollständig stimmt die Ausgabe erst, wenn `mischeNach` und `kehreUm` fertig sind. Die Tests prüfen diese beiden Methoden.
 
 :::onlineide{libraries="nrw" height="640px" speed="1000000" id="knobel-kartenspiel" dock="Java: Kartenspiel"}
 

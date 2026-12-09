@@ -109,7 +109,7 @@ Wann weißt du sicher, dass es nicht klappt?
 
 ::::
 
-Arbeite b) zuerst auf Papier. In `Stellwerk` schreibst du `rangiere`; `Main` zeigt dir die Gleise vorher und nachher, die Tests prüfen die Methode an weiteren Zügen.
+In `Stellwerk` schreibst du `rangiere`; `Main` zeigt dir die Gleise vorher und nachher, die Tests prüfen die Methode an weiteren Zügen.
 
 :::onlineide{libraries="nrw" height="640px" speed="1000000" id="knobel-rangierbahnhof" dock="Java: Rangierbahnhof"}
 
