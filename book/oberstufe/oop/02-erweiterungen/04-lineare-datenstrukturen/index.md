@@ -22,6 +22,8 @@ Die drei Abschnitte laufen alle gleich ab.
 | **Implementierung** | *nur Leistungskurs:* die Struktur selbst programmieren |
 | **Übungsstunde** | Du wählst: **sicher werden** mit kleinen Übungen oder **im Spiel anwenden** in der [Spielwerkstatt](/projekte/spielwerkstatt) |
 
+Nach dem [Rückblick](./rueckblick) folgen drei **[Knobelaufgaben](./knobelaufgaben/rangierbahnhof)**: Rangierbahnhof, Leihladen und Kartenspiel. Sie sind deutlich schwerer, kombinieren mehrere Strukturen und verlangen teils eine eigene Modellierung.
+
 Aufgaben, die mit 🧠 markiert sind, gehen über das Nötige hinaus. Wer sie auslässt, verpasst nichts, was später benötigt wird.
 
 :::alert{info}

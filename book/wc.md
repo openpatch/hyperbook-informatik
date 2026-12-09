@@ -21,9 +21,12 @@ scripts:
   - /wc/oop-aufrufbaum.js
   - /wc/oop-dispatch.js
   - /wc/oop-kapselung.js
+  - /wc/oop-kartenspiel.js
   - /wc/oop-klassendiagramm.js
+  - /wc/oop-leihladen.js
   - /wc/oop-nebenlaeufig.js
   - /wc/oop-objektkarten.js
+  - /wc/oop-rangierbahnhof.js
   - /wc/oop-sortierung.js
   - /wc/oop-stapel-schlange.js
   - /wc/oop-suchbaum.js
@@ -787,6 +790,50 @@ Stapel und Warteschlange mit den Methodennamen der Abiturklassen (`push`/`pop`/`
 ```
 
 <oop-stapel-schlange id="wc-stapel" modus="stapel" folge='push("Anna"); push("Ben"); top(); pop(); push("Cem"); top(); isEmpty()'></oop-stapel-schlange>
+
+---
+
+## OOP Rangierbahnhof
+
+Gleisbild zur Knobelaufgabe „Rangierbahnhof“: Einfahrgleis und Ausfahrgleis (Schlangen) und ein Stumpfgleis als Abstellgleis (Stapel). Mit **A** kommt der vorderste Wagen des Einfahrgleises aufs Abstellgleis, mit **Z** der vordere Wagen des Abstellgleises ans Ausfahrgleis. Die Komponente markiert den nächsten gesuchten Wagen, zu früh ausgefahrene Wagen und Sackgassen.
+
+| Attribute | Type    | Description                                                         |
+|-----------|---------|---------------------------------------------------------------------|
+| `zug`     | String  | Wagen auf dem Einfahrgleis, vorne zuerst: die Zahlen 1 bis n (n ≤ 8) je einmal. Standard: `3,1,2,5,4` |
+| `eigene`  | Boolean | Eingabefeld, in dem Lernende eine eigene Reihenfolge einstellen     |
+
+**Beispiel:**
+```html
+<oop-rangierbahnhof zug="3,1,2,5,4" eigene></oop-rangierbahnhof>
+```
+
+<oop-rangierbahnhof zug="2,3,1"></oop-rangierbahnhof>
+
+---
+
+## OOP Leihladen
+
+Ausleihen, Vormerken und Zurückgeben zur Knobelaufgabe „Leihladen“: Gegenstände mit Ausleiher und Vormerkungen (in Reihenfolge), Mitglieder mit höchstens drei Gegenständen und ihren Rückgaben (zuletzt oben). Bei einer Rückgabe bekommt das erste vorgemerkte Mitglied den Gegenstand, das noch ausleihen darf; die Meldung erklärt, wer übersprungen wurde. Die Startlage ist fest und entspricht `Main` auf der Aufgabenseite. Keine Attribute.
+
+**Beispiel:**
+```html
+<oop-leihladen></oop-leihladen>
+```
+
+<oop-leihladen></oop-leihladen>
+
+---
+
+## OOP Kartenspiel
+
+Ablegespiel zur Knobelaufgabe „Kartenspiel reihum“, von Hand gespielt. Links der Tisch mit Sitzordnung, Spielrichtung und beiden Stapeln, rechts die Belegung von `reihe` (Schlange), `ablagestapel` und `nachziehstapel` (Stapel, aufdeckbar). Eine 7 kehrt die Richtung um wie `kehreUm()`, ein leerer Nachziehstapel wird wie `mischeNach()` aufgefüllt. Die Startlage ist fest und entspricht Teil b) der Aufgabe. Keine Attribute.
+
+**Beispiel:**
+```html
+<oop-kartenspiel></oop-kartenspiel>
+```
+
+<oop-kartenspiel></oop-kartenspiel>
 
 ---
 
