@@ -65,7 +65,7 @@ classDiagram
 
 In der Schlange `reihe` steht vorne, wer am Zug ist.
 
-a) Begründe im Sachzusammenhang, warum für die beiden Kartenstapel ein Stapel, für die Hand aber eine Liste gewählt wurde. Erläutere, wie die Schlange `reihe` das Spielen **im Kreis** abbildet, obwohl eine Schlange zwei Enden hat. *(6 Punkte)*
+a) Begründe im Sachzusammenhang, warum für die beiden Kartenstapel ein Stapel, für die Hand aber eine Liste gewählt wurde. Erläutere, wie die Schlange `reihe` das Spielen **im Kreis** abbildet, obwohl eine Schlange zwei Enden hat.
 
 b) Die Klasse `Spiel` enthält die folgende Methode.
 
@@ -112,17 +112,17 @@ Die Methode wird **viermal** aufgerufen. Analysiere sie, indem du nach jedem Auf
 
 Erläutere die Aufgabe der Methode im Sachzusammenhang. Ada hätte im ersten Zug auch rot 7 legen dürfen – erläutere, nach welcher Regel die Methode die Karte auswählt.
 
-Erläutere, warum `kehreUm()` erst **nach** den Zeilen 20 und 21 aufgerufen wird. *(14 Punkte)*
+Erläutere, warum `kehreUm()` erst **nach** den Zeilen 20 und 21 aufgerufen wird.
 
-c) Implementiere die Methode `mischeNach()` nach ihrer Dokumentation. Begründe, dass danach die **zuerst** abgelegte Karte oben auf dem Nachziehstapel liegt. *(6 Punkte)*
+c) Implementiere die Methode `mischeNach()` nach ihrer Dokumentation. Begründe, dass danach die **zuerst** abgelegte Karte oben auf dem Nachziehstapel liegt.
 
 d) Die Reihe ist **Ben, Cem, Dila, Ada**, und Ada hat gerade eine 7 abgelegt. Gib an, wie die Reihe nach `kehreUm()` aussehen muss, und begründe es mit der Sitzordnung im Kreis.
 
-Entwickle ein Verfahren für `kehreUm()`, das mit **einem Hilfsstapel** auskommt, und implementiere die Methode. Erläutere, warum das Umfüllen über den Stapel allein noch nicht genügt. *(10 Punkte)*
+Entwickle ein Verfahren für `kehreUm()`, das mit **einem Hilfsstapel** auskommt, und implementiere die Methode. Erläutere, warum das Umfüllen über den Stapel allein noch nicht genügt.
 
 e) Ein Mitspieler schlägt vor: „Die Sitzordnung ändert sich doch nie. Speichert die Spieler in einer **Liste** und merkt euch in einer Variablen `imUhrzeigersinn`, in welche Richtung gespielt wird. Dann muss `kehreUm` nur die Variable umschalten.“
 
-Beurteile den Vorschlag. Geh dabei auf die Methoden der Klasse `List` ein. *(6 Punkte)*
+Beurteile den Vorschlag. Geh dabei auf die Methoden der Klasse `List` ein.
 :::
 
 **Zum Ausprobieren:** Hier liegt die Lage aus b) auf dem Tisch. Spiel ein paar Züge und beobachte rechts, wie sich die Schlange `reihe` und die Stapel verändern – besonders nach einer 7 und wenn der Nachziehstapel leer ist. Anders als `macheEtwas` darfst du hier jede passende Karte wählen.

@@ -9,8 +9,6 @@ permaid: java-datenstrukturen-knobel-rangierbahnhof
 
 # Rangierbahnhof
 
-Die drei Knobelaufgaben in diesem Abschnitt sind schwerer als die im [Rückblick](../rueckblick). In jeder arbeiten **mehrere Datenstrukturen zusammen**, und du musst öfter selbst entscheiden, wie du vorgehst – oder sogar, wie du modellierst. Plane für jede Aufgabe mehr als eine Stunde ein.
-
 <!--
 Knobelaufgaben zum Inhaltsfeld Daten und ihre Strukturierung. Format angelehnt an die Abiturprüfungen NRW
 (Sachzusammenhang, Implementationsdiagramm, Teilaufgaben mit Operatoren), Szenarien eigens entworfen.
@@ -56,13 +54,13 @@ classDiagram
     Stack --> Wagen : ContentType
 ```
 
-a) Begründe im Sachzusammenhang, warum das Einfahr- und das Ausfahrgleis als Schlange, das Abstellgleis aber als Stapel modelliert sind. *(4 Punkte)*
+a) Begründe im Sachzusammenhang, warum das Einfahr- und das Ausfahrgleis als Schlange, das Abstellgleis aber als Stapel modelliert sind.
 
 b) Auf dem Einfahrgleis stehen die Wagen **3, 1, 2, 5, 4** (vorne zuerst).
 
 Gib eine Folge von Rangierschritten an, mit der der Zug richtig sortiert ausfährt, und stelle die Belegung aller drei Gleise nach jedem **Z** in einer Tabelle dar.
 
-Zeige, dass sich der Zug **2, 3, 1** nicht sortieren lässt, und erläutere, woran es liegt. *(8 Punkte)*
+Zeige, dass sich der Zug **2, 3, 1** nicht sortieren lässt, und erläutere, woran es liegt.
 
 c) Die Methode
 
@@ -72,11 +70,11 @@ public boolean rangiere()
 
 soll den Zug mit den Schritten **A** und **Z** vom Einfahrgleis auf das Ausfahrgleis bringen, sodass die Wagen dort in der Reihenfolge 1, 2, …, n stehen, und dann `true` liefern. Ist das nicht möglich, liefert sie `false`; wie die Gleise danach belegt sind, ist dann egal. Die Anzahl n der Wagen ist vorher nicht bekannt.
 
-Erläutere, wann ein Wagen das Abstellgleis verlassen **muss** und wann er dort **bleiben muss**. Entwickle daraus ein Verfahren, stelle es in geeigneter Form dar und implementiere die Methode. *(12 Punkte)*
+Erläutere, wann ein Wagen das Abstellgleis verlassen **muss** und wann er dort **bleiben muss**. Entwickle daraus ein Verfahren, stelle es in geeigneter Form dar und implementiere die Methode.
 
-d) 🧠 *(LK)* Begründe allgemein: Wenn auf dem Einfahrgleis irgendwo ein Wagen x vor einem Wagen y steht und danach ein Wagen z folgt, mit **z < x < y**, dann lässt sich der Zug nicht sortieren. *(5 Punkte)*
+d) 🧠 *(LK)* Begründe allgemein: Wenn auf dem Einfahrgleis irgendwo ein Wagen x vor einem Wagen y steht und danach ein Wagen z folgt, mit **z < x < y**, dann lässt sich der Zug nicht sortieren.
 
-e) Ein Mitarbeiter schlägt vor: „Wir bauen ein **zweites** Abstellgleis daneben. Dann lässt sich jeder Zug sortieren.“ Beurteile den Vorschlag. *(5 Punkte)*
+e) Ein Mitarbeiter schlägt vor: „Wir bauen ein **zweites** Abstellgleis daneben. Dann lässt sich jeder Zug sortieren.“ Beurteile den Vorschlag.
 :::
 
 **Zum Ausprobieren:** Rangiere den Zug aus b) mit den Knöpfen **A** und **Z**. Unten kannst du eigene Züge eingeben – etwa 2, 3, 1 oder die Züge, die du für d) und e) brauchst.

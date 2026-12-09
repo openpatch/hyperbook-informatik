@@ -1,6 +1,6 @@
 ---
 name: Knobelaufgaben
-index: 5
+index: 4
 lang: de
 permaid: java-datenstrukturen-knobel
 ---

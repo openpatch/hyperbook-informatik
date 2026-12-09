@@ -30,7 +30,7 @@ Im Leihladen der Stadt kann man Dinge ausleihen, die man nur selten braucht: Boh
 4. Jedes Mitglied hat einen Namen. Es darf höchstens **drei** Gegenstände gleichzeitig ausgeliehen haben.
 5. Für jedes Mitglied werden die Gegenstände gespeichert, die es zurückgegeben hat. Nach jeder Rückgabe wird das Mitglied gebeten, Gegenstände zu bewerten – angefangen mit dem **zuletzt** zurückgegebenen.
 
-a) Modelliere ein Implementationsdiagramm für diese Anforderungen: Klassen, Attribute, Beziehungen mit Rollennamen und die Methoden, die für die Anforderungen nötig sind. Begründe jede Datenstruktur, die du verwendest, **im Sachzusammenhang**. Für Anforderung 5 kommen ein Stapel und eine Liste in Frage – entscheide dich und begründe. *(14 Punkte)*
+a) Modelliere ein Implementationsdiagramm für diese Anforderungen: Klassen, Attribute, Beziehungen mit Rollennamen und die Methoden, die für die Anforderungen nötig sind. Begründe jede Datenstruktur, die du verwendest, **im Sachzusammenhang**. Für Anforderung 5 kommen ein Stapel und eine Liste in Frage – entscheide dich und begründe.
 
 **Für b) bis d) gilt das Modell im Kasten „Modell für b) bis d)“ unter der Aufgabe.** Öffne ihn erst, wenn a) fertig ist.
 
@@ -42,7 +42,7 @@ public void gibZurueck(int pNummer)
 
 erhalten. Ist der Gegenstand mit der Nummer `pNummer` verliehen, gibt sein Ausleiher ihn ab. Danach bekommt ihn **das erste Mitglied in seinen Vormerkungen, das noch ausleihen darf**; es wird aus den Vormerkungen entfernt. Wer davor steht, aber schon drei Gegenstände hat, behält seine Vormerkung **und seinen Platz** in der Reihenfolge. Darf niemand ausleihen, ist der Gegenstand verfügbar.
 
-Erläutere an einem Beispiel, warum es nicht genügt, nur das vorderste Mitglied der Vormerkungen zu betrachten. Entwickle ein Verfahren und implementiere die Methode. *(12 Punkte)*
+Erläutere an einem Beispiel, warum es nicht genügt, nur das vorderste Mitglied der Vormerkungen zu betrachten. Entwickle ein Verfahren und implementiere die Methode.
 
 c) Ein Mitglied kündigt. Die Klasse `Leihladen` soll die Methode
 
@@ -52,11 +52,11 @@ public void entferneMitglied(Mitglied pMitglied)
 
 erhalten, die `pMitglied` aus den Vormerkungen **aller** Gegenstände streicht. Ein Mitglied kann einen Gegenstand auch mehrfach vorgemerkt haben. Die Reihenfolge der übrigen Vormerkungen bleibt erhalten. Du kannst davon ausgehen, dass `pMitglied` nichts mehr ausgeliehen hat.
 
-Implementiere die Methode. Erläutere, welche Strukturen sie in welcher Reihenfolge durchläuft. *(8 Punkte)*
+Implementiere die Methode. Erläutere, welche Strukturen sie in welcher Reihenfolge durchläuft.
 
 d) Eine Kollegin schlägt vor, die Vormerkungen anders zu speichern: „Statt einer Schlange in jedem Gegenstand führt der Leihladen **eine einzige Liste** mit Objekten der Klasse `Vormerkung`, die je ein Mitglied und einen Gegenstand kennen. Neue Vormerkungen werden hinten angehängt.“
 
-Beurteile den Vorschlag. Geh dabei auf `gibZurueck` und `entferneMitglied` ein. *(6 Punkte)*
+Beurteile den Vorschlag. Geh dabei auf `gibZurueck` und `entferneMitglied` ein.
 :::
 
 ::::collapsible{title="Modell für b) bis d)"}

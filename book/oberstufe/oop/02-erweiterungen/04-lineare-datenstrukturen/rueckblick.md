@@ -1,6 +1,6 @@
 ---
 name: Rückblick
-index: 4
+index: 5
 lang: de
 permaid: java-datenstrukturen-rueckblick
 ---
