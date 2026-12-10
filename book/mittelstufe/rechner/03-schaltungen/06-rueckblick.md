@@ -1,6 +1,6 @@
 ---
 title: Rückblick
-index: 5
+index: 6
 permaid: rechner-schaltungen-rueckblick
 scripts:
   - /wc/logik-schaltung.js
@@ -16,6 +16,7 @@ Du hast aus einfachen Schaltern eine Schaltung gebaut, die Zahlen addiert – so
 - [ ] Ich kann für eine Schaltung die Wahrheitstabelle aufstellen. ([3.1](./01-logikgatter))
 - [ ] Ich kann eine Schaltung simulieren und prüfen, ob sie eine Vorgabe erfüllt. ([3.2](./02-schaltungen-entwerfen))
 - [ ] Ich kann eine einfache Schaltung zu einer Beschreibung entwerfen. ([3.2](./02-schaltungen-entwerfen))
+- [ ] Ich kann eine Schaltung mit Soll- und Ist-Tabelle bewerten, Fehler benennen und verbessern. ([3.5](./05-schaltungen-bauen-und-pruefen))
 - [ ] Ich kann erklären, wie ein Halbaddierer und ein Volladdierer zwei bzw. drei Bits addieren. ([3.3](./03-addierer))
 - [ ] Ich kann erklären, wie aus Volladdierern ein Addierwerk entsteht. ([3.3](./03-addierer))
 - [ ] Ich kann in einem Logiksimulator eine Schaltung bauen und als Baustein wiederverwenden. ([3.4](./04-logiksimulator))
