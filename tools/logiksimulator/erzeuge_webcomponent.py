@@ -254,7 +254,7 @@ function parseDsl(text) {
     }
     for (const a of args) if (!by.has(a)) throw dslError(`„${a}“ ist noch nicht definiert. Eingänge und Gatter müssen vor ihrer Verwendung stehen.`, line);
     if (kind === 'anzeige') {
-      if (args.length < 1 || args.length > 8) throw dslError('Eine Anzeige hat 1 bis 8 Eingänge.', line);
+      if (args.length < 1 || args.length > MAX_DISPLAY_BITS) throw dslError(`Eine Anzeige hat 1 bis ${MAX_DISPLAY_BITS} Eingänge.`, line);
       add({name, type: 'NUMBER', args, props: {bits: args.length}, sink: true}); continue;
     }
     if (kind === 'nicht') {

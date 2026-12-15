@@ -17,7 +17,9 @@ scripts:
   - /wc/logik-schaltung.js
   - /wc/logik-simulator.js
   - /wc/memory-game.js
+  - /wc/prozessor-modell.js
   - /wc/mini-prozessor.js
+  - /wc/programm-laden.js
   - /wc/oop-aufrufbaum.js
   - /wc/oop-dispatch.js
   - /wc/oop-kapselung.js
@@ -230,14 +232,30 @@ Ohne Vorlage beginnt der Simulator mit einer leeren Fläche:
 
 ---
 
+## Prozessor-Modell
+
+`<prozessor-modell></prozessor-modell>` zeigt den Befehlszyklus am Beispiel einer Addition. Die drei Phasen und die Erklärungen der Bauteile lassen sich einzeln anwählen.
+
+<prozessor-modell></prozessor-modell>
+
+---
+
+## Programm laden
+
+`<programm-laden></programm-laden>` zeigt das Übersetzen, das Laden in den RAM und das Holen des ersten Befehls. Lade `/wc/mini-prozessor.js` vor `/wc/programm-laden.js`, damit beide denselben Assembler verwenden.
+
+<programm-laden></programm-laden>
+
+---
+
 ## Mini-Prozessor
 
-Stark vereinfachter Prozessor mit Befehlszähler, Befehlsregister, Akkumulator und gemeinsamem Speicher für Befehle und Daten. „Schritt“ führt jeweils eine Phase des Befehlszyklus aus (Holen, Dekodieren, Ausführen). Jede Zelle ist 8 Bit breit: 3 Bit Befehl, 5 Bit Adresse. Befehle: `STOPP` (0), `LADE` (1), `ADDIERE` (2), `SUBTRAHIERE` (3), `SPEICHERE` (4), `SPRINGE` (5). Zellen lassen sich als Zahl ändern.
+Stark vereinfachter Prozessor mit Befehlszähler, Befehlsregister, Akkumulator und gemeinsamem Speicher für Befehle und Daten. „Schritt“ führt jeweils eine Phase des Befehlszyklus aus (Holen, Dekodieren, Ausführen). Jede Zelle ist 8 Bit breit: 3 Bit Befehl, 5 Bit Adresse. Die Befehle heißen `STOPP`, `LADE`, `ADDIERE`, `SUBTRAHIERE`, `SPEICHERE`, `SPRINGE` und `SPRINGE BEI NULL`. Programm und RAM sind unabhängig voneinander scrollbar. „In RAM laden“ übersetzt das Programm ab Adresse 0. Nach dem letzten ausgeschriebenen Befehl in der Vorlage stehen die Anfangswerte für die Datenzellen. Im Editor beginnt ein Kommentar mit `;`. „Start“ führt die Phasen automatisch nacheinander aus. „Zurücksetzen“ behält eigene Eingaben, „Vorlage wiederherstellen“ lädt das Attribut `speicher` neu.
 
 | Attribute  | Type   | Description |
 |------------|--------|-------------|
 | `speicher` | String | Zellinhalte, getrennt durch `;` – Befehl mit Adresse oder Zahl 0–255 |
-| `zellen`   | Number | Anzahl der Speicherzellen (4–16), Standard `8` |
+| `zellen`   | Number | Anfangsgröße in Byte (4–32), ohne Angabe mindestens 8 Byte oder die Länge der Vorlage |
 
 **Beispiel:**
 ```html

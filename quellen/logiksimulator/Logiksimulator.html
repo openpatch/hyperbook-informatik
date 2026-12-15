@@ -296,6 +296,7 @@ const TYPES = {
   CLOCK:  {name: 'Takt', desc: 'wechselt regelmäßig zwischen 0 und 1'},
   NUMBER: {name: 'Zahlenanzeige', desc: 'zeigt eine Binärzahl als Dezimalzahl'},
 };
+const MAX_DISPLAY_BITS = 16;
 const ALL_TYPES = ['SWITCH', 'LED', 'AND', 'OR', 'NOT', 'CLOCK', 'NUMBER', 'CUSTOM'];
 const IO_TYPES = ['SWITCH', 'LED', 'CLOCK', 'NUMBER'];
 const LED_COLORS = {green: '#22c55e', red: '#ef4444', yellow: '#eab308', blue: '#3b82f6'};
@@ -323,7 +324,7 @@ function baseGeom(c, lib = library) {
     }
     case 'NUMBER': {
       const n = c.props.bits || 4, h = Math.max(60, (n + 1) * 20);
-      return {w: 90, h, ins: centered(n, h).map((y, i) => ({y, label: String(2 ** (n - 1 - i))})), outs: []};
+      return {w: n > 8 ? 160 : 90, h, ins: centered(n, h).map((y, i) => ({y, label: String(2 ** (n - 1 - i))})), outs: []};
     }
     case 'CUSTOM': {
       const d = lib[c.def];
@@ -829,9 +830,16 @@ function drawComp(c, opt = {}) {
     case 'NUMBER': {
       bg.ins.forEach((p, i) => s += leadIn(i, p.y));
       s += D.rect(10, 0, W, H, 'rx="7" fill="#0f172a" stroke="#0f172a" stroke-width="2"');
-      bg.ins.forEach(p => s += D.pinLabel(14, p.y, p.label, 'in', ' style="fill:#94a3b8"'));
+      const wide = bg.ins.length > 8;
+      bg.ins.forEach(p => {
+        if (wide && (rot & 1)) {
+          // Lange Stellenwerte entlang der Eingänge schreiben.
+          const [x, y] = D.P(32, p.y);
+          s += D.text(32, p.y, p.label, `class="plbl" style="fill:#94a3b8" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 ${x} ${y})"`);
+        } else s += D.pinLabel(14, p.y, p.label, 'in', ' style="fill:#94a3b8"');
+      });
       const num = live ? numberVal(c) : 0;
-      const [x, y] = D.P((14 + W) / 2 + 4, H / 2);
+      const [x, y] = D.P(wide ? (52 + W) / 2 : (14 + W) / 2 + 4, H / 2);
       s += `<text x="${x}" y="${y}" text-anchor="middle" dominant-baseline="central" style="font-family:ui-monospace,Menlo,Consolas,monospace;font-weight:700;font-size:30px;fill:#4ade80">${num}</text>`;
       break;
     }
@@ -1370,7 +1378,7 @@ function normalizeCircuit(c) {
                props: Object.assign(defaultProps(k.type), k.props && typeof k.props === 'object' ? k.props : {})};
     const p = m.props;
     if (k.type === 'AND' || k.type === 'OR') p.n = clamp(Math.round(+p.n) || 2, 2, 8);
-    if (k.type === 'NUMBER') p.bits = clamp(Math.round(+p.bits) || 4, 1, 8);
+    if (k.type === 'NUMBER') p.bits = clamp(Math.round(+p.bits) || 4, 1, MAX_DISPLAY_BITS);
     if (k.type === 'CLOCK') p.freq = FREQS.includes(+p.freq) ? +p.freq : 1;
     if (k.type === 'LED') p.color = LED_COLORS[p.color] ? p.color : 'green';
     if (k.type === 'SWITCH') p.on = p.on ? 1 : 0;
@@ -2211,7 +2219,7 @@ function renderProps() {
     s = `<span class="ptitle">${esc(title)}</span>`;
     if (IO_TYPES.includes(c.type)) s += `<label>Name <input type="text" maxlength="8" data-prop="label" value="${esc(c.label)}"></label>`;
     if (c.type === 'AND' || c.type === 'OR') { const n = clamp(c.props.n || 2, 2, 8); s += `<label>Eingänge <span class="stepper"><button class="btn" data-act="nminus"${n <= 2 ? ' disabled' : ''}>−</button>${n}<button class="btn" data-act="nplus"${n >= 8 ? ' disabled' : ''}>＋</button></span></label>`; }
-    if (c.type === 'NUMBER') s += `<label>Bits <select data-prop="bits">${range(8).map(i => `<option value="${i + 1}"${(c.props.bits || 4) === i + 1 ? ' selected' : ''}>${i + 1}</option>`).join('')}</select></label>`;
+    if (c.type === 'NUMBER') s += `<label>Bits <select data-prop="bits">${range(MAX_DISPLAY_BITS).map(i => `<option value="${i + 1}"${(c.props.bits || 4) === i + 1 ? ' selected' : ''}>${i + 1}</option>`).join('')}</select></label>`;
     if (c.type === 'CLOCK') s += `<label>Frequenz <select data-prop="freq">${FREQS.map(f => `<option value="${f}"${(c.props.freq || 1) === f ? ' selected' : ''}>${String(f).replace('.', ',')} Hz</option>`).join('')}</select></label>`;
     if (c.type === 'LED') s += `<span class="swatches">${Object.entries(LED_COLORS).map(([k, col]) => `<button class="swatch${(c.props.color || 'green') === k ? ' on' : ''}" data-color="${k}" style="background:${col}" title="${k}"></button>`).join('')}</span>`;
     if (editing && (c.type === 'SWITCH' || c.type === 'LED')) {
@@ -2638,7 +2646,7 @@ function openHelp() {
     ${lexIcon('OR')}<div><b>ODER-Gatter (≥1)</b> – Ausgang ist 1, wenn <i>mindestens ein</i> Eingang 1 ist.${miniTable([['A', 'B', 'Y'], [0, 0, 0], [0, 1, 1], [1, 0, 1], [1, 1, 1]])}</div>
     ${lexIcon('NOT')}<div><b>NICHT-Gatter (1 mit Kreis)</b> – kehrt das Signal um: aus 0 wird 1, aus 1 wird 0. Der kleine Kreis steht für die Negation.</div>
     ${lexIcon('CLOCK')}<div><b>Takt</b> – wechselt regelmäßig zwischen 0 und 1. Frequenz einstellbar. Oben kannst du alle Takte anhalten und mit ⏭ Schritt für Schritt weiterschalten.</div>
-    ${lexIcon('NUMBER')}<div><b>Zahlenanzeige</b> – zeigt die anliegende Binärzahl als Dezimalzahl. Die kleinen Zahlen an den Eingängen sind die Stellenwerte (8, 4, 2, 1). Anzahl der Bits einstellbar (1–8).</div></div>
+    ${lexIcon('NUMBER')}<div><b>Zahlenanzeige</b> – zeigt die anliegende Binärzahl als Dezimalzahl. Die kleinen Zahlen an den Eingängen sind die Stellenwerte (8, 4, 2, 1). Anzahl der Bits einstellbar (1–${MAX_DISPLAY_BITS}).</div></div>
     <p class="note">UND- und ODER-Gatter können 2 bis 8 Eingänge haben (unten in der Leiste mit −/＋ einstellen, wenn das Gatter ausgewählt ist).</p>
     <h3>Eigene Bausteine</h3>
     <ol>
