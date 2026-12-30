@@ -48,9 +48,10 @@ class BinaerStellenwert extends HTMLElement {
 
   async ladeZustand() {
     const id = this.getAttribute("id");
-    if (!id || typeof store === "undefined") return;
+    const db = window.hyperbook?.store?.db;
+    if (!id || !db) return;
     try {
-      const data = await store.custom.get(id);
+      const data = await db.custom.get(id);
       if (!data) return;
       const z = JSON.parse(data.payload);
       if (Array.isArray(z.bits) && z.bits.length === this.anzahl) this.bits = z.bits;
@@ -64,9 +65,10 @@ class BinaerStellenwert extends HTMLElement {
 
   async speichereZustand() {
     const id = this.getAttribute("id");
-    if (!id || typeof store === "undefined") return;
+    const db = window.hyperbook?.store?.db;
+    if (!id || !db) return;
     try {
-      await store.custom.put({
+      await db.custom.put({
         id,
         payload: JSON.stringify({
           bits: this.bits,
@@ -154,7 +156,7 @@ class BinaerStellenwert extends HTMLElement {
           background: var(--color-background, #fff); color: var(--color-text, #000);
           transition: transform 0.1s ease;
         }
-        button.bit.an { background: var(--color-brand, #ba7720); color: var(--color-brand-text, #fff); }
+        button.bit.an { background: color-mix(in srgb, var(--color-brand, #ba7720) 80%, var(--color-text, black)); color: var(--color-background, white); }
         button.bit:active { transform: scale(0.94); }
         .summe { text-align: center; margin-top: 12px; font-size: 1.15em; font-variant-numeric: tabular-nums; }
         .binaer { font-family: monospace; }
@@ -163,7 +165,7 @@ class BinaerStellenwert extends HTMLElement {
         .klein { font-size: 0.8em; opacity: 0.7; }
         .knopf {
           border: none; border-radius: 6px; padding: 6px 14px; cursor: pointer; font: inherit;
-          background: var(--color-brand, #ba7720); color: var(--color-brand-text, #fff);
+          background: color-mix(in srgb, var(--color-brand, #ba7720) 80%, var(--color-text, black)); color: var(--color-background, white);
         }
         @media (max-width: 480px) {
           button.bit { width: 38px; height: 38px; font-size: 1.2em; }

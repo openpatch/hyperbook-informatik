@@ -80,9 +80,10 @@ class OopKlassendiagramm extends HTMLElement {
 
   async ladeZustand() {
     const id = this.getAttribute("id");
-    if (!id || typeof store === "undefined") return;
+    const db = window.hyperbook?.store?.db;
+    if (!id || !db) return;
     try {
-      const daten = await store.custom.get(id);
+      const daten = await db.custom.get(id);
       if (daten) {
         const z = JSON.parse(daten.payload);
         this.beziehungen = z.beziehungen || [];
@@ -103,11 +104,12 @@ class OopKlassendiagramm extends HTMLElement {
 
   async speichereZustand() {
     const id = this.getAttribute("id");
-    if (!id || typeof store === "undefined") return;
+    const db = window.hyperbook?.store?.db;
+    if (!id || !db) return;
     const positionen = {};
     this.klassen.forEach((k) => (positionen[k.name] = { x: k.x, y: k.y }));
     try {
-      await store.custom.put({
+      await db.custom.put({
         id,
         payload: JSON.stringify({ beziehungen: this.beziehungen, positionen }),
       });
@@ -481,7 +483,7 @@ class OopKlassendiagramm extends HTMLElement {
         .btn {
           padding: 7px 13px; border: none; border-radius: 6px; cursor: pointer;
           font-size: 0.9em; font-weight: bold;
-          background: var(--color-brand, #007864); color: var(--color-background, #fff);
+          background: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black)); color: var(--color-background, #fff);
         }
         .btn.sekundaer { background: #6b7280; color: #fff; }
         .knopfleiste { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }

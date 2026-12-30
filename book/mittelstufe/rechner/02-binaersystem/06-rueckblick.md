@@ -5,7 +5,7 @@ permaid: rechner-binaersystem-rueckblick
 scripts:
   - /wc/binaer-stellenwert.js
   - /wc/binaer-shift.js
-  - /wc/zweierkomplement.js
+  - /wc/binaer-zweierkomplement.js
 ---
 
 # Rückblick
@@ -37,7 +37,7 @@ Zufällige Zielwerte – erreiche sie nur durch Verschieben:
 
 Zufällige Aufgaben zum Zweierkomplement – stelle negative Zahlen dar und prüfe:
 
-<zweierkomplement id="rechner-rb2-komplement-zufall" bits="8" richtung="darstellen"></zweierkomplement>
+<binaer-zweierkomplement id="rechner-rb2-komplement-zufall" bits="8" richtung="darstellen"></binaer-zweierkomplement>
 
 ## Gemischte Aufgaben
 

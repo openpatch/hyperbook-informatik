@@ -263,7 +263,7 @@
             border: 1px solid var(--color-brand, #007864);
             background: var(--color-background, white); color: var(--color-text, black);
           }
-          button.haupt { background: var(--color-brand, #007864); color: var(--color-background, white); font-weight: 600; }
+          button.haupt { background: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black)); color: var(--color-background, white); font-weight: 600; }
           button:disabled { opacity: 0.4; cursor: default; }
           .protokoll { font-size: 0.88em; margin-bottom: 8px; }
           .protokoll .schritte { font-family: ui-monospace, monospace; font-weight: 700; letter-spacing: 0.06em; }

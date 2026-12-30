@@ -95,9 +95,10 @@ class Zweierkomplement extends HTMLElement {
 
   async ladeZustand() {
     const id = this.getAttribute("id");
-    if (!id || typeof store === "undefined") return;
+    const db = window.hyperbook?.store?.db;
+    if (!id || !db) return;
     try {
-      const data = await store.custom.get(id);
+      const data = await db.custom.get(id);
       if (!data) return;
       const z = JSON.parse(data.payload);
       if (Array.isArray(z.bits) && z.bits.length === this.anzahl) this.bits = z.bits;
@@ -109,15 +110,16 @@ class Zweierkomplement extends HTMLElement {
         this.index = z.index || 0;
       }
     } catch (e) {
-      console.error("zweierkomplement: Zustand nicht lesbar", e);
+      console.error("binaer-zweierkomplement: Zustand nicht lesbar", e);
     }
   }
 
   async speichereZustand() {
     const id = this.getAttribute("id");
-    if (!id || typeof store === "undefined") return;
+    const db = window.hyperbook?.store?.db;
+    if (!id || !db) return;
     try {
-      await store.custom.put({
+      await db.custom.put({
         id,
         payload: JSON.stringify({
           bits: this.bits,
@@ -129,7 +131,7 @@ class Zweierkomplement extends HTMLElement {
         }),
       });
     } catch (e) {
-      console.error("zweierkomplement: Zustand nicht speicherbar", e);
+      console.error("binaer-zweierkomplement: Zustand nicht speicherbar", e);
     }
   }
 
@@ -219,17 +221,17 @@ class Zweierkomplement extends HTMLElement {
           background: var(--color-background, #fff); color: var(--color-text, #000);
           cursor: pointer; font: inherit; touch-action: manipulation;
         }
-        .karte.an { border-color: var(--color-brand, #ba7720); background: var(--color-brand, #ba7720); color: var(--color-brand-text, #fff); }
+        .karte.an { border-color: var(--color-brand, #ba7720); background: color-mix(in srgb, var(--color-brand, #ba7720) 80%, var(--color-text, black)); color: var(--color-background, white); }
         .karte.statisch { cursor: default; }
         .karte.richtig { border-color: #15803d; border-style: solid; background: #dcfce7; color: #000; }
         .karte.richtig.an { background: #dcfce7; color: #000; }
         .karte.falsch { border-color: #b91c1c; border-style: solid; background: #fee2e2; color: #000; }
         .werte { font-size: 0.62em; opacity: 0.65; height: 18px; display: flex; align-items: flex-end; justify-content: center; }
-        .werte.neg { color: #b91c1c; opacity: 1; }
+        .werte.neg { color: color-mix(in srgb, #b91c1c 55%, var(--color-text, black)); opacity: 1; }
         .knoepfe { display: flex; gap: 10px; justify-content: center; margin-top: 14px; flex-wrap: wrap; align-items: center; }
         .knopf {
           border: none; border-radius: 6px; padding: 8px 16px; cursor: pointer; font: inherit;
-          background: var(--color-brand, #ba7720); color: var(--color-brand-text, #fff);
+          background: color-mix(in srgb, var(--color-brand, #ba7720) 80%, var(--color-text, black)); color: var(--color-background, white);
         }
         .knopf.zweit { background: var(--color-spacer, #a4a4a4); color: var(--color-text, #000); }
         .eingabefeld {
@@ -245,8 +247,8 @@ class Zweierkomplement extends HTMLElement {
           border-top: 1px dashed var(--color-nav-border, #ccc); padding-top: 10px;
         }
         .meldung { text-align: center; margin-top: 12px; }
-        .meldung.ok { color: #15803d; }
-        .meldung.falsch { color: #b91c1c; }
+        .meldung.ok { color: color-mix(in srgb, #15803d 55%, var(--color-text, black)); }
+        .meldung.falsch { color: color-mix(in srgb, #b91c1c 55%, var(--color-text, black)); }
         @media (max-width: 520px) {
           .raster { grid-template-columns: repeat(${this.anzahl}, 28px); font-size: 1em; }
           .karte { height: 32px; }
@@ -303,4 +305,4 @@ class Zweierkomplement extends HTMLElement {
   }
 }
 
-customElements.define("zweierkomplement", Zweierkomplement);
+customElements.define("binaer-zweierkomplement", Zweierkomplement);

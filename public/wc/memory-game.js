@@ -17,10 +17,11 @@ class MemoryGame extends HTMLElement {
 
   async loadState() {
     const id = this.getAttribute("id");
-    if (!id || typeof store === "undefined") return;
+    const db = window.hyperbook?.store?.db;
+    if (!id || !db) return;
 
     try {
-      const data = await store.custom.get(id);
+      const data = await db.custom.get(id);
       if (data) {
         const state = JSON.parse(data.payload);
         this.cards = state.cards || [];
@@ -35,10 +36,11 @@ class MemoryGame extends HTMLElement {
 
   async saveState() {
     const id = this.getAttribute("id");
-    if (!id || typeof store === "undefined") return;
+    const db = window.hyperbook?.store?.db;
+    if (!id || !db) return;
 
     try {
-      await store.custom.put({
+      await db.custom.put({
         id: id,
         payload: JSON.stringify({
           cards: this.cards,
@@ -214,7 +216,7 @@ class MemoryGame extends HTMLElement {
           font-size: 1em;
           font-weight: bold;
           transition: all 0.2s ease;
-          background: var(--color-brand, #007864);
+          background: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black));
           color: var(--color-background, #fff);
         }
 
@@ -279,7 +281,7 @@ class MemoryGame extends HTMLElement {
         }
 
         .card-front {
-          background: var(--color-brand, #007864);
+          background: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black));
           color: var(--color-background, #fff);
         }
 
@@ -320,7 +322,7 @@ class MemoryGame extends HTMLElement {
           display: none;
           text-align: center;
           padding: 20px;
-          background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+          background: linear-gradient(135deg, #047857 0%, #065f46 100%);
           color: white;
           border-radius: 8px;
           font-size: 1.2em;

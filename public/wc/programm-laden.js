@@ -41,7 +41,7 @@ class ProgrammLaden extends HTMLElement {
         .zeile { height:38px; display:flex; align-items:center; justify-content:center; border-top:1px solid var(--linie) }
         code { font:bold 15px/1.5 monospace; white-space:nowrap }
         b, #neu { color:var(--akzent) }
-        .pfeil { text-align:center; font-size:1.5em; color:var(--linie) }
+        .pfeil { text-align:center; font-size:1.5em; color:color-mix(in srgb,var(--text) 65%,var(--grund)) }
         .an, .adresse { color:var(--rot) }
         .ram .zeile { display:grid; grid-template-columns:28% 72%; text-align:center }
         .adresse { font:600 13px monospace; border-right:1px solid var(--linie) }

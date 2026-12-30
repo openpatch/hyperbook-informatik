@@ -4,12 +4,15 @@ hide: true
 scripts:
   - /wc/asset-suche.js
   - /wc/binaer-addition.js
+  - /wc/binaer-shift.js
   - /wc/binaer-stellenwert.js
+  - /wc/binaer-zweierkomplement.js
   - /wc/binary-to-ascii.js
   - /wc/bit-rows.js
   - /wc/card-matching.js
   - /wc/category-drag.js
   - /wc/coin-rows.js
+  - /wc/foto-gitter.js
   - /wc/ki-bigramm.js
   - /wc/ki-konfusionsmatrix.js
   - /wc/ki-neuron.js
@@ -21,6 +24,7 @@ scripts:
   - /wc/mini-prozessor.js
   - /wc/programm-laden.js
   - /wc/oop-aufrufbaum.js
+  - /wc/oop-containerterminal.js
   - /wc/oop-dispatch.js
   - /wc/oop-kapselung.js
   - /wc/oop-kartenspiel.js
@@ -43,6 +47,100 @@ scripts:
 ---
 
 # Web Components
+
+Auf dieser Seite findest du alle interaktiven Elemente des Buches mit ihren Attributen und einem Beispiel. Wie du selbst eine Komponente schreibst, steht unter [Mitmachen](/mitmachen#web-components).
+
+## Auf der eigenen Seite nutzen
+
+Du darfst die Komponenten auch außerhalb dieses Buches verwenden. Sie sind gewöhnliche HTML-Elemente und brauchen weder Hyperbook noch eine andere Bibliothek. Der Dateiname ist immer der Name des Elements: `<bit-rows>` steckt in `bit-rows.js`.
+
+### Auf einer Webseite
+
+Binde das Skript einmal ein und setze das Element an die gewünschte Stelle:
+
+```html
+<script src="https://informatik.openpatch.org/wc/bit-rows.js" defer></script>
+
+<bit-rows id="meine-bits"></bit-rows>
+```
+
+- **`defer` gehört dazu.** Manche Komponenten lesen den Text, der im Element steht. Den gibt es erst, wenn die Seite geladen ist.
+- **Eigene Kopie:** Unter der Adresse oben bekommst du immer die neueste Fassung, auch wenn sich dort etwas ändert. Soll alles so bleiben, wie es ist, oder sollen die Geräte deiner Klasse keine Verbindung zu unserer Seite aufbauen, lade die Datei herunter und lege sie zu deiner Seite.
+- **Bilder und andere Dateien** in den Attributen musst du selbst bereitstellen. Die Adressen gelten für deine Seite.
+- **Ausnahme:** Die [Asset-Suche](#asset-suche) braucht zusätzlich eine Dateiliste samt Bildern und ist nur für dieses Buch gedacht.
+
+:::alert{info}
+Manche Lernplattformen und Blogs entfernen `<script>` aus deinen Texten. Dann erscheint nichts. Verlinke in diesem Fall die passende Seite aus diesem Buch.
+:::
+
+### In einem eigenen Hyperbook
+
+1. Lade die Datei herunter und lege sie in deinem Buch unter `public/wc/` ab.
+2. Erlaube in der `hyperbook.json` eigenes HTML: `"allowDangerousHtml": true`.
+3. Nenne das Skript im Frontmatter der Seite und schreibe das Element in den Text:
+
+```md
+---
+name: Bits
+scripts:
+  - /wc/bit-rows.js
+---
+
+<bit-rows id="meine-bits"></bit-rows>
+```
+
+Farben, dunkler Modus und das Speichern funktionieren dort von selbst.
+
+### Farben anpassen
+
+Ohne Hyperbook erscheinen die Komponenten in hellen Standardfarben. Über CSS-Variablen passt du sie an deine Seite an, auch für den dunklen Modus:
+
+```css
+:root {
+  --color-background: white;
+  --color-text: black;
+  --color-nav: #f5f5f5;
+  --color-spacer: #a4a4a4;
+  --color-brand: #ba7720;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-background: #1e1e1e;
+    --color-text: #f5f5f5;
+    --color-nav: #222222;
+    --color-spacer: #3c3c3c;
+    --color-brand: #f2dcaa;
+  }
+}
+```
+
+### Den Stand speichern
+
+In einem Hyperbook merken sich viele Komponenten ihren Stand, sobald sie eine `id` haben. Auf einer anderen Seite fehlt dieser Speicher, und nach dem Neuladen beginnt alles von vorn. Mit diesem kleinen Ersatz merkt sich der Browser den Stand. Er muss **vor** den Skripten der Komponenten stehen:
+
+```html
+<script>
+  window.hyperbook = {
+    store: {
+      db: {
+        custom: {
+          get: async (id) => JSON.parse(localStorage.getItem("wc-" + id)) ?? undefined,
+          put: async (zeile) => localStorage.setItem("wc-" + zeile.id, JSON.stringify(zeile)),
+        },
+      },
+    },
+  };
+</script>
+```
+
+Jede `id` darf auf deiner ganzen Website nur einmal vorkommen. In einem Hyperbook brauchst du diesen Ersatz nicht, dort würde er den echten Speicher stören.
+
+### Lizenz
+
+Die Komponenten stehen wie das ganze Buch unter [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de). Nenne „OpenPatch“ mit einem Link auf dieses Buch, und gib veränderte Fassungen unter derselben Lizenz weiter.
+
+---
 
 ## Asset-Suche
 
@@ -137,6 +235,48 @@ Schriftliche Addition im Binärsystem zum Ausfüllen. Überträge und Ergebnisbi
 ```
 
 <binaer-addition id="wc-addition" bits="4" register></binaer-addition>
+
+---
+
+## Binär-Shift
+
+Ein Register, dessen Bits sich um eine Stelle nach links (×2) oder rechts (÷2) schieben lassen. Zeigt den Wert und das Bit, das herausfällt. Im Zielmodus muss ein vorgegebener Wert nur durch Verschieben erreicht werden.
+
+| Attribute | Type   | Description |
+|-----------|--------|-------------|
+| `id`      | String | Eindeutiger Bezeichner zum Speichern des Zustands |
+| `bits`    | Number | Anzahl der Stellen (2–16), Standard `8` |
+| `wert`    | Number | Startwert im freien Modus, Standard `0` |
+| `modus`   | String | `"ziel"` stellt Zufallsaufgaben; ohne Angabe freies Ausprobieren |
+
+**Beispiel:**
+```html
+<binaer-shift id="shift-frei" bits="8" wert="22"></binaer-shift>
+<binaer-shift id="shift-ziel" bits="8" modus="ziel"></binaer-shift>
+```
+
+<binaer-shift id="wc-shift" bits="8" modus="ziel"></binaer-shift>
+
+---
+
+## Binär-Zweierkomplement
+
+Übt das Zweierkomplement in beide Richtungen: eine Dezimalzahl als Bitmuster einstellen oder den Wert eines Bitmusters angeben. Auf Wunsch erscheint der Rechenweg.
+
+| Attribute  | Type   | Description |
+|------------|--------|-------------|
+| `id`       | String | Eindeutiger Bezeichner zum Speichern des Zustands |
+| `bits`     | Number | Anzahl der Stellen (4–16), Standard `8` |
+| `richtung` | String | `"darstellen"` (Standard) oder `"lesen"` |
+| `aufgaben` | String | feste Zahlen für `"darstellen"`, z. B. `"-6,-10"`; ohne Angabe Zufallsaufgaben |
+
+**Beispiel:**
+```html
+<binaer-zweierkomplement id="komplement-fest" bits="8" aufgaben="-6,-10,-1"></binaer-zweierkomplement>
+<binaer-zweierkomplement id="komplement-lesen" bits="8" richtung="lesen"></binaer-zweierkomplement>
+```
+
+<binaer-zweierkomplement id="wc-zweierkomplement" bits="8" aufgaben="-6,-10,-1"></binaer-zweierkomplement>
 
 ---
 
@@ -437,6 +577,33 @@ Schere-Stein-Papier-Brunnen-Spiel gegen den Computer mit optionalem Spielverlauf
 
 ---
 
+## Foto-Gitter
+
+Zeigt ein Graustufenbild als Gitter und dazu `bild[zeile][spalte]` für den Bildpunkt unter dem Zeiger. Filter wie „+40“ oder „Invertieren“ lassen sich ausprobieren, samt passendem Java-Code. Die Grauwerte (0 bis 255) stehen zeilenweise im Element.
+
+| Attribute | Type   | Description |
+|-----------|--------|-------------|
+| `id`      | String | Eindeutiger Bezeichner zum Speichern des Zustands |
+| `aufgabe` | String | Aufgabentext |
+| `zelle`   | Number | Größte Breite eines Bildpunkts in Pixeln (18–56), Standard `34` |
+
+**Beispiel:**
+```html
+<foto-gitter id="foto-klein" aufgabe="Finde den hellsten Bildpunkt.">
+ 64  82 240 240
+ 72 244 236 236
+101 174 236 232
+</foto-gitter>
+```
+
+<foto-gitter id="wc-foto-gitter" aufgabe="Finde den hellsten Bildpunkt.">
+ 64  82 240 240
+ 72 244 236 236
+101 174 236 232
+</foto-gitter>
+
+---
+
 ## KI Punktwolke
 
 Zweidimensionale Punktwolke für die Verfahren des maschinellen Lernens. Im Modus `knn` klassifiziert ein Klick einen Testpunkt und zeigt die k nächsten Nachbarn samt Entscheidungsgrenze; im Modus `kmeans` lässt sich die Clusterbildung Schritt für Schritt verfolgen.
@@ -551,6 +718,29 @@ Zeigt den Zusammenhang zwischen Schwellwert, Konfusionsmatrix und den Kennzahlen
 # OOP-Lernpfad
 
 Die folgenden Komponenten gehören zum Lernpfad Objektorientierte Programmierung. Alle Attributnamen sind deutsch, alle Komponenten funktionieren ohne `id` – mit `id` merken sich diejenigen ihren Zustand, bei denen das sinnvoll ist.
+
+---
+
+## OOP Containerterminal
+
+Ein Portalkran belädt Lkw mit Containern aus drei Stapeln. Nur der oberste Container ist erreichbar, jedes Umsetzen kostet Geld. Gesucht ist der günstigste Ablauf.
+
+| Attribute   | Type    | Description |
+|-------------|---------|-------------|
+| `id`        | String  | Eindeutiger Bezeichner; speichert das beste Ergebnis und die eigene Aufstellung |
+| `stapel`    | String  | Stapel 1 bis 3, getrennt durch `\|`, jeweils von unten nach oben, z. B. `"0815,4711 \| 1234 \| 5005"` |
+| `auftrag`   | String  | Reihenfolge, in der die Lkw ihre Container abholen |
+| `hoehe`     | Number  | Höchstzahl an Containern je Stapel, Standard `4` |
+| `bestwert`  | Number  | günstigste mögliche Kosten (optional) |
+| `abspielen` | Boolean | Eingabefeld für Kranbefehle wie `umsetzen(1,3); verladen(1)` |
+| `eigene`    | Boolean | Lernende stellen Stapel und Auftrag selbst ein |
+
+**Beispiel:**
+```html
+<oop-containerterminal id="terminal" stapel="0815,4711,2001 | 1234,3003 | 5005" auftrag="4711,1234,0815" hoehe="4" bestwert="160"></oop-containerterminal>
+```
+
+<oop-containerterminal id="wc-containerterminal" stapel="0815,4711,2001 | 1234,3003 | 5005" auftrag="4711,1234,0815" hoehe="4" bestwert="160"></oop-containerterminal>
 
 ---
 

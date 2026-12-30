@@ -3,7 +3,7 @@ title: Negative Zahlen – das Zweierkomplement
 index: 5
 permaid: rechner-zweierkomplement
 scripts:
-  - /wc/zweierkomplement.js
+  - /wc/binaer-zweierkomplement.js
 ---
 
 # Negative Zahlen – das Zweierkomplement
@@ -55,13 +55,13 @@ Probe: 5 + (−5) = 00000101 + 11111011 = 1 00000000. Der Übertrag aus der höc
 Stelle die angegebene Zahl im 8-Bit-Register dar, indem du die Bits anklickst. Prüfe danach. Wenn du nicht weiterkommst, öffne die Schritte.
 :::
 
-<zweierkomplement id="rechner-zweikomplement-fest" bits="8" richtung="darstellen" aufgaben="-6,-10,-1,-128"></zweierkomplement>
+<binaer-zweierkomplement id="rechner-zweikomplement-fest" bits="8" richtung="darstellen" aufgaben="-6,-10,-1,-128"></binaer-zweierkomplement>
 
 :::snippet{#aufgabe}
 Übe weiter mit Zufallsaufgaben.
 :::
 
-<zweierkomplement id="rechner-zweikomplement-zufall" bits="8" richtung="darstellen"></zweierkomplement>
+<binaer-zweierkomplement id="rechner-zweikomplement-zufall" bits="8" richtung="darstellen"></binaer-zweierkomplement>
 
 ## Warum das funktioniert: im Kreis rechnen
 
@@ -126,7 +126,7 @@ Um ein negatives Muster in eine Dezimalzahl umzuwandeln, gehst du den Rechenweg 
 Lies die Muster. Gib den Wert als Dezimalzahl an.
 :::
 
-<zweierkomplement id="rechner-zweikomplement-lesen" bits="8" richtung="lesen"></zweierkomplement>
+<binaer-zweierkomplement id="rechner-zweikomplement-lesen" bits="8" richtung="lesen"></binaer-zweierkomplement>
 
 :::snippet{#merken}
 Mit n Bit und Zweierkomplement lässt sich der Bereich **von −2ⁿ⁻¹ bis +2ⁿ⁻¹ − 1** darstellen:

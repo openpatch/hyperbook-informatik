@@ -140,9 +140,10 @@ class KiPunktwolke extends HTMLElement {
 
   async ladeZustand() {
     const id = this.getAttribute("id");
-    if (!id || typeof store === "undefined") return;
+    const db = window.hyperbook?.store?.db;
+    if (!id || !db) return;
     try {
-      const daten = await store.custom.get(id);
+      const daten = await db.custom.get(id);
       if (!daten) return;
       const zustand = JSON.parse(daten.payload);
       if (Array.isArray(zustand.punkte) && zustand.punkte.length > 0) {
@@ -158,9 +159,10 @@ class KiPunktwolke extends HTMLElement {
 
   async speichereZustand() {
     const id = this.getAttribute("id");
-    if (!id || typeof store === "undefined") return;
+    const db = window.hyperbook?.store?.db;
+    if (!id || !db) return;
     try {
-      await store.custom.put({
+      await db.custom.put({
         id: id,
         payload: JSON.stringify({
           punkte: this.punkte,
@@ -841,9 +843,9 @@ class KiPunktwolke extends HTMLElement {
       teile.push(`
         <p class="ergebnis">Testpunkt (${this.kompakt(this.testpunkt.x)} | ${this.kompakt(
           this.testpunkt.y,
-        )}) → <strong style="color:${this.farbe(
+        )}) → <strong style="color:color-mix(in srgb, ${this.farbe(
           this.labelIndex(e.label),
-        )}">${e.label}</strong></p>
+        )} 65%, var(--color-text, black))">${e.label}</strong></p>
         <p class="stimmen">Stimmen der ${e.naechste.length} nächsten Nachbarn: ${stimmen}</p>
         <table>
           <thead><tr><th>#</th><th>Label</th><th>Position</th><th>Distanz</th></tr></thead>
@@ -989,7 +991,7 @@ class KiPunktwolke extends HTMLElement {
           font-weight: bold;
           min-width: 1.6em;
           text-align: center;
-          color: var(--color-brand, #007864);
+          color: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black));
         }
 
         input[type="range"] {
@@ -1006,13 +1008,13 @@ class KiPunktwolke extends HTMLElement {
           appearance: none;
           width: 20px; height: 20px;
           border-radius: 50%;
-          background: var(--color-brand, #007864);
+          background: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black));
           cursor: pointer;
         }
         input[type="range"]::-moz-range-thumb {
           width: 20px; height: 20px;
           border-radius: 50%;
-          background: var(--color-brand, #007864);
+          background: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black));
           cursor: pointer;
           border: none;
         }
@@ -1044,7 +1046,7 @@ class KiPunktwolke extends HTMLElement {
         }
         button:hover { border-color: var(--color-brand, #007864); }
         button.aktiv {
-          background: var(--color-brand, #007864);
+          background: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black));
           color: var(--color-background, white);
           border-color: var(--color-brand, #007864);
         }

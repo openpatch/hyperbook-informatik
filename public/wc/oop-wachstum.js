@@ -367,7 +367,7 @@ class OopWachstum extends HTMLElement {
         .regler .label { font-size: 0.88em; font-weight: 600; }
         .n-anzeige {
           font-weight: 700; min-width: 3.5em; text-align: right;
-          color: var(--color-brand, #007864); font-variant-numeric: tabular-nums;
+          color: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black)); font-variant-numeric: tabular-nums;
         }
         input[type="range"] {
           flex: 1; min-width: 150px; height: 6px; border-radius: 3px;
@@ -376,11 +376,11 @@ class OopWachstum extends HTMLElement {
         input[type="range"]::-webkit-slider-thumb {
           -webkit-appearance: none; appearance: none;
           width: 20px; height: 20px; border-radius: 50%;
-          background: var(--color-brand, #007864); cursor: pointer;
+          background: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black)); cursor: pointer;
         }
         input[type="range"]::-moz-range-thumb {
           width: 20px; height: 20px; border-radius: 50%;
-          background: var(--color-brand, #007864); cursor: pointer; border: none;
+          background: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black)); cursor: pointer; border: none;
         }
         .schalter {
           display: flex; align-items: center; gap: 6px; font-size: 0.85em; cursor: pointer;
@@ -420,7 +420,7 @@ class OopWachstum extends HTMLElement {
         td.aktiv, th.aktiv {
           background: color-mix(in srgb, var(--color-brand, #007864) 12%, transparent);
         }
-        td.best { font-weight: 700; color: var(--color-sync-ok, #15803d); }
+        td.best { font-weight: 700; color: color-mix(in srgb, #15803d 55%, var(--color-text, black)); }
 
         .schnitte { display: flex; flex-direction: column; gap: 4px; }
         .schnitt {

@@ -20,10 +20,11 @@ class BinaryToAscii extends HTMLElement {
 
   async loadState() {
     const id = this.getAttribute("id");
-    if (!id || typeof store === "undefined") return;
+    const db = window.hyperbook?.store?.db;
+    if (!id || !db) return;
 
     try {
-      const data = await store.custom.get(id);
+      const data = await db.custom.get(id);
       if (data) {
         const state = JSON.parse(data.payload);
         if (state.bits) {
@@ -42,10 +43,11 @@ class BinaryToAscii extends HTMLElement {
 
   async saveState() {
     const id = this.getAttribute("id");
-    if (!id || typeof store === "undefined") return;
+    const db = window.hyperbook?.store?.db;
+    if (!id || !db) return;
 
     try {
-      await store.custom.put({
+      await db.custom.put({
         id: id,
         payload: JSON.stringify({
           bits: this.bits,
@@ -147,7 +149,7 @@ class BinaryToAscii extends HTMLElement {
         }
 
         .container {
-          background: var(--color-brand, #007864);
+          background: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black));
           border-radius: 15px;
           padding: 30px;
           box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
@@ -175,8 +177,8 @@ class BinaryToAscii extends HTMLElement {
           display: flex;
           align-items: center;
           justify-content: center;
-          background: rgba(255, 255, 255, 0.2);
-          border: 2px solid rgba(255, 255, 255, 0.4);
+          background: color-mix(in srgb, var(--color-text, black) 15%, transparent);
+          border: 2px solid var(--color-background, #fff);
           border-radius: 8px;
           font-size: ${isUnicode ? '1.2em' : '1.5em'};
           font-weight: bold;
@@ -188,14 +190,18 @@ class BinaryToAscii extends HTMLElement {
 
         .bit:hover:not(.disabled) {
           transform: scale(1.1);
-          background: rgba(255, 255, 255, 0.3);
+          background: color-mix(in srgb, var(--color-text, black) 30%, transparent);
           box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
         }
 
         .bit.active {
-          background: rgba(255, 255, 255, 0.9);
-          color: var(--color-brand, #007864);
-          border-color: white;
+          background: var(--color-background, #fff);
+          color: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black));
+          border-color: var(--color-background, #fff);
+        }
+
+        .bit.active:hover:not(.disabled) {
+          background: var(--color-background, #fff);
         }
 
         .bit.disabled {
@@ -215,7 +221,7 @@ class BinaryToAscii extends HTMLElement {
         }
 
         .result-box {
-          background: rgba(255, 255, 255, 0.2);
+          background: color-mix(in srgb, var(--color-text, black) 15%, transparent);
           border-radius: 10px;
           padding: 20px;
           text-align: center;
@@ -223,7 +229,6 @@ class BinaryToAscii extends HTMLElement {
 
         .result-label {
           font-size: 0.9em;
-          opacity: 0.9;
           margin-bottom: 10px;
           text-transform: uppercase;
           letter-spacing: 1px;
@@ -240,7 +245,7 @@ class BinaryToAscii extends HTMLElement {
         }
 
         .info-text {
-          background: rgba(255, 255, 255, 0.15);
+          background: color-mix(in srgb, var(--color-text, black) 15%, transparent);
           border-radius: 8px;
           padding: 15px;
           font-size: 0.9em;
@@ -255,7 +260,6 @@ class BinaryToAscii extends HTMLElement {
           gap: ${isUnicode ? '4px' : '8px'};
           margin-bottom: 5px;
           font-size: ${isUnicode ? '0.65em' : '0.75em'};
-          opacity: 0.8;
           flex-wrap: wrap;
         }
 

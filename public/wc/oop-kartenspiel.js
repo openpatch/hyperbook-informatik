@@ -32,7 +32,7 @@
   const FARBEN = {
     rot: { hinter: "#dc2626", text: "white", name: "rot" },
     blau: { hinter: "#2563eb", text: "white", name: "blau" },
-    gruen: { hinter: "#16a34a", text: "white", name: "grün" },
+    gruen: { hinter: "#15803d", text: "white", name: "grün" },
     gelb: { hinter: "#facc15", text: "#1f2937", name: "gelb" },
   };
 
@@ -226,7 +226,7 @@
           }
           .rueckseite .anz { background: var(--color-background, white); border-radius: 4px; padding: 0 4px; }
           .richtung { position: absolute; left: 50%; top: calc(50% + 52px); transform: translateX(-50%); font-size: 0.85em; white-space: nowrap; }
-          .richtung .pf { font-size: 1.6em; vertical-align: middle; color: var(--color-brand, #007864); }
+          .richtung .pf { font-size: 1.6em; vertical-align: middle; color: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black)); }
           .sitz {
             position: absolute; transform: translate(-50%, -50%);
             background: var(--color-background, white);
@@ -235,7 +235,7 @@
           }
           .sitz.am-zug { border: 2px solid var(--color-brand, #007864); box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-brand, #007864) 25%, transparent); }
           .sname { font-weight: 700; margin-bottom: 4px; }
-          .marke { font-size: 0.75em; font-weight: 600; color: var(--color-background, white); background: var(--color-brand, #007864); border-radius: 999px; padding: 0 6px; }
+          .marke { font-size: 0.75em; font-weight: 600; color: var(--color-background, white); background: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black)); border-radius: 999px; padding: 0 6px; }
           .hand { display: flex; flex-wrap: wrap; gap: 4px; }
           .karte {
             display: inline-flex; flex-direction: column; align-items: center; justify-content: center;
@@ -259,7 +259,7 @@
             border: 1.5px solid var(--color-brand, #007864); border-radius: 5px; padding: 2px 8px;
             font-family: ui-monospace, monospace; font-size: 0.9em;
           }
-          .schlange .el.vorn { background: var(--color-brand, #007864); color: var(--color-background, white); }
+          .schlange .el.vorn { background: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black)); color: var(--color-background, white); }
           .ende { font-size: 0.75em; opacity: 0.8; }
           .stapelliste { display: flex; flex-direction: column; gap: 3px; margin-top: 4px; align-items: flex-start; }
           .zeile { display: flex; gap: 6px; align-items: center; font-size: 0.85em; }
@@ -275,7 +275,7 @@
             border: 1px solid var(--color-brand, #007864);
             background: var(--color-background, white); color: var(--color-text, black);
           }
-          button.k.haupt { background: var(--color-brand, #007864); color: var(--color-background, white); font-weight: 600; }
+          button.k.haupt { background: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black)); color: var(--color-background, white); font-weight: 600; }
           button.k:disabled { opacity: 0.4; cursor: default; }
           .zuege { font-size: 0.85em; opacity: 0.8; margin-left: auto; }
         </style>

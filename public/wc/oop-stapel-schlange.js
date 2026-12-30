@@ -278,7 +278,7 @@ class OopStapelSchlange extends HTMLElement {
         .kopf .name { font-weight: 700; font-family: ui-monospace, monospace; }
         .kopf .regel { font-size: 0.82em; opacity: 0.7; }
         .zaehler { display: flex; gap: 14px; font-size: 0.83em; }
-        .zaehler strong { color: var(--color-brand, #007864); }
+        .zaehler strong { color: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black)); }
 
         .buehne {
           border: 1px solid var(--color-spacer, #a4a4a4);
@@ -308,7 +308,7 @@ class OopStapelSchlange extends HTMLElement {
         }
         .marke {
           position: absolute; font-size: 0.66em; font-weight: 700;
-          color: var(--color-brand, #007864); white-space: nowrap;
+          color: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black)); white-space: nowrap;
           ${this.modus === "stapel" ? "right: calc(100% + 8px); top: 50%; transform: translateY(-50%);" : "bottom: calc(100% + 3px); left: 50%; transform: translateX(-50%);"}
         }
         .leer {
@@ -327,7 +327,7 @@ class OopStapelSchlange extends HTMLElement {
           padding: 7px 13px; border: none; border-radius: 6px; cursor: pointer;
           font-size: 0.9em; font-weight: bold; font-family: ui-monospace, monospace;
           /* Im Dunkelmodus ist die Markenfarbe hell - dort braucht es dunkle Schrift. */
-          background: var(--color-brand, #007864); color: var(--color-background, #fff);
+          background: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black)); color: var(--color-background, #fff);
         }
         .btn.sekundaer { background: #6b7280; color: #fff; font-family: system-ui, sans-serif; }
 
@@ -365,7 +365,7 @@ class OopStapelSchlange extends HTMLElement {
         .zeile code { font-family: ui-monospace, monospace; font-weight: 600; }
         .zeile .ausgabe {
           font-family: ui-monospace, monospace; font-weight: 700;
-          color: var(--color-brand, #007864);
+          color: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black));
         }
         .zeile .hinweis { opacity: 0.7; font-size: 0.92em; }
         .zeile.leer-zeile { opacity: 0.55; background: transparent; padding: 0; }

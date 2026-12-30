@@ -12,10 +12,11 @@ class BitRows extends HTMLElement {
 
   async loadState() {
     const id = this.getAttribute("id");
-    if (!id || typeof store === "undefined") return;
+    const db = window.hyperbook?.store?.db;
+    if (!id || !db) return;
 
     try {
-      const data = await store.custom.get(id);
+      const data = await db.custom.get(id);
       if (data) {
         const state = JSON.parse(data.payload);
         this.rows = state.rows || [[{ flipped: false }]];
@@ -27,10 +28,11 @@ class BitRows extends HTMLElement {
 
   async saveState() {
     const id = this.getAttribute("id");
-    if (!id || typeof store === "undefined") return;
+    const db = window.hyperbook?.store?.db;
+    if (!id || !db) return;
 
     try {
-      await store.custom.put({
+      await db.custom.put({
         id: id,
         payload: JSON.stringify({ rows: this.rows }),
       });
@@ -129,7 +131,7 @@ class BitRows extends HTMLElement {
           justify-content: center;
           transition: all 0.3s ease;
           box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-          background: var(--color-brand, #007864);
+          background: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black));
           color: var(--color-background, #fff);
           touch-action: manipulation;
         }
@@ -192,21 +194,21 @@ class BitRows extends HTMLElement {
         }
 
         .btn-add {
-          background: #10b981;
+          background: #047857;
           color: white;
         }
 
         .btn-add:hover:not(:disabled) {
-          background: #059669;
+          background: #065f46;
         }
 
         .btn-remove {
-          background: #ef4444;
+          background: #b91c1c;
           color: white;
         }
 
         .btn-remove:hover:not(:disabled) {
-          background: #dc2626;
+          background: #991b1b;
         }
 
         .btn-remove:disabled {

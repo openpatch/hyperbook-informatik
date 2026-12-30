@@ -19,10 +19,11 @@ class CategoryDrag extends HTMLElement {
 
   async loadState() {
     const id = this.getAttribute("id");
-    if (!id || typeof store === "undefined") return;
+    const db = window.hyperbook?.store?.db;
+    if (!id || !db) return;
 
     try {
-      const data = await store.custom.get(id);
+      const data = await db.custom.get(id);
       if (data) {
         const state = JSON.parse(data.payload);
         this.placements = state.placements || {};
@@ -35,10 +36,11 @@ class CategoryDrag extends HTMLElement {
 
   async saveState() {
     const id = this.getAttribute("id");
-    if (!id || typeof store === "undefined") return;
+    const db = window.hyperbook?.store?.db;
+    if (!id || !db) return;
 
     try {
-      await store.custom.put({
+      await db.custom.put({
         id: id,
         payload: JSON.stringify({
           placements: this.placements,
@@ -282,7 +284,7 @@ class CategoryDrag extends HTMLElement {
         }
 
         .btn-check {
-          background: var(--color-brand, #3b82f6);
+          background: color-mix(in srgb, var(--color-brand, #3b82f6) 80%, var(--color-text, black));
           color: var(--color-background, #fff);
         }
 
@@ -307,7 +309,7 @@ class CategoryDrag extends HTMLElement {
           text-align: center;
           font-weight: bold;
           display: ${this.checked ? "block" : "none"};
-          background: ${totalCorrect === totalPlaced && totalPlaced > 0 ? "#10b981" : "#f59e0b"};
+          background: ${totalCorrect === totalPlaced && totalPlaced > 0 ? "#047857" : "#b45309"};
           color: white;
         }
 
@@ -399,7 +401,7 @@ class CategoryDrag extends HTMLElement {
           position: absolute;
           top: 5px;
           right: 5px;
-          background: #10b981;
+          background: #047857;
           color: white;
           width: 24px;
           height: 24px;
@@ -416,7 +418,7 @@ class CategoryDrag extends HTMLElement {
           position: absolute;
           top: 5px;
           right: 5px;
-          background: #ef4444;
+          background: #b91c1c;
           color: white;
           width: 24px;
           height: 24px;
@@ -456,7 +458,7 @@ class CategoryDrag extends HTMLElement {
                 draggable="true"
                 data-item-id="${item.id}"
                 ondragstart="this.getRootNode().host.handleDragStart(event, '${item.id}')"
-                ondragend="this.getRootNode().host.handleDragEnd(event)"
+                ondragend="this.getRootNode().host?.handleDragEnd(event)"
               >
                 <img src="${item.image}" alt="Item" />
               </div>
@@ -498,7 +500,7 @@ class CategoryDrag extends HTMLElement {
                         draggable="true"
                         data-item-id="${itemId}"
                         ondragstart="this.getRootNode().host.handleDragStart(event, '${itemId}')"
-                        ondragend="this.getRootNode().host.handleDragEnd(event)"
+                        ondragend="this.getRootNode().host?.handleDragEnd(event)"
                       >
                         <img src="${item.image}" alt="Item" />
                       </div>

@@ -203,7 +203,7 @@
           .titel { font-weight: 700; }
           .inv { font-family: ui-monospace, monospace; font-weight: 400; opacity: 0.75; font-size: 0.85em; }
           .frei { color: var(--color-sync-ok, #15803d); font-weight: 600; }
-          strong.neu { color: var(--color-brand, #007864); text-decoration: underline; }
+          strong.neu { color: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black)); text-decoration: underline; }
           .vm-titel, .rueck-titel { font-size: 0.85em; opacity: 0.8; }
           .leer { font-size: 0.85em; opacity: 0.75; font-style: italic; }
           ol.reihe { list-style: none; margin: 3px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px; }
@@ -211,7 +211,7 @@
             border: 1px solid var(--color-brand, #007864); border-radius: 999px;
             padding: 1px 8px; background: var(--color-background, white); font-size: 0.88em;
           }
-          ol.reihe li.selbst { background: var(--color-brand, #007864); color: var(--color-background, white); }
+          ol.reihe li.selbst { background: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black)); color: var(--color-background, white); }
           .platz { opacity: 0.75; }
           .knoepfe { display: flex; flex-wrap: wrap; gap: 5px; margin-top: auto; }
           button {
@@ -219,7 +219,7 @@
             border: 1px solid var(--color-brand, #007864);
             background: var(--color-background, white); color: var(--color-text, black);
           }
-          button.haupt { background: var(--color-brand, #007864); color: var(--color-background, white); }
+          button.haupt { background: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black)); color: var(--color-background, white); }
           button:disabled { opacity: 0.4; cursor: default; }
           .mitglieder { display: flex; flex-direction: column; gap: 6px; }
           button.mitglied {
@@ -231,7 +231,7 @@
           .mitglied .rueck-titel, .mitglied .leer, .mitglied ol.stapel { grid-column: 1 / -1; }
           .slots { display: inline-flex; gap: 3px; align-items: center; }
           .slot { width: 12px; height: 12px; border-radius: 3px; border: 1.5px solid var(--color-brand, #007864); }
-          .slot.voll { background: var(--color-brand, #007864); }
+          .slot.voll { background: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black)); }
           .zahl { font-size: 0.8em; opacity: 0.8; margin-left: 3px; }
           ol.stapel { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2px; max-width: 12em; }
           ol.stapel li {

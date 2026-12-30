@@ -158,9 +158,10 @@ class OopWahrheitstabelle extends HTMLElement {
 
   async ladeZustand() {
     const id = this.getAttribute("id");
-    if (!id || typeof store === "undefined") return;
+    const db = window.hyperbook?.store?.db;
+    if (!id || !db) return;
     try {
-      const daten = await store.custom.get(id);
+      const daten = await db.custom.get(id);
       if (daten) this.eingaben = JSON.parse(daten.payload).eingaben || {};
     } catch (fehler) {
       console.error("Zustand von oop-wahrheitstabelle konnte nicht geladen werden:", fehler);
@@ -169,9 +170,10 @@ class OopWahrheitstabelle extends HTMLElement {
 
   async speichereZustand() {
     const id = this.getAttribute("id");
-    if (!id || typeof store === "undefined") return;
+    const db = window.hyperbook?.store?.db;
+    if (!id || !db) return;
     try {
-      await store.custom.put({ id, payload: JSON.stringify({ eingaben: this.eingaben }) });
+      await db.custom.put({ id, payload: JSON.stringify({ eingaben: this.eingaben }) });
     } catch (fehler) {
       console.error("Zustand von oop-wahrheitstabelle konnte nicht gespeichert werden:", fehler);
     }
@@ -319,7 +321,7 @@ class OopWahrheitstabelle extends HTMLElement {
           background: var(--color-background, white); color: var(--color-text, black);
         }
         .w-knopf.aktiv {
-          background: var(--color-brand, #007864);
+          background: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black));
           color: var(--color-background, #fff);
           border-color: var(--color-brand, #007864);
         }
@@ -329,13 +331,13 @@ class OopWahrheitstabelle extends HTMLElement {
         }
         td.kurz { font-size: 0.82em; }
         td.kurz .alle { opacity: 0.5; }
-        td.kurz .uebersprungen { color: #b45309; font-weight: 600; font-family: ui-monospace, monospace; }
+        td.kurz .uebersprungen { color: color-mix(in srgb, #b45309 55%, var(--color-text, black)); font-weight: 600; font-family: ui-monospace, monospace; }
 
         .knopfleiste { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 10px; }
         .btn {
           padding: 7px 13px; border: none; border-radius: 6px; cursor: pointer;
           font-size: 0.9em; font-weight: bold;
-          background: var(--color-brand, #007864); color: var(--color-background, #fff);
+          background: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black)); color: var(--color-background, #fff);
         }
         .btn.sekundaer { background: #6b7280; color: #fff; }
         .rueckmeldung { font-size: 0.9em; border-radius: 8px; }

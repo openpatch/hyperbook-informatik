@@ -262,7 +262,7 @@ class KiKonfusionsmatrix extends HTMLElement {
           font-weight: bold;
           min-width: 3em;
           text-align: right;
-          color: var(--color-brand, #007864);
+          color: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black));
           font-variant-numeric: tabular-nums;
         }
 
@@ -280,13 +280,13 @@ class KiKonfusionsmatrix extends HTMLElement {
           appearance: none;
           width: 20px; height: 20px;
           border-radius: 50%;
-          background: var(--color-brand, #007864);
+          background: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black));
           cursor: pointer;
         }
         input[type="range"]::-moz-range-thumb {
           width: 20px; height: 20px;
           border-radius: 50%;
-          background: var(--color-brand, #007864);
+          background: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black));
           cursor: pointer;
           border: none;
         }
@@ -382,7 +382,7 @@ class KiKonfusionsmatrix extends HTMLElement {
         .kennzahl .ergebnis {
           font-weight: 700;
           font-size: 1.15em;
-          color: var(--color-brand, #007864);
+          color: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black));
           font-variant-numeric: tabular-nums;
         }
         .kennzahl .formel {

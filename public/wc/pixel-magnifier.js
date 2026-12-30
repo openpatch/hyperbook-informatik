@@ -85,7 +85,7 @@ class PixelMagnifier extends HTMLElement {
           width: 20px;
           height: 20px;
           border-radius: 50%;
-          background: var(--color-brand, #007864);
+          background: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black));
           cursor: pointer;
         }
 
@@ -93,7 +93,7 @@ class PixelMagnifier extends HTMLElement {
           width: 20px;
           height: 20px;
           border-radius: 50%;
-          background: var(--color-brand, #007864);
+          background: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black));
           cursor: pointer;
           border: none;
         }

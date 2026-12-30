@@ -34,9 +34,10 @@ class KiBigramm extends HTMLElement {
 
   async ladeZustand() {
     const id = this.getAttribute("id");
-    if (!id || typeof store === "undefined") return;
+    const db = window.hyperbook?.store?.db;
+    if (!id || !db) return;
     try {
-      const daten = await store.custom.get(id);
+      const daten = await db.custom.get(id);
       if (!daten) return;
       const zustand = JSON.parse(daten.payload);
       if (typeof zustand.korpus === "string") this.korpus = zustand.korpus;
@@ -48,9 +49,10 @@ class KiBigramm extends HTMLElement {
 
   async speichereZustand() {
     const id = this.getAttribute("id");
-    if (!id || typeof store === "undefined") return;
+    const db = window.hyperbook?.store?.db;
+    if (!id || !db) return;
     try {
-      await store.custom.put({
+      await db.custom.put({
         id: id,
         payload: JSON.stringify({ korpus: this.korpus, sauber: this.sauber }),
       });
@@ -242,7 +244,7 @@ class KiBigramm extends HTMLElement {
             const anzahl = this.haeufigkeit[i][j];
             const p = summe > 0 ? anzahl / summe : 0;
             return `<td class="zelle ${anzahl > 0 ? "gefuellt" : ""}"
-                        style="${anzahl > 0 ? `background:var(--color-nav, #f5f5f5);background:color-mix(in srgb, var(--color-brand, #007864) ${Math.round(p * 70) + 12}%, transparent)` : ""}"
+                        style="${anzahl > 0 ? `background:var(--color-nav, #f5f5f5);background:color-mix(in srgb, var(--color-brand, #007864) ${Math.round(p * 28) + 12}%, transparent)` : ""}"
                         title="${this.sicher(t)} → ${this.sicher(this.vokabular[j])}: ${anzahl}×${summe > 0 ? " = " + this.prozent(p) : ""}">${anzahl || ""}</td>`;
           })
           .join("");
@@ -416,7 +418,7 @@ class KiBigramm extends HTMLElement {
         button { cursor: pointer; }
         button:hover { border-color: var(--color-brand, #007864); }
         .schritt {
-          background: var(--color-brand, #007864);
+          background: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black));
           color: var(--color-background, white);
           border-color: var(--color-brand, #007864);
           font-weight: bold;
@@ -447,7 +449,7 @@ class KiBigramm extends HTMLElement {
           font-weight: bold;
         }
         .chip.neu {
-          background: var(--color-brand, #007864);
+          background: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black));
           color: var(--color-background, white);
           border-color: var(--color-brand, #007864);
           font-weight: bold;
@@ -480,8 +482,8 @@ class KiBigramm extends HTMLElement {
         .dreh { white-space: nowrap; font-size: 0.92em; }
         .ecke { font-weight: normal; font-size: 0.85em; opacity: 0.7; white-space: nowrap; }
         .zeilen-kopf { cursor: pointer; text-align: right; white-space: nowrap; }
-        .zeilen-kopf:hover { color: var(--color-brand, #007864); }
-        tr.gewaehlt .zeilen-kopf { color: var(--color-brand, #007864); }
+        .zeilen-kopf:hover { color: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black)); }
+        tr.gewaehlt .zeilen-kopf { color: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black)); }
         tr.gewaehlt td { outline: 1px solid var(--color-brand, #007864); }
         .zelle { min-width: 2.2em; }
         .summe { opacity: 0.7; }
@@ -506,7 +508,7 @@ class KiBigramm extends HTMLElement {
         .balken {
           display: block;
           height: 100%;
-          background: var(--color-brand, #007864);
+          background: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black));
         }
         .balken-wert { font-variant-numeric: tabular-nums; opacity: 0.85; }
       </style>

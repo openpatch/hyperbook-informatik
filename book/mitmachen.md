@@ -339,3 +339,231 @@ Darauf ist außerdem zu achten:
 - Klassen aus Bibliotheken brauchen in **jeder** Datei ihren `import` (`org.openpatch.scratch.…`, `nrw.…`, `org.junit.jupiter.api.…`).
 - **Tests** stehen in einer eigenen Datei und prüfen Klassen aus eigenen Dateien. Klassen in der Datei mit `void main()` kann JUnit nicht erzeugen.
 - Threads wechseln im Browser nur an Wartestellen wie `Thread.sleep`.
+
+## Web Components
+
+Eine **Web Component** ist ein eigenes HTML-Element mit eigenem Verhalten, zum Beispiel `<pixel-editor>`. Alle vorhandenen stehen mit Beispiel auf der Seite [Web Components](/wc). Sieh dort zuerst nach: Oft reicht eine vorhandene Komponente mit anderen Attributen. Auch die [Elemente von Hyperbook](https://hyperbook.openpatch.org/elements) decken vieles ab, etwa Quizfragen mit `multievent` und Programmierbereiche mit `codebude`.
+
+Eine eigene Komponente lohnt sich, wenn Lernende etwas **verändern und dabei beobachten** sollen, das ein Bild oder ein Text nicht zeigen kann.
+
+### Schritt für Schritt
+
+1. **Datei anlegen:** `public/wc/<name>.js`. Der Name besteht aus Kleinbuchstaben und enthält mindestens einen Bindestrich, zum Beispiel `bit-muster`. Datei und Element heißen gleich.
+2. **Komponente schreiben**, am besten ausgehend von der Vorlage unten.
+3. **Auf der Seite einbinden**, auf der sie gebraucht wird.
+4. **In `book/wc.md` eintragen:** das Skript im Frontmatter, dazu ein Abschnitt mit kurzer Beschreibung, Attributtabelle, Beispielcode und lebendem Beispiel.
+5. **Prüfen**, und zwar in allen vier Ansichten der [Checkliste](#checkliste-vor-dem-commit).
+
+### Vorlage
+
+Die Komponente zeigt ein Byte, dessen Bits sich umschalten lassen. Sie enthält alles, was die folgenden Abschnitte erklären.
+
+```js title="public/wc/bit-muster.js"
+// Bit-Muster: ein Byte zum Umschalten, mit dem passenden Dezimalwert.
+{
+  class BitMuster extends HTMLElement {
+    constructor() {
+      super();
+      this.attachShadow({ mode: "open" });
+      this.bits = Array(8).fill(0);
+    }
+
+    async connectedCallback() {
+      if (this.bereit) return; // wurde nur im Dokument verschoben
+      this.bereit = true;
+      await this.lade();
+      this.baue();
+      this.zeige();
+    }
+
+    // --- Speicher -------------------------------------------------------
+    get tabelle() {
+      return window.hyperbook?.store?.db?.custom;
+    }
+
+    async lade() {
+      if (!this.id || !this.tabelle) return;
+      try {
+        const zeile = await this.tabelle.get(this.id);
+        if (!zeile) return;
+        const { bits } = JSON.parse(zeile.payload);
+        const passt = Array.isArray(bits) && bits.length === 8 && bits.every((b) => b === 0 || b === 1);
+        if (passt) this.bits = bits;
+      } catch (fehler) {
+        console.warn("bit-muster: Stand nicht lesbar", fehler);
+      }
+    }
+
+    async speichere() {
+      if (!this.id || !this.tabelle) return;
+      try {
+        await this.tabelle.put({ id: this.id, payload: JSON.stringify({ version: 1, bits: this.bits }) });
+      } catch (fehler) {
+        console.warn("bit-muster: Stand nicht gespeichert", fehler);
+      }
+    }
+
+    // --- Darstellung ----------------------------------------------------
+    baue() {
+      this.shadowRoot.innerHTML = `
+        <style>
+          :host { display: block; container-type: inline-size; margin: 1rem 0; color: var(--color-text, black); }
+          * { box-sizing: border-box; }
+          .rahmen { padding: 12px; border: 1px solid var(--color-spacer, #a4a4a4); border-radius: 8px; background: var(--color-nav, #f5f5f5); }
+          .titel, output { display: block; overflow-wrap: anywhere; }
+          .bits { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 8px; margin: 12px 0; }
+          button { min-height: 44px; border: 2px solid var(--color-brand, #ba7720); border-radius: 6px; background: var(--color-background, white); color: var(--color-text, black); font: bold 1.25rem monospace; cursor: pointer; }
+          button[aria-pressed="true"] { background: color-mix(in srgb, var(--color-brand, #ba7720) 80%, var(--color-text, black)); color: var(--color-background, white); }
+          button:focus-visible { outline: 3px solid var(--color-text, black); outline-offset: 2px; }
+          @container (max-width: 420px) { .bits { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+        </style>
+        <div class="rahmen">
+          <span class="titel"></span>
+          <div class="bits" role="group" aria-label="Bits"></div>
+          <output></output>
+        </div>`;
+      // Fremder Text kommt über textContent hinein, nie über innerHTML.
+      this.shadowRoot.querySelector(".titel").textContent = this.getAttribute("titel") ?? "Schalte die Bits um.";
+      this.knoepfe = this.bits.map((_, i) => {
+        const knopf = document.createElement("button");
+        knopf.type = "button";
+        knopf.setAttribute("aria-label", `Bit mit dem Stellenwert ${2 ** (7 - i)}`);
+        knopf.addEventListener("click", () => {
+          this.bits[i] = 1 - this.bits[i];
+          this.zeige();
+          this.speichere(); // nur hier: nach einer Eingabe
+        });
+        return knopf;
+      });
+      this.shadowRoot.querySelector(".bits").append(...this.knoepfe);
+    }
+
+    zeige() {
+      this.knoepfe.forEach((knopf, i) => {
+        knopf.textContent = this.bits[i];
+        knopf.setAttribute("aria-pressed", String(this.bits[i] === 1));
+      });
+      this.shadowRoot.querySelector("output").textContent = `Dezimalwert: ${parseInt(this.bits.join(""), 2)}`;
+    }
+  }
+
+  if (!customElements.get("bit-muster")) customElements.define("bit-muster", BitMuster);
+}
+```
+
+- **Die ganze Datei steht in einem Block `{ … }`.** Alle Skripte einer Seite teilen sich den globalen Bereich. Zwei Dateien mit `const farben` am Anfang würden sich sonst gegenseitig lahmlegen.
+- **Das Shadow DOM** (`attachShadow`) trennt die Gestaltung vom Rest des Buches.
+- **Attribute** heißen deutsch (`titel`, `aufgabe`) und haben einen sinnvollen Standardwert.
+- **Keine fremden Server:** Schriften, Bilder und Bibliotheken liegen im Buch. Es soll auch ohne Internet funktionieren und keine Daten weitergeben.
+- **Texte** sprechen Lernende mit „du“ an.
+
+### Einbinden
+
+Das Skript steht im Frontmatter der Seite, das Element im Text:
+
+```md
+---
+name: Bits und Bytes
+scripts:
+  - /wc/bit-muster.js
+---
+
+<bit-muster id="daten-bits-muster-1" titel="Stelle die Zahl 42 ein."></bit-muster>
+```
+
+:::alert{warn}
+Das **Öffnungs-Tag muss vollständig in einer Zeile** stehen, und zwischen Öffnungs- und Schluss-Tag darf **keine Leerzeile** vorkommen. Sonst behandelt Markdown den Rest als normalen Text. Steht Quelltext im Element, schreibe `&lt;` statt `<`.
+:::
+
+### Den Stand speichern
+
+Der Hyperbook-Store ist eine Datenbank im Browser. Für eigene Komponenten gibt es darin die Tabelle `custom` mit den Feldern `id` und `payload` (ein JSON-Text). Was dort liegt, gehört automatisch zum **Export, Import und Zurücksetzen** des Buches und wird bei angemeldeten Lernenden mit **Hyperbook Cloud** abgeglichen. Verwende deshalb nicht `localStorage`: Das alles würde dort fehlen.
+
+```js
+const tabelle = window.hyperbook?.store?.db?.custom;
+await tabelle.put({ id: "daten-bits-muster-1", payload: JSON.stringify({ version: 1, bits }) });
+const zeile = await tabelle.get("daten-bits-muster-1"); // undefined, wenn noch nichts gespeichert ist
+```
+
+- **Der Zugriff heißt `hyperbook.store.db.custom`.** In älteren Komponenten steht noch `store.custom`. Dieses globale `store` gibt es nicht mehr; wer den Code übernimmt, speichert nichts und bekommt keine Fehlermeldung.
+- **Die `id` ist im ganzen Buch eindeutig und bleibt für immer.** Beginne sie mit dem Permaid der Seite. Ändert sich die `id`, ist die Arbeit der Lernenden weg. Auch das Beispiel in `wc.md` braucht eine eigene.
+- **Speichere nur nach einer Eingabe, nie beim Laden.** Sonst gilt der leere Anfangszustand als neue Arbeit und kann den Stand von einem anderen Gerät verdrängen.
+- **Bei Textfeldern und Reglern** speichere erst nach einer kurzen Pause (etwa 300 ms), nicht bei jedem Tastendruck.
+- **Prüfe, was du lädst.** Der Stand kann aus einer älteren Fassung stammen. Die `version` hilft dir, ihn später umzuwandeln.
+- **Ohne `id` oder ohne Store** muss die Komponente trotzdem laufen, dann eben ohne Speichern.
+- **Speichere nur den Stand der Aufgabe**, keine Namen oder andere persönliche Daten.
+
+### Heller und dunkler Modus
+
+Nimm die Farben des Buches als CSS-Variablen. Sie wirken auch im Shadow DOM und wechseln von selbst mit dem Modus.
+
+| Variable | Wofür |
+| --- | --- |
+| `--color-background` | Hintergrund der Seite |
+| `--color-text` | Text |
+| `--color-nav` | leicht abgesetzte Flächen |
+| `--color-spacer` | Rahmen und Trennlinien |
+| `--color-brand` | Hervorhebung, aktive Knöpfe |
+
+- **Setze Hintergrund und Textfarbe immer zusammen.** Ist nur eine von beiden fest, wird der Text in einem der Modi unlesbar.
+- **Frage nicht `prefers-color-scheme` ab.** Das Buch hat einen eigenen Umschalter, der vom System abweichen kann.
+- **Auf einem `<canvas>`** wechseln die Farben nicht von selbst. Lies sie mit `getComputedStyle(this).getPropertyValue("--color-text")` und zeichne neu, wenn `document` das Ereignis `colorschemechange` meldet.
+
+### Auf den Kontrast achten
+
+Der Kontrast sagt, wie deutlich sich Text von seinem Hintergrund abhebt. Er reicht von 1 : 1 (unsichtbar) bis 21 : 1 (Schwarz auf Weiß). Im Klassenraum mit Beamer oder auf dem Handy in der Sonne geht davon noch viel verloren.
+
+:::snippet{#merken}
+**Text braucht mindestens 4,5 : 1**, große Schrift (ab 24 Pixel, fett ab 19 Pixel) mindestens 3 : 1. Das gilt in **beiden** Modi und für **jeden** Zustand: aktiv, ausgewählt, richtig, falsch und beim Darüberfahren.
+:::
+
+- **Die Markenfarbe allein reicht nicht.** Weiß auf `--color-brand` erreicht im hellen Modus nur 3,7 : 1. Mische sie deshalb mit der Textfarbe. Dann wird sie im hellen Modus dunkler und im dunklen heller:
+
+```css
+.knopf {
+  background: color-mix(in srgb, var(--color-brand, #ba7720) 80%, var(--color-text, black));
+  color: var(--color-background, white);
+}
+```
+
+- **Auf die Markenfarbe gehört Text in `--color-background`**, nicht in Weiß und nicht in `--color-brand-text`. Beide sind im dunklen Modus kaum oder gar nicht zu sehen, weil die Markenfarbe dort hell ist.
+- **Eigene Schriftfarben** wie Rot für „falsch“ mischst du genauso: `color-mix(in srgb, #b91c1c 55%, var(--color-text, black))`.
+- **Weiß auf Grün, Orange oder Rot** geht nur mit dunklen Tönen, etwa `#047857`, `#b45309` und `#b91c1c`. Helle Töne wie `#10b981` erreichen nur 2,5 : 1.
+- **Vorsicht mit `opacity`** bei Text: Sie senkt den Kontrast zusätzlich.
+- **Zeige Bedeutung nie allein über Farbe**, sondern zusätzlich über ein Zeichen oder ein Wort.
+
+**So misst du:** Untersuche den Text in den Entwicklerwerkzeugen von Chrome oder Edge und klicke bei `color` auf das Farbfeld. Dort steht das Kontrastverhältnis. In Firefox zeigt es der Tab *Barrierefreiheit*. Bei Farbverläufen und halb durchsichtigen Flächen prüfe die ungünstigste Stelle.
+
+### Desktop und Handy
+
+- **Nichts darf breiter sein als die Seite.** Nimm `max-width: 100%` und `minmax(0, 1fr)` statt fester Breiten. Was breit sein muss, etwa eine Tabelle, bekommt einen eigenen Kasten mit `overflow-x: auto`.
+- **Richte dich nach dem Platz der Komponente, nicht nach dem Fenster:** `@container` statt `@media`. Die Komponente kann auch auf einem großen Bildschirm in einer schmalen Spalte stehen.
+- **Knöpfe sind rund 44 Pixel hoch**, damit man sie mit dem Finger trifft.
+- **Alles geht ohne Maus.** Was beim Darüberfahren erscheint, muss auch beim Antippen erscheinen. Zum Ziehen nimm Pointer-Events statt Maus-Events, und biete zusätzlich einen Weg über Antippen oder Tasten an.
+- **Alles geht mit der Tastatur.** Nimm echte `<button>`- und `<input>`-Elemente und lass den Fokus sichtbar.
+- **Bewegung** entfällt, wenn `matchMedia("(prefers-reduced-motion: reduce)").matches` wahr ist.
+
+### Checkliste vor dem Commit
+
+Starte das Buch mit `npx hyperbook dev` und öffne die Seite. Die Handyansicht bekommst du in den Entwicklerwerkzeugen des Browsers (F12) über das Symbol für Mobilgeräte, Breite **390 Pixel**. Den Modus wechselst du mit dem Umschalter oben im Buch.
+
+| | hell | dunkel |
+| --- | --- | --- |
+| **Desktop** (1280 Pixel) | prüfen | prüfen |
+| **Handy** (390 Pixel) | prüfen | prüfen |
+
+In **jeder** der vier Ansichten:
+
+- [ ] Jeder Text ist lesbar, auch auf Knöpfen, in Eingabefeldern und in Rückmeldungen. Der [Kontrast](#auf-den-kontrast-achten) beträgt mindestens 4,5 : 1.
+- [ ] Nichts überlappt, nichts ist abgeschnitten, und die Seite lässt sich nicht seitwärts schieben.
+- [ ] Alle Zustände stimmen: Anfang, mittendrin, richtig, falsch, zurückgesetzt.
+
+Dazu einmal:
+
+- [ ] Wechsel des Modus bei geöffneter Seite: Alle Farben ziehen mit.
+- [ ] Bedienung nur mit der Tastatur und nur mit Antippen.
+- [ ] Etwas ändern, Seite neu laden: Der Stand ist noch da.
+- [ ] Seite in einem privaten Fenster öffnen, nichts anklicken: In den Entwicklerwerkzeugen steht unter *IndexedDB → Hyperbook → custom* noch kein Eintrag.
+- [ ] Zwei Exemplare auf einer Seite stören sich nicht.
+- [ ] Die Konsole zeigt keine Fehler, auch nicht auf der Seite [Web Components](/wc), die alle Skripte zugleich lädt.
+- [ ] `npx hyperbook build` läuft ohne Fehler durch.

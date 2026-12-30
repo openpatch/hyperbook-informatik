@@ -15,7 +15,7 @@ class BinaerShift extends HTMLElement {
     this.bits = this.aufBits(isNaN(startWert) ? 0 : startWert);
     this.letzteAktion = null;
     await this.ladeZustand();
-    if (this.zielModus && this.zielWert === null) this.neueAufgabe();
+    if (this.zielModus && this.zielWert == null) this.neueAufgabe();
     this.render();
   }
 
@@ -99,9 +99,10 @@ class BinaerShift extends HTMLElement {
 
   async ladeZustand() {
     const id = this.getAttribute("id");
-    if (!id || typeof store === "undefined") return;
+    const db = window.hyperbook?.store?.db;
+    if (!id || !db) return;
     try {
-      const data = await store.custom.get(id);
+      const data = await db.custom.get(id);
       if (!data) return;
       const z = JSON.parse(data.payload);
       if (Array.isArray(z.bits) && z.bits.length === this.anzahl) this.bits = z.bits;
@@ -119,9 +120,10 @@ class BinaerShift extends HTMLElement {
 
   async speichereZustand() {
     const id = this.getAttribute("id");
-    if (!id || typeof store === "undefined") return;
+    const db = window.hyperbook?.store?.db;
+    if (!id || !db) return;
     try {
-      await store.custom.put({
+      await db.custom.put({
         id,
         payload: JSON.stringify({
           bits: this.bits,
@@ -192,19 +194,19 @@ class BinaerShift extends HTMLElement {
           background: var(--color-background, #fff); color: var(--color-text, #000);
           cursor: pointer; font: inherit; touch-action: manipulation;
         }
-        .karte.an { border-color: var(--color-brand, #ba7720); background: var(--color-brand, #ba7720); color: var(--color-brand-text, #fff); }
+        .karte.an { border-color: var(--color-brand, #ba7720); background: color-mix(in srgb, var(--color-brand, #ba7720) 80%, var(--color-text, black)); color: var(--color-background, white); }
         .karte:disabled { cursor: default; }
         .werte { font-size: 0.72em; opacity: 0.65; height: 20px; display: flex; align-items: flex-end; justify-content: center; }
         .summe { grid-column: 1 / -1; padding-top: 8px; font-size: 0.9em; }
         .knoepfe { display: flex; gap: 10px; justify-content: center; margin-top: 14px; flex-wrap: wrap; align-items: center; }
         .knopf {
           border: none; border-radius: 6px; padding: 8px 16px; cursor: pointer; font: inherit;
-          background: var(--color-brand, #ba7720); color: var(--color-brand-text, #fff);
+          background: color-mix(in srgb, var(--color-brand, #ba7720) 80%, var(--color-text, black)); color: var(--color-background, white);
         }
         .knopf.zweit { background: var(--color-spacer, #a4a4a4); color: var(--color-text, #000); }
         .knopf.richtung { font-family: monospace; font-size: 1.1em; min-width: 84px; }
         .meldung { text-align: center; margin-top: 12px; }
-        .meldung.ok { color: #15803d; }
+        .meldung.ok { color: color-mix(in srgb, #15803d 55%, var(--color-text, black)); }
         .meldung.verlust { color: #b91c1c; }
         .hinweis { text-align: center; font-size: 0.85em; opacity: 0.75; margin-bottom: 10px; }
         @media (max-width: 520px) {

@@ -51,9 +51,10 @@ class OopWertetabelle extends HTMLElement {
 
   async ladeZustand() {
     const id = this.getAttribute("id");
-    if (!id || typeof store === "undefined") return;
+    const db = window.hyperbook?.store?.db;
+    if (!id || !db) return;
     try {
-      const daten = await store.custom.get(id);
+      const daten = await db.custom.get(id);
       if (daten) {
         const z = JSON.parse(daten.payload);
         if (Array.isArray(z.eingaben) && z.eingaben.length > 0) this.eingaben = z.eingaben;
@@ -65,9 +66,10 @@ class OopWertetabelle extends HTMLElement {
 
   async speichereZustand() {
     const id = this.getAttribute("id");
-    if (!id || typeof store === "undefined") return;
+    const db = window.hyperbook?.store?.db;
+    if (!id || !db) return;
     try {
-      await store.custom.put({ id, payload: JSON.stringify({ eingaben: this.eingaben }) });
+      await db.custom.put({ id, payload: JSON.stringify({ eingaben: this.eingaben }) });
     } catch (fehler) {
       console.error("Zustand von oop-wertetabelle konnte nicht gespeichert werden:", fehler);
     }
@@ -245,7 +247,7 @@ class OopWertetabelle extends HTMLElement {
         .btn {
           padding: 7px 13px; border: none; border-radius: 6px; cursor: pointer;
           font-size: 0.9em; font-weight: bold;
-          background: var(--color-brand, #007864); color: var(--color-background, #fff);
+          background: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black)); color: var(--color-background, #fff);
         }
         .btn.sekundaer { background: #6b7280; color: #fff; }
         .rueckmeldung { font-size: 0.9em; border-radius: 8px; }

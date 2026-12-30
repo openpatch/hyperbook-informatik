@@ -20,10 +20,11 @@ class CardMatching extends HTMLElement {
 
   async loadState() {
     const id = this.getAttribute("id");
-    if (!id || typeof store === "undefined") return;
+    const db = window.hyperbook?.store?.db;
+    if (!id || !db) return;
 
     try {
-      const data = await store.custom.get(id);
+      const data = await db.custom.get(id);
       if (data) {
         const state = JSON.parse(data.payload);
         this.cards = state.cards || [];
@@ -36,10 +37,11 @@ class CardMatching extends HTMLElement {
 
   async saveState() {
     const id = this.getAttribute("id");
-    if (!id || typeof store === "undefined") return;
+    const db = window.hyperbook?.store?.db;
+    if (!id || !db) return;
 
     try {
-      await store.custom.put({
+      await db.custom.put({
         id: id,
         payload: JSON.stringify({
           cards: this.cards,
@@ -287,7 +289,7 @@ class CardMatching extends HTMLElement {
           position: relative;
           display: block;
           padding: 10px 20px;
-          background: var(--color-brand, #007864);
+          background: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black));
           color: var(--color-background, #fff);
           border: none;
           border-radius: 25px;
@@ -354,8 +356,7 @@ class CardMatching extends HTMLElement {
           border-radius: 15px;
           font-size: 28px;
           font-weight: bold;
-          color: white;
-          text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+          color: #3b2300;
           box-shadow: 0 8px 30px rgba(255, 165, 0, 0.5);
           z-index: 2000;
           display: none;
@@ -540,7 +541,6 @@ class CardMatching extends HTMLElement {
     });
 
     this.updateConnections();
-    this.saveState();
   }
 
   updateConnections() {
@@ -791,6 +791,7 @@ class CardMatching extends HTMLElement {
       }
 
       this.draggedCard = null;
+      if (this.wasDragging) this.saveState();
     };
 
     // Loslassen auch außerhalb des Spielfelds beendet das Ziehen – sonst klebt die Karte
@@ -898,6 +899,7 @@ class CardMatching extends HTMLElement {
     });
 
     this.updateCards();
+    this.saveState();
 
     if (this.cards.length === 0) {
       const message = this.shadowRoot.getElementById("message");
@@ -917,6 +919,7 @@ class CardMatching extends HTMLElement {
         });
         this.connections = correctConnections;
         this.updateCards();
+        this.saveState();
       }, 3000);
     }
   }
@@ -950,6 +953,7 @@ class CardMatching extends HTMLElement {
     this.cards = [];
     this.parseCards();
     this.updateCards();
+    this.saveState();
   }
 }
 

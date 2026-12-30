@@ -291,7 +291,7 @@ class OopNebenlaeufig extends HTMLElement {
         .gemeinsam-name { font-family: ui-monospace, monospace; font-size: 0.95em; }
         .gemeinsam-wert {
           font-size: 1.7em; font-weight: 700;
-          color: var(--color-brand, #007864); font-variant-numeric: tabular-nums;
+          color: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black)); font-variant-numeric: tabular-nums;
         }
 
         .faeden { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 12px; }
@@ -309,7 +309,7 @@ class OopNebenlaeufig extends HTMLElement {
           gap: 8px; flex-wrap: wrap;
         }
         .faden-name { font-weight: 700; font-size: 0.92em; }
-        .sperre-marke { font-size: 0.74em; font-weight: 700; color: var(--color-brand, #007864); }
+        .sperre-marke { font-size: 0.74em; font-weight: 700; color: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black)); }
         .sperre-marke.wartet { color: #b45309; }
         .register {
           display: flex; align-items: center; justify-content: space-between;
@@ -337,7 +337,7 @@ class OopNebenlaeufig extends HTMLElement {
         .btn {
           padding: 7px 12px; border: none; border-radius: 6px; cursor: pointer;
           font-size: 0.86em; font-weight: bold;
-          background: var(--color-brand, #007864); color: var(--color-background, #fff);
+          background: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black)); color: var(--color-background, #fff);
         }
         .btn.sekundaer { background: #6b7280; color: #fff; }
         .btn:disabled { opacity: 0.45; cursor: not-allowed; }
@@ -361,7 +361,7 @@ class OopNebenlaeufig extends HTMLElement {
         .zeile .marke {
           font-weight: 700; font-size: 0.85em; padding: 1px 7px; border-radius: 10px; color: #fff;
         }
-        .zeile .marke-A { background: var(--color-brand, #007864); color: var(--color-background, #fff); }
+        .zeile .marke-A { background: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black)); color: var(--color-background, #fff); }
         .zeile .marke-B { background: #b45309; }
         .zeile .stand { margin-left: auto; font-size: 0.92em; }
         .zeile.leer { opacity: 0.6; background: transparent; padding: 0; }

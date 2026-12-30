@@ -638,7 +638,7 @@ class OopSortierung extends HTMLElement {
         .kopf .modus { font-size: 0.82em; opacity: 0.7; }
         .zaehler { display: flex; gap: 14px; font-size: 0.85em; }
         .zaehler strong {
-          color: var(--color-brand, #007864);
+          color: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black));
           font-variant-numeric: tabular-nums;
         }
 
@@ -656,7 +656,7 @@ class OopSortierung extends HTMLElement {
           display: inline-flex; align-items: center; justify-content: center;
           min-width: 32px; padding: 2px 8px; border-radius: 6px;
           font-weight: 700;
-          background: var(--color-brand, #007864);
+          background: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black));
           color: var(--color-background, #fff);
         }
         .feld {
@@ -676,12 +676,13 @@ class OopSortierung extends HTMLElement {
           transition: height 0.25s ease, background 0.15s ease;
           border: 2px solid transparent;
         }
-        .balken .wert { font-size: 0.8em; font-weight: 700; color: #fff; }
-        .balken.fixiert { background: var(--color-sync-ok, #15803d); }
+        .balken .wert { font-size: 0.8em; font-weight: 700; color: var(--color-text, black); }
+        .balken.fixiert .wert, .balken.hervor .wert { color: #fff; }
+        .balken.fixiert { background: #15803d; }
         .balken.hervor { background: #b45309; }
         .balken.gewaehlt { border-color: var(--color-text, black); }
         .balken.minimum { border-color: var(--color-text, black); border-style: dashed; }
-        .balken.pivot { background: var(--color-brand, #007864); }
+        .balken.pivot { background: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black)); }
         .balken.pivot .wert { color: var(--color-background, #fff); }
         .balken.ausserhalb { opacity: 0.35; }
         .balken.luecke {
@@ -707,7 +708,7 @@ class OopSortierung extends HTMLElement {
         .btn {
           padding: 8px 14px; border: none; border-radius: 6px; cursor: pointer;
           font-size: 0.95em; font-weight: bold;
-          background: var(--color-brand, #007864); color: var(--color-background, #fff);
+          background: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black)); color: var(--color-background, #fff);
         }
         .btn.klein { padding: 6px 12px; font-size: 0.88em; }
         .btn.sekundaer { background: #6b7280; color: #fff; }

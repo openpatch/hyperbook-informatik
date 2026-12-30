@@ -20,10 +20,11 @@ class RockPaperScissors extends HTMLElement {
 
   async loadState() {
     const id = this.getAttribute("id");
-    if (!id || typeof store === "undefined") return;
+    const db = window.hyperbook?.store?.db;
+    if (!id || !db) return;
 
     try {
-      const data = await store.custom.get(id);
+      const data = await db.custom.get(id);
       if (data) {
         const state = JSON.parse(data.payload);
         this.playerScore = state.playerScore || 0;
@@ -37,10 +38,11 @@ class RockPaperScissors extends HTMLElement {
 
   async saveState() {
     const id = this.getAttribute("id");
-    if (!id || typeof store === "undefined") return;
+    const db = window.hyperbook?.store?.db;
+    if (!id || !db) return;
 
     try {
-      await store.custom.put({
+      await db.custom.put({
         id: id,
         payload: JSON.stringify({
           playerScore: this.playerScore,
@@ -277,7 +279,7 @@ class RockPaperScissors extends HTMLElement {
         }
 
         .container {
-          background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+          background: linear-gradient(135deg, #4a5bc4 0%, #6b4394 100%);
           border-radius: 15px;
           padding: 30px;
           box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
@@ -286,15 +288,15 @@ class RockPaperScissors extends HTMLElement {
         }
 
         .container.result-bg-win {
-          background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+          background: linear-gradient(135deg, #047857 0%, #065f46 100%);
         }
 
         .container.result-bg-lose {
-          background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%);
+          background: linear-gradient(135deg, #b91c1c 0%, #991b1b 100%);
         }
 
         .container.result-bg-tie {
-          background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+          background: linear-gradient(135deg, #b45309 0%, #92400e 100%);
         }
 
         h1 {
@@ -580,7 +582,7 @@ class RockPaperScissors extends HTMLElement {
         .history-header {
           font-size: 1.2em;
           font-weight: bold;
-          color: var(--color-brand, #007864);
+          color: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black));
           margin-bottom: 15px;
           text-align: center;
         }

@@ -456,9 +456,10 @@ class OopContainerterminal extends HTMLElement {
 
   async ladeZustand() {
     const id = this.getAttribute("id");
-    if (!id || typeof store === "undefined") return;
+    const db = window.hyperbook?.store?.db;
+    if (!id || !db) return;
     try {
-      const daten = await store.custom.get(id);
+      const daten = await db.custom.get(id);
       if (!daten) return;
       const p = JSON.parse(daten.payload);
       this.bestes = p.bestes ?? null;
@@ -473,10 +474,11 @@ class OopContainerterminal extends HTMLElement {
 
   async speichereZustand() {
     const id = this.getAttribute("id");
-    if (!id || typeof store === "undefined") return;
+    const db = window.hyperbook?.store?.db;
+    if (!id || !db) return;
     try {
       const eigene = this.eigene ? { stapel: this.eigene.stapel, auftrag: this.eigene.auftrag } : null;
-      await store.custom.put({ id, payload: JSON.stringify({ bestes: this.bestes, eigene }) });
+      await db.custom.put({ id, payload: JSON.stringify({ bestes: this.bestes, eigene }) });
     } catch (fehler) {
       console.error("Zustand von oop-containerterminal konnte nicht gespeichert werden:", fehler);
     }
@@ -797,7 +799,7 @@ class OopContainerterminal extends HTMLElement {
         }
         .preise { font-size: 0.82em; opacity: 0.75; }
         .zaehler { display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.95em; }
-        .zaehler strong { color: var(--color-brand, #007864); }
+        .zaehler strong { color: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black)); }
         .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; font-size: 0.9em; }
         .chip {
           padding: 4px 10px; border-radius: 6px;
@@ -905,7 +907,7 @@ class OopContainerterminal extends HTMLElement {
           border: 1px solid var(--color-spacer, #a4a4a4);
           background: var(--color-background, white); color: var(--color-text, black);
         }
-        .btn.haupt { background: var(--color-brand, #007864); color: var(--color-background, #fff); border-color: transparent; }
+        .btn.haupt { background: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black)); color: var(--color-background, #fff); border-color: transparent; }
         .btn[disabled] { opacity: 0.45; cursor: default; }
         .hinweis { font-size: 0.85em; opacity: 0.8; margin-bottom: 8px; }
         .rueckmeldung { padding: 8px 12px; border-radius: 6px; margin-bottom: 10px; }

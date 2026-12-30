@@ -674,7 +674,7 @@ class KiNeuron extends HTMLElement {
           font-weight: bold;
           min-width: 3em;
           text-align: right;
-          color: var(--color-brand, #007864);
+          color: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black));
           font-variant-numeric: tabular-nums;
         }
 
@@ -692,13 +692,13 @@ class KiNeuron extends HTMLElement {
           appearance: none;
           width: 20px; height: 20px;
           border-radius: 50%;
-          background: var(--color-brand, #007864);
+          background: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black));
           cursor: pointer;
         }
         input[type="range"]::-moz-range-thumb {
           width: 20px; height: 20px;
           border-radius: 50%;
-          background: var(--color-brand, #007864);
+          background: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black));
           cursor: pointer;
           border: none;
         }
@@ -725,7 +725,7 @@ class KiNeuron extends HTMLElement {
         button:disabled { opacity: 0.5; cursor: default; }
         button[hidden] { display: none; }
         .weiter {
-          background: var(--color-brand, #007864);
+          background: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black));
           color: var(--color-background, white);
           border-color: var(--color-brand, #007864);
           font-weight: bold;

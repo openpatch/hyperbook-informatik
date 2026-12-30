@@ -392,7 +392,7 @@ class OopKapselung extends HTMLElement {
         .objekt-attribut code { font-family: ui-monospace, monospace; font-size: 0.86em; }
         .attribut-wert {
           font-weight: 700; font-size: 1.25em;
-          color: var(--color-brand, #007864); font-variant-numeric: tabular-nums;
+          color: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black)); font-variant-numeric: tabular-nums;
         }
         .objekt.kaputt .attribut-wert { color: var(--color-sync-error, #b91c1c); }
         .objekt-methoden {

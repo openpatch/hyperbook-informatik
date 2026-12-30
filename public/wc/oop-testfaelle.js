@@ -66,9 +66,10 @@ class OopTestfaelle extends HTMLElement {
 
   async ladeZustand() {
     const id = this.getAttribute("id");
-    if (!id || typeof store === "undefined") return;
+    const db = window.hyperbook?.store?.db;
+    if (!id || !db) return;
     try {
-      const daten = await store.custom.get(id);
+      const daten = await db.custom.get(id);
       if (daten) this.gewaehlt = new Set(JSON.parse(daten.payload).gewaehlt || []);
     } catch (fehler) {
       console.error("Zustand von oop-testfaelle konnte nicht geladen werden:", fehler);
@@ -77,9 +78,10 @@ class OopTestfaelle extends HTMLElement {
 
   async speichereZustand() {
     const id = this.getAttribute("id");
-    if (!id || typeof store === "undefined") return;
+    const db = window.hyperbook?.store?.db;
+    if (!id || !db) return;
     try {
-      await store.custom.put({
+      await db.custom.put({
         id,
         payload: JSON.stringify({ gewaehlt: Array.from(this.gewaehlt) }),
       });
@@ -287,11 +289,11 @@ class OopTestfaelle extends HTMLElement {
           margin-left: auto; font-size: 0.78em; font-weight: 700;
           text-transform: uppercase; letter-spacing: 0.03em;
         }
-        .fall.bestanden .siegel { color: var(--color-sync-ok, #15803d); }
-        .fall.gescheitert .siegel { color: var(--color-sync-error, #b91c1c); }
+        .fall.bestanden .siegel { color: color-mix(in srgb, #15803d 55%, var(--color-text, black)); }
+        .fall.gescheitert .siegel { color: color-mix(in srgb, #b91c1c 55%, var(--color-text, black)); }
         .fall .klasse {
           font-size: 0.78em; padding: 1px 7px; border-radius: 10px;
-          background: var(--color-spacer, #a4a4a4); color: #fff; font-weight: 600;
+          background: var(--color-spacer, #a4a4a4); color: var(--color-text, black); font-weight: 600;
         }
 
         .knopfleiste {
@@ -301,7 +303,7 @@ class OopTestfaelle extends HTMLElement {
         .btn {
           padding: 7px 13px; border: none; border-radius: 6px; cursor: pointer;
           font-size: 0.9em; font-weight: bold;
-          background: var(--color-brand, #007864); color: var(--color-background, #fff);
+          background: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black)); color: var(--color-background, #fff);
         }
         .btn.sekundaer { background: #6b7280; color: #fff; }
 

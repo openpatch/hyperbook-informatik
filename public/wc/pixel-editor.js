@@ -24,17 +24,19 @@ class PixelEditor extends HTMLElement {
 
   async loadState() {
     const id = this.getAttribute("id");
-    if (!id || typeof store === "undefined") return;
+    const db = window.hyperbook?.store?.db;
+    if (!id || !db) return;
 
     try {
-      const data = await store.custom.get(id);
+      const data = await db.custom.get(id);
       if (data) {
         const state = JSON.parse(data.payload);
         this.format = state.format || "P1";
         this.width = state.width || 5;
         this.height = state.height || 5;
         this.maxValue = state.maxValue || 1;
-        this.pixels = state.pixels || [];
+        // JSON kennt kein undefined: fehlende Bildpunkte kommen als null zurück.
+        this.pixels = (state.pixels || []).map((p) => p ?? undefined);
         this.hiddenLines = state.hiddenLines || [];
         this.paddingWidth = state.paddingWidth || 1;
       }
@@ -45,10 +47,11 @@ class PixelEditor extends HTMLElement {
 
   async saveState() {
     const id = this.getAttribute("id");
-    if (!id || typeof store === "undefined") return;
+    const db = window.hyperbook?.store?.db;
+    if (!id || !db) return;
 
     try {
-      await store.custom.put({
+      await db.custom.put({
         id: id,
         payload: JSON.stringify({
           format: this.format,
@@ -566,7 +569,7 @@ class PixelEditor extends HTMLElement {
 
         .format-info {
           font-size: 0.9em;
-          color: #6b7280;
+          color: #4b5563;
           padding: 5px 10px;
           background: #f3f4f6;
           border-radius: 4px;
@@ -662,7 +665,7 @@ class PixelEditor extends HTMLElement {
 
         .btn-secondary {
           font-size: 0.9em;
-          color: #6b7280;
+          color: #4b5563;
           padding: 5px 10px;
           background: #f3f4f6;
           border-radius: 4px;

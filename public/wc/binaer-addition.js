@@ -73,9 +73,10 @@ class BinaerAddition extends HTMLElement {
 
   async ladeZustand() {
     const id = this.getAttribute("id");
-    if (!id || typeof store === "undefined") return;
+    const db = window.hyperbook?.store?.db;
+    if (!id || !db) return;
     try {
-      const data = await store.custom.get(id);
+      const data = await db.custom.get(id);
       if (!data) return;
       const z = JSON.parse(data.payload);
       if (z.a && z.a.length === this.anzahl) {
@@ -95,9 +96,10 @@ class BinaerAddition extends HTMLElement {
 
   async speichereZustand() {
     const id = this.getAttribute("id");
-    if (!id || typeof store === "undefined") return;
+    const db = window.hyperbook?.store?.db;
+    if (!id || !db) return;
     try {
-      await store.custom.put({
+      await db.custom.put({
         id,
         payload: JSON.stringify({
           a: this.a,
@@ -206,12 +208,12 @@ class BinaerAddition extends HTMLElement {
         .knoepfe { display: flex; gap: 10px; justify-content: center; margin-top: 14px; flex-wrap: wrap; align-items: center; }
         .knopf {
           border: none; border-radius: 6px; padding: 8px 16px; cursor: pointer; font: inherit;
-          background: var(--color-brand, #ba7720); color: var(--color-brand-text, #fff);
+          background: color-mix(in srgb, var(--color-brand, #ba7720) 80%, var(--color-text, black)); color: var(--color-background, white);
         }
         .knopf.zweit { background: var(--color-spacer, #a4a4a4); color: var(--color-text, #000); }
         .meldung { text-align: center; margin-top: 12px; }
-        .meldung.ok { color: #15803d; }
-        .meldung.falsch { color: #b91c1c; }
+        .meldung.ok { color: color-mix(in srgb, #15803d 55%, var(--color-text, black)); }
+        .meldung.falsch { color: color-mix(in srgb, #b91c1c 55%, var(--color-text, black)); }
         .hinweis { text-align: center; font-size: 0.85em; opacity: 0.75; margin-bottom: 10px; }
         .frage { display: flex; gap: 8px; align-items: center; justify-content: center; margin-top: 10px; flex-wrap: wrap; }
         @media (max-width: 480px) {

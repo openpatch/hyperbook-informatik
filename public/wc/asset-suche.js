@@ -115,7 +115,7 @@ class AssetSuche extends HTMLElement {
         .bereiche button, .mehr { border: 1px solid var(--color-nav-border, #bbb);
           background: var(--color-nav, #f4f4f4); color: var(--color-text, #222);
           border-radius: 999px; padding: 3px 10px; cursor: pointer; font: inherit; font-size: 0.9rem; }
-        .bereiche button[aria-pressed="true"] { background: var(--color-brand, #ba7720);
+        .bereiche button[aria-pressed="true"] { background: color-mix(in srgb, var(--color-brand, #ba7720) 80%, var(--color-text, black));
           color: var(--color-background, #fff); border-color: var(--color-brand, #ba7720); }
         .treffer { font-size: 0.9rem; margin: 4px 0 8px; }
         .gitter { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 8px; }

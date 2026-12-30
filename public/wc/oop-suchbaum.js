@@ -385,7 +385,7 @@ class OopSuchbaum extends HTMLElement {
         .btn {
           padding: 7px 13px; border: none; border-radius: 6px; cursor: pointer;
           font-size: 0.92em; font-weight: bold;
-          background: var(--color-brand, #007864); color: var(--color-background, #fff);
+          background: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black)); color: var(--color-background, #fff);
         }
         .btn.sekundaer { background: #6b7280; color: #fff; }
 
@@ -394,7 +394,7 @@ class OopSuchbaum extends HTMLElement {
           font-size: 0.85em; margin-bottom: 8px;
         }
         .statistik strong {
-          color: var(--color-brand, #007864);
+          color: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black));
           font-variant-numeric: tabular-nums;
         }
         .statistik .warnung {

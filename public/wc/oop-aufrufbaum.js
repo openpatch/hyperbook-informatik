@@ -346,7 +346,7 @@ class OopAufrufbaum extends HTMLElement {
         .btn {
           padding: 7px 13px; border: none; border-radius: 6px; cursor: pointer;
           font-size: 0.9em; font-weight: bold;
-          background: var(--color-brand, #007864); color: var(--color-background, #fff);
+          background: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black)); color: var(--color-background, #fff);
         }
         .btn.sekundaer { background: #6b7280; color: #fff; }
         .btn:disabled { opacity: 0.5; cursor: not-allowed; }
@@ -356,7 +356,7 @@ class OopAufrufbaum extends HTMLElement {
           display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.83em; margin-bottom: 8px;
         }
         .zahlen strong {
-          color: var(--color-brand, #007864); font-variant-numeric: tabular-nums;
+          color: color-mix(in srgb, var(--color-brand, #007864) 80%, var(--color-text, black)); font-variant-numeric: tabular-nums;
         }
 
         .haupt { display: grid; grid-template-columns: 1fr; gap: 12px; margin-bottom: 10px; }
