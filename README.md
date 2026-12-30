@@ -29,7 +29,7 @@ cd hyperbook-informatik
 npx --yes hyperbook dev
 ```
 
-Das Buch braucht kein `package.json` – `hyperbook.json` ist die einzige Konfiguration. Gebaut und gestartet wird es direkt mit der Hyperbook-CLI (`npx hyperbook build` bzw. `npx hyperbook dev`). Nötig ist **Hyperbook ab 0.131.1**, weil das Buch den `codebude`-Block benutzt. Liegt lokal ein älteres `node_modules/hyperbook`, nimmt `npx` dieses; dann hilft `npx hyperbook@latest`.
+Das Buch braucht kein `package.json` – `hyperbook.json` ist die einzige Konfiguration. Gebaut und gestartet wird es direkt mit der Hyperbook-CLI (`npx hyperbook build` bzw. `npx hyperbook dev`). Nötig ist **Hyperbook ab 0.131.2**, weil das Buch den `codebude`-Block benutzt. Liegt lokal ein älteres `node_modules/hyperbook`, nimmt `npx` dieses; dann hilft `npx hyperbook@latest`.
 
 **Alternative:** Installiere die [Hyperbook Extension für VS Code](https://marketplace.visualstudio.com/items?itemName=openpatch.hyperbook) für eine noch bessere Entwicklungserfahrung direkt in deinem Editor.
 

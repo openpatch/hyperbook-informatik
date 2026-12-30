@@ -75,7 +75,7 @@ Wer länger gefehlt hat, zum Beispiel wegen eines Auslandsaufenthalts, muss nich
 **Ein Checkpoint ersetzt deinen ganzen Arbeitsbereich.** Speichere deinen eigenen Stand vorher über „Als ZIP exportieren“, falls du ihn noch brauchst.
 :::
 
-**Online im Buch:** Lade die Checkpoint-Datei herunter, aber entpacke sie nicht. Gehe dann auf die Seite [Deine Werkstatt](./00-werkstatt) und klicke unten links auf „Projekt öffnen (ZIP)“. Wähle die Datei aus.
+**Online im Buch:** Lade die Checkpoint-Datei herunter, aber entpacke sie nicht. Gehe dann auf die Seite [Deine Werkstatt](./00-werkstatt) und klicke oben links auf „Projekt öffnen (ZIP)“. Wähle die Datei aus.
 
 **Lokal auf deinem Rechner:** Importiere die Checkpoint-Datei in [Scratch for Java Studio](https://github.com/openpatch/scratch-for-java-ide/releases) über **Projekt → Projekt importieren (ZIP / Workspace-JSON)…**. Mehr dazu steht unter [Auf deinem Rechner](./01-startgeruest#auf-deinem-rechner).
 

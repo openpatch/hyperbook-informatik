@@ -7,10 +7,10 @@ const fs = require("node:fs");
 const path = require("node:path");
 const { spawnSync } = require("node:child_process");
 
-// Ab 0.131.0 gibt es den codebude-Block, 0.131.1 behebt den Dunkelmodus und zu
-// breite Seiten auf dem Handy. Aeltere Fassungen aus dem npx-Cache
-// geben ihn stillschweigend als normalen Text aus.
-const HYPERBOOK = "hyperbook@>=0.131.1";
+// Ab 0.131.0 gibt es den codebude-Block; aeltere Fassungen aus dem npx-Cache
+// geben ihn stillschweigend als normalen Text aus. Erst 0.131.2 hat in der
+// ganzen IDE (layout="page", Spielwerkstatt) die Knoepfe fuer ZIP-Dateien.
+const HYPERBOOK = "hyperbook@>=0.131.2";
 
 const root = path.resolve(__dirname, "..");
 

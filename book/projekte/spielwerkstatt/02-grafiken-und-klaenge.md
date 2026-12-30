@@ -37,7 +37,7 @@ Der Code ist im Buch **und** auf deinem Rechner derselbe, denn beide lesen `asse
 
 ## Eigene Grafiken
 
-Du kannst auch eigene Bilder und Klänge verwenden. Öffne dazu in deiner [Werkstatt](./00-werkstatt) das Ordnersymbol **Dateien** und lade sie dort hoch. Deren Dateinamen schreibst du dann statt `assets/…` in deinen Code. Auf deinem Rechner legst du dieselbe Datei in den Projektordner.
+Du kannst auch eigene Bilder und Klänge verwenden. Öffne dazu in deiner [Werkstatt](./00-werkstatt) die Liste **Dateien** und lade sie dort hoch. Deren Dateinamen schreibst du dann statt `assets/…` in deinen Code. Auf deinem Rechner legst du dieselbe Datei in den Projektordner.
 
 Pixelgrafik bleibt nur scharf, wenn sie mit wenigen Pixeln (geringer Auflösung) gezeichnet und im Spiel vergrößert wird. Das erledigt die Zeile `Window.usePixelArt();` in `Main`.
 
