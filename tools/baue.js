@@ -8,9 +8,9 @@ const path = require("node:path");
 const { spawnSync } = require("node:child_process");
 
 // Ab 0.131.0 gibt es den codebude-Block; aeltere Fassungen aus dem npx-Cache
-// geben ihn stillschweigend als normalen Text aus. Erst 0.131.2 hat in der
-// ganzen IDE (layout="page", Spielwerkstatt) die Knoepfe fuer ZIP-Dateien.
-const HYPERBOOK = "hyperbook@>=0.131.2";
+// geben ihn stillschweigend als normalen Text aus. Bis 0.131.2 oeffnet "/" im
+// Editor die Buchsuche, statt das Zeichen zu schreiben.
+const HYPERBOOK = "hyperbook@>=0.131.3";
 
 const root = path.resolve(__dirname, "..");
 
