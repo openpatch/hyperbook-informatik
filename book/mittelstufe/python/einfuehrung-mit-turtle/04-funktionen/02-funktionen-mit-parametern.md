@@ -20,7 +20,7 @@ b) Modifiziere das Beispiel so, dass auch die anderen Funktionen – einschließ
 
 ![Ein kleiner Baum, ein Haus und ein großer Baum](./02-dorf-mit-parametern.png)
 
-:::pyide{canvas height="600px" dock="Python: Aufgabe 1: Der Baum bekommt eine Höhe"}
+:::codebude{id="8483232180ca01f6bf3bcbd32bed75e1ab6a6b95b1c0ac1a158277d77f6fe14b" height="600px" dock="Python: Aufgabe 1: Der Baum bekommt eine Höhe"}
 
 ```python
 from turtle import *
@@ -124,7 +124,7 @@ Das Hauptprogramm unten ist schon fertig. Es ruft `haus(60)`, `haus(100)` und `h
 - Die Prozentzahl zeigt, wie gut dein Bild passt. Ab 95 % ist die Aufgabe gelöst, und das Bild bekommt einen grünen Rahmen.
 :::
 
-:::pyide{canvas compare pass=95 height="600px" dock="Python: Aufgabe 2: Eine Häuserzeile nachbauen"}
+:::codebude{id="352445b8d0ae4b3cb3e231fe94bd58b614a460fb79badac2223cd5718c6ff680" compare pass="95" height="600px" dock="Python: Aufgabe 2: Eine Häuserzeile nachbauen"}
 
 ```python
 from turtle import *
@@ -316,7 +316,7 @@ Erweitere die Funktion `baum` so, dass man **zwei** Dinge angeben kann: die Höh
 Zeichne damit eine Baumreihe aus mindestens fünf verschiedenen Bäumen.
 :::
 
-:::pyide{canvas height="600px" dock="Python: Aufgabe 3: Mehrere Parameter"}
+:::codebude{id="e5d588c6348c9c7453ebcbd5e174d1c6455355f569c09e8ccc7b664b2ca9a818" height="600px" dock="Python: Aufgabe 3: Mehrere Parameter"}
 
 ```python
 from turtle import *
@@ -418,7 +418,7 @@ Zeichne damit anschließend so wie im Zielbild drei Vielecke nebeneinander:
 | Zwölfeck | `(140, -50)` | 30 |
 :::
 
-:::pyide{canvas compare pass=95 height="600px" dock="Python: Aufgabe 5: Ein Vieleck als Funktion"}
+:::codebude{id="90011446d1bb537570d182971e0d57079b5d9560fad13b825f86399884714105" compare pass="95" height="600px" dock="Python: Aufgabe 5: Ein Vieleck als Funktion"}
 
 ```python
 from turtle import *

@@ -213,7 +213,7 @@ class FotoGitter extends HTMLElement {
     const zeilen = this.bild.length;
     const spalten = this.bild.length > 0 ? this.bild[0].length : 0;
 
-    gitter.style.gridTemplateColumns = `auto repeat(${spalten}, ${this.zellGröße}px)`;
+    gitter.style.gridTemplateColumns = `auto repeat(${spalten}, minmax(0, ${this.zellGröße}px))`;
 
     const kopf = `<span class="ecke"></span>${Array.from({ length: spalten }, (_, s) =>
       `<span class="label spalte-label" data-s="${s}" data-info="Spalte ${s}: der zweite Index in bild[zeile][${s}]">${this.indizes ? s : ""}</span>`,
@@ -342,7 +342,7 @@ class FotoGitter extends HTMLElement {
         }
         .gitter {
           display: grid; gap: 2px; margin: 6px 0 10px;
-          width: max-content;
+          width: max-content; max-width: 100%;
         }
         .label {
           display: flex; align-items: center; justify-content: center;

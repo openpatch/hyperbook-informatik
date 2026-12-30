@@ -91,18 +91,20 @@ String in Java werden vom Compiler stark optimiert, sodass zum Beispiel nicht im
 
 Damit dieses Problem nicht auftritt, sollte man **immer** die Methode `equals` verwenden, um zwei String-Objekt miteinander zu vergleichen.
 
-:::onlineide{height=250 dock="Java: String ist nicht gleich String"}
+:::codebude{id="d1eb2c5406ab9ff6554b2ad22255cca1af48cd649ec1db836763c8555e2fb805" height="320px" dock="Java: String ist nicht gleich String"}
 
 ```java String.java
-String a = "Hallo";
-String b = "Hallo";
-String c = "Hall" + "a";
+void main() {
+    String a = "Hallo";
+    String b = "Hallo";
+    String c = "Hall" + "a";
 
-System.out.println(a == b);
-System.out.println(a == c);
+    System.out.println(a == b);
+    System.out.println(a == c);
 
-System.out.println(a.equals(b));
-System.out.println(a.equals(c));
+    System.out.println(a.equals(b));
+    System.out.println(a.equals(c));
+}
 ```
 
 :::
@@ -111,41 +113,43 @@ System.out.println(a.equals(c));
 
 Jetzt, da wir verstehen, wie die Klasse String aufgebaut ist, schauen wir uns alle abiturrelevante Methoden an.
 
-:::onlineide{dock="Java: Abiturrelevante Methoden"}
+:::codebude{id="94d0cef169181b3a4e26ac2f1326d943134254317f91f0c717a324524227d1b9" dock="Java: Abiturrelevante Methoden"}
 
 ```java String.java
 
-String a = "Hallo";
-String b = "World";
+void main() {
+    String a = "Hallo";
+    String b = "World";
 
-// Liefert die Anzahl der Zeichen zurück bzw. die Länge des char-Arrays.
-System.out.println(a.length());
+    // Liefert die Anzahl der Zeichen zurück bzw. die Länge des char-Arrays.
+    System.out.println(a.length());
 
-// Liefert das Zeichen am Index 1 des char-Arrays zurück.
-System.out.println(a.charAt(1));
+    // Liefert das Zeichen am Index 1 des char-Arrays zurück.
+    System.out.println(a.charAt(1));
 
-// Liefert einen Wert kleiner gleich -1 zurück, wenn a lexikographisch vor b liegt.
-// Liefert 0 zurück, wenn a inhaltlich gleich b ist.
-// Liefert einen Wert größer gleich 1 zurück, wenn a lexikographisch hinter b liegt.
-System.out.println(a.compareTo(b));
+    // Liefert einen Wert kleiner gleich -1 zurück, wenn a lexikographisch vor b liegt.
+    // Liefert 0 zurück, wenn a inhaltlich gleich b ist.
+    // Liefert einen Wert größer gleich 1 zurück, wenn a lexikographisch hinter b liegt.
+    System.out.println(a.compareTo(b));
 
-// Liefert die Position des ersten Vorkommens von "ll" im char-Array zurück. Wenn "ll" nicht vorkommt, dann wird -1 zurückgegeben.
-System.out.println(a.indexOf("ll"));
+    // Liefert die Position des ersten Vorkommens von "ll" im char-Array zurück. Wenn "ll" nicht vorkommt, dann wird -1 zurückgegeben.
+    System.out.println(a.indexOf("ll"));
 
-// Liefert die Position des ersten Vorkommens von "ll" im char-Array zurück, beginnt die Suche aber erst ab Position 5. Wenn "ll" nicht vorkommt, dann wird -1 zurückgegeben.
-System.out.println(a.indexOf("ll", 5));
+    // Liefert die Position des ersten Vorkommens von "ll" im char-Array zurück, beginnt die Suche aber erst ab Position 5. Wenn "ll" nicht vorkommt, dann wird -1 zurückgegeben.
+    System.out.println(a.indexOf("ll", 5));
 
-// Liefert den Teilstring von a ab der Position 2 zurück.
-System.out.println(a.substring(2));
+    // Liefert den Teilstring von a ab der Position 2 zurück.
+    System.out.println(a.substring(2));
 
-// Liefert den Teilstring von a ab der Position 2 und bis ausschließlich 5 zurück.
-System.out.println(a.substring(2, 5));
+    // Liefert den Teilstring von a ab der Position 2 und bis ausschließlich 5 zurück.
+    System.out.println(a.substring(2, 5));
 
-// Liefer ein neues String-Objekt zurück, welches alle Zeichen als Kleinbuchstaben enthält.
-System.out.println(a.toLowerCase());
+    // Liefer ein neues String-Objekt zurück, welches alle Zeichen als Kleinbuchstaben enthält.
+    System.out.println(a.toLowerCase());
 
-// Liefer ein neues String-Objekt zurück, welches alle Zeichen als Großbuchstaben enthält.
-System.out.println(a.toUpperCase());
+    // Liefer ein neues String-Objekt zurück, welches alle Zeichen als Großbuchstaben enthält.
+    System.out.println(a.toUpperCase());
+}
 ```
 
 :::

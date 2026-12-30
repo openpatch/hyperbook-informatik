@@ -14,9 +14,9 @@ Diese drei Anweisungen bilden zusammen mit `SELECT` die **Datenmanipulationsspra
 
 ## INSERT
 
-:::sqlide{db="/datenbanken/klangwiese-uebung.sqlite" height="760px" dock="SQL: INSERT"}
+:::codebude{id="0197a22642252afe82a2ff7e17110a5fac472c70eebb7796588b607d48fc0461" db="/datenbanken/klangwiese-uebung.sqlite" height="760px" dock="SQL: INSERT"}
 
-```mysql Einfuegen.sql
+```sql file="Einfuegen.sql"
 -- Ausführliche Form: Spalten werden benannt
 INSERT INTO genre (genre_id, name)
 VALUES (9, 'Reggae');
@@ -48,9 +48,9 @@ Die Kurzform ist nur für schnelle Versuche gedacht.
 
 ## UPDATE
 
-:::sqlide{db="/datenbanken/klangwiese-uebung.sqlite" height="760px" dock="SQL: UPDATE"}
+:::codebude{id="736f648b85dcb47a818e8618bfbdc039c0f762fd0fbb3627e764b8b93a76ef6c" db="/datenbanken/klangwiese-uebung.sqlite" height="760px" dock="SQL: UPDATE"}
 
-```mysql Aendern.sql
+```sql file="Aendern.sql"
 -- Eine einzelne Zeile ändern
 UPDATE buehne
    SET kapazitaet = 3000
@@ -135,9 +135,9 @@ d) Alle 46 Auftritte wären 15 Minuten länger geworden – auch die auf den and
 
 ## DELETE
 
-:::sqlide{db="/datenbanken/klangwiese-uebung.sqlite" height="760px" dock="SQL: DELETE"}
+:::codebude{id="2f1890619e18535ea2c1190f481a91ef6a2d21784bd3c1ec31fd3cdd4255ac7f" db="/datenbanken/klangwiese-uebung.sqlite" height="760px" dock="SQL: DELETE"}
 
-```mysql Loeschen.sql
+```sql file="Loeschen.sql"
 -- Eine bestimmte Zeile
 DELETE FROM bewertung
  WHERE besucher_id = 1 AND auftritt_id = 3;
@@ -169,9 +169,9 @@ Merke dir den Unterschied trotzdem: Eine Datenbank ohne Integritätsbedingungen 
 
 ## Aufgaben
 
-:::sqlide{db="/datenbanken/klangwiese-uebung.sqlite" height="760px" dock="SQL: Aufgaben"}
+:::codebude{id="22cdba5e8e319bc0cacc5f0d155865128850048e44c28bfa6b0fb4df6300ec56" db="/datenbanken/klangwiese-uebung.sqlite" height="760px" dock="SQL: Aufgaben"}
 
-```mysql Uebung.sql
+```sql file="Uebung.sql"
 -- UNGEPRUEFT: Platz für deine Lösungen.
 -- a)
 

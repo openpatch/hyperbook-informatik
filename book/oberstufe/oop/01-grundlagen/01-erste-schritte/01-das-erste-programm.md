@@ -12,7 +12,7 @@ Alles, was du in diesem Lernpfad brauchst, läuft direkt im Browser. Du musst ni
 
 ## So sieht ein Java-Programm aus
 
-:::onlineide{height="320px" dock="Java: So sieht ein Java-Programm aus"}
+:::codebude{id="a1b9618d6914afc38ef9dc6da263e79271d952c7d6ca32d4309b93307469cc03" height="320px" dock="Java: So sieht ein Java-Programm aus"}
 
 ```java Main.java
 void main() {
@@ -22,7 +22,7 @@ void main() {
 
 :::
 
-Starte das Programm über den Pfeil ▷ **neben `Main.java`** in der Dateiliste. Die Ausgabe erscheint rechts.
+Starte das Programm mit dem Knopf **Starten** über dem Editor. Links daneben erscheint die Ausgabe. Was du änderst, bleibt in diesem Browser gespeichert. Mit **Zurücksetzen** unter dem Editor holst du das ursprüngliche Programm zurück.
 
 :::snippet{#merken}
 | Bestandteil | Bedeutung |
@@ -96,12 +96,12 @@ Java erkennt einen Text nur an den **doppelten Anführungszeichen**. Fehlen sie,
 :::snippet{#aufgabe}
 Hier ist dasselbe Programm zum Anfassen.
 
-a) Öffne den Reiter *Fehler* unter dem Editor. Vergleiche die Meldungen mit deiner Notiz von eben. Hat die IDE mehr, weniger oder anderes gefunden als du?
+a) Klicke auf *Starten* und lies die Fehlermeldungen in der Ausgabe. Vergleiche sie mit deiner Notiz von eben. Hat die IDE mehr, weniger oder anderes gefunden als du?
 
-b) Repariere das Programm. Beobachte dabei, wie sich die Fehlerliste verändert.
+b) Repariere das Programm. Beobachte dabei, wie die Meldungen nach und nach verschwinden.
 :::
 
-:::onlineide{height="360px" dock="Java: Jetzt die IDE"}
+:::codebude{id="bf8eb0d6138b598513ebecb1457f97e009e40f7f0cda9eff01ee3d393535fdc4" height="360px" dock="Java: Jetzt die IDE"}
 
 ```java Main.java
 void main() {
@@ -127,7 +127,7 @@ Drei Dinge helfen dabei:
 
 Mit Kommentaren erklärst du dein Programm für Menschen. Der Rechner ignoriert sie vollständig.
 
-:::onlineide{height="340px" dock="Java: Kommentare"}
+:::codebude{id="acfdf2554ccfd340fc72886e25fab628ad032db5632a024f179c71a6c5b36305" height="340px" dock="Java: Kommentare"}
 
 ```java Main.java
 void main() {

@@ -18,7 +18,7 @@ translate([30, 0, 0]) sphere(r=10);
 translate([60, 0, 0]) cylinder(h=20, r=10);
 ```
 
-:::openscad{height="400px" dock="OpenSCAD: Mehrere Objekte nebeneinander"}
+:::codebude{id="c6e118ba36b3d3b35715a98c359dcff6cee68232b51fec567fdce288a73a8fd6" height="400px" dock="OpenSCAD: Mehrere Objekte nebeneinander"}
 
 ```scad
 cube([20, 20, 20], center=true);
@@ -40,7 +40,7 @@ translate([0, 30, 0]) {
 }
 ```
 
-:::openscad{height="440px" dock="OpenSCAD: Objekte gruppieren mit geschweiften Klammern"}
+:::codebude{id="c1caa071ddbcd665c79cebc25e87efac9a44d69b981863ddf2de5349296af799" height="440px" dock="OpenSCAD: Objekte gruppieren mit geschweiften Klammern"}
 
 ```scad
 // Ohne Gruppierung
@@ -64,7 +64,7 @@ Erstelle ein **Mini-Dorf** mit:
 
 **Tipp:** Nutze Gruppierung, um Fundament + Haus zusammen zu verschieben.
 
-:::openscad{height="400px" dock="OpenSCAD: Objekte gruppieren mit geschweiften Klammern (2)"}
+:::codebude{id="ae73ae21e61bbef69734874bb1bcd7151ef46d3d967a43e3f87f1161f7b85880" height="400px" dock="OpenSCAD: Objekte gruppieren mit geschweiften Klammern (2)"}
 
 ```scad
 // Beispiel: Ein Haus mit Fundament
@@ -99,7 +99,7 @@ Baue einen **Leuchturm** mit:
 
 **Tipp:** Beginne mit dem Sockel und arbeite dich nach oben.
 
-:::openscad{height="400px" dock="OpenSCAD: Objekte übereinander stapeln"}
+:::codebude{id="41a8737f36bf0370c8c121a4c475614324edc14553fa6428c6266197c188cb3c" height="400px" dock="OpenSCAD: Objekte übereinander stapeln"}
 
 ```scad
 // Sockel
@@ -140,7 +140,7 @@ Erstelle eine **Ampel** mit:
 
 **Tipp:** Positioniere die Kugeln mit `translate([0,0,Höhe])`.
 
-:::openscad{height="400px" dock="OpenSCAD: Farben hinzufügen"}
+:::codebude{id="fe41c75d7e62c817a84fdbeddc0985af960fa656edff582ea141ee0586111c8a" height="400px" dock="OpenSCAD: Farben hinzufügen"}
 
 ```scad
 // Gehäuse

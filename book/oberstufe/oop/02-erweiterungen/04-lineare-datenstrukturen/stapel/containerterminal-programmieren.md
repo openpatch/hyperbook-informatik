@@ -30,7 +30,7 @@ Die Befehle des Krans heißen in Java genauso – du schreibst nur `terminal.` d
 
 Du programmierst nur in der Klasse **`Disponent`**. Die anderen Klassen (`Terminal`, `Container`, `Spiel`) sind fertig und laufen unsichtbar im Hintergrund mit.
 
-:::onlineide{libraries="nrw" height="680px" speed="1000000" id="stapel-containerterminal" dock="Java: Containerterminal: Programmieren"}
+:::codebude{id="stapel-containerterminal" height="680px" dock="Java: Containerterminal: Programmieren"}
 
 ```java Main.java
 void main() {
@@ -114,6 +114,8 @@ public class Container {
 ```
 
 ```java Terminal.java hidden
+import nrw.Stack;
+
 /**
  * Das Containerterminal: Stapel 1 bis 3 (je hoechstens 4 Container) und die
  * Freiflaeche (Stapel 0, unbegrenzt). Container bewegt nur der Kran - jede
@@ -382,7 +384,9 @@ public class Spiel {
 ```
 
 ```java DisponentTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class DisponentTest {
 
     // Summe der Hoehen aller Stapel und der Freiflaeche.
@@ -481,7 +485,7 @@ a) **Implementiert** die Methode eurer Strategie, indem ihr euer verbessertes St
 - Strategie A: `holeMitFreiflaeche`
 - Strategie B: `holeMitNachbar`
 
-Tragt den Aufruf eurer Methode in `hole` ein. Euer Programm ist fertig, wenn im Reiter **Testrunner** die Tests zu eurer Strategie grün sind – die Tests der anderen Strategien dürfen rot bleiben.
+Tragt den Aufruf eurer Methode in `hole` ein. Euer Programm ist fertig, wenn nach **Tests starten** die Tests zu eurer Strategie grün sind – die Tests der anderen Strategien dürfen rot bleiben.
 
 b) **Startet** `main` und **gebt** die Kosten **an**. **Vergleicht** sie mit den Kosten aus dem Kran-Test.
 

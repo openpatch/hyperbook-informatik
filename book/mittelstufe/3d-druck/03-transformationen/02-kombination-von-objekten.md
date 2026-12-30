@@ -19,7 +19,7 @@ union() {
 }
 ```
 
-:::openscad{height="400px" dock="OpenSCAD: Summe (union)"}
+:::codebude{id="666e01843356fc7484aaf07154434373810e3c7f79cb7feea7bd499a520cd89a" height="400px" dock="OpenSCAD: Summe (union)"}
 ```scad
 union() {
     cube(40, center=true);
@@ -39,7 +39,7 @@ intersection() {
 }
 ```
 
-:::openscad{height="400px" dock="OpenSCAD: Schnittmenge (intersection)"}
+:::codebude{id="185e465533f855cbd78fac48edbc6de1d2ff560bc5091d7d234d95d956ba56cb" height="400px" dock="OpenSCAD: Schnittmenge (intersection)"}
 ```scad
 intersection() {
     cube(60, center=true);
@@ -59,7 +59,7 @@ difference() {
 }
 ```
 
-:::openscad{height="400px" dock="OpenSCAD: Differenz (difference)"}
+:::codebude{id="b19577ff1de85ffb94adf7cf30c233f70126521bc343ff5e6c32615897acd988" height="400px" dock="OpenSCAD: Differenz (difference)"}
 ```scad
 difference() {
     cube(60, center=true);
@@ -77,7 +77,7 @@ Bei `difference()` ist die **Reihenfolge** entscheidend: Das erste Objekt ist da
 ::::snippet{#aufgabe}
 Verändere die Reihenfolge der Anweisungen im `difference`-Block und beobachte, wie sich das Ergebnis verändert.
 
-:::openscad{height="600px" dock="OpenSCAD: Vergleich aller drei Operationen"}
+:::codebude{id="3d3b778f718ff3c52aaec9bdb592d2172f94f00a516c745062bfba752f99b15d" height="600px" dock="OpenSCAD: Vergleich aller drei Operationen"}
 ```scad
 translate([-100, 0, 0])
 union() {

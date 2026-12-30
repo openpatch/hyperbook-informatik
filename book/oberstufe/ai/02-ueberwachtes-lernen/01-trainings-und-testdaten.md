@@ -37,7 +37,7 @@ Die Testdaten werden beim Training **nicht** verwendet. Erst wenn das Modell fer
 
 Wir brauchen zuerst eine Klasse für einen einzelnen Datenpunkt. Jeder Datenpunkt hat **Merkmale** (hier: zwei Zahlen, z.B. Gewicht und Süßigkeit einer Frucht) und ein **Label** (z.B. „Apfel" oder „Birne").
 
-:::onlineide{height="500px" speed="1000000" dock="Java: Eine Datenpunkt-Klasse"}
+:::codebude{id="a15dfe12b3281e326c9d4e133e8f1841652738794aa25daf1d90b3c31ddc2bf8" height="500px" dock="Java: Eine Datenpunkt-Klasse"}
 
 ```java Main.java
 void main() {
@@ -93,7 +93,7 @@ b) Was passiert, wenn du die Reihenfolge der Konstruktorparameter vertauschst �
 
 ::::collapsible{title="Tipp zu b)"}
 
-Der Konstruktor erwartet drei Parameter in der Reihenfolge `double, double, String`. Wenn du als erstes Argument einen String übergibst, passt das nicht zum Typ `double`. Die Online-IDE meldet einen Fehler.
+Der Konstruktor erwartet drei Parameter in der Reihenfolge `double, double, String`. Wenn du als erstes Argument einen String übergibst, passt das nicht zum Typ `double`. Der Übersetzer meldet einen Fehler.
 ::::
 
 :::protect{password="ai-2-1-1" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft."}
@@ -146,7 +146,7 @@ public class Datenpunkt {
 }
 ```
 
-Zu b): Die Typen stimmen nicht überein — `String` kann nicht als `double` übergeben werden. Die Online-IDE meldet einen Typfehler.
+Zu b): Die Typen stimmen nicht überein — `String` kann nicht als `double` übergeben werden. Der Übersetzer meldet einen Typfehler.
 :::
 
 <!-- KLP EF: erläutern den Unterschied von Trainings- und Testdaten (A) -->

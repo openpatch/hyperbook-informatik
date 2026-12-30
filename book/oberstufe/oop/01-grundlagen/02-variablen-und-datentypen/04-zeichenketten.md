@@ -10,7 +10,7 @@ permaid: java-zeichenketten
 
 ## Methoden aufrufen
 
-:::onlineide{height="420px" dock="Java: Methoden aufrufen"}
+:::codebude{id="488a47e735b285fc6d86afb32bc2723f2ab900fb4418c78195fa3f4a1c14fbf7" height="420px" dock="Java: Methoden aufrufen"}
 
 ```java Main.java
 void main() {
@@ -66,7 +66,7 @@ Der Punkt zwischen `wort` und `length()` bedeutet: „Rufe auf dem Objekt `wort`
 Sage voraus, was das Programm ausgibt. Diese Aufgabe ist eine Falle – nimm dir Zeit.
 :::
 
-:::onlineide{height="420px" dock="Java: Die wichtigste Falle: gleich ist nicht gleich"}
+:::codebude{id="d8af0eb36f2937da766876dde7a6e028380fd0ae4a8495a16818faec6bc7977c" height="420px" dock="Java: Die wichtigste Falle: gleich ist nicht gleich"}
 
 ```java Main.java
 void main() {
@@ -126,7 +126,7 @@ Initialen: A.L.
 ```
 :::
 
-:::onlineide{height="420px" dock="Java: Aufgabe 1: Initialen"}
+:::codebude{id="4e5082c63374fbad559442fd755a07421d6a0f6cd491ed42eaee074225b502d2" height="420px" dock="Java: Aufgabe 1: Initialen"}
 
 ```java Main.java
 void main() {
@@ -166,7 +166,7 @@ Schreibe ein Programm, das ein Wort einliest und das **erste** und das **letzte*
 Den vollständigen Palindromtest baust du in Kapitel 3, wenn du Schleifen kennst.
 :::
 
-:::onlineide{height="440px" dock="Java: Aufgabe 2: Palindrom-Vorbereitung"}
+:::codebude{id="4265c947c7046d7962b845b20df8e9eeb3025f52505fd48689f47a43a56681c9" height="440px" dock="Java: Aufgabe 2: Palindrom-Vorbereitung"}
 
 ```java Main.java
 void main() {

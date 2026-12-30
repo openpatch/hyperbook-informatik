@@ -63,15 +63,15 @@ Ein Fremdschlüssel kann nur auf eine Tabelle verweisen, die es schon gibt. Sort
 | Verlangt | Bedingung |
 | --- | --- |
 | darf nicht fehlen | `NOT NULL` hinter dem Datentyp |
-| kommt nur einmal vor | `UNIQUE (spalte)` als **eigene Zeile** am Ende der Tabellendefinition |
+| kommt nur einmal vor | `UNIQUE (spalte)` als eigene Zeile am Ende der Tabellendefinition oder `UNIQUE` direkt hinter der Spalte |
 | verweist auf eine andere Tabelle | `REFERENCES tabelle(spalte)` |
 | Wert aus einer festen Liste | keine Bedingung, sondern eine **eigene Tabelle** mit Fremdschlüssel darauf |
 
 ::::
 
-:::sqlide{db="/datenbanken/klangwiese-leer.sqlite" height="760px" dock="SQL: Gemischte Aufgaben"}
+:::codebude{id="d85db799f0eebe77786cbe8cb6c6648053bdd546b0d83ce397378a2b72c3e323" db="/datenbanken/klangwiese-leer.sqlite" height="760px" dock="SQL: Gemischte Aufgaben"}
 
-```mysql Uebung.sql
+```sql file="Uebung.sql"
 -- UNGEPRUEFT: Schreibe hier deine CREATE-TABLE-Anweisungen.
 
 ```
@@ -124,7 +124,7 @@ Vier Entscheidungen lohnen die Begründung:
 
 - `station_id` in `rad` ist **ohne** `NOT NULL` – ein Rad kann unterwegs sein und gerade an keiner Station stehen. `radtyp_id` ist dagegen `NOT NULL`: Ein Rad ohne Typ gibt es nicht.
 - `rad_id` und `kundin_id` in `fahrt` sind `NOT NULL`: Eine Fahrt ohne Rad oder ohne Kundin ergibt keinen Sinn.
-- `UNIQUE` steht als **eigene Zeile** am Ende der Tabelle, nicht hinter der Spalte. Beides ist gültiges SQL; die SQL-IDE versteht nur die zweite Form.
+- `UNIQUE` steht als **eigene Zeile** am Ende der Tabelle. `bezeichnung TEXT NOT NULL UNIQUE` wäre gleichwertig; die eigene Zeile brauchst du, sobald eine **Kombination** aus mehreren Spalten eindeutig sein soll.
 - `kilometer` ist `REAL`, weil Bruchteile vorkommen. Für Geldbeträge wäre `REAL` dagegen die falsche Wahl – dort rechnet man besser in Cent mit `INTEGER`.
 
 **Warum eine eigene Tabelle für den Radtyp?** Stünde der Typ als Text in `rad`, könnte dort alles stehen: `Pedelec`, `pedelec`, `Peddelec`. Eine Abfrage nach allen Pedelecs fände dann nicht alle. Mit einer eigenen Tabelle und einem Fremdschlüssel darauf sorgt die Datenbank selbst dafür, dass nur bekannte Typen vorkommen – und eine Umbenennung geschieht an genau einer Stelle. Andere Datenbanksysteme bieten dafür auch `CHECK (typ IN (…))` an; die eigene Tabelle ist die flexiblere Lösung, weil ein neuer Typ dann kein Ändern des Schemas verlangt.
@@ -136,7 +136,7 @@ Vier Entscheidungen lohnen die Begründung:
 
 Angenommen, das Schema aus Aufgabe 1 ist angelegt. Es gibt die Station 1, den Radtyp 1 und die Kundin 1 mit der Adresse `mail@beispiel.de`. Auf Station 1 steht bereits ein Rad.
 
-Sag für jede Anweisung voraus: Läuft sie durch, oder scheitert sie? Wenn sie scheitert – **welche** Bedingung greift, und **wann** fällt es auf: schon beim Lesen der Anweisung oder erst beim Ausführen?
+Sag für jede Anweisung voraus: Läuft sie durch, oder scheitert sie? Wenn sie scheitert – **welche** Bedingung greift, und **woran** erkennst du es: schon an der Anweisung und dem Schema oder erst an den gespeicherten Daten?
 
 ```sql
 -- a)
@@ -161,19 +161,19 @@ DELETE FROM station WHERE station_id = 1;
 
 :::protect{password="db-7-5-2" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft."}
 
-a) **Scheitert** an `UNIQUE (email)` – diese Adresse gibt es schon. Auffallen kann das erst beim **Ausführen**: Ob die Adresse schon vorkommt, sieht man der Anweisung nicht an, dazu muss man nachsehen.
+a) **Scheitert** an `UNIQUE (email)` – diese Adresse gibt es schon. Erkennbar ist das erst an den **Daten**: Ob die Adresse schon vorkommt, sieht man der Anweisung nicht an, dazu muss man nachsehen.
 
-b) **Scheitert** an `NOT NULL` bei `name`. Das steht in der Anweisung selbst, wird also schon beim **Lesen** bemängelt – der Editor meldet es im Reiter *Fehler*, ausgeführt wird sie gar nicht.
+b) **Scheitert** an `NOT NULL` bei `name`. Das `NULL` steht in der Anweisung selbst und die Bedingung im Schema – das erkennst du schon beim **Lesen**, ohne eine gespeicherte Zeile zu kennen.
 
-c) **Scheitert** an der **referenziellen Integrität**: Einen Radtyp 99 gibt es nicht. Wieder erst beim Ausführen. In SQLite muss dafür `PRAGMA foreign_keys = ON` gesetzt sein, sonst liefe die Anweisung stillschweigend durch; die SQL-IDE tut das.
+c) **Scheitert** an der **referenziellen Integrität**: Einen Radtyp 99 gibt es nicht. Wieder verraten das erst die Daten. In SQLite muss dafür `PRAGMA foreign_keys = ON` gesetzt sein, sonst liefe die Anweisung stillschweigend durch; hier im Buch ist das der Fall.
 
 d) **Läuft durch.** `station_id` fehlt, darf aber fehlen – das Rad ist eben gerade unterwegs. Alle Pflichtangaben sind vorhanden.
 
-e) **Scheitert** an der **Entitätsintegrität**: `station_id` 1 ist als Primärschlüssel schon vergeben. Erst beim Ausführen sichtbar.
+e) **Scheitert** an der **Entitätsintegrität**: `station_id` 1 ist als Primärschlüssel schon vergeben. Auch das steht nur in den Daten.
 
 f) **Scheitert**, solange noch ein Rad auf Station 1 verweist – wieder die referenzielle Integrität. Sie verhindert, dass Verweise ins Leere zeigen. Löschen ließe sich die Station erst, nachdem die Räder umgesetzt oder ihre `station_id` geleert wurde.
 
-**Das Muster dahinter:** Was in der Anweisung selbst steht – ein fehlender Pflichtwert, ein unbekannter Spaltenname –, fällt beim Lesen auf. Alles, was einen Blick in die gespeicherten Daten verlangt, fällt erst beim Ausführen auf.
+**Das Muster dahinter:** Was in der Anweisung selbst steht – ein fehlender Pflichtwert, ein unbekannter Spaltenname –, fällt beim Lesen auf. Alles, was einen Blick in die gespeicherten Daten verlangt, bemerkt erst das Datenbanksystem beim Ausführen.
 
 :::
 
@@ -193,9 +193,9 @@ d) Formuliere die Anweisung aus b) einmal **ohne** `WHERE`. Was würde sie anric
 e) Lege eine Sicht `grosse_buehnen` an, die Name und Kapazität aller Bühnen mit mehr als 1000 Plätzen enthält. Frage sie danach ab.
 :::
 
-:::sqlide{db="/datenbanken/klangwiese-uebung.sqlite" height="760px" dock="SQL: Gemischte Aufgaben (2)"}
+:::codebude{id="d7af1979b050bf851c5b9b877f31265c8703609ebdd8d19471318945ae9386b7" db="/datenbanken/klangwiese-uebung.sqlite" height="760px" dock="SQL: Gemischte Aufgaben (2)"}
 
-```mysql Uebung.sql
+```sql file="Uebung.sql"
 -- UNGEPRUEFT: Platz für deine Anweisungen.
 -- a)
 

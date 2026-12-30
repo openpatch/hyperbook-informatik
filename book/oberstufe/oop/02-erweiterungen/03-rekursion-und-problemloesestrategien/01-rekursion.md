@@ -18,7 +18,7 @@ Eine Methode darf sich selbst aufrufen. Das klingt nach einem Trick oder nach ei
 Sage **ohne Rechner** voraus, was das Programm ausgibt. Verfolge den Ablauf auf Papier.
 :::
 
-:::onlineide{height="480px" speed="1000000" dock="Java: Der Einstieg"}
+:::codebude{id="ff274ce18cb8f728e920dd1d118453491bf12e14e75e05a0b55b0e438add0635" height="480px" dock="Java: Der Einstieg"}
 
 ```java Main.java
 void main() {
@@ -107,7 +107,7 @@ Setze die Schritte im Diagramm um.
 
 ## Rekursiv oder iterativ?
 
-:::onlineide{height="560px" speed="1000000" dock="Java: Rekursiv oder iterativ?"}
+:::codebude{id="bf95a7c30c65a84ff1964177486ea15bb28a9b8be117b0f35094022dcfd5a84d" height="560px" dock="Java: Rekursiv oder iterativ?"}
 
 ```java Main.java
 void main() {
@@ -181,9 +181,11 @@ Bei solchen Strukturen ist die iterative Fassung deutlich umständlicher – man
 
 Ein Bild sagt hier mehr als jede Erklärung.
 
-:::onlineide{libraries="scratch" height="640px" dock="Java: Rekursion in der Grafik"}
+:::codebude{id="a24701547b7bfe58901a7ef956bbcfc194400df5f46fddeb835e62248b7fe7b8" height="640px" dock="Java: Rekursion in der Grafik"}
 
 ```java Main.java
+import org.openpatch.scratch.Window;
+
 void main() {
     Window fenster = new Window(480, 360);
     fenster.setStage(new Buehne());
@@ -191,6 +193,9 @@ void main() {
 ```
 
 ```java Buehne.java
+import org.openpatch.scratch.Pen;
+import org.openpatch.scratch.Stage;
+
 public class Buehne extends Stage {
 
     private Pen stift;
@@ -262,11 +267,11 @@ Ergänze die Methoden so, dass alle Tests grün werden. Alle sollen **rekursiv**
 Formuliere dir vor jeder Methode zwei Sätze: „Der Basisfall ist …“ und „Sonst gilt: …“.
 :::
 
-:::onlineide{height="720px" speed="1000000" dock="Java: Aufgabe 1: Klassische Rekursionen"}
+:::codebude{id="9c01b8b12273d9f8aeffbe0b9cf7d0d561edd37e514540d1db0ded3db7881815" height="720px" dock="Java: Aufgabe 1: Klassische Rekursionen"}
 
 ```java Main.java
 void main() {
-    IO.println("Führe die Tests über den Reiter Testrunner aus.");
+    IO.println("Klicke auf Tests starten.");
 }
 ```
 
@@ -304,7 +309,9 @@ public class Rekursiv {
 ```
 
 ```java RekursivTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class RekursivTest {
 
     @Test
@@ -464,7 +471,7 @@ Der Baum für `fib(5)` hat 15 Knoten, der Kellerstapel wird aber nur 5 Rahmen ho
 Erkläre diesen Unterschied – und was daraus für den Speicherbedarf der Rekursion folgt.
 :::
 
-:::onlineide{height="600px" speed="1000000" dock="Java: Aufgabe 2: Fibonacci ist eine Falle"}
+:::codebude{id="ff00cc0045adf801f44cf3a68001d323ece0a37b7d054e0be1f40390791badee" height="600px" dock="Java: Aufgabe 2: Fibonacci ist eine Falle"}
 
 ```java Main.java
 void main() {

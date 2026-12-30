@@ -10,7 +10,7 @@ Eine Schleife darf im Rumpf einer anderen Schleife stehen. Das klingt harmlos, i
 
 ## Das Grundmuster
 
-:::onlineide{height="420px" speed="1000000" dock="Java: Das Grundmuster"}
+:::codebude{id="31d110e9eb85d1425ed3f0920f52dc930ed0c08e7904ad7b617f31dd43f60369" height="420px" dock="Java: Das Grundmuster"}
 
 ```java Main.java
 void main() {
@@ -57,9 +57,11 @@ Aus 10 und 10 werden 100. Aus 1000 und 1000 werden eine Million. Diese Multiplik
 
 ## Ein Punktegitter
 
-:::onlineide{libraries="scratch" height="520px" dock="Java: Ein Punktegitter"}
+:::codebude{id="16d7c11be4beb989ba6c0e44cefbfd09278da6cbbca86625943b5fb5c8cd9a20" height="520px" dock="Java: Ein Punktegitter"}
 
 ```java Main.java
+import org.openpatch.scratch.Window;
+
 void main() {
     Window fenster = new Window(480, 360);
     fenster.setStage(new Buehne());
@@ -67,6 +69,9 @@ void main() {
 ```
 
 ```java Buehne.java
+import org.openpatch.scratch.Pen;
+import org.openpatch.scratch.Stage;
+
 public class Buehne extends Stage {
 
     public Buehne() {
@@ -165,7 +170,7 @@ Gib das kleine Einmaleins als Tabelle aus:
 ```
 :::
 
-:::onlineide{height="440px" speed="1000000" dock="Java: Aufgabe 1: Das kleine Einmaleins"}
+:::codebude{id="79ecbf0caebccd6b96b3a8ab9073ec67cd4669ba4d2ac9487d6e2da28cad8442" height="440px" dock="Java: Aufgabe 1: Das kleine Einmaleins"}
 
 ```java Main.java
 void main() {
@@ -227,7 +232,7 @@ Gib folgendes Muster aus:
 Anschließend: Wie musst du das Programm ändern, damit das Dreieck **rechtsbündig** steht?
 :::
 
-:::onlineide{height="420px" speed="1000000" dock="Java: Aufgabe 2: Dreieck aus Sternen"}
+:::codebude{id="8414d1ee92b236fcdad313dc1981de5e85c58d12cb661f1dddc84fce2eee2cbe" height="420px" dock="Java: Aufgabe 2: Dreieck aus Sternen"}
 
 ```java Main.java
 void main() {

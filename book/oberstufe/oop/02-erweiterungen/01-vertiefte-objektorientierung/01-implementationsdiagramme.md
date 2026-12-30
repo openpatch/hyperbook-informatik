@@ -105,7 +105,7 @@ Geerbte Attribute und Methoden werden im Unterklassenkasten **nicht wiederholt**
 
 Das Diagramm oben ergibt Zeile für Zeile diesen Quelltext. Vergleiche beim Lesen jede Java-Zeile mit ihrer Entsprechung im Kasten.
 
-:::onlineide{height="620px" speed="1000000" dock="Java: Vom Diagramm zum Quelltext"}
+:::codebude{id="1ec3883ecd1cc668751967006d4184a86d7ef3b36b5927eb2d6c7556ebd84cfe" height="620px" dock="Java: Vom Diagramm zum Quelltext"}
 
 ```java Main.java
 void main() {
@@ -388,11 +388,11 @@ Was ein Diagramm nicht sagen kann und deshalb hier danebensteht:
 - `skaliere` multipliziert beide Seiten mit dem Faktor – aber nur, wenn dieser positiv ist.
 - `verdoppleSeiten` benutzt `skaliere` mit dem Faktor 2 und rechnet **nicht** selbst.
 
-:::onlineide{height="680px" speed="1000000" dock="Java: Aufgabe 3: Vom Diagramm zum Quelltext"}
+:::codebude{id="be4e3f3a6cd04429379247c4acbdc431b2dc09d38cb64d4420aeadb5f1fa4b27" height="680px" dock="Java: Aufgabe 3: Vom Diagramm zum Quelltext"}
 
 ```java Main.java
 void main() {
-    IO.println("Führe die Tests über den Reiter Testrunner aus.");
+    IO.println("Klicke auf Tests starten.");
 }
 ```
 
@@ -436,7 +436,9 @@ public class Rechteck {
 ```
 
 ```java RechteckTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class RechteckTest {
 
     @Test

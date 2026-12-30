@@ -10,7 +10,7 @@ Ein Rechner heißt Rechner, weil er rechnet. Java kennt die vier Grundrechenarte
 
 ## Ganze Zahlen
 
-:::onlineide{height="360px" dock="Java: Ganze Zahlen"}
+:::codebude{id="169146a4b5b5614b8a3557950a243740fb517d8b16c1ebf4b021923ac7ec1493" height="360px" dock="Java: Ganze Zahlen"}
 
 ```java Main.java
 void main() {
@@ -62,7 +62,7 @@ Es gilt Punkt vor Strich. Mit runden Klammern erzwingst du eine andere Reihenfol
 
 Sobald **eine** der beiden Zahlen eine Kommazahl ist, rechnet Java normal weiter.
 
-:::onlineide{height="360px" dock="Java: Kommazahlen"}
+:::codebude{id="2af681be9ec755d59f7795958db73be211ba1f9a3069a4e2e918a86c3b491d28" height="360px" dock="Java: Kommazahlen"}
 
 ```java Main.java
 void main() {
@@ -107,7 +107,7 @@ c) Die **letzte Ziffer** der Zahl. `1234 % 10` ergibt 4.
 Ergänze das Programm so, dass es die Ergebnisse der folgenden Rechnungen ausgibt. Sage bei jeder Zeile **zuerst** voraus, was herauskommt.
 :::
 
-:::onlineide{height="420px" dock="Java: Aufgabe 1: Rechnungen nachbauen"}
+:::codebude{id="0ebe5e96eb85e3362d44a2bc953279d45fd72e568da511cddb4ae47fbdd27ca0" height="420px" dock="Java: Aufgabe 1: Rechnungen nachbauen"}
 
 ```java Main.java
 void main() {
@@ -170,7 +170,7 @@ Schreibe ein Programm, das eine Anzahl von Sekunden in Stunden, Minuten und Seku
 Verwende dafür nur Ganzzahldivision und Modulo.
 :::
 
-:::onlineide{height="420px" dock="Java: Aufgabe 2: Sekunden umrechnen"}
+:::codebude{id="c2af0bf01af59a951903551b8d451705ebae0873591d00e89e35aa10edbc85c9" height="420px" dock="Java: Aufgabe 2: Sekunden umrechnen"}
 
 ```java Main.java
 void main() {

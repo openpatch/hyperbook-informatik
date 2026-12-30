@@ -43,7 +43,7 @@ c) **Lege das Diagramm deiner Lehrkraft vor, bevor du programmierst.** Ein Fehle
 
 d) Baue in kleinen Schritten. Nach jedem Schritt muss das Spiel wieder laufen.
 
-e) Sichere deinen Stand regelmäßig über „Exportieren“ und „Als JSON speichern“.
+e) Sichere deinen Stand regelmäßig über „Als ZIP exportieren“.
 
 **Phase 3: Testen**
 

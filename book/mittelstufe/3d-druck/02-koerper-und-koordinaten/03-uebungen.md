@@ -15,7 +15,7 @@ Im Kapitel [3D-Körper – Vertiefung](./02-3d-koerper) hast du die grundlegende
 ::::snippet{#aufgabe}
 Bilde das obige Modell in OpenSCAD nach.
 
-:::openscad{height="400px" dock="OpenSCAD: Model 1"}
+:::codebude{id="beb1c1e48017ebcd0863498532e04ed74e05cc9425df00be734323639072cbbc" height="400px" dock="OpenSCAD: Model 1"}
 
 ```scad
 // Beispiel: Grundform
@@ -31,7 +31,7 @@ Verändere den Quelltext so, dass aus dem runden Modell ein eckiges wird.
 
 Tipp: Erinnere dich an `$fn` aus [3D-Körper – Vertiefung](./02-3d-koerper).
 
-:::openscad{height="400px" dock="OpenSCAD: Model 1 (2)"}
+:::codebude{id="14bfed0c11e546e98cec7dfa6017d0eb70e899269717c2210b2335102322410f" height="400px" dock="OpenSCAD: Model 1 (2)"}
 
 ```scad
 // Starte mit einer runden Kugel
@@ -49,7 +49,7 @@ sphere(d=50);
 ::::snippet{#aufgabe}
 Bilde den Berliner Fernsehturm in OpenSCAD nach. Nutze dafür nur Zylinder und Kugeln.
 
-:::openscad{height="400px" dock="OpenSCAD: Model Fernsehturm"}
+:::codebude{id="df65db9d9434430ddbb3d3212b0c9bc0085c4da33d71f40e6520fac5720a0ade" height="400px" dock="OpenSCAD: Model Fernsehturm"}
 
 ```scad
 // Beispiel: Grundform mit Zylindern und Kugeln

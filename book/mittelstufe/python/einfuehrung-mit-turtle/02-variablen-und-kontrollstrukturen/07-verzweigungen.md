@@ -38,7 +38,7 @@ Analysiere das Verhalten des folgenden Programms durch **systematisches Testen**
 Beschreibe aufgrund deiner Beobachtungen die Funktionsweise einer `if`-Abfrage.
 :::
 
-:::pyide{dock="Python: Die if-Abfrage"}
+:::codebude{id="71afd313e209a4681faff95fa263f849af3471ea47d94042ac46cb8ea5266e61" dock="Python: Die if-Abfrage"}
 
 ```python
 zahl = int(input("Bitte eine Zahl eingeben: "))
@@ -85,7 +85,7 @@ b) Erläutere, ob sich dein Programm von deinem Entwurf aus Aufgabe 1 unterschei
 
 ![Zehn Punkte, abwechselnd rot und blau](./07-punkte-rot-blau.png)
 
-:::pyide{canvas dock="Python: Aufgabe 2: Die Punkte einfärben"}
+:::codebude{id="5343e8833dbeda13c3eda7719990d456c4935eb2547f87f4a4ba850e720f59c8" dock="Python: Aufgabe 2: Die Punkte einfärben"}
 
 ```python
 from turtle import *
@@ -143,7 +143,7 @@ Ist **genug Geld** auf dem Konto vorhanden, wird der gewünschte Betrag vom Guth
 Implementiere ein geeignetes Programm.
 :::
 
-:::pyide{dock="Python: Aufgabe 3: Das Konto"}
+:::codebude{id="14090218b0a4e74a59db514ad366a7ffd3cb11ded87be0a595109601705c950a" dock="Python: Aufgabe 3: Das Konto"}
 
 ```python
 konto = 0
@@ -196,7 +196,7 @@ Entwickle ein geeignetes Programm. Stelle deine Lösung zusätzlich als Flussdia
 
 ![Zwölf wachsende Punkte, die ersten sechs rot, die letzten sechs blau](./07-punkte-wachsend-zweifarbig.png)
 
-:::pyide{canvas dock="Python: Aufgabe 4: Wachsende Punkte in zwei Farben"}
+:::codebude{id="6da5d759075541cc653583283466cea50fd0681e849cd71670d9cf4fde337295" dock="Python: Aufgabe 4: Wachsende Punkte in zwei Farben"}
 
 ```python
 from turtle import *
@@ -282,7 +282,7 @@ flowchart TD
     P -- fertig --> E([Ende])
 ```
 
-:::pyide{canvas dock="Python: Verschachtelte Verzweigungen"}
+:::codebude{id="e4da33637b969e3c08ffc2d2eeebddf18a72289c5033da5b1a4b99fa974730ba" dock="Python: Verschachtelte Verzweigungen"}
 
 ```python
 from turtle import *
@@ -366,7 +366,7 @@ Implementiere es danach.
 
 ![Zwölf Punkte in wiederkehrender Folge rot, grün, blau](./07-punkte-rgb.png)
 
-:::pyide{canvas dock="Python: Zusatzaufgabe: Rot, Grün und Blau"}
+:::codebude{id="e74add0a4f93c5de1bab48c51e93e31cceb719e4b209cc8aa6d3477b5fb982d5" dock="Python: Zusatzaufgabe: Rot, Grün und Blau"}
 
 ```python
 from turtle import *

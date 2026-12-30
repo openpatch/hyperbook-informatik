@@ -18,7 +18,7 @@ Betrachte die Klasse `AutoOffen`. Ihre Attribute sind `public` statt `private`.
 Sage voraus, was das Hauptprogramm ausgibt. Beurteile danach, ob die Absicherung in `macheProbefahrt` überhaupt etwas nützt.
 :::
 
-:::onlineide{height="580px" speed="1000000" dock="Java: Der Angriff"}
+:::codebude{id="7e48fe5bef8678582a498bfa06ad570e47a798724dade203b9b24e352eb19f34" height="580px" dock="Java: Der Angriff"}
 
 ```java Main.java
 void main() {
@@ -94,7 +94,7 @@ Die Schlüsselwörter `private` und `public` heißen :t[Zugriffsmodifikatoren]{#
 **Faustregel:** Attribute sind `private`. Methoden, die andere benutzen sollen, sind `public`.
 :::
 
-:::onlineide{height="620px" speed="1000000" dock="Java: Die Lösung: private"}
+:::codebude{id="11c47b8cfbf1f9a3f125b0cc434346d5a77bacca955c10ca6cd56d5e20edb334" height="620px" dock="Java: Die Lösung: private"}
 
 ```java Main.java
 void main() {
@@ -211,11 +211,11 @@ Setze die Klasse so um, dass alle Tests grün werden. Achte besonders auf die Re
 - Die PIN wird **niemals** nach außen gegeben.
 :::
 
-:::onlineide{height="680px" speed="1000000" dock="Java: Aufgabe 1: Bankkonto"}
+:::codebude{id="411f0c58b1d37f7a0f91a1be9025bb5cdbe7ac7a729218a6feac642fe6e80095" height="680px" dock="Java: Aufgabe 1: Bankkonto"}
 
 ```java Main.java
 void main() {
-    IO.println("Führe die Tests über den Reiter Testrunner aus.");
+    IO.println("Klicke auf Tests starten.");
 }
 ```
 
@@ -264,7 +264,9 @@ public class Bankkonto {
 ```
 
 ```java BankkontoTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class BankkontoTest {
 
     @Test

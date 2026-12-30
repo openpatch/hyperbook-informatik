@@ -97,7 +97,7 @@ Bei Rekursion fragt man: Wie viele Ebenen gibt es, und wie viel Arbeit fällt pr
 Bestimme für jede Methode die Komplexität. Begründe mit den drei Regeln.
 :::
 
-:::onlineide{height="700px" speed="1000000" dock="Java: Komplexität aus dem Quelltext ablesen"}
+:::codebude{id="c1359807bf6e8341d96a860dbe313da9e5f76c21ae3a4d218920d56d7cb1820e" height="700px" dock="Java: Komplexität aus dem Quelltext ablesen"}
 
 ```java Main.java
 void main() {

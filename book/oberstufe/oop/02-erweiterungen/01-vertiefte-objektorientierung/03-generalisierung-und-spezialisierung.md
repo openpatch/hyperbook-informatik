@@ -37,7 +37,7 @@ Beim Zusammenziehen entstehen drei Sorten von Bestandteilen. Sie werden verschie
 Die häufigste Verschlimmbesserung ist, alles in die Oberklasse zu ziehen, was in mindestens zwei Klassen vorkommt. Dann bekommt jede Zeitschrift eine Spieldauer, weil DVD und Hörbuch eine haben. Eine Oberklasse ist kein Sammelbecken – sie ist die Antwort auf die Frage: *Was gilt für **jedes** dieser Objekte?*
 :::
 
-:::onlineide{height="740px" speed="1000000" dock="Java: Was gehört nach oben?"}
+:::codebude{id="7c723ea199c837dd564e09e082414e0e1236f9fac791d6423e34ce2650f5e27f" height="740px" dock="Java: Was gehört nach oben?"}
 
 ```java Main.java
 void main() {
@@ -379,11 +379,11 @@ Die Regeln:
 - Was nur eine Klasse hat, bleibt dort.
 :::
 
-:::onlineide{height="780px" speed="1000000" dock="Java: Aufgabe 3: Drei Klassen zusammenziehen"}
+:::codebude{id="c40210bcf36ddc90548de5240f8b5ced4fc94698ec59551a05b52f287dcf6aa4" height="780px" dock="Java: Aufgabe 3: Drei Klassen zusammenziehen"}
 
 ```java Main.java
 void main() {
-    IO.println("Führe die Tests über den Reiter Testrunner aus.");
+    IO.println("Klicke auf Tests starten.");
 }
 ```
 
@@ -477,7 +477,9 @@ public class Motorrad extends Fahrzeug {
 ```
 
 ```java FahrzeugTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class FahrzeugTest {
 
     @Test
@@ -655,7 +657,7 @@ d) Formuliere die Regel, die hier verletzt wird, als Erweiterung des „ist ein"
 e) Nenne zwei Entwürfe, die das Problem vermeiden, und beurteile sie.
 :::
 
-:::onlineide{height="640px" speed="1000000" dock="Java: Vertiefung 1: Wenn „ist ein nicht genügt"}
+:::codebude{id="0d16437739047ea3c5904a840a83c662b952637b6fd0572374e314a475ff3793" height="640px" dock="Java: Vertiefung 1: Wenn „ist ein nicht genügt"}
 
 ```java Main.java
 void main() {

@@ -19,7 +19,7 @@ lässt sich statt dieses Kapitels oder danach bearbeiten.
 
 ## Anlegen und zugreifen
 
-:::onlineide{height="560px" speed="1000000" dock="Java: Anlegen und zugreifen"}
+:::codebude{id="946828ce67266e8e1b21e02a4768da52c8012535ddfc11f694012be82251afad" height="560px" dock="Java: Anlegen und zugreifen"}
 
 ```java Main.java
 void main() {
@@ -80,7 +80,7 @@ Setze die Schritte im Diagramm um.
 
 ## Direkt mit Werten anlegen
 
-:::onlineide{height="520px" speed="1000000" dock="Java: Direkt mit Werten anlegen"}
+:::codebude{id="1a08acb1b39050a99889afbad9467b86f9b5b167b8055861ba0f15908e7a59b5" height="520px" dock="Java: Direkt mit Werten anlegen"}
 
 ```java Main.java
 void main() {
@@ -129,7 +129,7 @@ Es gibt keine Abkürzung dafür – Java kennt `brett[1]` als ganze **Zeile**, a
 
 ## Ein Spielbrett
 
-:::onlineide{height="640px" speed="1000000" dock="Java: Ein Spielbrett"}
+:::codebude{id="8091d06e53c3f051a035255da4240798cef68184546476789788ba120f238143" height="640px" dock="Java: Ein Spielbrett"}
 
 ```java Main.java
 void main() {
@@ -211,11 +211,11 @@ c) Beide Diagonalen laufen durch die Mitte. Ist die Mitte leer, kann keine Diago
 Ergänze die Methoden so, dass alle Tests grün werden.
 :::
 
-:::onlineide{height="700px" speed="1000000" dock="Java: Aufgabe 1: Rechnen im Gitter"}
+:::codebude{id="bf1e171cf8a5ad1db4f0798387829bc17eeaef944c4a862a387281c1ccabca7e" height="700px" dock="Java: Aufgabe 1: Rechnen im Gitter"}
 
 ```java Main.java
 void main() {
-    IO.println("Führe die Tests über den Reiter Testrunner aus.");
+    IO.println("Klicke auf Tests starten.");
 }
 ```
 
@@ -253,7 +253,9 @@ public class Gitter {
 ```
 
 ```java GitterTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class GitterTest {
 
     @Test
@@ -404,9 +406,11 @@ a) Zeichne jede Zelle als Punkt: Wände dunkel, freie Felder hell, Start grün, 
 b) Berechne die Bildschirmkoordinate aus Zeile und Spalte. Achte darauf, dass die y-Achse **nach oben** zeigt, die Zeilennummern aber nach unten wachsen.
 :::
 
-:::onlineide{libraries="scratch" height="640px" dock="Java: Aufgabe 2: Ein Labyrinth"}
+:::codebude{id="a2f6da783a3ebf14ea41434d749f8186f8897ee86deca52f2df8dcea3a15f613" height="640px" dock="Java: Aufgabe 2: Ein Labyrinth"}
 
 ```java Main.java
+import org.openpatch.scratch.Window;
+
 void main() {
     Window fenster = new Window(480, 360);
     fenster.setStage(new Buehne());
@@ -414,6 +418,9 @@ void main() {
 ```
 
 ```java Buehne.java
+import org.openpatch.scratch.Pen;
+import org.openpatch.scratch.Stage;
+
 public class Buehne extends Stage {
 
     public Buehne() {

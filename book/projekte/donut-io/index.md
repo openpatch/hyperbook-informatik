@@ -45,8 +45,9 @@ Vektoren musst du noch nicht kennen. Was du brauchst, lernst du auf der ersten S
 :::snippet{#merken}
 - Alle Programmierbereiche laufen **im Browser**. Du musst nichts installieren.
 - Jeder Bereich enthält das vollständige Programm der jeweiligen Stufe. Du kannst
-  darin herumändern – ein Neuladen der Seite stellt den Ursprung wieder her.
-- Gestartet wird mit dem kleinen Pfeil **neben `Main.java`** in der Dateiliste links.
+  darin herumändern – **Zurücksetzen** unter dem Editor stellt den Ursprung wieder her.
+- Gestartet wird mit dem Knopf **Starten** über dem Editor. Weitere Dateien öffnest du über das
+  Ordnersymbol **Dateien**.
 - Klicke vor dem Spielen einmal in die Ausgabe, damit sie Maus und Tastatur bekommt.
 :::
 

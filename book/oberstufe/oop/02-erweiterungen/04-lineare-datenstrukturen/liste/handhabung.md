@@ -7,7 +7,7 @@ permaid: java-liste-handhabung
 
 # Mit der Liste arbeiten
 
-Im Abitur benutzt du die Liste über die Methoden aus der [Dokumentation](./dokumentation). In der Online-IDE steht die Abiturklasse `List` bereit, sobald ein Block die NRW-Bibliothek lädt.
+Im Abitur benutzt du die Liste über die Methoden aus der [Dokumentation](./dokumentation). Hier im Buch steht die Abiturklasse `List` bereit, sobald oben im Programm `import nrw.List;` steht.
 
 Anders als bei Schlange und Stapel **zerstört** das Durchlaufen eine Liste nicht: Man bewegt nur das aktuelle Element weiter. Eine Hilfsstruktur zum Wiederauffüllen ist deshalb nicht nötig.
 
@@ -90,7 +90,7 @@ a) Verfolge das Struktogramm für die Liste Anna, Anna, Ben, Anna und `pWert = "
 
 b) Begründe, warum `next()` im Sonst-Zweig steht und nicht hinter der Verzweigung.
 
-c) Setze das Struktogramm in der Klasse `Listenwerkzeug` unten als Methode `void entferneAlle(List<String> pListe, String pWert)` in Java um. Prüfe mit dem Reiter **Testrunner**.
+c) Setze das Struktogramm in der Klasse `Listenwerkzeug` unten als Methode `void entferneAlle(List<String> pListe, String pWert)` in Java um. Prüfe mit **Tests starten**.
 :::
 
 ## Aufgabe 3: Sortiert einfügen – erst das Struktogramm
@@ -127,9 +127,11 @@ d) `int position(List<String> pListe, String pGesucht)` liefert die Stelle des e
 e) `boolean istSortiert(List<String> pListe)` liefert, ob die Liste alphabetisch sortiert ist.
 :::
 
-:::onlineide{libraries="nrw" height="640px" speed="1000000" id="liste-werkzeug" dock="Java: Aufgabe 3: Sortiert einfügen – erst das Struktogramm"}
+:::codebude{id="liste-werkzeug" height="640px" dock="Java: Aufgabe 3: Sortiert einfügen – erst das Struktogramm"}
 
 ```java Main.java
+import nrw.List;
+
 void main() {
     List<String> liste = new List<String>();
     liste.append("Anna");
@@ -148,6 +150,8 @@ void main() {
 ```
 
 ```java Listenwerkzeug.java
+import nrw.List;
+
 public class Listenwerkzeug {
 
     /** Entfernt jedes Vorkommen von pWert. */
@@ -173,7 +177,10 @@ public class Listenwerkzeug {
 ```
 
 ```java ListenwerkzeugTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import nrw.List;
+import org.junit.jupiter.api.Test;
+
 class ListenwerkzeugTest {
 
     List<String> baue(String[] pNamen) {

@@ -39,9 +39,11 @@ das alte Rechteck an seinem Platz, und der zweite Teil wird hinten angehängt.
 Die Schleife läuft dabei nur über die Rechtecke, die es **vor** dem Teilen
 schon gab – die Anzahl merkt sie sich am Anfang in `bisher`.
 
-:::onlineide{libraries="scratch" height="700px" speed="1000000" dock="Java: Rechtecke teilen"}
+:::codebude{id="b23fc7e3d33d481c6724f11b2cd9484bb45c8a0951e5b352b200c1ee7528c7a2" height="700px" dock="Java: Rechtecke teilen"}
 
 ```java Main.java
+import org.openpatch.scratch.Window;
+
 void main() {
    Window fenster = new Window(400, 400);
    fenster.setStage(new Mondrian());
@@ -49,6 +51,9 @@ void main() {
 ```
 
 ```java Mondrian.java
+import org.openpatch.scratch.Pen;
+import org.openpatch.scratch.Stage;
+
 public class Mondrian extends Stage {
 
    private static final double SCHRITT = 400 / 6.0;
@@ -219,9 +224,11 @@ Gefüllt wird wieder mit vielen Linien: Für jede Höhe von unten nach oben zieh
 der Stift eine waagerechte Linie durch das ganze Rechteck. Erst wenn alle
 Rechtecke gefüllt sind, kommen die schwarzen Ränder darüber.
 
-:::onlineide{libraries="scratch" height="700px" speed="1000000" dock="Java: Farbe ins Bild"}
+:::codebude{id="5a50dcace306ca08f06e28cabc7a2bc02cca330497436849ae5fc369d57bf82b" height="700px" dock="Java: Farbe ins Bild"}
 
 ```java Main.java
+import org.openpatch.scratch.Window;
+
 void main() {
    Window fenster = new Window(400, 400);
    fenster.setStage(new Mondrian());
@@ -229,6 +236,10 @@ void main() {
 ```
 
 ```java Mondrian.java
+import org.openpatch.scratch.Color;
+import org.openpatch.scratch.Pen;
+import org.openpatch.scratch.Stage;
+
 public class Mondrian extends Stage {
 
    private static final double SCHRITT = 400 / 6.0;
@@ -336,6 +347,8 @@ public class Mondrian extends Stage {
 ```
 
 ```java Rechteck.java
+import org.openpatch.scratch.Color;
+
 public class Rechteck {
 
    private double x;

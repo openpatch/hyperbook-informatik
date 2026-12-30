@@ -43,7 +43,7 @@ classDiagram
 
 Und jetzt derselbe Bauplan in Java:
 
-:::onlineide{height="620px" speed="1000000" dock="Java: Die erste eigene Klasse"}
+:::codebude{id="9b540ad09c28637771d03b847ce23b362af64b0225d1dfc033d3d8237c8875ba" height="620px" dock="Java: Die erste eigene Klasse"}
 
 ```java Main.java
 void main() {
@@ -156,7 +156,7 @@ d) Lösche die Referenz auf ein Objekt mit dem ×. Formuliere, was dabei verschw
 
 ## Objekte im Feld
 
-:::onlineide{height="560px" speed="1000000" dock="Java: Objekte im Feld"}
+:::codebude{id="a909c39d57d8a148d4dd9303c7153145b20fb6967ee3061a36a5b11498dcfe8b" height="560px" dock="Java: Objekte im Feld"}
 
 ```java Main.java
 void main() {
@@ -227,11 +227,11 @@ a) Zeichne **zuerst auf Papier** das Implementationsdiagramm: Welche Attribute b
 b) Setze es dann um, sodass alle Tests grün werden.
 :::
 
-:::onlineide{height="620px" speed="1000000" dock="Java: Aufgabe 1: Klasse Schueler"}
+:::codebude{id="1f10576643bb9e673519f7f75ad598d29e94825ba1e88f770f06e704aff31a08" height="620px" dock="Java: Aufgabe 1: Klasse Schueler"}
 
 ```java Main.java
 void main() {
-    IO.println("Führe die Tests über den Reiter Testrunner aus.");
+    IO.println("Klicke auf Tests starten.");
 }
 ```
 
@@ -272,7 +272,9 @@ public class Schueler {
 ```
 
 ```java SchuelerTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class SchuelerTest {
 
     @Test
@@ -366,7 +368,7 @@ c) Setze die Klasse um und erzeuge im Hauptprogramm mindestens zwei Objekte davo
 d) Beurteile deinen eigenen Entwurf: Hast du Eigenschaften aufgenommen, die man gar nicht braucht? Fehlt etwas?
 :::
 
-:::onlineide{height="520px" speed="1000000" dock="Java: Aufgabe 2: Eine eigene Klasse modellieren"}
+:::codebude{id="faf35621c5bdc7ffe7dd5cef362ce60497a2372dffe8ba78536cfb47aa70bbbd" height="520px" dock="Java: Aufgabe 2: Eine eigene Klasse modellieren"}
 
 ```java Main.java
 void main() {

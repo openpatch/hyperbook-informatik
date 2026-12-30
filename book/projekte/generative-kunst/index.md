@@ -67,8 +67,9 @@ das Drehen eines Punktes auf der Seite [Cubic Disarray](./03-cubic-disarray).
 :::snippet{#merken}
 - Alle Programmierbereiche laufen **im Browser**. Du musst nichts installieren.
 - Jeder Bereich enthält das vollständige Programm. Du kannst darin herumändern,
-  ohne etwas kaputtzumachen – ein Neuladen der Seite stellt den Ursprung wieder her.
-- Gestartet wird mit dem kleinen Pfeil **neben `Main.java`** in der Dateiliste links.
+  ohne etwas kaputtzumachen – **Zurücksetzen** unter dem Editor stellt den Ursprung wieder her.
+- Gestartet wird mit dem Knopf **Starten** über dem Editor. Weitere Dateien öffnest du über das
+  Ordnersymbol **Dateien**.
 - Starte ein Programm **mehrmals**. Weil Zufall im Spiel ist, entsteht jedes Mal
   ein neues Bild.
 - Die Einstellungen eines Bildes stehen als Konstanten in GROSSBUCHSTABEN ganz

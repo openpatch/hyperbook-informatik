@@ -41,7 +41,7 @@ for (i = [0:4]) {  // i = 0, 1, 2, 3, 4
 :::snippet{#aufgabe}
 Erstelle eine Reihe von 8 Würfeln, jeder 15 Einheiten auseinander.
 
-::openscad{id="openscad-1"}
+::codebude{id="openscad-1" type="openscad"}
 :::
 
 ## 2. Rechteckiges Muster – 2D-Raster
@@ -67,7 +67,7 @@ for (x = [0:2]) {           // 3 Spalten (0,1,2)
 :::snippet{#aufgabe}
 Erstelle ein Schachbrett-Muster mit abwechselnd schwarzen und weißen Quadern (Hinweis: `color()` und `if`-Bedingung verwenden).
 
-::openscad{id="openscad-2"}
+::codebude{id="openscad-2" type="openscad"}
 :::
 
 ---
@@ -97,7 +97,7 @@ for (i = [0:11]) {
 :::snippet{#aufgabe}
 Erstelle eine Blumenform mit 6 Blütenblättern (jeder Blütenblatt ist ein halber Zylinder).
 
-::openscad{id="openscad-3"}
+::codebude{id="openscad-3" type="openscad"}
 :::
 
 ---
@@ -126,7 +126,7 @@ mirror([1, 0, 0])  // Spiegelung an der YZ-Ebene (X-Achse)
 :::snippet{#aufgabe}
 Erstelle einen symmetrischen Schmetterling mit zwei Flügeln (ein Flügel + Spiegelung).
 
-::openscad{id="openscad-4"}
+::codebude{id="openscad-4" type="openscad"}
 :::
 
 ---
@@ -134,7 +134,7 @@ Erstelle einen symmetrischen Schmetterling mit zwei Flügeln (ein Flügel + Spie
 ## 5. Kombination: Komplexe Muster
 
 **Beispiel: Zahnrad mit 8 Zähnen und Mittelbohrung**
-:::openscad{height="440px" id="openscad-5" dock="OpenSCAD: 5. Kombination: Komplexe Muster"}
+:::codebude{id="3d-druck-parameter-und-wiederholung-05-muster-1" height="440px" dock="OpenSCAD: 5. Kombination: Komplexe Muster"}
 
 ```scad
 // Mittelbohrung

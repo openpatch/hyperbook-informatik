@@ -48,12 +48,8 @@
   "logo": "/logo.png",
   "elements": {
     "blockflow": { "cdn": true },
+    "codebude": { "cdn": true },
     "excalidraw": { "cdn": true },
-    "geogebra": { "cdn": true },
-    "onlineide": { "cdn": true },
-    "openscad": { "cdn": true },
-    "pyide": { "cdn": true },
-    "sqlide": { "cdn": true },
-    "typst": { "cdn": true }
+    "geogebra": { "cdn": true }
   }
 }

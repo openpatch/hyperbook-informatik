@@ -28,7 +28,7 @@ cube(parameter_name);
 ::::snippet{#aufgabe}
 Verändere den Wert des Parameters `wuerfel_groesse` und beobachte, wie sich die Größe des Würfels verändert.
 
-:::openscad{height="600px" dock="OpenSCAD: Parameter verwenden"}
+:::codebude{id="fd02ff7526b96093b60d358ca287bb50edb69c8f8231a403f622f44a3c7eb46e" height="600px" dock="OpenSCAD: Parameter verwenden"}
 ```scad
 // Parameter für die Abmessungen des Würfels
 wuerfel_groesse = 30;
@@ -77,7 +77,7 @@ cube([grundmass, grundmass, grundmass * 2]);
 ::::snippet{#aufgabe}
 Verändere nur `grundmass` und beobachte, wie sich das gesamte Modell proportional anpasst.
 
-:::openscad{height="500px" dock="OpenSCAD: Rechnen mit Parametern"}
+:::codebude{id="0cab589f9d4b9f1dcb86db0cd2b9b65a52c0c0dc8cf17d6788bcf63fc1a9306f" height="500px" dock="OpenSCAD: Rechnen mit Parametern"}
 ```scad
 // Nur diesen einen Wert ändern – alles andere passt sich an!
 grundmass = 20;

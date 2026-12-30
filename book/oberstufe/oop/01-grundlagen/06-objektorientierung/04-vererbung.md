@@ -38,7 +38,7 @@ classDiagram
 
 Der Pfeil mit dem leeren Dreieck zeigt **von der Unterklasse zur Oberklasse** und bedeutet „ist ein“: Ein Lehrer **ist eine** Person.
 
-:::onlineide{height="720px" speed="1000000" dock="Java: Die Oberklasse"}
+:::codebude{id="8573fd82359767d6665cd78a0969d55bae52c3a49a78906596355a893ba27df9" height="720px" dock="Java: Die Oberklasse"}
 
 ```java Main.java
 void main() {
@@ -189,11 +189,11 @@ Ein **Girokonto** darf bis zu einem vereinbarten Dispolimit ins Minus gehen. Ein
 Beides sind Bankkonten. Setze die Vererbungshierarchie so um, dass alle Tests grün werden.
 :::
 
-:::onlineide{height="760px" speed="1000000" dock="Java: Aufgabe 1: Konten mit Vererbung"}
+:::codebude{id="fdc891f35dcbd121e2b1c37b50513f21b68218f29b6960bb13b06e0270205266" height="760px" dock="Java: Aufgabe 1: Konten mit Vererbung"}
 
 ```java Main.java
 void main() {
-    IO.println("Führe die Tests über den Reiter Testrunner aus.");
+    IO.println("Klicke auf Tests starten.");
 }
 ```
 
@@ -281,7 +281,9 @@ public class Sparkonto extends Konto {
 ```
 
 ```java KontenTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class KontenTest {
 
     @Test

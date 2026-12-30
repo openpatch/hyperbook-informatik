@@ -10,7 +10,7 @@ Links sind das, was aus einzelnen Seiten ein **Netz** macht. Bilder sind das, wa
 
 ## Links
 
-:::webide{id="web-2-4-links" height="350px" dock="Web: Links"}
+:::codebude{id="web-2-4-links" height="350px" dock="Web: Links"}
 
 ```html
 <!DOCTYPE html>
@@ -40,6 +40,23 @@ html, body {
 <p>Nach oben: <a href="#oben">zum Seitenanfang</a></p></body>
 
 ```
+
+```html file="quellen.html" hidden
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>Quellen</title>
+</head>
+<body>
+  <h1>Quellen</h1>
+  <p>Hier stehen die Quellen.</p>
+  <p><a href="index.html">Zurück</a></p>
+</body>
+</html>
+```
+
+::file{path="bilder/karte.png" src="/images/karte-platzhalter.png"}
 
 :::
 
@@ -108,7 +125,7 @@ Statt „Mehr Informationen findest du [hier](#)" schreibe „Mehr Informationen
 
 ## Bilder
 
-:::webide{id="web-2-4-bilder" height="390px" dock="Web: Bilder"}
+:::codebude{id="web-2-4-bilder" height="390px" dock="Web: Bilder"}
 
 ```html
 <!DOCTYPE html>
@@ -228,7 +245,7 @@ Baue eine kleine Seite über deinen Lieblingsort:
 Als Bild kannst du `/images/willkommen-banner.jpg` verwenden.
 :::
 
-:::webide{id="web-2-4-uebung" height="460px" dock="Web: Aufgabe"}
+:::codebude{id="web-2-4-uebung" height="460px" dock="Web: Aufgabe"}
 
 ```html
 <!DOCTYPE html>

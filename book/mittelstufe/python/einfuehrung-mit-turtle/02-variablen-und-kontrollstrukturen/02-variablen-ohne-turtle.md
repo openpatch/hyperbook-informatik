@@ -8,7 +8,7 @@ permaid: turtle-variablen-ohne-turtle
 
 Variablen sind nicht nur beim Zeichnen nützlich. Wir betrachten wieder ein Beispiel:
 
-:::pyide{dock="Python: Variablen ohne Turtle"}
+:::codebude{id="b81eacbb2c7d0f5a4727809a5e2c2a40c433085361b5c0679a2ab94b2e9021bc" dock="Python: Variablen ohne Turtle"}
 
 ```python
 meine_zahl = 23
@@ -47,7 +47,7 @@ Ermittle **zunächst ohne Rechner**, welche Ausgaben das folgende Programm liefe
 Überprüfe danach am Rechner, ob deine Angaben stimmen.
 :::
 
-:::pyide{dock="Python: Aufgabe 1: Ausgaben vorhersagen"}
+:::codebude{id="b97583dde99a6d1afcf991a2e9a4e08c88788c000847b5a34604c8bda4dafcb5" dock="Python: Aufgabe 1: Ausgaben vorhersagen"}
 
 ```python
 meine_zahl = 10
@@ -90,7 +90,7 @@ Diese Technik heißt **Schreibtischtest** und hilft dir bei jedem Programm, das 
 Ermittle **ohne Rechner**, welchen Wert die Variable `meine_zahl` am Ende des Programms hat. Überprüfe dein Ergebnis danach am Rechner, indem du eine `print`-Anweisung ergänzt.
 :::
 
-:::pyide{dock="Python: Aufgabe 2: Was steht am Ende drin?"}
+:::codebude{id="bb2471a0a2edb39a2508d8ea11f69781a943a482eb70833581421951d56ec92b" dock="Python: Aufgabe 2: Was steht am Ende drin?"}
 
 ```python
 meine_zahl = 5
@@ -115,7 +115,7 @@ Am Ende steht in `meine_zahl` der Wert **4**, denn `14 // 3` ergibt 4 (Rest 2 f�
 Ermittle auch hier **ohne Rechner**, welche Werte die Variablen `meine_zahl` und `deine_zahl` am Ende haben. Überprüfe dein Ergebnis danach am Rechner.
 :::
 
-:::pyide{dock="Python: Aufgabe 3: Zwei Variablen"}
+:::codebude{id="0270a07ed2e0bedfb4f8df75d5e1ecadcf52031fe5220de8b62f2eaf04f54733" dock="Python: Aufgabe 3: Zwei Variablen"}
 
 ```python
 meine_zahl = 2
@@ -163,7 +163,7 @@ a) Simuliere diesen Ablauf mithilfe einer oder mehrerer Variablen in Python. Las
 b) Berechne mit Python, wie viel Geld jeder der 30 Schülerinnen und Schüler am Ende ausgezahlt bekommt, wenn das Geld gleichmäßig aufgeteilt wird, aber nur **ganze Eurobeträge** ausgezahlt werden. Ermittle auch, wie viel dann in der Kasse übrig bleibt.
 :::
 
-:::pyide{dock="Python: Aufgabe 4: Die Klassenkasse"}
+:::codebude{id="73689c50b94587be7018dd7353127a65dbe2944228bdfa50238ba8c9b1a57051" dock="Python: Aufgabe 4: Die Klassenkasse"}
 
 ```python
 kasse = 0
@@ -213,7 +213,7 @@ print(kasse % 30)          # 3 Euro bleiben in der Kasse
 Ermittle, welche Ausgaben das folgende Programm liefert. Erkläre dann, was die verschiedenen **Vergleichsoperatoren** bedeuten.
 :::
 
-:::pyide{dock="Python: Vergleichsoperatoren"}
+:::codebude{id="f2bf293ccdf23fa11767d9c4a77e3f3b1403fa38e70a95d48fe86d2be26d9056" dock="Python: Vergleichsoperatoren"}
 
 ```python
 erste_zahl = 23

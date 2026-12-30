@@ -15,9 +15,11 @@ Bühne bei 480 × 360 und der rechte Hase fehlte.
 Der Hase sitzt bei (350, 150). Sichtbar ist er nur, wenn die Bühne wirklich 800 × 400 groß ist
 (x bis ±400, y bis ±200). Bei 480 × 360 (x bis ±240, y bis ±180) liegt er außerhalb.
 
-:::onlineide{libraries="scratch" height="560px" dock="Java: Fenstergröße in der Online-IDE"}
+:::codebude{id="b28dd98137aeba825c3013534fcd5f7dd89844e022974222540b7e7fd9433a3f" height="560px" dock="Java: Fenstergröße in der Online-IDE"}
 
 ```java Main.java
+import org.openpatch.scratch.Window;
+
 void main() {
     Window fenster = new Window(800, 400);
     fenster.setStage(new Buehne());
@@ -26,6 +28,8 @@ void main() {
 ```
 
 ```java Buehne.java
+import org.openpatch.scratch.Stage;
+
 public class Buehne extends Stage {
 
     public Buehne() {
@@ -41,6 +45,8 @@ public class Buehne extends Stage {
 ```
 
 ```java Hase.java
+import org.openpatch.scratch.Sprite;
+
 public class Hase extends Sprite {
 
     public Hase() {

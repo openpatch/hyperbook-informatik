@@ -56,7 +56,7 @@ c) Ersetze in der ersten Schleife `<` durch `<=`. Was passiert dann, und in welc
 d) Warum steht in der zweiten Schleife `for (int wert : werte)` und nicht `for (int wert : werte.length)`?
 :::
 
-:::onlineide{height="640px" speed="1000000" dock="Java: Gemischte Aufgaben"}
+:::codebude{id="11293bc12ad25fa9e7af5c66eb667b47a9bfbb2185aeacf8ba9b74775b4d6f4f" height="640px" dock="Java: Gemischte Aufgaben"}
 
 ```java Main.java
 void main() {
@@ -209,7 +209,7 @@ Mit `int groesster = 0;` anzufangen ist verführerisch – und falsch, sobald al
 
 ::::
 
-:::onlineide{height="520px" speed="1000000" dock="Java: Gemischte Aufgaben (2)"}
+:::codebude{id="6a34778fcd58a569473a3883aadba6844dcd907bc3b8073730039fb393515f44" height="520px" dock="Java: Gemischte Aufgaben (2)"}
 
 ```java Main.java
 void main() {

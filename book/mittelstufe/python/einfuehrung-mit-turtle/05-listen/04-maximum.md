@@ -16,7 +16,7 @@ Gegeben ist die folgende Vorlage. Ergänze den fehlenden Programmtext so, dass a
 Teste deine Lösung mit verschiedenen Werten in der Liste.
 :::
 
-:::pyide{id="0910dd9c1bf5efb9b0036be5d63c1a45d79591d81df36de8478dc2c75831af04" dock="Python: Aufgabe 1: Das Maximum finden"}
+:::codebude{id="0910dd9c1bf5efb9b0036be5d63c1a45d79591d81df36de8478dc2c75831af04" dock="Python: Aufgabe 1: Das Maximum finden"}
 
 ```python
 def maximum(zahlen):
@@ -32,27 +32,27 @@ print(maximum([40, 60, 20, 100, 80]))
 ```
 
 ```python file="test_1.py" role="test" hidden
-#SCRIPT#
-if maximum([40, 60, 20, 100, 80]) == 100:
-    print("Bestanden: Das Maximum ist 100")
-else:
-    print("Nicht bestanden: erwartet 100, erhalten", maximum([40, 60, 20, 100, 80]))
+from main import *
+
+
+def test_1_das_maximum_ist_100():
+    assert maximum([40, 60, 20, 100, 80]) == 100, f"erwartet 100, erhalten {maximum([40, 60, 20, 100, 80])}"
 ```
 
 ```python file="test_2.py" role="test" hidden
-#SCRIPT#
-if maximum([7]) == 7:
-    print("Bestanden: Bei einer einelementigen Liste ist das Maximum das Element selbst")
-else:
-    print("Nicht bestanden: erwartet 7, erhalten", maximum([7]))
+from main import *
+
+
+def test_2_bei_einer_einelementigen_liste_ist_das_maximum():
+    assert maximum([7]) == 7, f"erwartet 7, erhalten {maximum([7])}"
 ```
 
 ```python file="test_3.py" role="test" hidden
-#SCRIPT#
-if maximum([5, 5, 5]) == 5:
-    print("Bestanden: Auch bei gleichen Werten stimmt das Ergebnis")
-else:
-    print("Nicht bestanden: erwartet 5, erhalten", maximum([5, 5, 5]))
+from main import *
+
+
+def test_3_auch_bei_gleichen_werten_stimmt_das_ergebnis():
+    assert maximum([5, 5, 5]) == 5, f"erwartet 5, erhalten {maximum([5, 5, 5])}"
 ```
 
 :::

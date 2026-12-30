@@ -6,7 +6,7 @@ hide: true
 
 # Probe: Wie schreibt die Online-IDE Kommazahlen?
 
-:::onlineide{height="600px" speed="1000000" dock="Java: Probe: Wie schreibt die Online-IDE Kommazahlen?"}
+:::codebude{id="ab3bd90259058c58143a4e22a10be9f78eca2d9720aea0248a9a56181d88dd71" height="600px" dock="Java: Probe: Wie schreibt die Online-IDE Kommazahlen?"}
 
 ```java Main.java
 void main() {
@@ -15,7 +15,9 @@ void main() {
 ```
 
 ```java ZahlenTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class ZahlenTest {
 
     @Test

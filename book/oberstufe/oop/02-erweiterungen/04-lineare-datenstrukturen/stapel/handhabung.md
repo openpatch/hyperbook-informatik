@@ -7,7 +7,7 @@ permaid: java-stapel-handhabung
 
 # Mit dem Stapel arbeiten
 
-Wie bei der Schlange benutzt du den Stapel im Abitur nur über seine vier Methoden – `push`, `top`, `pop` und `isEmpty` aus der [Dokumentation](./dokumentation). In der Online-IDE steht die Abiturklasse `Stack` bereit, sobald ein Block die NRW-Bibliothek lädt.
+Wie bei der Schlange benutzt du den Stapel im Abitur nur über seine vier Methoden – `push`, `top`, `pop` und `isEmpty` aus der [Dokumentation](./dokumentation). Hier im Buch steht die Abiturklasse `Stack` bereit, sobald oben im Programm `import nrw.Stack;` steht.
 
 :::snippet{#merken}
 **Werkzeugkasten: zwei Muster**
@@ -49,9 +49,11 @@ a) Sage voraus, was das Programm ausgibt. Führe es dann aus.
 b) Vertausche die beiden Zeilen in der Schleife, sodass `pop()` vor `top()` steht. Sage voraus, was nun ausgegeben wird, und prüfe.
 :::
 
-:::onlineide{libraries="nrw" height="420px" id="stapel-abarbeiten" dock="Java: Aufgabe 1: Abarbeiten"}
+:::codebude{id="stapel-abarbeiten" height="420px" dock="Java: Aufgabe 1: Abarbeiten"}
 
 ```java Main.java
+import nrw.Stack;
+
 void main() {
     Stack<String> stapel = new Stack<String>();
     stapel.push("Anna");
@@ -98,7 +100,7 @@ funktion unterstes(pStapel):
 :::snippet{#aufgabe}
 a) Verfolge das Struktogramm für einen Stapel, auf den nacheinander Anna, Ben und Cem gelegt wurden. Zeichne nach jeder Schleife, wie `pStapel` und `hilf` aussehen.
 
-b) Setze das Struktogramm in der Klasse `Stapelwerkzeug` unten als Methode `String unterstes(Stack<String> pStapel)` in Java um. Prüfe mit dem Reiter **Testrunner**.
+b) Setze das Struktogramm in der Klasse `Stapelwerkzeug` unten als Methode `String unterstes(Stack<String> pStapel)` in Java um. Prüfe mit **Tests starten**.
 :::
 
 ## Aufgabe 3: Klammern prüfen – erst das Struktogramm
@@ -154,9 +156,11 @@ e) `Stack<String> umgedreht(Stack<String> pStapel)` liefert einen **neuen** Stap
 f) `void einfuegenUnten(Stack<String> pStapel, String pWert)` legt `pWert` ganz **unten** in den Stapel.
 :::
 
-:::onlineide{libraries="nrw" height="640px" speed="1000000" id="stapel-werkzeug" dock="Java: Aufgabe 3: Klammern prüfen – erst das Struktogramm"}
+:::codebude{id="stapel-werkzeug" height="640px" dock="Java: Aufgabe 3: Klammern prüfen – erst das Struktogramm"}
 
 ```java Main.java
+import nrw.Stack;
+
 void main() {
     Stack<String> stapel = new Stack<String>();
     stapel.push("Anna");
@@ -171,6 +175,8 @@ void main() {
 ```
 
 ```java Stapelwerkzeug.java
+import nrw.Stack;
+
 public class Stapelwerkzeug {
 
     /** Liefert das unterste Element oder null. Der Stapel bleibt unveraendert. */
@@ -196,7 +202,10 @@ public class Stapelwerkzeug {
 ```
 
 ```java StapelwerkzeugTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import nrw.Stack;
+import org.junit.jupiter.api.Test;
+
 class StapelwerkzeugTest {
 
     // Legt die Namen der Reihe nach auf - der letzte liegt oben.

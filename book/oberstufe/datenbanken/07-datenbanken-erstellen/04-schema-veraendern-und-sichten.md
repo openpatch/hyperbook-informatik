@@ -12,17 +12,11 @@ Dieses Kapitel gehört zum **Leistungskurs**.
 
 Kein Datenbankschema bleibt, wie es war. Anforderungen ändern sich – und anders als bei einem Programm liegen in der Datenbank Daten, die den Umbau überleben müssen.
 
-:::alert{info}
-In dieser Lektion legst du Spalten, Tabellen und Sichten an und benutzt sie gleich darauf. Der Editor prüft deinen Text aber gegen das Schema, wie es **im Moment** aussieht – und dort gibt es die neue Spalte noch nicht.
-
-Der Reiter *Fehler* meldet deshalb Dinge wie *webseite ist kein Bezeichner einer Spalte der Tabelle band*. Führe die Anweisungen einfach **der Reihe nach** aus: Nach der ersten verschwinden die Meldungen zu den folgenden von selbst.
-:::
-
 ## Spalten hinzufügen
 
-:::sqlide{db="/datenbanken/klangwiese-uebung.sqlite" height="530px" dock="SQL: Spalten hinzufügen"}
+:::codebude{id="75a0286cef8cc23d8abddef28076e483663dde9bc829e6c056a9915bd23690b1" db="/datenbanken/klangwiese-uebung.sqlite" height="530px" dock="SQL: Spalten hinzufügen"}
 
-```mysql Erweitern.sql
+```sql file="Erweitern.sql"
 ALTER TABLE band ADD COLUMN webseite VARCHAR(120);
 
 UPDATE band SET webseite = 'https://nordlicht.example.org' WHERE band_id = 1;
@@ -68,9 +62,9 @@ Merke: Ein Schemaumbau ist fast nie eine einzelne Anweisung, sondern eine **Folg
 
 ## Tabellen löschen
 
-:::sqlide{db="/datenbanken/klangwiese-uebung.sqlite" height="610px" dock="SQL: Tabellen löschen"}
+:::codebude{id="219b2c3840746ce9822bbe3e18bfea52ec8e3010dcc5d7419e77c28d7c1a6ac2" db="/datenbanken/klangwiese-uebung.sqlite" height="610px" dock="SQL: Tabellen löschen"}
 
-```mysql Loeschen.sql
+```sql file="Loeschen.sql"
 CREATE TABLE probe (
     id   INTEGER PRIMARY KEY,
     text VARCHAR(40)
@@ -93,9 +87,9 @@ Der Unterschied zu `DELETE FROM tabelle;` ist wichtig: `DELETE` leert die Tabell
 Eine **Sicht** (englisch *view*) ist eine gespeicherte Abfrage, die sich wie eine Tabelle ansprechen lässt. Sie speichert keine Daten – bei jedem Zugriff läuft die hinterlegte Abfrage neu.
 :::
 
-:::sqlide{db="/datenbanken/klangwiese-uebung.sqlite" height="760px" dock="SQL: Sichten"}
+:::codebude{id="76254d5a39bb96a94f4ef915c90b2f312328b18c13d7b6bc5026a6a9bc145ca7" db="/datenbanken/klangwiese-uebung.sqlite" height="760px" dock="SQL: Sichten"}
 
-```mysql Sicht.sql
+```sql file="Sicht.sql"
 CREATE VIEW spielplan AS
 SELECT a.datum, a.beginn, b.name AS band, s.name AS buehne, a.dauer_min
   FROM auftritt AS a

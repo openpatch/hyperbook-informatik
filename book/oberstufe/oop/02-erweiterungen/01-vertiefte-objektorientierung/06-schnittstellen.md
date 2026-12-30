@@ -52,7 +52,7 @@ Eine **Schnittstelle** (englisch *interface*) legt fest, welche Methoden eine Kl
 Eine Klasse kann von **einer** Klasse erben, aber **beliebig viele** Schnittstellen erfüllen.
 :::
 
-:::onlineide{height="740px" speed="1000000" dock="Java: Die Lösung"}
+:::codebude{id="8bfba04da4da0f884c9f86e871f211b146877096dd7d3920830b2499f229656e" height="740px" dock="Java: Die Lösung"}
 
 ```java Main.java
 void main() {
@@ -201,7 +201,7 @@ Ein Angestellter **ist ein** Mitarbeiter. Eine Stromrechnung **ist kein** Mitarb
 :::
 
 :::alert{info}
-Eine Konstante in einer Schnittstelle muss in der Online-IDE ausdrücklich `public static final` heißen und wird in den erfüllenden Klassen **mit dem Schnittstellennamen davor** angesprochen: `Bezahlbar.WAEHRUNG`. In echtem Java genügt beides Mal weniger. Konstanten in Schnittstellen sind ohnehin selten – im Zweifel gehören sie in die Klasse, die sie braucht.
+Attribute in einer Schnittstelle sind in Java immer Konstanten, auch wenn `public static final` nicht davorsteht. Von außen sprichst du sie mit dem Schnittstellennamen an: `Bezahlbar.WAEHRUNG`. Solche Konstanten sind selten – im Zweifel gehören sie in die Klasse, die sie braucht.
 :::
 
 ---
@@ -333,11 +333,11 @@ Setze die Schnittstelle und die beiden erfüllenden Klassen so um, dass alle Tes
 Die Sortiermethode in `Sortierer` soll **beliebige** vergleichbare Objekte sortieren können – ohne zu wissen, worum es sich handelt. Sie darf deshalb weder `Buch` noch `Person` erwähnen.
 :::
 
-:::onlineide{height="800px" speed="1000000" dock="Java: Aufgabe 3: Vergleichbar"}
+:::codebude{id="a95c68c92010de62c4b9d84a5ed9f5796f048d3fec3541fb4ccaacd665038013" height="800px" dock="Java: Aufgabe 3: Vergleichbar"}
 
 ```java Main.java
 void main() {
-    IO.println("Führe die Tests über den Reiter Testrunner aus.");
+    IO.println("Klicke auf Tests starten.");
 }
 ```
 
@@ -418,7 +418,9 @@ public class Sortierer {
 ```
 
 ```java VergleichbarTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class VergleichbarTest {
 
     @Test
@@ -595,7 +597,7 @@ c) Ergänze eine Klasse `Termin`, die nur `Speicherbar` erfüllt. Was ändert si
 d) Beurteile: Warum ist es besser, zwei kleine Schnittstellen mit je einer Methode zu haben, als eine große mit beiden?
 :::
 
-:::onlineide{height="700px" speed="1000000" dock="Java: Vertiefung 1: Zwei Fähigkeiten auf einmal"}
+:::codebude{id="259c55d4c7e4b44421ce4e36d56f53eccb00d7101587ed67ccaf1a34331e3f4f" height="700px" dock="Java: Vertiefung 1: Zwei Fähigkeiten auf einmal"}
 
 ```java Main.java
 void main() {

@@ -10,7 +10,7 @@ Spike fuer die Ueberarbeitung von "Vertiefte Objektorientierung".
 
 ## 1. Klassenattribut, Klassenmethode, Konstante
 
-:::onlineide{height="600px" speed="1000000" dock="Java: 1. Klassenattribut, Klassenmethode, Konstante"}
+:::codebude{id="457bade3e6fb5382c7d6f13a5da061b20565bcec9033b0cad1e87f6c2424c685" height="600px" dock="Java: 1. Klassenattribut, Klassenmethode, Konstante"}
 
 ```java Main.java
 void main() {
@@ -69,7 +69,7 @@ public class Rechteck {
 
 ## 2. instanceof, Typumwandlung, toString, Ueberladen
 
-:::onlineide{height="600px" speed="1000000" dock="Java: 2. instanceof, Typumwandlung, toString, Ueberladen"}
+:::codebude{id="516ab666d34c129732458e0b3c6aec63989ff7ce0c485cd0fe019b06f2681a15" height="600px" dock="Java: 2. instanceof, Typumwandlung, toString, Ueberladen"}
 
 ```java Main.java
 void main() {
@@ -149,7 +149,7 @@ public class Rechteck2 extends Form {
 
 ## 3. Schnittstelle mit Konstante, mehrere Schnittstellen, @Override
 
-:::onlineide{height="600px" speed="1000000" dock="Java: 3. Schnittstelle mit Konstante, mehrere Schnittstellen, @Override"}
+:::codebude{id="af26a889c7f1db2d041e7f8db24dfa07bee48a2c6aaf3fe4a149f364e33727f4" height="600px" dock="Java: 3. Schnittstelle mit Konstante, mehrere Schnittstellen, @Override"}
 
 ```java Main.java
 void main() {
@@ -208,7 +208,7 @@ public class Notiz implements Speicherbar, Vergleichbar {
 
 ## 4. Konstruktor ruft ueberschreibbare Methode
 
-:::onlineide{height="520px" speed="1000000" dock="Java: 4. Konstruktor ruft ueberschreibbare Methode"}
+:::codebude{id="afdbce9a639f8c812e15c2e9e559928722c9f7e932cf59510d3db9dd58829163" height="520px" dock="Java: 4. Konstruktor ruft ueberschreibbare Methode"}
 
 ```java Main.java
 void main() {

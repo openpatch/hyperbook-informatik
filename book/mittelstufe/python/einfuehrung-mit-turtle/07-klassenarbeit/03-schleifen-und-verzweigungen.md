@@ -50,7 +50,7 @@ b) Warum endet die `while`-Schleife in Programm B? Und warum ist `x` am Ende gr�
 c) Wie oft wird in Programm C die Zeile `zaehler = zaehler + 1` ausgeführt? Gib die Rechnung an, ohne alle Durchläufe aufzuschreiben.
 :::
 
-:::pyide{height="400px" dock="Python: Aufgabe 1: Werte verfolgen"}
+:::codebude{id="40883367adc9563d567042dd01120c61c265af7a88852ac8990480e3d9e9bebf" height="400px" dock="Python: Aufgabe 1: Werte verfolgen"}
 
 ```python
 # Füge hier eines der Programme ein und prüfe deine Tabelle
@@ -111,7 +111,7 @@ c) Korrigiere das Programm, sodass es bei 90 „gut bestanden“ ausgibt.
 d) Warum braucht man in der ersten Zeile `int(...)`?
 :::
 
-:::pyide{height="350px" dock="Python: Aufgabe 2: Die Reihenfolge der Bedingungen"}
+:::codebude{id="98561b4a8ce0640c94745821014c7852ee993814e12061be6dc8ba848b3b7355" height="350px" dock="Python: Aufgabe 2: Die Reihenfolge der Bedingungen"}
 
 ```python
 punkte = int(input("Punkte: "))
@@ -157,7 +157,7 @@ Jeder **dritte** Punkt (also der 3., 6., 9. und 12.) ist rot mit dem Durchmesser
 Verwende eine Schleife und eine Verzweigung.
 :::
 
-:::pyide{canvas compare pass=95 height="600px" dock="Python: Aufgabe 3: Jeder dritte Punkt"}
+:::codebude{id="525737d74be105abb3d555b8947b6d6c47771403cccfbae9ca82f6e278900bec" compare pass="95" height="600px" dock="Python: Aufgabe 3: Jeder dritte Punkt"}
 
 ```python
 from turtle import *
@@ -235,7 +235,7 @@ a) Entwickle das Programm mit zwei verschachtelten Schleifen.
 b) Wie viele Punkte zeichnet dein Programm? Begründe mit einer Rechnung.
 :::
 
-:::pyide{canvas compare pass=95 height="600px" dock="Python: Aufgabe 4: Ein Punktefeld"}
+:::codebude{id="a12bc60e190407691c4b74c562f8ca569df7b5aac722bb3f1da179daabb2c3b1" compare pass="95" height="600px" dock="Python: Aufgabe 4: Ein Punktefeld"}
 
 ```python
 from turtle import *

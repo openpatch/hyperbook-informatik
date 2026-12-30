@@ -32,7 +32,7 @@ flowchart TD
 
 ## Die do-while-Schleife
 
-:::onlineide{height="420px" speed="1000000" dock="Java: Die do-while-Schleife"}
+:::codebude{id="7ccc30a8f2011dc3dea07d1dc424da7784ffa29c4a855f6f650342596ba84fed" height="420px" dock="Java: Die do-while-Schleife"}
 
 ```java Main.java
 void main() {
@@ -66,7 +66,7 @@ do {
 Beide Schleifen haben dieselbe Bedingung und denselben Rumpf. Sage voraus, wie oft jede von ihnen etwas ausgibt.
 :::
 
-:::onlineide{height="440px" speed="1000000" dock="Java: Der Unterschied in Zahlen"}
+:::codebude{id="181d7de348ca9171b82412b098f29a647ec261a5285d9a649e3c34e7b15bc250" height="440px" dock="Java: Der Unterschied in Zahlen"}
 
 ```java Main.java
 void main() {
@@ -131,11 +131,13 @@ Schreibe ein Zahlenratespiel:
 Entwickle zuerst ein Flussdiagramm auf Papier.
 :::
 
-:::onlineide{height="480px" speed="1000000" dock="Java: Aufgabe 1: Zahlenraten"}
+:::codebude{id="8b16288f67f47fd869942eca3503cba43ccc3f07e6450b0e98b9e05179229a81" height="480px" dock="Java: Aufgabe 1: Zahlenraten"}
 
 ```java Main.java
+import java.util.Random;
+
 void main() {
-    int gesucht = Random.randint(1, 100);
+    int gesucht = new Random().nextInt(1, 101);
     int versuche = 0;
 
     // Dein Code hier
@@ -197,7 +199,7 @@ In Kapitel 2 ist dein Programm abgestürzt, als jemand statt einer Zahl ein Wort
 Schreibe ein Programm, das so lange nach einer Zahl zwischen 1 und 6 fragt, bis eine gültige Eingabe kommt. Nicht-Zahlen musst du dabei noch nicht behandeln, nur Zahlen außerhalb des Bereichs.
 :::
 
-:::onlineide{height="440px" speed="1000000" dock="Java: Aufgabe 2: Robuste Eingabe"}
+:::codebude{id="452cbccffc86e961bffe4d84532989da9d49537e6663e9d78f4163cb16af62a0" height="440px" dock="Java: Aufgabe 2: Robuste Eingabe"}
 
 ```java Main.java
 void main() {

@@ -24,7 +24,7 @@ Aber wusstest du, dass du auch **verschiedene Längen für jede Seite** angeben 
 cube([50, 30, 10]);  // 50mm lang, 30mm breit, 10mm hoch
 ```
 
-:::openscad{height="400px" dock="OpenSCAD: 1. Würfel (cube)"}
+:::codebude{id="89d454b4bf98599d6cee452dac751499295e34b3c619183554465205760a5f9b" height="400px" dock="OpenSCAD: 1. Würfel (cube)"}
 
 ```scad
 cube([50, 30, 10]);
@@ -44,7 +44,7 @@ sphere(d=30);   // Durchmesser = 30mm (gleiches Ergebnis!)
 **Aufgabe:**
 Erstelle eine Kugel mit **40mm Durchmesser** und positioniere sie **20mm über dem Würfel**.
 
-:::openscad{height="400px" dock="OpenSCAD: 2. Kugel (sphere)"}
+:::codebude{id="dd67c353e9e133f2c204acbf93162b6dea2a4e60047aa11ac442a846468349ae" height="400px" dock="OpenSCAD: 2. Kugel (sphere)"}
 
 ```scad
 cube(30);
@@ -77,7 +77,7 @@ Erstelle einen **Turm** aus:
 
 Positioniere alle Teile so, dass sie **aufeinander stehen**.
 
-:::openscad{height="400px" dock="OpenSCAD: 3. Zylinder (cylinder)"}
+:::codebude{id="8d3bcfe8f825833b7c1a2111f875d512b0ca7a5fe0f98a43d3568266afa71864" height="400px" dock="OpenSCAD: 3. Zylinder (cylinder)"}
 
 ```scad
 // Basis
@@ -97,7 +97,7 @@ Du kannst **Text in 3D** schreiben. Da OpenSCAD nur 3D-Objekte darstellen kann, 
 linear_extrude(height=2) text("A", size=20);
 ```
 
-:::openscad{height="400px" dock="OpenSCAD: Bonus: Text schreiben"}
+:::codebude{id="c753e8130ba1a5b9abeb972c37ceb10b8bd536293907fb67eb83d0abbc8a28eb" height="400px" dock="OpenSCAD: Bonus: Text schreiben"}
 
 ```scad
 linear_extrude(height=2) text("3D", size=20, halign="center", valign="center");

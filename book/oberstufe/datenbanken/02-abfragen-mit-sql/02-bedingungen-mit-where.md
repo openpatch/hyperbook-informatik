@@ -20,9 +20,9 @@ permaid: datenbanken-bedingungen-where
 Texte stehen in einfachen Anführungszeichen (`'Indie'`), Zahlen nicht (`2015`). Ein Datum wird in dieser Datenbank als Text im Format `JJJJ-MM-TT` gespeichert und deshalb wie Text behandelt: `'2026-07-18'`.
 :::
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="690px" dock="SQL: Vergleiche"}
+:::codebude{id="0c907ddb17b97e062ea439ddae9dabea108a47ee3fc5afdb7026111e88a98cf3" db="/datenbanken/klangwiese.sqlite" height="690px" dock="SQL: Vergleiche"}
 
-```mysql Vergleiche.sql
+```sql file="Vergleiche.sql"
 SELECT name, gruendungsjahr FROM band WHERE gruendungsjahr > 2015;
 
 SELECT name, kapazitaet FROM buehne WHERE kapazitaet >= 1200;
@@ -52,9 +52,9 @@ Bei `TT.MM.JJJJ` wäre das nicht so: `01.12.2026` käme alphabetisch vor `02.01.
 `AND` bindet stärker als `OR` – genau wie Mal stärker bindet als Plus. Wo beides vorkommt, **immer klammern**.
 :::
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Bedingungen verknüpfen"}
+:::codebude{id="2f17b303a742203426f38f3f87b43328603ee2e236a567ff8018fabe89b00867" db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Bedingungen verknüpfen"}
 
-```mysql Verknuepfen.sql
+```sql file="Verknuepfen.sql"
 SELECT name, gruendungsjahr, herkunftsland
   FROM band
  WHERE herkunftsland = 'Deutschland' AND gruendungsjahr >= 2018;
@@ -88,9 +88,9 @@ b) Führe beide aus und prüfe deine Vorhersage.
 c) Formuliere für jede der beiden in einem deutschen Satz, wonach sie sucht.
 :::
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="530px" dock="SQL: Bedingungen verknüpfen (2)"}
+:::codebude{id="7c4fc6cfc659d1039cb4761ae8492ca0c945874b7f28b65bb286ee0ffed70a1f" db="/datenbanken/klangwiese.sqlite" height="530px" dock="SQL: Bedingungen verknüpfen (2)"}
 
-```mysql Klammern.sql
+```sql file="Klammern.sql"
 SELECT name FROM band
  WHERE herkunftsland = 'Deutschland' OR herkunftsland = 'Irland' AND gruendungsjahr > 2010;
 
@@ -124,9 +124,9 @@ c)
 | `_` | genau ein beliebiges Zeichen |
 :::
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="690px" dock="SQL: Muster suchen mit LIKE"}
+:::codebude{id="c36bfc9da1e21d2f407bcf74104cab85bb044dccfff7bf89a777172524c9c62a" db="/datenbanken/klangwiese.sqlite" height="690px" dock="SQL: Muster suchen mit LIKE"}
 
-```mysql Muster.sql
+```sql file="Muster.sql"
 SELECT name FROM band WHERE name LIKE 'B%';
 
 SELECT name FROM band WHERE name LIKE '%berg%';
@@ -149,9 +149,9 @@ SELECT email FROM besucherin WHERE email LIKE 'm%';
 `IN` ist die kurze Schreibweise für viele `OR`-Verknüpfungen, `BETWEEN` für ein `AND` aus zwei Vergleichen.
 :::
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Mengen und Bereiche"}
+:::codebude{id="f60a4fc88213271205197a42a4587d9f2e5b40f9e4d4decb393c1ddae3d567ba" db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Mengen und Bereiche"}
 
-```mysql Mengen.sql
+```sql file="Mengen.sql"
 SELECT name, herkunftsland FROM band
  WHERE herkunftsland IN ('Schweden', 'Norwegen', 'Irland');
 
@@ -186,9 +186,9 @@ Beim zweiten Beispiel sieht man gut, dass `BETWEEN` die Grenzen **einschließt**
 
 ## Aufgaben
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Aufgaben"}
+:::codebude{id="datenbanken-abfragen-mit-sql-02-bedingungen-mit-where-6" db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Aufgaben"}
 
-```mysql Uebung.sql
+```sql file="Uebung.sql"
 -- UNGEPRUEFT: Platz für deine Lösungen.
 -- a)
 

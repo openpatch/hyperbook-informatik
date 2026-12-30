@@ -85,9 +85,9 @@ c) `person_id`
 d) `person_id`, `nachname`
 :::
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="420px" dock="SQL: Schlüssel"}
+:::codebude{id="9289656b74d3da454c3bb0badc3a52ee03b38ce19dbf49f76c1eaf8368167f22" db="/datenbanken/klangwiese.sqlite" height="420px" dock="SQL: Schlüssel"}
 
-```mysql Personen.sql
+```sql file="Personen.sql"
 SELECT * FROM person ORDER BY nachname;
 ```
 
@@ -123,9 +123,9 @@ d) **Kein Schlüsselkandidat**, sondern nur ein Schlüssel im weiteren Sinn. Die
 
 Die Tabellen stehen nicht für sich. Sieh dir an, wie `auftritt` auf `buehne` verweist:
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="420px" dock="SQL: Fremdschlüssel"}
+:::codebude{id="d16d6aefbb3cb45cb83ce2774934414fff8e674a733a8754ef611a2e9c97884f" db="/datenbanken/klangwiese.sqlite" height="420px" dock="SQL: Fremdschlüssel"}
 
-```mysql Verweis.sql
+```sql file="Verweis.sql"
 SELECT auftritt_id, band_id, buehne_id, datum, beginn
   FROM auftritt
  ORDER BY auftritt_id;
@@ -143,9 +143,9 @@ Das Datenbanksystem sorgt dafür, dass jeder Fremdschlüsselwert dort auch wirkl
 
 Probiere aus, was passiert, wenn man dagegen verstößt:
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="420px" dock="SQL: Fremdschlüssel (2)"}
+:::codebude{id="fe9103b3d444997b5f4b7e554934b553e2f7b3366dab0b0dfecd56cf3774c60c" db="/datenbanken/klangwiese.sqlite" height="420px" dock="SQL: Fremdschlüssel (2)"}
 
-```mysql Verstoss.sql
+```sql file="Verstoss.sql"
 -- SCHEITERT ABSICHTLICH: die Bühne 99 gibt es nicht.
 INSERT INTO auftritt (auftritt_id, band_id, buehne_id, datum, beginn, dauer_min, zuschauer)
 VALUES (900, 1, 99, '2026-07-16', '12:00', 30, 100);
@@ -154,18 +154,18 @@ VALUES (900, 1, 99, '2026-07-16', '12:00', 30, 100);
 :::
 
 :::snippet{#aufgabe}
-Führe die Anweisung aus und lies die Meldung im Reiter *Ausgabe*.
+Führe die Anweisung aus und lies die Meldung in der Ausgabe.
 
-a) Wie lautet sie?
+a) Wie lautet der englische Originaltext von SQLite? Was sagt die deutsche Erklärung darüber?
 
-b) Ändere die 99 in eine gültige Bühnennummer und führe die Anweisung erneut aus. Prüfe mit einer eigenen Abfrage, ob der Auftritt jetzt in der Tabelle steht.
+b) Ändere die 99 in eine gültige Bühnennummer und führe die Anweisung erneut aus. Prüfe mit einer eigenen Abfrage in derselben Datei, ob der Auftritt jetzt in der Tabelle steht.
 
 c) Erkläre, warum ein Datenbanksystem so etwas überhaupt überwacht. Was wäre die Alternative?
 :::
 
 :::protect{password="db-1-2-2" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft."}
 
-a) `FOREIGN KEY constraint failed`
+a) `FOREIGN KEY constraint failed` – der Fremdschlüssel führt nirgendwohin: Die Zeile, auf die er verweist, gibt es nicht.
 
 b) Zum Beispiel:
 
@@ -178,7 +178,7 @@ SELECT * FROM auftritt WHERE auftritt_id = 900;
 
 c) Die Alternative wäre, dass jedes Programm, das auf die Datenbank zugreift, selbst darauf achtet. Sobald es mehr als ein Programm gibt, geht das schief: Es reicht ein einziges, das den Fall vergisst, und in der Datenbank stehen Auftritte auf Bühnen, die es nicht gibt. Die Bedingung im System gilt für alle Zugriffe gleichermaßen.
 
-Über *Datenbank Reset* bekommst du den Ausgangszustand zurück.
+Beim nächsten Start ist der neue Auftritt wieder weg: Jeder Start beginnt mit einer frischen Datenbank.
 
 :::
 
@@ -249,7 +249,7 @@ Fremdschlüssel als inhaltlicher Schwerpunkt der Datenbankmodellierungen.
 
 {z{4}}
 
-{h{Schau in der IDE links in den Datenbankbaum – dort steht die Anzahl der Datensätze.}}
+{h{Führe SELECT * FROM buehne aus – unter dem Ergebnis steht die Anzahl der Zeilen.}}
 {H{Richtig!}}
 
 **6. Ergänze: Die Bedingung, dass jeder Fremdschlüsselwert in der referenzierten Tabelle vorkommen muss, heißt {t{referenzielle Integrität}}.**

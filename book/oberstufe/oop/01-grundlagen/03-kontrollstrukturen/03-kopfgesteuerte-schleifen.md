@@ -24,7 +24,7 @@ Der Pfeil von `zaehler = zaehler + 1` zurück zur Raute macht die Schleife aus. 
 
 ## Die while-Schleife
 
-:::onlineide{height="400px" speed="1000000" dock="Java: Die while-Schleife"}
+:::codebude{id="94c3b807c326d1b43fb33a33f37510054f628343d2336fedfa1f270dde508f10" height="400px" dock="Java: Die while-Schleife"}
 
 ```java Main.java
 void main() {
@@ -79,7 +79,7 @@ Sage für jedes der drei Programme voraus, was ausgegeben wird. Notiere deine Vo
 Bei einem der drei musst du aufpassen.
 :::
 
-:::onlineide{height="470px" speed="1000000" dock="Java: Erst denken, dann Rechner"}
+:::codebude{id="81edf0b82844e0fc1acdedd1ac36fa4d7aeaf3222e0bccc7eed62e26202d6e7c" height="470px" dock="Java: Erst denken, dann Rechner"}
 
 ```java Main.java
 void main() {
@@ -138,9 +138,11 @@ Bei **C** wächst der Zähler multiplikativ. Nach 81 wäre der nächste Wert 243
 
 Jetzt lösen wir das Münzproblem endgültig.
 
-:::onlineide{libraries="scratch" height="520px" dock="Java: Schleifen in der Grafik"}
+:::codebude{id="70e40b25a838ea8259fe3b9b85f7d98aa8ce5900d4cf69e13cfedbd28f9095e8" height="520px" dock="Java: Schleifen in der Grafik"}
 
 ```java Main.java
+import org.openpatch.scratch.Window;
+
 void main() {
     Window fenster = new Window(480, 360);
     fenster.setStage(new Buehne());
@@ -148,6 +150,9 @@ void main() {
 ```
 
 ```java Buehne.java
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+
 public class Buehne extends Stage {
 
     public Buehne() {
@@ -215,7 +220,7 @@ b) die Fakultät von `n` ausgibt, also das Produkt aller Zahlen von 1 bis `n`.
 Entwickle für a) zuerst ein Flussdiagramm auf Papier.
 :::
 
-:::onlineide{height="450px" speed="1000000" dock="Java: Aufgabe 1: Summe und Produkt"}
+:::codebude{id="3e89e948b0727425304200a6b86a8bc3be0b4d1674249ad87718934e045c1c7a" height="450px" dock="Java: Aufgabe 1: Summe und Produkt"}
 
 ```java Main.java
 void main() {
@@ -288,7 +293,7 @@ Schreibe ein Programm, das ein Wort einliest und ausgibt, ob es ein Palindrom is
 Teste mit `otto`, `rentner`, `informatik` und `a`.
 :::
 
-:::onlineide{height="470px" speed="1000000" dock="Java: Aufgabe 2: Palindromtest"}
+:::codebude{id="1545ad8b051def5e87da8d595f05330cd106fa73fb7a64d8e8c50454d2cfd670" height="470px" dock="Java: Aufgabe 2: Palindromtest"}
 
 ```java Main.java
 void main() {

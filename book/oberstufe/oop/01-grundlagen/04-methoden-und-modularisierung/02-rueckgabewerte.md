@@ -14,7 +14,7 @@ Bisher haben deine Methoden etwas **getan** – gezeichnet oder ausgegeben. Jetz
 Lies das Programm und beschreibe, was daran unpraktisch ist. Denk daran, was du mit den drei Ergebnissen anschließend noch machen könntest.
 :::
 
-:::onlineide{height="470px" speed="1000000" dock="Java: Wieder ein schlechtes Beispiel"}
+:::codebude{id="0c07b5c1438b69174140a0adf5bfb9227a85b73eca643ddbb6a8884fab137ca5" height="470px" dock="Java: Wieder ein schlechtes Beispiel"}
 
 ```java Main.java
 void main() {
@@ -48,7 +48,7 @@ Die Methode legt außerdem gleich zwei Dinge fest: **wie gerechnet** wird *und* 
 
 ## Die Lösung: return
 
-:::onlineide{height="470px" speed="1000000" dock="Java: Die Lösung: return"}
+:::codebude{id="2bc72df8456bf2ca93bb30a4f4caf0589b97bb0731d3d73384ccfd38c2357483" height="470px" dock="Java: Die Lösung: return"}
 
 ```java Main.java
 void main() {
@@ -124,7 +124,7 @@ Wer beides in einer Methode vermischt, macht sie schwerer wiederverwendbar.
 
 ## Methoden, die Wahrheitswerte liefern
 
-:::onlineide{height="500px" speed="1000000" dock="Java: Methoden, die Wahrheitswerte liefern"}
+:::codebude{id="a5010e87b791f0eca426afd086a205e07e42251c53ca854a2abaebbe150bd1dd" height="500px" dock="Java: Methoden, die Wahrheitswerte liefern"}
 
 ```java Main.java
 void main() {
@@ -173,19 +173,19 @@ Zwei Dinge lohnen sich hier anzuschauen:
 
 ## Aufgabe 1: Methoden mit Tests prüfen
 
-Ab jetzt kannst du deine Lösungen selbst prüfen. Die Online-IDE bringt einen **Testrunner** mit: Eine Klasse mit `@Test` enthält Testmethoden, die deine Methode aufrufen und das Ergebnis mit dem erwarteten vergleichen.
+Ab jetzt kannst du deine Lösungen selbst prüfen. Dazu liegt eine zweite Datei bereit, die **Testklasse**: Ihre mit `@Test` markierten Methoden rufen deine Methode auf und vergleichen das Ergebnis mit dem erwarteten.
 
 :::snippet{#aufgabe}
 Ergänze die drei Methoden so, dass alle Tests grün werden.
 
-Wechsle dazu unten in den Reiter **Testrunner** und klicke auf *Alle Tests*.
+Klicke dazu auf **Tests starten**. In der Ausgabe steht für jeden Test, ob er bestanden ist, und wenn nicht, was erwartet wurde. Die Testklasse selbst findest du über das Ordnersymbol **Dateien**.
 :::
 
-:::onlineide{height="560px" speed="1000000" dock="Java: Aufgabe 1: Methoden mit Tests prüfen"}
+:::codebude{id="3f3042c33818a47f00787fc99876e8dba05a0f83aeb0a1f1b7bad75d8e1f2ad8" height="560px" dock="Java: Aufgabe 1: Methoden mit Tests prüfen"}
 
 ```java Main.java
 void main() {
-    IO.println("Führe die Tests über den Reiter Testrunner aus.");
+    IO.println("Klicke auf Tests starten.");
 }
 ```
 
@@ -217,7 +217,9 @@ public class Rechner {
 ```
 
 ```java RechnerTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class RechnerTest {
 
     @Test
@@ -323,11 +325,11 @@ Ergänze außerdem die Testklasse um **eigene** Testfälle. Denk dabei besonders
 - ein Wort mit gerader Buchstabenzahl
 :::
 
-:::onlineide{height="540px" speed="1000000" dock="Java: Aufgabe 2: Eigene Tests schreiben"}
+:::codebude{id="9a5cfa1c1465fdbc21ad46222f03ac4be044661ec6271676da9032493805ff9c" height="540px" dock="Java: Aufgabe 2: Eigene Tests schreiben"}
 
 ```java Main.java
 void main() {
-    IO.println("Führe die Tests über den Reiter Testrunner aus.");
+    IO.println("Klicke auf Tests starten.");
 }
 ```
 
@@ -344,7 +346,9 @@ public class Woerter {
 ```
 
 ```java WoerterTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class WoerterTest {
 
     @Test

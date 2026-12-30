@@ -24,17 +24,28 @@ Deshalb braucht das Spiel eine Taste zum **Zurücknehmen**. Drückt man sie, wir
 
 Starte das Beispiel. Laufe gegen eine Kiste, um sie zu schieben. Mit der Taste **Z** nimmst du Schiebezüge zurück, einen nach dem anderen.
 
-:::onlineide{libraries="scratch,nrw" assets="assets" height="640px" outputWidth="60%" speed="1000000" id="werkstatt-kisten-beispiel" dock="Java: So sieht es aus"}
+:::codebude{id="werkstatt-kisten-beispiel" assets="assets" height="640px" dock="Java: So sieht es aus"}
 
 ```java Main.java
+import org.openpatch.scratch.Window;
+
 {{{rfile "/quellen/spielwerkstatt/spielwerkstatt-schieben/Main.java" "reg:^import "}}}
 ```
 
 ```java Welt.java
+import nrw.Stack;
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+
 {{{rfile "/quellen/spielwerkstatt/spielwerkstatt-schieben/Welt.java" "reg:^import "}}}
 ```
 
 ```java Spieler.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+
 {{{rfile "/quellen/spielwerkstatt/spielwerkstatt-schieben/Spieler.java" "reg:^import "}}}
 ```
 
@@ -47,10 +58,14 @@ Starte das Beispiel. Laufe gegen eine Kiste, um sie zu schieben. Mit der Taste *
 ```
 
 ```java Muenze.java
+import org.openpatch.scratch.Sprite;
+
 {{{rfile "/quellen/spielwerkstatt/spielwerkstatt-schieben/Muenze.java" "reg:^import "}}}
 ```
 
 ```java Kachel.java
+import org.openpatch.scratch.Sprite;
+
 {{{rfile "/quellen/spielwerkstatt/spielwerkstatt-schieben/Kachel.java" "reg:^import "}}}
 ```
 

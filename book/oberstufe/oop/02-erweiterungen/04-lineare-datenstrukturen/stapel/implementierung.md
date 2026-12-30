@@ -28,10 +28,10 @@ keywords:
 4. Implementiere die Methode isEmpty. Sie soll zurückgeben, ob der Stapel leer ist.
 
 :::alert{info}
-Da in der Online-IDE bereits eine Klasse Stack existiert, benennen wir die Klasse in NRWStack um.
+Eine Klasse `Stack` gibt es schon in der NRW-Bibliothek. Damit wir die beiden nicht verwechseln, nennen wir unsere Klasse `NRWStack`.
 :::
 
-:::onlineide{dock="Java: Aufgaben"}
+:::codebude{id="cd97bf0d54066c84296d90eca003a213b5f4fc0fc4bd46fda3b979f80f6a2fb2" dock="Java: Aufgaben"}
 ```java Main.java
 void main() {
     NRWStack<Message> notifications = new NRWStack<Message>();

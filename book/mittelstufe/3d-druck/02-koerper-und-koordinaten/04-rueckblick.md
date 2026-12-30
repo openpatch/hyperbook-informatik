@@ -47,7 +47,7 @@ Merke dir die Regel für den Standardfall: **Würfel und Zylinder** beginnen im 
 
 ::::
 
-:::openscad{height="500px" dock="OpenSCAD: Gemischte Aufgaben"}
+:::codebude{id="c550214a6452560c4062318b92a0a92fc8428ebc28a918069a92f78ef6e2816f" height="500px" dock="OpenSCAD: Gemischte Aufgaben"}
 
 ```scad
 cube([20, 20, 20]);
@@ -101,7 +101,7 @@ translate([0, 0, turm_hoehe * 0.5]) cylinder(h=6, r=12);
 
 ::::
 
-:::openscad{height="500px" dock="OpenSCAD: Gemischte Aufgaben (2)"}
+:::codebude{id="c3d9df7a98f253951c5a218adc18880e12d2b85b37ae3b3f940bd40548505a5d" height="500px" dock="OpenSCAD: Gemischte Aufgaben (2)"}
 
 ```scad
 turm_hoehe = 60;

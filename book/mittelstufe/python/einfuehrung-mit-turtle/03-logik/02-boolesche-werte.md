@@ -20,7 +20,7 @@ Analysiere das gegebene Beispiel. Gehe insbesondere auf die für uns **neuen** A
 Probiere danach alle acht Kombinationen der drei Variablen durch.
 :::
 
-:::pyide{dock="Python: Aufgabe 1: Eis oder kein Eis?"}
+:::codebude{id="53f93c574bc75f7147d631ef8adbb6eca3c1ed9ba66047d943c92ca3482c7222" dock="Python: Aufgabe 1: Eis oder kein Eis?"}
 
 ```python
 heute_ist_montag = False
@@ -66,7 +66,7 @@ Analysiere das folgende Beispiel und beschreibe, welches Bild sich ergibt – **
 Achte besonders auf die vorletzte Zeile.
 :::
 
-:::pyide{canvas dock="Python: Aufgabe 2: Eine boolesche Variable in der Schleife"}
+:::codebude{id="6862f8c702c29b3ab24f666a10c9b791ce9d97364c03dc037cb1d1607c1209d3" dock="Python: Aufgabe 2: Eine boolesche Variable in der Schleife"}
 
 ```python
 from turtle import *
@@ -114,7 +114,7 @@ a) Überlege dir mindestens **drei** Bedingungen, von denen deine Entscheidung a
 b) Entwickle daraus ein Programm.
 :::
 
-:::pyide{dock="Python: Aufgabe 3: Lernen oder Basketball?"}
+:::codebude{id="c783acc0ee34b20f020b1cdc2a9fdcc289a2e0f4c1e73627ac3c77d0cad62dbd" dock="Python: Aufgabe 3: Lernen oder Basketball?"}
 
 ```python
 # Deine booleschen Variablen hier
@@ -151,7 +151,7 @@ Erweitere das Beispiel aus Aufgabe 2 so, dass sich ein Bild wie unten ergibt: Di
 
 ![Vierzehn Punkte, abwechselnd groß und rot sowie klein und blau](./02-boolean-turtle-erweitert.png)
 
-:::pyide{canvas dock="Python: Aufgabe 4: Das Bild erweitern"}
+:::codebude{id="486635435799b3dba37fa176097bdf44bb48222a787f6425360562840b5b1657" dock="Python: Aufgabe 4: Das Bild erweitern"}
 
 ```python
 from turtle import *

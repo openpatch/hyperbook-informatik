@@ -18,7 +18,7 @@ Generische Klassen lösen dasselbe Problem – und behalten dabei den Typ.
 Die Klasse `Behaelter` speichert genau ein Objekt. Sage voraus, was das Programm ausgibt – und wo es Ärger geben wird.
 :::
 
-:::onlineide{height="580px" speed="1000000" dock="Java: Das Problem"}
+:::codebude{id="13e67e88b44eece2bc0adebc12a689438cca218a3e3cc4ce3d6bf0ef7e763c9f" height="580px" dock="Java: Das Problem"}
 
 ```java Main.java
 void main() {
@@ -86,7 +86,7 @@ Zwei Nachteile also:
 Eine **generische Klasse** bekommt einen **Typparameter**, der erst bei der Verwendung festgelegt wird. Die Klasse arbeitet mit diesem Platzhalter, als wäre er ein echter Typ.
 :::
 
-:::onlineide{height="600px" speed="1000000" dock="Java: Die Lösung"}
+:::codebude{id="0105918c9a704b8895182d86585ee51145b3b94491060d68a469b5f885e7bb9a" height="600px" dock="Java: Die Lösung"}
 
 ```java Main.java
 void main() {
@@ -160,7 +160,7 @@ Dasselbe Argument wie beim Geheimnisprinzip in der Einführungsphase: Je mehr di
 
 ## Eine generische Sammlung
 
-:::onlineide{height="700px" speed="1000000" dock="Java: Eine generische Sammlung"}
+:::codebude{id="9af615356493381458f62886e5d776de21d09a8d0be50a7b6c4f14fb4aabe034" height="700px" dock="Java: Eine generische Sammlung"}
 
 ```java Main.java
 void main() {
@@ -196,7 +196,7 @@ public class Sammlung<T> {
     private int anzahl;
 
     public Sammlung(int pMaxGroesse) {
-        inhalt = new T[pMaxGroesse];
+        inhalt = (T[]) new Object[pMaxGroesse];
         anzahl = 0;
     }
 
@@ -224,13 +224,13 @@ public class Sammlung<T> {
 :::
 
 :::snippet{#merken}
-Innerhalb der Klasse ist `T` ein Typ wie jeder andere: `private T[] inhalt;` und `new T[pMaxGroesse]`. Nirgends steht eine Typumwandlung.
+Innerhalb der Klasse benutzt du `T` wie jeden anderen Typ: `private T[] inhalt;`, `T pElement`, `public T gib(...)`. Wer die Klasse benutzt, braucht nirgends eine Typumwandlung.
 
 Genau so sind auch die Klassen der NRW-Bibliothek gebaut, mit denen du im Kapitel über Datenstrukturen arbeitest: `List<ContentType>`, `Stack<ContentType>`, `Queue<ContentType>`.
 :::
 
 :::alert{info}
-**Ein Unterschied zum „großen" Java:** Dort lässt sich `new T[n]` **nicht** schreiben. Man behilft sich mit einem `Object[]` und einer Typumwandlung beim Herausgeben. Wenn du später in einer echten Java-Umgebung arbeitest und diese Fehlermeldung siehst, weißt du, woran es liegt – an der Idee der generischen Klasse ändert das nichts.
+**Eine Ausnahme gibt es:** `new T[pMaxGroesse]` ist in Java nicht erlaubt, weil `T` beim Ausführen nicht mehr bekannt ist. Deshalb legt der Konstruktor ein Feld vom Typ `Object[]` an und wandelt es mit `(T[])` um. Das ist die einzige Typumwandlung in der ganzen Klasse.
 :::
 
 ## Aufgabe: Ein generischer Stapel
@@ -243,11 +243,11 @@ Ein **Stapel** funktioniert wie ein Stapel Teller: Man legt oben auf und nimmt o
 Setze die generische Klasse so um, dass alle Tests grün werden.
 :::
 
-:::onlineide{height="720px" speed="1000000" dock="Java: Aufgabe: Ein generischer Stapel"}
+:::codebude{id="baaae74be2ae99ec1cf1b4613cce6be81796fd9575823e179438ce3bc5962ab6" height="720px" dock="Java: Aufgabe: Ein generischer Stapel"}
 
 ```java Main.java
 void main() {
-    IO.println("Führe die Tests über den Reiter Testrunner aus.");
+    IO.println("Klicke auf Tests starten.");
 }
 ```
 
@@ -262,7 +262,7 @@ public class Stapel<T> {
     private int anzahl;
 
     public Stapel(int pMaxGroesse) {
-        inhalt = new T[pMaxGroesse];
+        inhalt = (T[]) new Object[pMaxGroesse];
         anzahl = 0;
     }
 
@@ -307,7 +307,9 @@ public class Stapel<T> {
 ```
 
 ```java StapelTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class StapelTest {
 
     @Test
@@ -359,9 +361,9 @@ class StapelTest {
     void testOberstesEntferntNicht() {
         Stapel<Integer> s = new Stapel<Integer>(3);
         s.legeAuf(7);
-        assertEquals(7, s.oberstes(), "Oben liegt die 7.");
+        assertEquals(7, (int) s.oberstes(), "Oben liegt die 7.");
         assertEquals(1, s.getAnzahl(), "Das Nachschauen entfernt nichts.");
-        assertEquals(7, s.oberstes(), "Sie liegt immer noch da.");
+        assertEquals(7, (int) s.oberstes(), "Sie liegt immer noch da.");
     }
 }
 ```
@@ -399,7 +401,7 @@ public class Stapel<T> {
     private int anzahl;
 
     public Stapel(int pMaxGroesse) {
-        inhalt = new T[pMaxGroesse];
+        inhalt = (T[]) new Object[pMaxGroesse];
         anzahl = 0;
     }
 

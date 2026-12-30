@@ -21,7 +21,7 @@ Ein **Objektattribut** gibt es **einmal pro Objekt**. Jedes Objekt hat seinen ei
 Ein **Klassenattribut** gibt es **genau einmal**, unabhängig davon, wie viele Objekte existieren. Alle Objekte sehen denselben Wert. Gekennzeichnet wird es mit dem Schlüsselwort `static`.
 :::
 
-:::onlineide{height="620px" speed="1000000" dock="Java: Ein Wert für die ganze Klasse"}
+:::codebude{id="ef5157524b8c63099535b46f1dabc88f2f00cb52e0b3e6fcdfcd344c5b39cfc3" height="620px" dock="Java: Ein Wert für die ganze Klasse"}
 
 ```java Main.java
 void main() {
@@ -91,7 +91,7 @@ Umgekehrt geht es sehr wohl: Eine Objektmethode darf Klassenattribute lesen und 
 
 Manche Werte ändern sich nie: die Zahl π, die Höchstpunktzahl einer Arbeit, der größte erlaubte Radius. Für sie gibt es `final`.
 
-:::onlineide{height="560px" speed="1000000" dock="Java: Konstanten"}
+:::codebude{id="f9d3707ac28f1b2ef6b9bb4d3e18454001b4a44ec8f11a4c81708c44c296e350" height="560px" dock="Java: Konstanten"}
 
 ```java Main.java
 void main() {
@@ -153,7 +153,7 @@ Und sie stehen an **einer** Stelle. Wer den Höchstwert ändern will, ändert ei
 :::
 
 :::alert{info}
-Die Online-IDE schreibt eine Kommazahl ohne Nachkommastellen **ohne** das `.0`: Aus `100.0` wird in der Ausgabe `100`. In echtem Java stünde dort `100.0`. Am Rechenergebnis ändert das nichts.
+Java schreibt bei einer Kommazahl immer mindestens eine Nachkommastelle: Aus dem `double`-Wert 100 wird in der Ausgabe `100.0`. Daran erkennst du, dass es kein `int` ist.
 :::
 
 ## Im Implementationsdiagramm
@@ -245,7 +245,7 @@ d) Wozu ist die Nummer, die dieser Konstruktor vergibt, brauchbar – und wozu n
 Prüf deine Vorhersage erst danach im Programmierbereich nach.
 :::
 
-:::onlineide{height="560px" speed="1000000" dock="Java: Aufgabe 1: Wer zählt was?"}
+:::codebude{id="3338d5b78c94cb4212f08672dd6773dcb6225a08dcdc830c22eb485c513b3ae1" height="560px" dock="Java: Aufgabe 1: Wer zählt was?"}
 
 ```java Main.java
 void main() {
@@ -412,11 +412,11 @@ Dazu, was das Diagramm nicht sagen kann:
 - `groesseres` liefert von zwei Rechtecken das mit der größeren Fläche; bei Gleichstand das erste.
 :::
 
-:::onlineide{height="720px" speed="1000000" dock="Java: Aufgabe 3: Ein Rechteck, das mitzählt"}
+:::codebude{id="c366ab4a483dcbc55a4d87f9660a28d226cd4f3334f96e0c63634178074b7250" height="720px" dock="Java: Aufgabe 3: Ein Rechteck, das mitzählt"}
 
 ```java Main.java
 void main() {
-    IO.println("Führe die Tests über den Reiter Testrunner aus.");
+    IO.println("Klicke auf Tests starten.");
 }
 ```
 
@@ -459,7 +459,9 @@ public class Rechteck {
 ```
 
 ```java RechteckTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class RechteckTest {
 
     @Test
@@ -622,7 +624,7 @@ c) Formuliere in einem Satz, **was genau** `final` bei einem Objekt- oder Feldve
 d) Wie müsste man vorgehen, wenn man wirklich verhindern will, dass jemand die Werte verändert?
 :::
 
-:::onlineide{height="560px" speed="1000000" dock="Java: Vertiefung 1: Was final wirklich schützt"}
+:::codebude{id="c6702d2d03b5ebcd576f623ec327600695d81a802b8469eb43c106645528932e" height="560px" dock="Java: Vertiefung 1: Was final wirklich schützt"}
 
 ```java Main.java
 void main() {

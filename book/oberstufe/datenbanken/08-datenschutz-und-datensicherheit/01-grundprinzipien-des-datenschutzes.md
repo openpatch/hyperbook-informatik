@@ -14,9 +14,9 @@ permaid: datenbanken-grundprinzipien
 Entscheidend ist das Wort **bestimmbar**: Es kommt nicht darauf an, ob der Name dabeisteht, sondern ob sich mit vertretbarem Aufwand herausfinden lässt, um wen es geht.
 :::
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="420px" dock="SQL: Personenbezogene Daten"}
+:::codebude{id="8f5ed6198fcbd32168d74d41407cb4a55d38bdf3f48610bbfdd898cc7d2ac05e" db="/datenbanken/klangwiese.sqlite" height="420px" dock="SQL: Personenbezogene Daten"}
 
-```mysql Daten.sql
+```sql file="Daten.sql"
 SELECT * FROM besucherin LIMIT 20;
 
 SELECT besucher_id, geburtsjahr, plz FROM besucherin LIMIT 20;
@@ -40,9 +40,9 @@ Gruppiere nach beiden Spalten und zähle. Interessant sind die Gruppen mit genau
 
 ::::
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Personenbezogene Daten (2)"}
+:::codebude{id="2d18179423a168f0ef281bc1af3c2170acb81ae7ef30ff95147344ca7c101d7d" db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Personenbezogene Daten (2)"}
 
-```mysql Eindeutig.sql
+```sql file="Eindeutig.sql"
 SELECT geburtsjahr, plz, COUNT(*) AS personen
   FROM besucherin
  GROUP BY geburtsjahr, plz

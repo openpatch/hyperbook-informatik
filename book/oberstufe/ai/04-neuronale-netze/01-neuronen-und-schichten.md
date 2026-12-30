@@ -64,7 +64,7 @@ summe = 0.36
 
 ::::
 
-:::onlineide{height="500px" speed="1000000" dock="Java: Die Neuron-Klasse"}
+:::codebude{id="3ca607c81d5d2d6d6f0feacfec14cecd9f738ec44b220def670f92a98eac7f19" height="500px" dock="Java: Die Neuron-Klasse"}
 
 ```java Main.java
 void main() {
@@ -117,7 +117,7 @@ public class Neuron {
 :::
 
 :::alert{info}
-**Kommazahlen sehen auf dem Bildschirm manchmal anders aus als auf dem Papier.** Die Online-IDE gibt eine `double`-Variable ohne `.0` aus — aus 0.2 wird `0.2`, aus 2.0 aber `2`. Und weil Kommazahlen im Rechner nur näherungsweise gespeichert werden, kann statt `0.2` auch einmal `0.20000000000000012` erscheinen. Das ist kein Fehler in deiner Rechnung: Vergleiche solche Werte immer nur auf die ersten Nachkommastellen.
+**Kommazahlen sehen auf dem Bildschirm manchmal anders aus als auf dem Papier.** Java schreibt bei einer `double`-Zahl immer eine Nachkommastelle — aus 2 wird `2.0`. Und weil Kommazahlen im Rechner nur näherungsweise gespeichert werden, kann statt `0.2` auch einmal `0.20000000000000012` erscheinen. Das ist kein Fehler in deiner Rechnung: Vergleiche solche Werte immer nur auf die ersten Nachkommastellen.
 :::
 
 :::snippet{#merken}

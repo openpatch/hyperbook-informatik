@@ -18,7 +18,7 @@ Jetzt klären wir, warum.
 Sage **ohne Rechner** voraus, was ausgegeben wird. Nimm dir Zeit – die zweite Ausgabe überrascht die meisten.
 :::
 
-:::onlineide{height="600px" speed="1000000" dock="Java: Das Experiment"}
+:::codebude{id="f6481e2e8f5362660db870ce9c96aedfd4e7c4e1047d32dfe64558d9e66f992d" height="600px" dock="Java: Das Experiment"}
 
 ```java Main.java
 void main() {
@@ -70,7 +70,7 @@ Setze die Schritte im Diagramm um.
 
 ## Zwei Namen, ein Objekt
 
-:::onlineide{height="560px" speed="1000000" dock="Java: Zwei Namen, ein Objekt"}
+:::codebude{id="19f2b1a87b0f949f7085ee5079dabaf54678e4a6ac89961997ae46735259db79" height="560px" dock="Java: Zwei Namen, ein Objekt"}
 
 ```java Main.java
 void main() {
@@ -136,14 +136,14 @@ for (int i = 0; i < erstes.length; i++) {
 ::::
 
 :::snippet{#merken}
-In dieser Umgebung gibt es **kein** `Arrays.equals` und **kein** `Arrays.copyOf`. Beides musst du selbst schreiben – was didaktisch kein Verlust ist: Wer es einmal geschrieben hat, weiß, was dahintersteckt.
+In der Klasse `java.util.Arrays` gibt es dafür fertige Methoden: `Arrays.equals` und `Arrays.copyOf`. Hier schreibst du beides selbst. Wer es einmal geschrieben hat, weiß, was dahintersteckt.
 :::
 
 ## Objekte in Feldern
 
 Bei Feldern von Objekten wird es doppelt referenziell.
 
-:::onlineide{height="640px" speed="1000000" dock="Java: Objekte in Feldern"}
+:::codebude{id="2049f51ffac1c28643b9bab3826480dbb56cc3b95e84e0e58ad7bb168d57c5cb" height="640px" dock="Java: Objekte in Feldern"}
 
 ```java Main.java
 void main() {
@@ -214,11 +214,11 @@ Bei Feldern elementarer Typen fallen beide zusammen – dort gibt es keine Objek
 Ergänze die Methoden so, dass alle Tests grün werden. Achte besonders auf den Unterschied zwischen flacher und tiefer Kopie.
 :::
 
-:::onlineide{height="740px" speed="1000000" dock="Java: Aufgabe: Kopieren und vergleichen"}
+:::codebude{id="9ffadcfbba9885b690fb383bc22d65ce2a30600790248ba9efc7d707a9451564" height="740px" dock="Java: Aufgabe: Kopieren und vergleichen"}
 
 ```java Main.java
 void main() {
-    IO.println("Führe die Tests über den Reiter Testrunner aus.");
+    IO.println("Klicke auf Tests starten.");
 }
 ```
 
@@ -288,7 +288,9 @@ public class Werkzeug {
 ```
 
 ```java WerkzeugTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class WerkzeugTest {
 
     @Test

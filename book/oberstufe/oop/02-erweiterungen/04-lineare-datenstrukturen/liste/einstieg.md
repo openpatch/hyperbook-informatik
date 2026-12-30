@@ -54,9 +54,11 @@ a) Sage voraus, was das Programm ausgibt. Notiere nach jeder Zeile, welche Namen
 b) Welche Namen stehen am Ende in der Liste? Ergänze am Ende des Programms eine Schleife, die sie alle ausgibt.
 :::
 
-:::onlineide{libraries="nrw" height="460px" id="liste-ausprobieren" dock="Java: Erst einmal ausprobieren"}
+:::codebude{id="liste-ausprobieren" height="460px" dock="Java: Erst einmal ausprobieren"}
 
 ```java Main.java
+import nrw.List;
+
 void main() {
     List<String> liste = new List<String>();
     liste.append("Anna");

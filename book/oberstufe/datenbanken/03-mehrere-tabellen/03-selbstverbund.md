@@ -14,9 +14,9 @@ Welche zwei Bands spielen am selben Tag auf derselben Bühne? Alle nötigen Anga
 
 ## Die Lösung: zwei Namen für dieselbe Tabelle
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="690px" dock="SQL: Die Lösung: zwei Namen für dieselbe Tabelle"}
+:::codebude{id="e24d5edb63481f2614e1033b33a0191d084a7104ba3bbd087fc8da15b02ae5c9" db="/datenbanken/klangwiese.sqlite" height="690px" dock="SQL: Die Lösung: zwei Namen für dieselbe Tabelle"}
 
-```mysql Selbstverbund.sql
+```sql file="Selbstverbund.sql"
 SELECT a1.datum, a1.buehne_id, a1.beginn AS beginn_1, a2.beginn AS beginn_2
   FROM auftritt AS a1
   JOIN auftritt AS a2
@@ -68,9 +68,9 @@ c) `<>` beseitigt nur die Selbstvergleiche, die Doppelungen bleiben – man beko
 
 Welche Personen spielen in derselben Band?
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Ein zweites Beispiel"}
+:::codebude{id="82fad370d194e70d7e43857b0923ed054899cf9f5e0b13c246971de8d2458fc6" db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Ein zweites Beispiel"}
 
-```mysql Bandkollegen.sql
+```sql file="Bandkollegen.sql"
 SELECT b.name AS band,
        p1.vorname || ' ' || p1.nachname AS person_1,
        p2.vorname || ' ' || p2.nachname AS person_2
@@ -94,9 +94,9 @@ Genau das ist der Grund, warum Aliasnamen bei Selbstverbunden aussagekräftig se
 
 ## Aufgaben
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="610px" dock="SQL: Aufgaben"}
+:::codebude{id="bacc410e03d3604d1b9dddbc6889ba737a3996d6457f6a4af8a37601bfa38784" db="/datenbanken/klangwiese.sqlite" height="610px" dock="SQL: Aufgaben"}
 
-```mysql Uebung.sql
+```sql file="Uebung.sql"
 -- UNGEPRUEFT: Platz für deine Lösungen.
 -- a)
 

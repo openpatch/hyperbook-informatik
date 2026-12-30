@@ -14,7 +14,7 @@ Die Schaltjahrregel war umständlich, weil du drei verschachtelte Fälle braucht
 
 Eine Bedingung ist nichts Besonderes – sie ist ein Ausdruck vom Typ `boolean`. Man kann sie in einer Variablen speichern.
 
-:::onlineide{height="400px" dock="Java: Wahrheitswerte sind Werte"}
+:::codebude{id="b4121d972b00102cc4585fa6be5b915ea71e3de2b679aaf6cf016e5793dee09a" height="400px" dock="Java: Wahrheitswerte sind Werte"}
 
 ```java Main.java
 void main() {
@@ -54,7 +54,7 @@ Aus dem Unterricht kennst du vielleicht schon die Logikgatter UND, ODER und NICH
 Das ODER in der Informatik ist immer ein **einschließendes** Oder: „a oder b oder beides“.
 :::
 
-:::onlineide{height="470px" dock="Java: Und, oder, nicht"}
+:::codebude{id="47ca267fcf158321deb4233be73f6f2d394615a8df730f9290169f895d49adf2" height="470px" dock="Java: Und, oder, nicht"}
 
 ```java Main.java
 void main() {
@@ -146,7 +146,7 @@ In welchen Zeilen der Tafel oben schaut Java sich `krank` gar nicht an? Begründ
 
 ## Die Schaltjahrregel in einer Zeile
 
-:::onlineide{height="420px" dock="Java: Die Schaltjahrregel in einer Zeile"}
+:::codebude{id="dbb9eb3331e7df9a50dfe2be4764547365e9ad3004408e71a9f8392ce212fe33" height="420px" dock="Java: Die Schaltjahrregel in einer Zeile"}
 
 ```java Main.java
 void main() {
@@ -196,7 +196,7 @@ Ein häufiger Fehler: Man will prüfen, ob eine Zahl zwischen 1 und 6 liegt, und
 Probiere es aus. Was meldet die IDE? Erkläre, warum die Schreibweise aus dem Matheunterricht hier nicht funktioniert.
 :::
 
-:::onlineide{height="360px" dock="Java: Ein Bereich, zwei Bedingungen"}
+:::codebude{id="2352bc8317d606d9c7db3e52a0df56455e32fe8f8820cab320c4ae97c8584320" height="360px" dock="Java: Ein Bereich, zwei Bedingungen"}
 
 ```java Main.java
 // ABSICHTLICH FEHLERHAFT - die Fehlermeldung ist hier der Lerngegenstand.
@@ -240,7 +240,7 @@ Schreibe ein Programm, das Alter und Schülerausweis abfragt und den Preis ausgi
 Formuliere die Bedingungen mit logischen Operatoren.
 :::
 
-:::onlineide{height="470px" dock="Java: Aufgabe: Eintrittspreis"}
+:::codebude{id="800a1b1d7cd202e72839c4fae16b658caa21134e77384f7386dabae025519491" height="470px" dock="Java: Aufgabe: Eintrittspreis"}
 
 ```java Main.java
 void main() {

@@ -16,7 +16,7 @@ Statt `cube()` verwendest du `cuboid()`. Der Parameter `rounding` gibt den Radiu
 cuboid([Länge, Breite, Höhe], rounding=Radius);
 ```
 
-:::openscad{height="400px" library="BOSL2" dock="OpenSCAD: Abgerundeter Quader: cuboid()"}
+:::codebude{id="7cb577ab61c60744326d40397fc34977c15b95fff14895884695d940ad814408" height="400px" dock="OpenSCAD: Abgerundeter Quader: cuboid()"}
 ```scad
 include <BOSL2/std.scad>
 // Links: normaler Quader
@@ -30,7 +30,7 @@ translate([40, 0, 0]) cuboid([30, 30, 30], rounding=5);
 ::::snippet{#aufgabe}
 Probiere verschiedene Werte für `rounding` aus. Was passiert, wenn `rounding` gleich der halben Seitenlänge ist?
 
-:::openscad{height="400px" library="BOSL2" dock="OpenSCAD: Abgerundeter Quader: cuboid() (2)"}
+:::codebude{id="fd2c0b559a10b4dfc7efdf4c240945e57d1f5e49c5cecac2e03a60e0f58981b9" height="400px" dock="OpenSCAD: Abgerundeter Quader: cuboid() (2)"}
 ```scad
 include <BOSL2/std.scad>
 // Links: normaler Quader
@@ -60,7 +60,7 @@ cyl(h=Höhe, r=Radius, rounding=Radius_Kante);
 cyl(h=Höhe, r=Radius, rounding1=unten, rounding2=oben);
 ```
 
-:::openscad{height="400px" library="BOSL2" dock="OpenSCAD: Abgerundeter Zylinder: cyl()"}
+:::codebude{id="e81ecc9c4597ab18ba35e3b7ba91e340327a566f888a941e765a37fe1a1842a7" height="400px" dock="OpenSCAD: Abgerundeter Zylinder: cyl()"}
 ```scad
 include <BOSL2/std.scad>
 translate([-40, 0, 0]) cyl(h=50, r=15, rounding=5);
@@ -71,7 +71,7 @@ translate([40, 0, 0])  cyl(h=50, r=15, rounding1=0, rounding2=10);
 ::::snippet{#aufgabe}
 Erstelle einen Stempel: Ein abgerundeter Zylinder als Griff, oben drauf ein flacher Quader mit leicht abgerundeten Kanten. Nutze `cuboid()` und `cyl()`.
 
-:::openscad{height="500px" library="BOSL2" dock="OpenSCAD: Abgerundeter Zylinder: cyl() (2)"}
+:::codebude{id="8df4818d7b282a4f55f982373b8b59363d84647cada4c56fde42a31e2da0e5ae" height="500px" dock="OpenSCAD: Abgerundeter Zylinder: cyl() (2)"}
 ```scad
 include <BOSL2/std.scad>
 // Beispiel-Stempel (zum Verändern)

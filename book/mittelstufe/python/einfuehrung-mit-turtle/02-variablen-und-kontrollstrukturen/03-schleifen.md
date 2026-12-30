@@ -64,7 +64,7 @@ Die wichtigsten Symbole im Flussdiagramm:
 
 In Python setzt man eine Wiederholung mit einer `for`-Schleife um:
 
-:::pyide{canvas dock="Python: Die for-Schleife"}
+:::codebude{id="8d485541f510e5d4c1f0d2549fa40fba67e809cab95d40357adb051db5c09de1" dock="Python: Die for-Schleife"}
 
 ```python
 from turtle import *
@@ -117,7 +117,7 @@ b) Überführe dein Flussdiagramm anschließend in ein Programm.
 
 ![Zehn gleich große Punkte nebeneinander](./03-punktekette.png)
 
-:::pyide{canvas dock="Python: a) Die Punktekette"}
+:::codebude{id="f3768eecdeac305600816be9eaee14d574c21da420833e1c1f15b9ffebaf517f" dock="Python: a) Die Punktekette"}
 
 ```python
 from turtle import *
@@ -168,7 +168,7 @@ for i in range(10):
 
 ![Eine Treppe aus sechs Stufen](./03-treppe.png)
 
-:::pyide{canvas dock="Python: b) Die Treppe"}
+:::codebude{id="5f52ea7d948ef3716356c07539400dc63aa972ef66985f460ccd2a16acdb1601" dock="Python: b) Die Treppe"}
 
 ```python
 from turtle import *
@@ -226,7 +226,7 @@ for i in range(6):
 Zeichne ein Quadrat mit der Seitenlänge 100 – diesmal mit einer Schleife statt mit acht einzelnen Befehlen.
 :::
 
-:::pyide{canvas dock="Python: c) Das Quadrat"}
+:::codebude{id="ee39a92d5334ee4573fd4282fabd5ab52fae98dd9d97c8da418074792390d835" dock="Python: c) Das Quadrat"}
 
 ```python
 from turtle import *
@@ -259,7 +259,7 @@ flowchart TD
     P -- fertig --> E([Ende])
 ```
 
-:::pyide{canvas dock="Python: Aufgabe 2: Erst zeichnen, dann programmieren"}
+:::codebude{id="dd5517fe494cc7b49182cac1950906b78a29f7b1ac0928be479a5bcf1fb85690" dock="Python: Aufgabe 2: Erst zeichnen, dann programmieren"}
 
 ```python
 from turtle import *
@@ -319,7 +319,7 @@ Schreibe das Programm mit einer Schleife neu, sodass **fünf gleich hohe** Säul
 Überlege danach: Warum lassen sich die **unterschiedlich hohen** Säulen mit den Mitteln dieser Lektion noch nicht elegant zeichnen?
 :::
 
-:::pyide{canvas dock="Python: Aufgabe 3: Das Säulendiagramm – noch einmal"}
+:::codebude{id="8f2e7ec09f8fe0e6e60042f301a9e25f11a3d3d154568538f7dd1a4b97189daa" dock="Python: Aufgabe 3: Das Säulendiagramm – noch einmal"}
 
 ```python
 from turtle import *
@@ -355,7 +355,7 @@ Entwickle Programme, in denen die Turtle jeweils eine dieser Zeichnungen erstell
 
 ![Zehn Punkte, die von links nach rechts immer größer werden](./03-punkte-groesser.png)
 
-:::pyide{canvas dock="Python: a) Wachsende Punkte"}
+:::codebude{id="45c4767bf5cfd9f436c15a4671ada3990fa564e438dadc58a464039398509b9f" dock="Python: a) Wachsende Punkte"}
 
 ```python
 from turtle import *
@@ -377,7 +377,7 @@ Das funktioniert wie bei der Spirale: Führe eine Variable `groesse` ein, verwen
 
 ![Acht ineinanderliegende Quadrate mit gemeinsamem Mittelpunkt](./03-quadrate-ineinander.png)
 
-:::pyide{canvas dock="Python: b) Quadrate ineinander"}
+:::codebude{id="b11ea28cbd88ff168976af73dc03ee66a31c499c0d55c63cfcad3ac35f98921b" dock="Python: b) Quadrate ineinander"}
 
 ```python
 from turtle import *

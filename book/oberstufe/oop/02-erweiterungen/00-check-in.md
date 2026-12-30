@@ -21,7 +21,7 @@ Die Regel aus dem Grundlagen-Lernpfad gilt weiter: **Erst denken, dann Rechner.*
 ## So gehst du vor
 
 1. **Teil 1 – Lesen** (drei Aufgaben, auf Papier). Programme verstehen, ohne sie laufen zu lassen.
-2. **Teil 2 – Schreiben** (drei Aufgaben, in der Online-IDE). Für jede Aufgabe liegen Tests bereit: Über den Reiter *Testrunner* siehst du selbst, ob deine Lösung stimmt.
+2. **Teil 2 – Schreiben** (drei Aufgaben, am Rechner). Für jede Aufgabe liegen Tests bereit: Mit dem Knopf *Tests starten* siehst du selbst, ob deine Lösung stimmt.
 3. **Teil 3 – Auswerten.** Du trägst ein, was geklappt hat, und findest die Seite, auf der das Fehlende steht.
 4. **Selbsttest** am Ende – zehn kurze Fragen quer durch alles.
 
@@ -82,7 +82,7 @@ d) Jemand vertauscht die beiden Zeilen im Schleifenrumpf. Was wird dann ausgegeb
 
 ::::
 
-:::onlineide{height="420px" speed="1000000" dock="Java: Aufgabe 1: Was gibt das Programm aus?"}
+:::codebude{id="2d8300d7a650059b594d193b7934f607351ef2cea2eb14d5ded5d0e0ffe5968b" height="420px" dock="Java: Aufgabe 1: Was gibt das Programm aus?"}
 
 ```java Main.java
 void main() {
@@ -224,7 +224,7 @@ d) Was bewirkt `super(pName)` – und was passiert, wenn man die Zeile streicht?
 Führ das Programm erst danach aus.
 :::
 
-:::onlineide{height="720px" speed="1000000" dock="Java: Aufgabe 3: Objekte und Vererbung lesen"}
+:::codebude{id="b3e40f29e632cf6f94d4a1fe11d312c518d380b8a7fab9932a57c4f516fab7cd" height="720px" dock="Java: Aufgabe 3: Objekte und Vererbung lesen"}
 
 ```java Main.java
 void main() {
@@ -321,7 +321,7 @@ d) `super(pName)` ruft den **Konstruktor der Oberklasse** auf und lässt ihn das
 
 ## Teil 2: Schreiben
 
-Ab hier arbeitest du am Rechner. Jede Aufgabe bringt Tests mit: Schreib deine Lösung, öffne den Reiter **Testrunner** und starte ihn. Die Meldung neben einem roten Test sagt dir, was erwartet wurde.
+Ab hier arbeitest du am Rechner. Jede Aufgabe bringt Tests mit: Schreib deine Lösung, klicke auf **Tests starten**. Die Meldung unter einem roten Test sagt dir, was erwartet wurde.
 
 ### Aufgabe 4: Zahlenspiele
 
@@ -329,11 +329,11 @@ Ab hier arbeitest du am Rechner. Jede Aufgabe bringt Tests mit: Schreib deine L�
 Ergänze die drei Methoden in `Zahlenspiele`, bis alle Tests grün sind. Die Kommentare über den Methoden sagen genau, was sie leisten sollen – auch für die Sonderfälle.
 :::
 
-:::onlineide{height="700px" speed="1000000" dock="Java: Aufgabe 4: Zahlenspiele"}
+:::codebude{id="1a15e05c18fea97a259a4b673b4c7e4a309f76c65ef3199f1951fc2315cc710f" height="700px" dock="Java: Aufgabe 4: Zahlenspiele"}
 
 ```java Main.java
 void main() {
-    IO.println("Führe die Tests über den Reiter Testrunner aus.");
+    IO.println("Klicke auf Tests starten.");
 }
 ```
 
@@ -365,7 +365,9 @@ public class Zahlenspiele {
 ```
 
 ```java ZahlenspieleTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class ZahlenspieleTest {
 
     @Test
@@ -483,11 +485,11 @@ Ergänze die vier Methoden der Klasse `Statistik`, bis alle Tests grün sind.
 Bei `mittelwert` lohnt sich ein zweiter Blick auf den Rückgabetyp.
 :::
 
-:::onlineide{height="700px" speed="1000000" dock="Java: Aufgabe 5: Statistik über einem Feld"}
+:::codebude{id="090665d1c5085074c23aafe7e84073cc3e70d9c931bc7a97b86a6c8db1c20f8d" height="700px" dock="Java: Aufgabe 5: Statistik über einem Feld"}
 
 ```java Main.java
 void main() {
-    IO.println("Führe die Tests über den Reiter Testrunner aus.");
+    IO.println("Klicke auf Tests starten.");
 }
 ```
 
@@ -517,7 +519,9 @@ public class Statistik {
 ```
 
 ```java StatistikTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class StatistikTest {
 
     @Test
@@ -631,11 +635,11 @@ Ergänze beide Klassen, bis alle Tests grün sind. Denk an das Geheimnisprinzip:
 Der Konstruktor von `Profistand` ist schon fertig – er besteht aus einer einzigen Zeile. Beantworte nebenbei: **Warum steht dort keine Zuweisung, und warum ist das kein Versehen?**
 :::
 
-:::onlineide{height="760px" speed="1000000" dock="Java: Aufgabe 6: Eine Klasse und eine Unterklasse"}
+:::codebude{id="c70c2f6877f64d21464cccf9517511953dec3565e1aaa26a7f3625b21f13629b" height="760px" dock="Java: Aufgabe 6: Eine Klasse und eine Unterklasse"}
 
 ```java Main.java
 void main() {
-    IO.println("Führe die Tests über den Reiter Testrunner aus.");
+    IO.println("Klicke auf Tests starten.");
 }
 ```
 
@@ -684,7 +688,9 @@ public class Profistand extends Spielstand {
 ```
 
 ```java SpielstandTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class SpielstandTest {
 
     @Test

@@ -25,12 +25,12 @@ In den beiden Lernpfaden [Grundlagen der Programmierung mit Java](/oberstufe/oop
 
 Zu jedem Kapitel gibt es hier eine Seite mit **Spielmechaniken**: Ideen, wo das Gelernte in einem Spiel steckt. Du **wählst eine davon aus** und baust sie in dein Spiel ein, oder du **erfindest eine eigene**.
 
-Zu jeder Anregung gibt es ein **MVP** (Minimum Viable Product): ein kleines, lauffähiges Beispiel direkt in einer eigenen Online-IDE. Es zeigt nur die jeweilige Idee, etwa einen Zähler, eine Tür mit Schlüssel oder eine Wegsuche. Starte es mit ▶, probiere die vorgeschlagene Änderung aus und nutze den Hinweis **„In dein Spiel übertragen“**, um die Idee an dein eigenes Spiel anzupassen. Manche Beispiele zeigen ihre Ergebnisse als Text, andere auf einer kleinen Bühne. Bei den Testbeispielen startest du die Tests im Reiter **Testrunner**.
+Zu jeder Anregung gibt es ein **MVP** (Minimum Viable Product): ein kleines, lauffähiges Beispiel direkt in einem eigenen Programmierbereich. Es zeigt nur die jeweilige Idee, etwa einen Zähler, eine Tür mit Schlüssel oder eine Wegsuche. Klicke auf **Starten**, probiere die vorgeschlagene Änderung aus und nutze den Hinweis **„In dein Spiel übertragen“**, um die Idee an dein eigenes Spiel anzupassen. Manche Beispiele zeigen ihre Ergebnisse als Text, andere auf einer kleinen Bühne. Bei den Testbeispielen klickst du auf **Tests starten**.
 
 :::snippet{#merken}
 - **Ein Spiel, ein Arbeitsbereich.** Dein Spiel liegt auf der Seite [Deine Werkstatt](./00-werkstatt). Öffne sie in einem eigenen Tab, während du die anderen Seiten liest. Was du dort änderst, bleibt in deinem Browser gespeichert.
 - **Ein Beispiel, ein eigener Speicherstand.** Die MVPs haben jeweils einen eigenen Arbeitsbereich. Änderungen dort bleiben beim Beispiel gespeichert. Übertrage die benötigten Variablen, Methoden oder Klassen selbst in dein Spiel.
-- **Sichere deinen Stand** über den Knopf „Exportieren“ und „Als JSON speichern“. So geht er nicht verloren und kommt mit auf einen anderen Rechner.
+- **Sichere deinen Stand** über den Knopf „Als ZIP exportieren“. So geht er nicht verloren und kommt mit auf einen anderen Rechner.
 - **Im Buch oder auf deinem Rechner.** Das Projekt läuft hier im Browser und genauso in einer Java-Entwicklungsumgebung auf deinem Rechner. Der Quelltext ist derselbe.
 - **Grafiken und Klänge** stammen aus dem Ninja Adventure Asset Pack und liegen im Ordner `assets`. Dein Programm findet sie über Pfade wie `assets/actor/character/boy/sprite-sheet.png`, im Buch wie auf dem Rechner.
 :::
@@ -72,29 +72,29 @@ Der dritte Satz ist der wichtigste. Daran zeigst du, dass du die Idee verstanden
 Wer länger gefehlt hat, zum Beispiel wegen eines Auslandsaufenthalts, muss nicht alles nachholen. Zu jedem Kapitel beider Lernpfade gibt es einen **Checkpoint**: einen Stand des Beispielspiels, der nur benutzt, was bis dahin im Lernpfad behandelt wurde. Damit steigst du wieder ein und baust von dort mit eigenen Ideen weiter.
 
 :::alert{warn}
-**Ein Checkpoint ersetzt deinen ganzen Arbeitsbereich.** Speichere deinen eigenen Stand vorher über „Exportieren“ und „Als JSON speichern“, falls du ihn noch brauchst.
+**Ein Checkpoint ersetzt deinen ganzen Arbeitsbereich.** Speichere deinen eigenen Stand vorher über „Als ZIP exportieren“, falls du ihn noch brauchst.
 :::
 
-**Online im Buch:** Lade die Checkpoint-Datei herunter. Gehe dann auf die Seite [Deine Werkstatt](./00-werkstatt) und klicke in der Entwicklungsumgebung auf „Workspace aus Datei laden“. Wähle die Datei aus.
+**Online im Buch:** Lade die Checkpoint-Datei herunter, aber entpacke sie nicht. Gehe dann auf die Seite [Deine Werkstatt](./00-werkstatt) und klicke unten links auf „Projekt öffnen (ZIP)“. Wähle die Datei aus.
 
-**Lokal auf deinem Rechner:** Lade den Checkpoint zuerst wie oben in deine Werkstatt. Klicke dann in der Entwicklungsumgebung auf **„Exportieren“** und bei „In Scratch for Java Studio öffnen“ auf **„Für Studio speichern“**. Ein Doppelklick öffnet sie in [Scratch for Java Studio](https://github.com/openpatch/scratch-for-java-ide/releases). Genauso kommt dein eigener Stand auf den Rechner. Mehr dazu steht unter [Auf deinem Rechner](./01-startgeruest#auf-deinem-rechner).
+**Lokal auf deinem Rechner:** Importiere die Checkpoint-Datei in [Scratch for Java Studio](https://github.com/openpatch/scratch-for-java-ide/releases) über **Projekt → Projekt importieren (ZIP / Workspace-JSON)…**. Mehr dazu steht unter [Auf deinem Rechner](./01-startgeruest#auf-deinem-rechner).
 
 | Nach dem Kapitel | Was das Beispielspiel dann kann | Checkpoint |
 | --- | --- | --- |
-| Erste Schritte | Figur, Hindernisse, Münzen | :download[Start]{src="./checkpoints/spielwerkstatt.json"} |
-| Variablen und Datentypen | Münzzähler, Countdown | :download[Variablen]{src="./checkpoints/spielwerkstatt-ef-02-variablen.json"} |
-| Kontrollstrukturen | Steinrahmen per Schleife, Gewinnen und Verlieren | :download[Kontrollstrukturen]{src="./checkpoints/spielwerkstatt-ef-03-kontrollstrukturen.json"} |
-| Methoden und Modularisierung | dasselbe, in Methoden zerlegt | :download[Methoden]{src="./checkpoints/spielwerkstatt-ef-04-methoden.json"} |
-| Felder | die Welt aus einem Plan | :download[Felder]{src="./checkpoints/spielwerkstatt-ef-05-felder.json"} |
-| Objektorientierung | eigene Klassen, Gegner, Leben | :download[Objektorientierung]{src="./checkpoints/spielwerkstatt-ef-06-objektorientierung.json"} |
-| Algorithmen: Suchen und Sortieren | neue Runde, sortierte Bestenliste | :download[Suchen und Sortieren]{src="./checkpoints/spielwerkstatt-ef-07-suchen-und-sortieren.json"} |
-| Vertiefte Objektorientierung | Gegenstände und Gegner mit abstrakter Oberklasse | :download[Vertiefte OOP]{src="./checkpoints/spielwerkstatt-q-01-objektorientierung.json"} |
-| Felder, Referenzen und Generik | Gitter neben der Bühne, versteckte Fallen | :download[Felder und Referenzen]{src="./checkpoints/spielwerkstatt-q-02-felder-und-referenzen.json"} |
-| Rekursion | Flutfüllung findet eingemauerte Münzen | :download[Rekursion]{src="./checkpoints/spielwerkstatt-q-03-rekursion.json"} |
-| Lineare Datenstrukturen | Meldungen in einer Schlange, Spur auf einem Stapel | :download[Lineare Datenstrukturen]{src="./checkpoints/spielwerkstatt-q-04-lineare-datenstrukturen.json"} |
-| Nichtlineare Datenstrukturen | Wache mit Entscheidungsbaum | :download[Bäume]{src="./checkpoints/spielwerkstatt-q-05-baeume.json"} |
-| Suchen und Sortieren (Q) | Tiefensortierung in jedem Bild | :download[Sortieren]{src="./checkpoints/spielwerkstatt-q-06-sortieren.json"} |
-| Testen und Laufzeit | Punkteregel mit Kombo und Tests | :download[Testen]{src="./checkpoints/spielwerkstatt-q-07-testen.json"} |
+| Erste Schritte | Figur, Hindernisse, Münzen | :download[Start]{src="./checkpoints/spielwerkstatt.zip"} |
+| Variablen und Datentypen | Münzzähler, Countdown | :download[Variablen]{src="./checkpoints/spielwerkstatt-ef-02-variablen.zip"} |
+| Kontrollstrukturen | Steinrahmen per Schleife, Gewinnen und Verlieren | :download[Kontrollstrukturen]{src="./checkpoints/spielwerkstatt-ef-03-kontrollstrukturen.zip"} |
+| Methoden und Modularisierung | dasselbe, in Methoden zerlegt | :download[Methoden]{src="./checkpoints/spielwerkstatt-ef-04-methoden.zip"} |
+| Felder | die Welt aus einem Plan | :download[Felder]{src="./checkpoints/spielwerkstatt-ef-05-felder.zip"} |
+| Objektorientierung | eigene Klassen, Gegner, Leben | :download[Objektorientierung]{src="./checkpoints/spielwerkstatt-ef-06-objektorientierung.zip"} |
+| Algorithmen: Suchen und Sortieren | neue Runde, sortierte Bestenliste | :download[Suchen und Sortieren]{src="./checkpoints/spielwerkstatt-ef-07-suchen-und-sortieren.zip"} |
+| Vertiefte Objektorientierung | Gegenstände und Gegner mit abstrakter Oberklasse | :download[Vertiefte OOP]{src="./checkpoints/spielwerkstatt-q-01-objektorientierung.zip"} |
+| Felder, Referenzen und Generik | Gitter neben der Bühne, versteckte Fallen | :download[Felder und Referenzen]{src="./checkpoints/spielwerkstatt-q-02-felder-und-referenzen.zip"} |
+| Rekursion | Flutfüllung findet eingemauerte Münzen | :download[Rekursion]{src="./checkpoints/spielwerkstatt-q-03-rekursion.zip"} |
+| Lineare Datenstrukturen | Meldungen in einer Schlange, Spur auf einem Stapel | :download[Lineare Datenstrukturen]{src="./checkpoints/spielwerkstatt-q-04-lineare-datenstrukturen.zip"} |
+| Nichtlineare Datenstrukturen | Wache mit Entscheidungsbaum | :download[Bäume]{src="./checkpoints/spielwerkstatt-q-05-baeume.zip"} |
+| Suchen und Sortieren (Q) | Tiefensortierung in jedem Bild | :download[Sortieren]{src="./checkpoints/spielwerkstatt-q-06-sortieren.zip"} |
+| Testen und Laufzeit | Punkteregel mit Kombo und Tests | :download[Testen]{src="./checkpoints/spielwerkstatt-q-07-testen.zip"} |
 
 <!--
 Für Lehrkräfte: Die Spielwerkstatt begleitet beide Lernpfade von EF-Kapitel 1
@@ -120,16 +120,16 @@ auf dem Referenzspiel der Checkpoints.
 
 Checkpoints: Die Quellen liegen in quellen/spielwerkstatt/spielwerkstatt-*,
 nur das Startgerüst als Archiv in archives/spielwerkstatt (Ausweg für VS Code).
-Auf den Rechner kommen Checkpoints über den Studio-Export der Online-IDE.
-Die Workspace-Dateien in checkpoints/ und die Studio-Einstellungen des Archivs
+Im Buch öffnet Codebude die ZIPs, auf dem Rechner Scratch for Java Studio.
+Die ZIP-Dateien in checkpoints/ und die Studio-Einstellungen des Archivs
 erzeugt tools/spielwerkstatt/erzeuge_checkpoints.py; `node tools/baue.js`
 meldet vor dem Build, wenn eine Datei veraltet ist.
 
-Der Arbeitsbereich des eigenen Spiels ist der onlineide-Block mit
+Der Arbeitsbereich des eigenen Spiels ist der codebude-Block mit
 id="spielwerkstatt" auf der Seite 00-werkstatt (layout: wide). Die MVPs auf den
 Ideenseiten haben eigene IDs mit dem Präfix spielwerkstatt-mvp-. Ihre Quellen
 liegen in mvp/ und werden per rfile eingebunden. Baukasten.java stellt nur
 Darstellung und Steuerung bereit; die Mechanik steht in Beispiel.java.
 Damit relative Pfade wie assets/... aufgelöst werden, liegen alle Seiten mit
-onlineide-Block direkt in diesem Ordner.
+codebude-Block direkt in diesem Ordner.
 -->

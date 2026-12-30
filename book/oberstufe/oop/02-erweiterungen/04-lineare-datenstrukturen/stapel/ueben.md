@@ -171,7 +171,7 @@ Weil `&&` von links nach rechts ausgewertet wird und die Auswertung bei `false` 
 ## Stufe 4: Methoden schreiben
 
 :::snippet{#aufgabe}
-Implementiere die Methoden der Klasse `Uebungen`, bis alle Tests im Reiter **Testrunner** grün sind. Fang oben an – die Aufgaben werden nach unten schwieriger.
+Implementiere die Methoden der Klasse `Uebungen`, bis nach einem Klick auf **Tests starten** alle Tests grün sind. Fang oben an – die Aufgaben werden nach unten schwieriger.
 
 a) `int summe(Stack<Integer> pZahlen)` liefert die Summe aller Zahlen. Der Stapel darf dabei leer werden.
 
@@ -196,9 +196,11 @@ Stapel kopie(pStapel) {
 ```
 :::
 
-:::onlineide{libraries="nrw" height="640px" speed="1000000" id="stapel-uebungen" dock="Java: Stufe 4: Methoden schreiben"}
+:::codebude{id="stapel-uebungen" height="640px" dock="Java: Stufe 4: Methoden schreiben"}
 
 ```java Main.java
+import nrw.Stack;
+
 void main() {
     Stack<Integer> zahlen = new Stack<Integer>();
     zahlen.push(3);
@@ -207,11 +209,13 @@ void main() {
 
     Uebungen u = new Uebungen();
     IO.println("Maximum: " + u.maximum(zahlen));
-    IO.println("Führe die Tests über den Reiter Testrunner aus.");
+    IO.println("Klicke auf Tests starten.");
 }
 ```
 
 ```java Uebungen.java
+import nrw.Stack;
+
 public class Uebungen {
 
     public int summe(Stack<Integer> pZahlen) {
@@ -237,7 +241,10 @@ public class Uebungen {
 ```
 
 ```java UebungenTest.java hidden
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import nrw.Stack;
+import org.junit.jupiter.api.Test;
+
 class UebungenTest {
 
     // Legt die Namen der Reihe nach auf - der letzte liegt oben.
@@ -297,7 +304,7 @@ class UebungenTest {
         Uebungen u = new Uebungen();
         Stack<Integer> z = zahlen();
         assertEquals(8, u.maximum(z), "Die groesste Zahl ist 8.");
-        assertEquals(5, z.top(), "Nach maximum muss die 5 wieder oben liegen.");
+        assertEquals(5, (int) z.top(), "Nach maximum muss die 5 wieder oben liegen.");
         Stack<Integer> eine = new Stack<Integer>();
         eine.push(-4);
         assertEquals(-4, u.maximum(eine), "Bei nur einer Zahl ist sie das Maximum - auch wenn sie negativ ist.");
@@ -454,7 +461,7 @@ Ausgewertet wird mit einem Stapel: Eine Zahl wird aufgelegt. Ein Rechenzeichen n
 Implementiere `int upn(String pAusdruck)` für einstellige Zahlen und die Zeichen `+`, `-` und `*`. Beispiele: `34+2*` ergibt 14, `52-` ergibt 3, `234*+` ergibt 14.
 :::
 
-:::onlineide{libraries="nrw" height="560px" speed="1000000" id="stapel-upn" dock="Java: Stufe 5: Knobelaufgabe"}
+:::codebude{id="stapel-upn" height="560px" dock="Java: Stufe 5: Knobelaufgabe"}
 
 ```java Main.java
 void main() {

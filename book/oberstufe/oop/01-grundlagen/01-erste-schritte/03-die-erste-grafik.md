@@ -10,9 +10,11 @@ Text auf der Konsole ist praktisch, aber man sieht wenig. Für alles Grafische v
 
 ## Die Bühne
 
-:::onlineide{libraries="scratch" height="520px" dock="Java: Die Bühne"}
+:::codebude{id="d6a157d138f651c0c77a6a88f0d1c8960555418f8c9167fa74ffaed7f646b8b7" height="520px" dock="Java: Die Bühne"}
 
 ```java Main.java
+import org.openpatch.scratch.Window;
+
 void main() {
     Window fenster = new Window(480, 360);
     fenster.setStage(new Buehne());
@@ -20,6 +22,9 @@ void main() {
 ```
 
 ```java Buehne.java
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+
 public class Buehne extends Stage {
 
     public Buehne() {
@@ -34,6 +39,7 @@ public class Buehne extends Stage {
 :::
 
 :::snippet{#merken}
+- Die Zeilen mit `import` ganz oben holen Klassen aus der Bibliothek dazu, hier `Window`, `Sprite` und `Stage`. Jede Datei braucht ihre eigenen. Benutzt du später eine neue Klasse und der `import` fehlt, schlägt der Editor ihn in der Fehlermeldung vor.
 - In `main` entsteht zuerst das **Fenster** (`new Window(480, 360)`), dann kommt die Bühne hinein (`fenster.setStage(...)`).
 - `public class Buehne extends Stage` – wir bauen eine **eigene Bühne** auf Grundlage der fertigen Bühne aus der Bibliothek.
 - Alles zwischen `public Buehne() {` und der zugehörigen `}` wird ausgeführt, wenn die Bühne entsteht.
@@ -70,9 +76,11 @@ b) Der Hase rutscht nach **unten**, denn negative y-Werte liegen unterhalb der M
 
 ## Mehrere Figuren
 
-:::onlineide{libraries="scratch" height="520px" dock="Java: Mehrere Figuren"}
+:::codebude{id="49737df62b7f84ae1b58e17bfa273847ec30d0fda37c9d400de93c66e33f48ad" height="520px" dock="Java: Mehrere Figuren"}
 
 ```java Main.java
+import org.openpatch.scratch.Window;
+
 void main() {
     Window fenster = new Window(480, 360);
     fenster.setStage(new Buehne());
@@ -80,6 +88,10 @@ void main() {
 ```
 
 ```java Buehne.java
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+
 public class Buehne extends Stage {
 
     public Buehne() {
@@ -117,9 +129,11 @@ Die Bibliothek bringt über 1700 fertige Kostüme mit – du brauchst keine eige
 
 Neben Figuren gibt es einen **Stift** (`Pen`). Er zeichnet eine Linie, solange er abgesenkt ist.
 
-:::onlineide{libraries="scratch" height="520px" dock="Java: Zeichnen mit dem Stift"}
+:::codebude{id="50150881b62dc59cc4338c81f0c4c0ae905a8285eecdc0eb63062fd39583b7a5" height="520px" dock="Java: Zeichnen mit dem Stift"}
 
 ```java Main.java
+import org.openpatch.scratch.Window;
+
 void main() {
     Window fenster = new Window(480, 360);
     fenster.setStage(new Buehne());
@@ -127,6 +141,9 @@ void main() {
 ```
 
 ```java Buehne.java
+import org.openpatch.scratch.Pen;
+import org.openpatch.scratch.Stage;
+
 public class Buehne extends Stage {
 
     public Buehne() {
@@ -167,9 +184,11 @@ a) Zeichne das Haus **zuerst auf Papier** in ein Koordinatensystem und trage die
 b) Setze es danach im Programm um.
 :::
 
-:::onlineide{libraries="scratch" height="520px" dock="Java: Aufgabe 1: Ein Haus"}
+:::codebude{id="63ccf30e86672c95ca7841b4fe904806316c7c9a1ca42605163aa789847dcc3a" height="520px" dock="Java: Aufgabe 1: Ein Haus"}
 
 ```java Main.java
+import org.openpatch.scratch.Window;
+
 void main() {
     Window fenster = new Window(480, 360);
     fenster.setStage(new Buehne());
@@ -177,6 +196,9 @@ void main() {
 ```
 
 ```java Buehne.java
+import org.openpatch.scratch.Pen;
+import org.openpatch.scratch.Stage;
+
 public class Buehne extends Stage {
 
     public Buehne() {
@@ -241,9 +263,11 @@ Stelle **fünf** Münzen nebeneinander auf die Bühne, mit gleichem Abstand, all
 Was fällt dir beim Schreiben des Programms auf? Notiere, was dich daran stört.
 :::
 
-:::onlineide{libraries="scratch" height="520px" dock="Java: Aufgabe 2: Figuren anordnen"}
+:::codebude{id="1b91bdf166db8cb4808cbf9232cb2e8d7134959b24707413416f4a54d7a4dbda" height="520px" dock="Java: Aufgabe 2: Figuren anordnen"}
 
 ```java Main.java
+import org.openpatch.scratch.Window;
+
 void main() {
     Window fenster = new Window(480, 360);
     fenster.setStage(new Buehne());
@@ -251,6 +275,8 @@ void main() {
 ```
 
 ```java Buehne.java
+import org.openpatch.scratch.Stage;
+
 public class Buehne extends Stage {
 
     public Buehne() {

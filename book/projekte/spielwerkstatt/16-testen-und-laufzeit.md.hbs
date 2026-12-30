@@ -27,7 +27,7 @@ Eine Punkteregel, wie sie in vielen Spielen steht: Wer mehrere Münzen hinterein
 
 Steht diese Regel mitten in `Welt` oder im `Spieler`, lässt sie sich nur prüfen, indem man spielt: sechs Münzen einsammeln, ohne getroffen zu werden, und dann nachrechnen. Bei jeder Änderung von vorne. Und ob die Grenze bei der dritten oder der vierten Münze liegt, merkt man dabei kaum.
 
-Die **MVPs** sind kleine, eigenständig lauffähige Beispiele. Starte ein Beispiel mit ▶ und klicke für die Tastensteuerung in seine Ausgabe. Im Reiter `Beispiel.java` steht die jeweilige Idee. Falls ein Reiter `Baukasten.java` dabei ist, enthält er vorbereitete Hilfen für Figuren, Texte und Steuerung. Probiere zuerst die angegebene Änderung aus und übertrage dann die Idee in [deine Werkstatt](./00-werkstatt).
+Die **MVPs** sind kleine, eigenständig lauffähige Beispiele. Klicke auf **Starten** und für die Tastensteuerung einmal in die Ausgabe. In `Beispiel.java` steht die jeweilige Idee. Liegt unter **Dateien** (Ordnersymbol) auch `Baukasten.java`, enthält sie vorbereitete Hilfen für Figuren, Texte und Steuerung. Probiere zuerst die angegebene Änderung aus und übertrage dann die Idee in [deine Werkstatt](./00-werkstatt).
 
 ## Mechaniken
 
@@ -55,7 +55,7 @@ Aufwand: ★★☆
 
 **MVP zum Ausprobieren:** Lies die Punktestände nach jedem Treffer. Nach fehler beginnt die Kombo wieder bei eins.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-16-punkteregel" dock="Java: Eine Regel ohne Bühne"}
+::::codebude{id="spielwerkstatt-mvp-16-punkteregel" assets="assets" height="560px" dock="Java: Eine Regel ohne Bühne" libraries="scratch nrw junit"}
 
 ```java Beispiel.java
 {{{rfile "/book/projekte/spielwerkstatt/mvp/16-punkteregel.java"}}}
@@ -69,7 +69,7 @@ Aufwand: ★★☆
 
 ### Tests, die in einer Sekunde laufen
 
-**Im Spiel:** nichts zu sehen. Aber im Reiter **Testrunner** unter dem Editor stehen vier grüne Haken.
+**Im Spiel:** nichts zu sehen. Aber nach einem Klick auf **Tests starten** stehen in der Ausgabe vier grüne Haken.
 
 **Dahinter steckt:** eine [Testklasse](../../oberstufe/oop/02-erweiterungen/07-testen-und-laufzeit/01-systematisch-testen), die die Regel nach dem Muster Vorbereiten, Ausführen, Vergleichen prüft. Der Kern sind die **Grenzen**: 2 → 3 und 5 → 6. Genau dort stehen die `>=`-Vergleiche, und genau dort passieren die Fehler. Teste immer beide Seiten einer Grenze, den letzten Fall davor und den ersten danach.
 
@@ -89,12 +89,20 @@ Aufwand: ★★☆
 
 <!-- MVP: 16-regeltests -->
 
-**MVP zum Ausprobieren:** Starte die vier Tests im Testrunner. Ändere >= 3 zu > 3 und prüfe erneut.
+**MVP zum Ausprobieren:** Klicke auf **Tests starten**. Ändere dann in `Punkteregel.java` `>= 3` zu `> 3` und prüfe erneut. Weitere Dateien öffnest du über das Ordnersymbol **Dateien**.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-16-regeltests" dock="Java: Tests, die in einer Sekunde laufen"}
+::::codebude{id="spielwerkstatt-mvp-16-regeltests" height="560px" dock="Java: Tests, die in einer Sekunde laufen"}
 
 ```java Beispiel.java
 {{{rfile "/book/projekte/spielwerkstatt/mvp/16-regeltests.java"}}}
+```
+
+```java Punkteregel.java
+{{{rfile "/book/projekte/spielwerkstatt/mvp/16-Punkteregel.java"}}}
+```
+
+```java PunkteregelTest.java
+{{{rfile "/book/projekte/spielwerkstatt/mvp/16-PunkteregelTest.java"}}}
 ```
 
 ::::
@@ -115,13 +123,23 @@ Aufwand: ★☆☆
 
 **MVP zum Ausprobieren:** Prüfe die Fälle im Kommentar: Rand, zwei Meldungen im selben Bild, letztes Leben und letzte Münze gleichzeitig, Leertaste während des Spiels.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-16-testliste" dock="Java: Eine Testliste fürs Spielen"}
+::::codebude{id="spielwerkstatt-mvp-16-testliste" assets="assets" height="560px" dock="Java: Eine Testliste fürs Spielen"}
 
 ```java Beispiel.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Text;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/16-testliste.java"}}}
 ```
 
 ```java Baukasten.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/Baukasten.java"}}}
 ```
 
@@ -143,7 +161,7 @@ Aufwand: ★★★
 
 **MVP zum Ausprobieren:** Vergleiche 5, 50 und 200 Figuren. Die Zähler messen Prüfungen, keine Millisekunden.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-16-kollisionen" dock="Java: Was kostet die Kollisionsprüfung?"}
+::::codebude{id="spielwerkstatt-mvp-16-kollisionen" assets="assets" height="560px" dock="Java: Was kostet die Kollisionsprüfung?" libraries="scratch nrw junit"}
 
 ```java Beispiel.java
 {{{rfile "/book/projekte/spielwerkstatt/mvp/16-kollisionen.java"}}}
@@ -167,12 +185,20 @@ Aufwand: ★★★
 
 <!-- MVP: 16-kartentests -->
 
-**MVP zum Ausprobieren:** Starte die Tests im Testrunner. Entferne eine Öffnung im Testplan.
+**MVP zum Ausprobieren:** Klicke auf **Tests starten**. Entferne dann in `KarteTest.java` eine Öffnung im Testplan.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-16-kartentests" dock="Java: Die Flutfüllung testen"}
+::::codebude{id="spielwerkstatt-mvp-16-kartentests" height="560px" dock="Java: Die Flutfüllung testen"}
 
 ```java Beispiel.java
 {{{rfile "/book/projekte/spielwerkstatt/mvp/16-kartentests.java"}}}
+```
+
+```java Karte.java
+{{{rfile "/book/projekte/spielwerkstatt/mvp/16-Karte.java"}}}
+```
+
+```java KarteTest.java
+{{{rfile "/book/projekte/spielwerkstatt/mvp/16-KarteTest.java"}}}
 ```
 
 ::::
@@ -202,12 +228,12 @@ Welche Regel in deinem Spiel rechnet etwas aus, ohne etwas anzuzeigen? Preise im
 
 ## Checkpoint
 
-Im Checkpoint nach diesem Kapitel rechnet die Klasse `Punkteregel` die Punktzahl mit Kombo-Bonus aus, und `PunkteregelTest` prüft sie mit vier Tests. Starte sie über den Reiter **Testrunner**. Wie du den Checkpoint lädst, steht auf der [Startseite der Werkstatt](./#checkpoints).
+Im Checkpoint nach diesem Kapitel rechnet die Klasse `Punkteregel` die Punktzahl mit Kombo-Bonus aus, und `PunkteregelTest` prüft sie mit vier Tests. Starte sie mit **Tests starten**. Wie du den Checkpoint lädst, steht auf der [Startseite der Werkstatt](./#checkpoints).
 
 :::alert{info}
-Die Testklasse ist im Format der Online-IDE geschrieben. Auf dem Rechner brauchst du JUnit, das zum Beispiel das Java-Erweiterungspaket von VS Code mitbringt. Entferne dort das `@Test` vor `class PunkteregelTest`.
+Die Testklasse benutzt **JUnit**. Hier im Buch ist es schon dabei. Auf dem Rechner bringt es zum Beispiel das Java-Erweiterungspaket von VS Code mit.
 :::
 
-:download[Checkpoint: Testen (Online-IDE)]{src="./checkpoints/spielwerkstatt-q-07-testen.json"}
+:download[Checkpoint: Testen]{src="./checkpoints/spielwerkstatt-q-07-testen.zip"}
 
 Weiterbauen kannst du in [deiner Werkstatt](./00-werkstatt).

@@ -25,7 +25,7 @@ Im Kapitel [Felder, Referenzen und Generik](../../oberstufe/oop/02-erweiterungen
 
 Seit den Feldern in der Einführungsphase entsteht die Welt aus einem Plan. Danach vergisst das Spiel aber, was wo liegt. Fragen wie *Was liegt links von mir?* oder *Ist dieses Feld frei?* lassen sich nur beantworten, indem man **alle** Objekte durchsucht und ihre Koordinaten vergleicht. Ein zweidimensionales Feld beantwortet sie mit einem einzigen Zugriff.
 
-Die **MVPs** sind kleine, eigenständig lauffähige Beispiele. Starte ein Beispiel mit ▶ und klicke für die Tastensteuerung in seine Ausgabe. Im Reiter `Beispiel.java` steht die jeweilige Idee. Falls ein Reiter `Baukasten.java` dabei ist, enthält er vorbereitete Hilfen für Figuren, Texte und Steuerung. Probiere zuerst die angegebene Änderung aus und übertrage dann die Idee in [deine Werkstatt](./00-werkstatt).
+Die **MVPs** sind kleine, eigenständig lauffähige Beispiele. Klicke auf **Starten** und für die Tastensteuerung einmal in die Ausgabe. In `Beispiel.java` steht die jeweilige Idee. Liegt unter **Dateien** (Ordnersymbol) auch `Baukasten.java`, enthält sie vorbereitete Hilfen für Figuren, Texte und Steuerung. Probiere zuerst die angegebene Änderung aus und übertrage dann die Idee in [deine Werkstatt](./00-werkstatt).
 
 ## Mechaniken
 
@@ -55,13 +55,23 @@ Aufwand: ★★☆
 
 **MVP zum Ausprobieren:** Drücke Leertaste: Das Programm liest genau das Feld [1][2].
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-11-gitter" dock="Java: Das Gitter neben der Bühne"}
+::::codebude{id="spielwerkstatt-mvp-11-gitter" assets="assets" height="560px" dock="Java: Das Gitter neben der Bühne"}
 
 ```java Beispiel.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Text;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/11-gitter.java"}}}
 ```
 
 ```java Baukasten.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/Baukasten.java"}}}
 ```
 
@@ -92,13 +102,23 @@ Aufwand: ★★☆
 
 **MVP zum Ausprobieren:** Leertaste entfernt die Münze von der Bühne. R entfernt danach auch den Gitterverweis.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-11-referenzfehler" dock="Java: Der Fehler, den man nicht sieht"}
+::::codebude{id="spielwerkstatt-mvp-11-referenzfehler" assets="assets" height="560px" dock="Java: Der Fehler, den man nicht sieht"}
 
 ```java Beispiel.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Text;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/11-referenzfehler.java"}}}
 ```
 
 ```java Baukasten.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/Baukasten.java"}}}
 ```
 
@@ -131,13 +151,22 @@ Aufwand: ★★☆
 
 **MVP zum Ausprobieren:** Gehe mit den Pfeiltasten auf dem Raster zur rechten Seite.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-11-fallen" dock="Java: Versteckte Fallen"}
+::::codebude{id="spielwerkstatt-mvp-11-fallen" assets="assets" height="560px" dock="Java: Versteckte Fallen"}
 
 ```java Beispiel.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/11-fallen.java"}}}
 ```
 
 ```java Baukasten.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/Baukasten.java"}}}
 ```
 
@@ -159,13 +188,22 @@ Aufwand: ★★★
 
 **MVP zum Ausprobieren:** Erkunde das Raster mit den Pfeiltasten. Bereits erkundete Stellen bleiben sichtbar.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-11-nebel" dock="Java: Nebel über dem Unerforschten"}
+::::codebude{id="spielwerkstatt-mvp-11-nebel" assets="assets" height="560px" dock="Java: Nebel über dem Unerforschten"}
 
 ```java Beispiel.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/11-nebel.java"}}}
 ```
 
 ```java Baukasten.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/Baukasten.java"}}}
 ```
 
@@ -187,13 +225,21 @@ Aufwand: ★★☆
 
 **MVP zum Ausprobieren:** Steuere die große Figur und beobachte ihren Punkt auf der kleinen Karte.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-11-minikarte" dock="Java: Eine Karte in der Ecke"}
+::::codebude{id="spielwerkstatt-mvp-11-minikarte" assets="assets" height="560px" dock="Java: Eine Karte in der Ecke"}
 
 ```java Beispiel.java
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/11-minikarte.java"}}}
 ```
 
 ```java Baukasten.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/Baukasten.java"}}}
 ```
 
@@ -215,7 +261,7 @@ Aufwand: ★★★
 
 **MVP zum Ausprobieren:** Vergleiche alias, flach und tief nach dem Öffnen einer Wand.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-11-kopie" dock="Java: Ein Level, das sich zurücksetzen lässt"}
+::::codebude{id="spielwerkstatt-mvp-11-kopie" assets="assets" height="560px" dock="Java: Ein Level, das sich zurücksetzen lässt" libraries="scratch nrw junit"}
 
 ```java Beispiel.java
 {{{rfile "/book/projekte/spielwerkstatt/mvp/11-kopie.java"}}}
@@ -239,7 +285,7 @@ Aufwand: ★★☆
 
 **MVP zum Ausprobieren:** Ergänze einen Beutel für eine weitere Gegenstandsart.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-11-beutel" dock="Java: Ein Beutel für alles"}
+::::codebude{id="spielwerkstatt-mvp-11-beutel" assets="assets" height="560px" dock="Java: Ein Beutel für alles" libraries="scratch nrw junit"}
 
 ```java Beispiel.java
 {{{rfile "/book/projekte/spielwerkstatt/mvp/11-beutel.java"}}}
@@ -274,6 +320,6 @@ Was in deinem Spiel liegt auf einem Raster? Welche Frage würde dein Spiel gern 
 
 Im Checkpoint nach diesem Kapitel liegen alle Gegenstände zusätzlich in einem Gitter `Gegenstand[][]`. Eingesammeltes wird aus beiden entfernt, und Fallen sind versteckt, bis der Spieler danebensteht. Wie du ihn lädst, steht auf der [Startseite der Werkstatt](./#checkpoints).
 
-:download[Checkpoint: Felder, Referenzen und Generik (Online-IDE)]{src="./checkpoints/spielwerkstatt-q-02-felder-und-referenzen.json"}
+:download[Checkpoint: Felder, Referenzen und Generik]{src="./checkpoints/spielwerkstatt-q-02-felder-und-referenzen.zip"}
 
 Weiterbauen kannst du in [deiner Werkstatt](./00-werkstatt).

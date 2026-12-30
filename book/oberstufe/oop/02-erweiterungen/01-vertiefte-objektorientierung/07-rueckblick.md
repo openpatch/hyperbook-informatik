@@ -283,11 +283,11 @@ Was das Diagramm nicht sagen kann:
 - `endpreisInCent()` ist Porto plus Versicherung und steht **nur** in `Sendung`.
 - `schwerste()` liefert den Empfänger der schwersten Sendung, bei leerem Zentrum die leere Zeichenkette.
 
-:::onlineide{height="820px" speed="1000000" dock="Java: Aufgabe 3: Der Versand"}
+:::codebude{id="b8785dba01c2cb871437d106e0f099c72ef47df994b807fc32b883c278534598" height="820px" dock="Java: Aufgabe 3: Der Versand"}
 
 ```java Main.java
 void main() {
-    IO.println("Führe die Tests über den Reiter Testrunner aus.");
+    IO.println("Klicke auf Tests starten.");
 }
 ```
 
@@ -406,7 +406,9 @@ public class Versandzentrum {
 ```
 
 ```java VersandTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class VersandTest {
 
     @Test

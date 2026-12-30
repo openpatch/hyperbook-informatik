@@ -583,6 +583,7 @@ class PixelEditor extends HTMLElement {
         .source-code {
           height:${sourceCodeHeight}px;
           text-align: right;
+          max-width: 100%;
         }
 
         .source-code textarea {
@@ -594,6 +595,10 @@ class PixelEditor extends HTMLElement {
           line-height: 30px;
           resize: none;
           padding: 0;
+          max-width: 100%;
+          /* Zeilen nicht umbrechen, sonst passen sie nicht mehr zum Raster */
+          white-space: pre;
+          overflow-x: auto;
         }
 
         .grid-container {
@@ -673,6 +678,15 @@ class PixelEditor extends HTMLElement {
         }
 
         @media (max-width: 600px) {
+          .container {
+            padding: 20px 0;
+          }
+
+          .grid-container {
+            max-width: 100%;
+            overflow-x: auto;
+          }
+
           .grid {
             grid-template-columns: repeat(${this.width}, ${Math.min(this.cellSize, 25)}px);
           }

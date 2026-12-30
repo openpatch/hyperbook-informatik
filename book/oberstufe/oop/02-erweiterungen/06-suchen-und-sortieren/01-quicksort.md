@@ -67,7 +67,7 @@ c) Lies am Ende die Zahl der Vergleiche ab. Bubblesort bräuchte für sieben Ele
 
 ## Das Verfahren
 
-:::onlineide{height="720px" speed="1000000" dock="Java: Das Verfahren"}
+:::codebude{id="97f7a766664bb89088085a0fae1ef62b75c27aa71b83d29bdfe9616363beb1ba" height="720px" dock="Java: Das Verfahren"}
 
 ```java Main.java
 void main() {
@@ -196,11 +196,11 @@ Die Aufgabe lohnt sich trotzdem, wenn du Zeit hast: Nirgends merkt man deutliche
 Ergänze die Methoden so, dass alle Tests grün werden.
 :::
 
-:::onlineide{height="740px" speed="1000000" dock="Java: Aufgabe 1: Selbst implementieren"}
+:::codebude{id="5d8e1bd82114b5f122e6c45b856af0a9cb99f62cb0008a82a53e4a8d5d1a8696" height="740px" dock="Java: Aufgabe 1: Selbst implementieren"}
 
 ```java Main.java
 void main() {
-    IO.println("Führe die Tests über den Reiter Testrunner aus.");
+    IO.println("Klicke auf Tests starten.");
 }
 ```
 
@@ -234,7 +234,9 @@ public class Quick {
 ```
 
 ```java QuickTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class QuickTest {
 
     @Test
@@ -434,9 +436,11 @@ c) Absteigend sortiert
 Erkläre die Unterschiede. Bei welcher Ausgangslage tritt der schlechteste Fall ein, und warum?
 :::
 
-:::onlineide{height="700px" speed="1000000" dock="Java: Aufgabe 2: Der schlechteste Fall"}
+:::codebude{id="0af57394c80182e4f0d35f7a733f5ec759aabd6e6abecc32b46073bb06221642" height="700px" dock="Java: Aufgabe 2: Der schlechteste Fall"}
 
 ```java Main.java
+import java.util.Random;
+
 void main() {
     int n = 2000;
 
@@ -489,7 +493,7 @@ int partitioniere(int[] pWerte, int pLinks, int pRechts) {
 int[] zufall(int pN) {
     int[] f = new int[pN];
     for (int i = 0; i < pN; i++) {
-        f[i] = Random.randint(1, 100000);
+        f[i] = new Random().nextInt(1, 100001);
     }
     return f;
 }

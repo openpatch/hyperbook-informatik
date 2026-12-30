@@ -12,9 +12,9 @@ Das Ergebnis einer Abfrage ist wieder eine Tabelle. Also kann man eine Abfrage �
 
 Welche Auftritte hatten überdurchschnittlich viele Zuschauer? Den Durchschnitt kennt man vorher nicht.
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Ein Wert aus einer Unterabfrage"}
+:::codebude{id="2f6f4c81bf864caf40e46af1b78828213026b5af161b2cd41896090fee12af51" db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Ein Wert aus einer Unterabfrage"}
 
-```mysql Skalar.sql
+```sql file="Skalar.sql"
 -- Schritt 1: Wie hoch ist der Durchschnitt?
 SELECT AVG(zuschauer) FROM auftritt;
 
@@ -42,9 +42,9 @@ Weil sie sich ändert. Sobald ein Auftritt dazukommt, stimmt sie nicht mehr. Die
 
 ## Eine Wertemenge aus einer Unterabfrage
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Eine Wertemenge aus einer Unterabfrage"}
+:::codebude{id="d9e9738a9133992759e5444df8f460862d9bf7ce1ad8239b422c61cc20b66774" db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Eine Wertemenge aus einer Unterabfrage"}
 
-```mysql Menge.sql
+```sql file="Menge.sql"
 -- Alle Bands, die mindestens einmal auf der Hauptbühne gespielt haben
 SELECT name
   FROM band
@@ -101,9 +101,9 @@ c) Beides ist vertretbar. Als Faustregel:
 
 ## Eine Unterabfrage in der SELECT-Liste
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="450px" dock="SQL: Eine Unterabfrage in der SELECT-Liste"}
+:::codebude{id="93115775b98180af35b2a2e13792476c3b3d85083ad87bc2150bb9c4261791d7" db="/datenbanken/klangwiese.sqlite" height="450px" dock="SQL: Eine Unterabfrage in der SELECT-Liste"}
 
-```mysql InSelect.sql
+```sql file="InSelect.sql"
 SELECT b.name AS band,
        (SELECT COUNT(*) FROM auftritt AS a WHERE a.band_id = b.band_id) AS auftritte
   FROM band AS b
@@ -120,9 +120,9 @@ Das ist bequem, aber teuer. Bei 22 Bands merkt man nichts; bei 22 Millionen Zeil
 
 ## Eine Unterabfrage im FROM
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="450px" dock="SQL: Eine Unterabfrage im FROM"}
+:::codebude{id="7dfd4bb0f2663299e281b82a3e377b0d419ac51b12b95866428621bdf077ed89" db="/datenbanken/klangwiese.sqlite" height="450px" dock="SQL: Eine Unterabfrage im FROM"}
 
-```mysql ImFrom.sql
+```sql file="ImFrom.sql"
 SELECT AVG(auftritte) AS mittlere_auftritte
   FROM (SELECT band_id, COUNT(*) AS auftritte
           FROM auftritt
@@ -141,9 +141,9 @@ Eine Unterabfrage im `FROM` braucht immer einen **Aliasnamen**, hier `je_band`.
 
 Damit lässt sich endlich sauber lösen, was in [Lektion 1](./01-aggregatfunktionen) offengeblieben ist:
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="450px" dock="SQL: Das größte Element finden"}
+:::codebude{id="016760ea8229b1d1bec8a3796270f82d4bb2a8b56972803a5ac9a0276837d980" db="/datenbanken/klangwiese.sqlite" height="450px" dock="SQL: Das größte Element finden"}
 
-```mysql Maximum.sql
+```sql file="Maximum.sql"
 SELECT b.name AS band, a.datum, a.zuschauer
   FROM auftritt AS a
   JOIN band AS b ON b.band_id = a.band_id
@@ -162,9 +162,9 @@ Welche Variante richtig ist, hängt von der Frage ab: „Zeig mir einen Rekordha
 
 ## Aufgaben
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Aufgaben"}
+:::codebude{id="datenbanken-gruppieren-und-auswerten-04-unterabfragen-6" db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Aufgaben"}
 
-```mysql Uebung.sql
+```sql file="Uebung.sql"
 -- UNGEPRUEFT: Platz für deine Lösungen.
 -- a)
 

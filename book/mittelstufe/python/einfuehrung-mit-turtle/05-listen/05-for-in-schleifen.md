@@ -25,7 +25,7 @@ Wir betrachten eine Modifikation des Säulen-Beispiels aus der [Einführung](./0
 Analysiere, wie die hier neu eingeführte Art von Schleife funktioniert. Vergleiche sie Zeile für Zeile mit der Version mit Zähler.
 :::
 
-:::pyide{canvas dock="Python: Aufgabe 1: Eine neue Art von Schleife"}
+:::codebude{id="2d8791bb9f85b250fb92104810d4a4873f1b59e0dde9634e398095466a5835b0" dock="Python: Aufgabe 1: Eine neue Art von Schleife"}
 
 ```python
 from turtle import *
@@ -105,7 +105,7 @@ a) Neben der Prozentzahl zeigt die Zeichenfläche die Farben des Zielbilds. Klic
 b) Zeichne die Streifen mit einer `for-in`-Schleife. Jeder Streifen ist 300 Pixel hoch und 60 Pixel breit (`pensize(60)`), die Mitten liegen 80 Pixel auseinander.
 :::
 
-:::pyide{canvas compare pass=95 height="600px" dock="Python: Aufgabe 3: Farben aus dem Zielbild"}
+:::codebude{id="072f0b38fde6e32ada447094d6188f9e503fa4613f3c1b0bcf009a37fa0ec729" compare pass="95" height="600px" dock="Python: Aufgabe 3: Farben aus dem Zielbild"}
 
 ```python
 from turtle import *

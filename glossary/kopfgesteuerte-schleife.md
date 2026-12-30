@@ -13,16 +13,18 @@ Hier ist eine vereinfachte Erklärung:
 1. Rumpf: Der Rumpf der Schleife wird so lange wiederholt, wie die Bedingung wahr ist. Sobald die Bedingung nicht mehr erfüllt ist (also "falsch" wird), wird die Schleife beendet, und die Ausführung geht zum nächsten Teil des Programms über.
 
 
-:::onlineide{id="764539" dock="Java: Kopfegesteuerte Schleife"}
+:::codebude{id="764539" dock="Java: Kopfegesteuerte Schleife"}
 
 ```java
-int countdown = 99;
-while (countdown > 0) {
-    System.out.println(countdown + "...");
-    countdown -= 1;
-}
+void main() {
+    int countdown = 99;
+    while (countdown > 0) {
+        System.out.println(countdown + "...");
+        countdown -= 1;
+    }
 
-System.out.println("Juhu!");
+    System.out.println("Juhu!");
+}
 ```
 
 :::

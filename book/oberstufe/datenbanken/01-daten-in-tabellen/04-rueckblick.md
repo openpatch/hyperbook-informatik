@@ -128,9 +128,9 @@ d) `bewertung` hat einen zusammengesetzten Primärschlüssel aus `besucher_id` u
 e) Prüfe deine Antwort auf a) im Übungsbereich, indem du dir die ersten Zeilen der betreffenden Tabelle ansiehst.
 :::
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="420px" dock="SQL: Gemischte Aufgaben"}
+:::codebude{id="205273dbb97cb24e17e3b198a06aea0cd2b2b4cc1146ac98ea2537a4c24d0e35" db="/datenbanken/klangwiese.sqlite" height="420px" dock="SQL: Gemischte Aufgaben"}
 
-```mysql Nachsehen.sql
+```sql file="Nachsehen.sql"
 -- UNGEPRUEFT: Sieh dir hier die Tabellen an, ueber die du nachdenkst.
 SELECT * FROM auftritt LIMIT 5;
 ```

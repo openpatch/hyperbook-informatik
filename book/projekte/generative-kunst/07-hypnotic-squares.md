@@ -33,9 +33,11 @@ wie die Kachel, beim letzten nur noch `ENDGROESSE`. Damit das innere Quadrat
 mittig sitzt, muss es um die Hälfte des Größenunterschieds nach rechts und
 oben rücken.
 
-:::onlineide{libraries="scratch" height="640px" speed="1000000" dock="Java: Quadrate in Quadraten"}
+:::codebude{id="92e709bd5b3292ef891432325f4060e22a131fd69e65a78d4bc5bae35d42a8b5" height="640px" dock="Java: Quadrate in Quadraten"}
 
 ```java Main.java
+import org.openpatch.scratch.Window;
+
 void main() {
    Window fenster = new Window(400, 400);
    fenster.setStage(new HypnoticSquares());
@@ -43,6 +45,9 @@ void main() {
 ```
 
 ```java HypnoticSquares.java
+import org.openpatch.scratch.Pen;
+import org.openpatch.scratch.Stage;
+
 public class HypnoticSquares extends Stage {
 
    private static final int STUFEN = 6;
@@ -105,8 +110,8 @@ b) Was ist hier die **Abbruchbedingung**, was der **rekursive Aufruf**?
 
 c) Setze `STUFEN` auf 1, 2 und 20.
 
-d) Entferne `- 1` aus dem rekursiven Aufruf. Was passiert – und warum meldet
-   die Online-IDE irgendwann einen Fehler?
+d) Entferne `- 1` aus dem rekursiven Aufruf. Was passiert – und warum bricht
+   das Programm irgendwann mit einem Fehler ab?
 :::
 
 ::::collapsible{title="Tipp zu a)"}
@@ -129,9 +134,11 @@ Dann legen wir 7 × 7 solcher Kacheln nebeneinander, jede mit zufälliger
 Richtung und zufälliger Anzahl von Stufen. Die Anzahl der Stufen muss sich
 `zeichne` jetzt merken können, deshalb steht sie in einem Attribut.
 
-:::onlineide{libraries="scratch" height="720px" speed="1000000" dock="Java: Der Tunnel kippt"}
+:::codebude{id="ed3ba8e7e6c25bb1141c5dc8c501a76b003d153755ee61ff0f913c04e9c71f3b" height="720px" dock="Java: Der Tunnel kippt"}
 
 ```java Main.java
+import org.openpatch.scratch.Window;
+
 void main() {
    Window fenster = new Window(400, 400);
    fenster.setStage(new HypnoticSquares());
@@ -139,6 +146,9 @@ void main() {
 ```
 
 ```java HypnoticSquares.java
+import org.openpatch.scratch.Pen;
+import org.openpatch.scratch.Stage;
+
 public class HypnoticSquares extends Stage {
 
    private static final int KACHELN = 7;

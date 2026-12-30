@@ -43,9 +43,11 @@ aus gehen darf, hängt von seiner Richtung ab: Ein waagerechter Strich stößt a
 den linken und rechten Rand, ein senkrechter an den oberen und unteren. Die
 Methode `strich` rechnet beides aus und nimmt das Kleinere.
 
-:::onlineide{libraries="scratch" height="680px" speed="1000000" dock="Java: 365 Tage im Gitter"}
+:::codebude{id="228678f5a4d3acac86690daecf578b2e7df424b1d630daffbca047603576ff41" height="680px" dock="Java: 365 Tage im Gitter"}
 
 ```java Main.java
+import org.openpatch.scratch.Window;
+
 void main() {
    Window fenster = new Window(400, 400);
    fenster.setStage(new HoursOfDark());
@@ -53,6 +55,9 @@ void main() {
 ```
 
 ```java HoursOfDark.java
+import org.openpatch.scratch.Pen;
+import org.openpatch.scratch.Stage;
+
 public class HoursOfDark extends Stage {
 
    private static final int SPALTEN = 23;
@@ -154,9 +159,11 @@ Dafür rechnen wir den Tag in einen Winkel `phi` um, der im Laufe des Jahres von
 
 Der Betrag des Kosinus bestimmt die **Dicke**, der Sinus die **Richtung**.
 
-:::onlineide{libraries="scratch" height="740px" speed="1000000" dock="Java: Das Jahr als Welle"}
+:::codebude{id="41d8ba97c60dae8526bba732cf7f0c462ad11320fe0899bfd827fe360eade28b" height="740px" dock="Java: Das Jahr als Welle"}
 
 ```java Main.java
+import org.openpatch.scratch.Window;
+
 void main() {
    Window fenster = new Window(400, 400);
    fenster.setStage(new HoursOfDark());
@@ -164,6 +171,9 @@ void main() {
 ```
 
 ```java HoursOfDark.java
+import org.openpatch.scratch.Pen;
+import org.openpatch.scratch.Stage;
+
 public class HoursOfDark extends Stage {
 
    private static final int SPALTEN = 23;

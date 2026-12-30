@@ -60,7 +60,7 @@ Gehe auf [coolors.co](https://coolors.co/) und erstelle eine Palette mit fünf F
 - b) ein einfaches Bild (Haus, Baum, Sonne) mit nur diesen fünf Farben.
 :::
 
-:::pyide{canvas dock="Python: Gemischte Aufgaben"}
+:::codebude{id="47083fd92c2f8e37ee0352d9ace7e8c0fc239cba88bf89c599c74ffdc4ea214e" dock="Python: Gemischte Aufgaben"}
 
 ```python
 from turtle import *
@@ -89,7 +89,7 @@ penup()
 Zeichne einen Farbverlauf von `#264653` (dunkles Blaugrün) zu `#e9c46a` (warmes Gelb). Verwende dafür `colormode(255)` und eine Schleife mit 20 Schritten.
 :::
 
-:::pyide{canvas dock="Python: Gemischte Aufgaben (2)"}
+:::codebude{id="33a78cd59da61afd25e594f372fce82c0fa5622147234aba398dd7de1e10794c" dock="Python: Gemischte Aufgaben (2)"}
 
 ```python
 from turtle import *

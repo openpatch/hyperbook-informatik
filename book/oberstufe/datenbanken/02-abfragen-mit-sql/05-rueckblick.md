@@ -19,9 +19,9 @@ Vier Lektionen, ein Satzbau: `SELECT … FROM … WHERE … ORDER BY … LIMIT`.
 
 ## Gemischte Aufgaben
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Gemischte Aufgaben"}
+:::codebude{id="b69b54ce15df8f659cd1e067d45686212d922db95d7b1d8c874307d6b0de9819" db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Gemischte Aufgaben"}
 
-```mysql Uebung.sql
+```sql file="Uebung.sql"
 -- UNGEPRUEFT: Platz für deine Lösungen.
 -- a)
 

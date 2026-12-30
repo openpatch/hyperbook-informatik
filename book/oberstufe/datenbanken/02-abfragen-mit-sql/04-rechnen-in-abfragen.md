@@ -10,9 +10,9 @@ In der `SELECT`-Liste dürfen nicht nur Spaltennamen stehen, sondern beliebige *
 
 ## Berechnete Spalten
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Berechnete Spalten"}
+:::codebude{id="e5b90477a5399b89270132dea6598fef2f1f482168be74c104343c8b51f5cc72" db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Berechnete Spalten"}
 
-```mysql Rechnen.sql
+```sql file="Rechnen.sql"
 SELECT name, gruendungsjahr, 2026 - gruendungsjahr AS jahre_dabei
   FROM band
  ORDER BY jahre_dabei DESC;
@@ -34,9 +34,9 @@ Nach einem Alias darf `ORDER BY` sortieren. Im `WHERE` verlässt man sich besser
 
 ## Ganzzahlig oder nicht?
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="420px" dock="SQL: Ganzzahlig oder nicht?"}
+:::codebude{id="9214d2c2ed1fd7aefc83a3d543a03487743aa743881131ca6aef20976d4fab78" db="/datenbanken/klangwiese.sqlite" height="420px" dock="SQL: Ganzzahlig oder nicht?"}
 
-```mysql Teilen.sql
+```sql file="Teilen.sql"
 SELECT dauer_min, dauer_min / 60 AS variante_a, dauer_min / 60.0 AS variante_b
   FROM auftritt
  ORDER BY dauer_min;
@@ -70,9 +70,9 @@ Der Fehler fällt nicht auf, weil das Ergebnis nicht absurd aussieht. Genau solc
 
 ## Runden
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="530px" dock="SQL: Runden"}
+:::codebude{id="878272f4350de25549a607143427bd8946e76da09afca5d4c96cfa579ae56bd6" db="/datenbanken/klangwiese.sqlite" height="530px" dock="SQL: Runden"}
 
-```mysql Runden.sql
+```sql file="Runden.sql"
 SELECT dauer_min, ROUND(dauer_min / 60.0, 2) AS stunden
   FROM auftritt;
 
@@ -84,9 +84,9 @@ SELECT preis, ROUND(preis * 1.19, 2) AS brutto
 
 ## Texte verketten
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Texte verketten"}
+:::codebude{id="cb5e9e0c1e40f32fc610d97af9c8d9230ad5350c3731a90f27c9918842358894" db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Texte verketten"}
 
-```mysql Texte.sql
+```sql file="Texte.sql"
 SELECT vorname || ' ' || nachname AS voller_name
   FROM person
  ORDER BY nachname;
@@ -113,9 +113,9 @@ SELECT UPPER(name) AS gross, LOWER(name) AS klein, LENGTH(name) AS zeichen
 
 ## Aufgaben
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Aufgaben"}
+:::codebude{id="datenbanken-abfragen-mit-sql-04-rechnen-in-abfragen-5" db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Aufgaben"}
 
-```mysql Uebung.sql
+```sql file="Uebung.sql"
 -- UNGEPRUEFT: Platz für deine Lösungen.
 -- a)
 

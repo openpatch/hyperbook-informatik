@@ -13,7 +13,7 @@ Auf **jeder** Seite steht oben dieselbe Navigation – und zum ersten Mal bekomm
 
 ## So könnte das aussehen
 
-:::webide{id="ams-09-navigation" height="620px" dock="Web: So könnte das aussehen"}
+:::codebude{id="ams-09-navigation" height="620px" dock="Web: So könnte das aussehen"}
 
 ```html
 <!DOCTYPE html>
@@ -96,6 +96,54 @@ nav a[aria-current="page"] {
   background: var(--farbe);
   color: white;
 }
+```
+
+```html file="orte/rijksmuseum.html" hidden
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>Rijksmuseum</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <h1>Rijksmuseum</h1>
+  <p>Das bekannteste Museum der Stadt.</p>
+  <p><a href="../index.html">Zurück</a></p>
+</body>
+</html>
+```
+
+```html file="geraeusche.html" hidden
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>Geräusche</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Geräusche</h1>
+  <p>So klingt Amsterdam.</p>
+  <p><a href="index.html">Zurück</a></p>
+</body>
+</html>
+```
+
+```html file="quiz.html" hidden
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Quiz</h1>
+  <p>Wie gut kennst du Amsterdam?</p>
+  <p><a href="index.html">Zurück</a></p>
+</body>
+</html>
 ```
 
 :::

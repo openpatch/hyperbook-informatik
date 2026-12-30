@@ -38,14 +38,14 @@ graph LR
 ```
 
 :::snippet{#merken}
-Im Datenbankbaum links in der IDE siehst du dasselbe: alle Tabellen, ihre Spalten, die Datentypen und – hinter den Fremdschlüsseln – auf welche Tabelle sie verweisen. Klapp ihn auf, wann immer du einen Spaltennamen suchst. Das ist schneller als raten.
+Suchst du einen Spaltennamen? Führe `SELECT * FROM tabelle LIMIT 1;` aus – über dem Ergebnis stehen alle Spalten. Das ganze Schema findest du auch in der [Referenz](../10-referenz). Beides ist schneller als raten.
 :::
 
 ## Umsehen
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="690px" dock="SQL: Umsehen"}
+:::codebude{id="704f1b36ab7002bd5119db80f3d1ae8b8156473497478b44343df881adfb38f8" db="/datenbanken/klangwiese.sqlite" height="690px" dock="SQL: Umsehen"}
 
-```mysql Umsehen.sql
+```sql file="Umsehen.sql"
 SELECT * FROM band;
 
 SELECT * FROM buehne;
@@ -58,7 +58,7 @@ SELECT * FROM genre;
 :::
 
 :::snippet{#aufgabe}
-Setze den Cursor nacheinander in jede der vier Anweisungen und führe sie mit ▷ aus.
+Drücke auf *Starten*. Die vier Anweisungen laufen nacheinander, und jede bekommt ihre eigene Ergebnistabelle.
 
 a) Wie viele Bands, Bühnen, Auftritte und Genres gibt es?
 
@@ -69,7 +69,7 @@ c) In der Tabelle `buehne` steht in der Spalte `ueberdacht` nur 0 oder 1. Was be
 
 ::::collapsible{title="Tipp: Wo steht die Anzahl?"}
 
-Über der Ergebnistabelle steht *1-22/22* – die Zahl hinter dem Schrägstrich ist die Gesamtzahl. Alternativ zeigt der Datenbankbaum links hinter jedem Tabellennamen die Anzahl der Datensätze.
+Unter jeder Ergebnistabelle steht die Anzahl, zum Beispiel *22 Zeilen*.
 
 ::::
 
@@ -97,9 +97,9 @@ SELECT  spalten        -- was soll im Ergebnis stehen?
 Das Ergebnis einer Abfrage ist selbst wieder eine **Tabelle**. Die ursprüngliche Tabelle bleibt unverändert.
 :::
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="450px" dock="SQL: Eine erste eigene Abfrage"}
+:::codebude{id="607ba46a454a2978a237215830f1ab88e877ec9a3919042425e56b0aa453406a" db="/datenbanken/klangwiese.sqlite" height="450px" dock="SQL: Eine erste eigene Abfrage"}
 
-```mysql Aufgabe.sql
+```sql file="Aufgabe.sql"
 -- Vorlage. Ersetze die Platzhalter.
 SELECT name, gruendungsjahr
   FROM band

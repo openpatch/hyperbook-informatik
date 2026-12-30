@@ -33,7 +33,7 @@ b) Beschreibe in einem Satz, was die Schleife am Ende berechnet.
 c) Was passiert bei `print(werte[6])`? Begründe.
 :::
 
-:::pyide{height="400px" dock="Python: Aufgabe 1: Listen lesen"}
+:::codebude{id="e33b230fa3133ffe3bbbfe147fc7fed9bf85072d06e3e6b65fa0aa79549bdc9e" height="400px" dock="Python: Aufgabe 1: Listen lesen"}
 
 ```python
 werte = [4, 8, 15, 16, 23, 42]
@@ -92,7 +92,7 @@ b) Das Programm enthält **zwei** Fehler. Nenne beide und korrigiere sie.
 c) Schreibe das Programm mit einer `for-in`-Schleife. Warum kann dir dabei keiner der beiden Fehler passieren?
 :::
 
-:::pyide{height="350px" dock="Python: Aufgabe 2: Fehler finden"}
+:::codebude{id="819e6558b3008f33a8873f1f0b5da3170668d1afdaaff8f82c0774c29440d60c" height="350px" dock="Python: Aufgabe 2: Fehler finden"}
 
 ```python
 zahlen = [3, 7, 2]
@@ -143,7 +143,7 @@ b) Schreibe die Funktion `enthaelt(liste, wert)`. Sie gibt `True` zurück, wenn 
 Klicke auf **Testen**, um beide Funktionen zu prüfen.
 :::
 
-:::pyide{height="450px" dock="Python: Aufgabe 3: Auswerten mit Funktionen"}
+:::codebude{id="4185928ab7fbe4726ff5262b110a39172e2cda75ae35d23732d4aeec1ffdc8c6" height="450px" dock="Python: Aufgabe 3: Auswerten mit Funktionen"}
 
 ```python
 def anzahl_groesser(zahlen, grenze):
@@ -161,51 +161,51 @@ print(enthaelt([3, 9, 12], 9))
 ```
 
 ```python file="test_1.py" role="test" hidden
-#SCRIPT#
-if anzahl_groesser([3, 9, 12, 5, 20], 8) == 3:
-    print("Bestanden: 9, 12 und 20 sind größer als 8")
-else:
-    print("Nicht bestanden: erwartet 3, erhalten", anzahl_groesser([3, 9, 12, 5, 20], 8))
+from main import *
+
+
+def test_1_9_12_und_20_sind_groesser_als_8():
+    assert anzahl_groesser([3, 9, 12, 5, 20], 8) == 3, f"erwartet 3, erhalten {anzahl_groesser([3, 9, 12, 5, 20], 8)}"
 ```
 
 ```python file="test_2.py" role="test" hidden
-#SCRIPT#
-if anzahl_groesser([5, 5, 6], 5) == 1:
-    print("Bestanden: Gleich große Zahlen zählen nicht mit")
-else:
-    print("Nicht bestanden: Bei [5, 5, 6] und Grenze 5 erwartet 1, erhalten", anzahl_groesser([5, 5, 6], 5))
+from main import *
+
+
+def test_2_gleich_grosse_zahlen_zaehlen_nicht_mit():
+    assert anzahl_groesser([5, 5, 6], 5) == 1, f"Bei [5, 5, 6] und Grenze 5 erwartet 1, erhalten {anzahl_groesser([5, 5, 6], 5)}"
 ```
 
 ```python file="test_3.py" role="test" hidden
-#SCRIPT#
-if anzahl_groesser([], 0) == 0:
-    print("Bestanden: Eine leere Liste enthält keine größeren Zahlen")
-else:
-    print("Nicht bestanden: Bei [] erwartet 0, erhalten", anzahl_groesser([], 0))
+from main import *
+
+
+def test_3_eine_leere_liste_enthaelt_keine_groesseren_zahlen():
+    assert anzahl_groesser([], 0) == 0, f"Bei [] erwartet 0, erhalten {anzahl_groesser([], 0)}"
 ```
 
 ```python file="test_4.py" role="test" hidden
-#SCRIPT#
-if enthaelt([3, 9, 12], 9) == True:
-    print("Bestanden: 9 kommt in der Liste vor")
-else:
-    print("Nicht bestanden: 9 kommt in [3, 9, 12] vor")
+from main import *
+
+
+def test_4_9_kommt_in_der_liste_vor():
+    assert enthaelt([3, 9, 12], 9) == True, "9 kommt in [3, 9, 12] vor"
 ```
 
 ```python file="test_5.py" role="test" hidden
-#SCRIPT#
-if enthaelt([3, 9, 12], 4) == False:
-    print("Bestanden: 4 kommt in der Liste nicht vor")
-else:
-    print("Nicht bestanden: 4 kommt in [3, 9, 12] nicht vor")
+from main import *
+
+
+def test_5_4_kommt_in_der_liste_nicht_vor():
+    assert enthaelt([3, 9, 12], 4) == False, "4 kommt in [3, 9, 12] nicht vor"
 ```
 
 ```python file="test_6.py" role="test" hidden
-#SCRIPT#
-if enthaelt(["rot", "grün"], "grün") == True:
-    print("Bestanden: Auch Texte werden gefunden")
-else:
-    print("Nicht bestanden: \"grün\" kommt in [\"rot\", \"grün\"] vor")
+from main import *
+
+
+def test_6_auch_texte_werden_gefunden():
+    assert enthaelt(["rot", "grün"], "grün") == True, " ".join(map(str, ("Nicht bestanden: \"grün\" kommt in [\"rot\", \"grün\"] vor",)))
 ```
 
 :::
@@ -259,7 +259,7 @@ Jeder Balken ist eine Linie mit der Stiftdicke 30. Alle Balken beginnen bei x = 
 Begründe, welche Schleifenform du verwendest.
 :::
 
-:::pyide{canvas compare pass=95 height="600px" dock="Python: Aufgabe 4: Balken aus zwei Listen"}
+:::codebude{id="5807af3cddbeaa2730053cb4ab39667f035d8ebd22dbdc79498a9f097ba4560e" compare pass="95" height="600px" dock="Python: Aufgabe 4: Balken aus zwei Listen"}
 
 ```python
 from turtle import *

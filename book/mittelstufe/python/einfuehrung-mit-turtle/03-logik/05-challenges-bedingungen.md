@@ -83,7 +83,7 @@ c) Erfinde **eigene** Bedingungen. Was ergibt `zeile < 5 and spalte > 7`? Was pa
 d) Such dir **drei** Bedingungen, die dir gefallen, und notiere sie in der Tabelle unten.
 :::
 
-:::pyide{canvas height="650px" dock="Python: Challenge 1: Drei Farben statt zwei"}
+:::codebude{id="017a6a620391484649dc23cc311543136a97bf4b455b30964c97a6b7c35f932a" height="650px" dock="Python: Challenge 1: Drei Farben statt zwei"}
 
 ```python
 from turtle import *
@@ -175,7 +175,7 @@ c) Ersetze die Farbe durch die **Größe**: große Punkte, wo der Schalter wahr 
 d) Was passiert, wenn du die beiden Schalter mit `and` oder `or` verknüpfst, statt sie abwechseln zu lassen?
 :::
 
-:::pyide{canvas height="650px" dock="Python: Challenge 2: Der Schalter im Raster"}
+:::codebude{id="ae46d77b9dabb0e9f16d2e3f3696768aaa0ce86484a6cf82f49d511a8fb50da0" height="650px" dock="Python: Challenge 2: Der Schalter im Raster"}
 
 ```python
 from turtle import *
@@ -258,7 +258,7 @@ b) Tausche `and` gegen `or` in der ersten Bedingung. Wie verändert sich das Bil
 c) **Der Wettbewerb:** Finde eine Kombination aus zwei Bedingungen, die ein Bild ergibt, auf das niemand sonst in der Klasse kommt.
 :::
 
-:::pyide{canvas height="650px" dock="Python: Challenge 3: Die bedingte Form"}
+:::codebude{id="46c94fe816595f390bd22d38ad5e84fd63fd0b41fb09ca54afb69a1fda9aabd3" height="650px" dock="Python: Challenge 3: Die bedingte Form"}
 
 ```python
 from turtle import *
@@ -316,7 +316,7 @@ Baue ein eigenes Territorium. Du brauchst dafür nur verschachtelte Schleifen, `
 Experimentiere: Was passiert, wenn du die Grenzen enger ziehst? Wenn du eine Diagonalbedingung hinzufügst? Wenn du drei Farben statt zwei verwendest?
 :::
 
-:::pyide{canvas dock="Python: Die Kür: Das boolesche Territorium"}
+:::codebude{id="65ad54bb80ff4fa3efe1d176d896356c98828e3f19352189ea247feb0a1849f3" dock="Python: Die Kür: Das boolesche Territorium"}
 
 ```python
 from turtle import *
@@ -402,7 +402,7 @@ Zum Abschluss: Such dir **eine** der Challenges aus und mach daraus eine **Serie
 4. Hängt die Serien in der Klasse auf. Könnt ihr bei den Bildern der anderen erraten, welche Bedingung dahintersteckt?
 :::
 
-:::pyide{canvas dock="Python: Deine Serie"}
+:::codebude{id="python-einfuehrung-mit-turtle-logik-05-challenges-bedingungen-5" dock="Python: Deine Serie"}
 ```python
 from turtle import *
 

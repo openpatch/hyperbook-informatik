@@ -33,9 +33,9 @@ Die Bedingung „mindestens 20 Bewertungen" ist eine Aussage über eine fertige 
 
 ## HAVING
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: HAVING"}
+:::codebude{id="b8f518b337e526e18fe84dbb022540afd4bf941695756a0cb8f782c09e35ca5a" db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: HAVING"}
 
-```mysql Having.sql
+```sql file="Having.sql"
 SELECT b.name AS band,
        ROUND(AVG(w.punkte), 2) AS schnitt,
        COUNT(*) AS stimmen
@@ -62,9 +62,9 @@ HAVING COUNT(*) >= 20
 
 Oft braucht man beide – und sie tun verschiedene Dinge:
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="690px" dock="SQL: Beides zusammen"}
+:::codebude{id="56b09223613428e77f37392f7a3e380b1eaa9bf4eb7262ec591c492edf6633a7" db="/datenbanken/klangwiese.sqlite" height="690px" dock="SQL: Beides zusammen"}
 
-```mysql Beides.sql
+```sql file="Beides.sql"
 SELECT b.name AS band, COUNT(*) AS auftritte, SUM(a.zuschauer) AS zuschauer
   FROM auftritt AS a
   JOIN band AS b ON b.band_id = a.band_id
@@ -119,9 +119,9 @@ Wenn eine Auswertung merkwürdige Zahlen liefert, ist die Frage fast immer: Was 
 
 ## Aufgaben
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Aufgaben"}
+:::codebude{id="datenbanken-gruppieren-und-auswerten-03-gruppen-filtern-mit-having-3" db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Aufgaben"}
 
-```mysql Uebung.sql
+```sql file="Uebung.sql"
 -- UNGEPRUEFT: Platz für deine Lösungen.
 -- a)
 

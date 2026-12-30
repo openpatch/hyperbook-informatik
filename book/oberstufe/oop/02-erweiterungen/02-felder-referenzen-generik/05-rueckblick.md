@@ -57,7 +57,7 @@ c) Was genau vergleicht `feld1 == feld2`? Was müsste man schreiben, um die **In
 d) Der dritte Block erzeugt eine Kopie. Ist es eine flache oder eine tiefe? Und wann fällt dieser Unterschied überhaupt auf?
 :::
 
-:::onlineide{height="700px" speed="1000000" dock="Java: Gemischte Aufgaben"}
+:::codebude{id="3d9b0a7afc4f342bd0b218b36054ea4783bd86aac14fcaf5d610b5a8c033d49a" height="700px" dock="Java: Gemischte Aufgaben"}
 
 ```java Main.java
 void main() {
@@ -144,7 +144,7 @@ Bau jede Zeile in einer Zeichenkette zusammen und gib sie erst danach aus – ge
 
 ::::
 
-:::onlineide{height="600px" speed="1000000" dock="Java: Gemischte Aufgaben (2)"}
+:::codebude{id="ab17ffea8dabda7f8086e3a29d5cbcdd60e583ca71d29fcd8e740532bd0a2b89" height="600px" dock="Java: Gemischte Aufgaben (2)"}
 
 ```java Main.java
 void main() {
@@ -261,7 +261,7 @@ d) Generik verschiebt eine ganze Fehlerklasse von der Laufzeit auf die Übersetz
 e) Bei allen **Datenstrukturen**: `Stack<ContentType>`, `Queue<ContentType>`, `List<ContentType>` und die Bäume. Sie sollen beliebige Inhalte aufnehmen und trotzdem typsicher sein – genau der Fall, für den Generik gemacht ist.
 
 :::alert{info}
-Ein Unterschied zum echten Java: In der Online-IDE funktioniert `private T[] inhalt = new T[pMax];`. In echtem Java ist das **nicht** erlaubt; dort behilft man sich mit einem `Object[]` und einem Cast bei der Entnahme. Wer außerhalb der Online-IDE weiterarbeitet, wird darüber stolpern.
+Eine Stelle bleibt, an der auch eine generische Klasse einen Cast braucht: `new T[pMax]` ist in Java **nicht** erlaubt. Man schreibt `(T[]) new Object[pMax]`. Der Cast steht dann einmal im Konstruktor statt an jeder Entnahmestelle.
 :::
 
 ::::

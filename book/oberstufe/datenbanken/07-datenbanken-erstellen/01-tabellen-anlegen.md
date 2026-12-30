@@ -12,36 +12,38 @@ Dieses Kapitel gehört zum **Leistungskurs**.
 
 ## CREATE TABLE
 
-:::sqlide{db="/datenbanken/klangwiese-leer.sqlite" height="610px" dock="SQL: CREATE TABLE"}
+:::codebude{id="db-07-01-anlegen" db="/datenbanken/klangwiese-leer.sqlite" height="610px" dock="SQL: CREATE TABLE"}
 
-```mysql Anlegen.sql
+```sql file="Anlegen.sql"
 CREATE TABLE verein (
     verein_id  INTEGER PRIMARY KEY,
     name       TEXT    NOT NULL,
     ort        TEXT,
     gegruendet INTEGER
 );
+
+SELECT * FROM verein;
 ```
 
 :::
 
 :::snippet{#aufgabe}
-Führe die Anweisung aus. Sieh dir danach den Datenbankbaum links an.
+Führe die beiden Anweisungen aus.
 
-a) Was hat sich dort verändert?
+a) Was zeigt die Abfrage? Warum steht dort keine einzige Zeile?
 
-b) Führe die Anweisung ein zweites Mal aus. Was passiert?
+b) Kopiere die `CREATE TABLE`-Anweisung und füge sie direkt darunter noch einmal ein. Was passiert beim Ausführen?
 
-c) Drücke *Datenbank Reset*. Ist die Tabelle noch da?
+c) Lösche beide `CREATE TABLE`-Anweisungen, sodass nur noch das `SELECT` übrig ist. Ist die Tabelle vom letzten Start noch da?
 :::
 
 :::protect{password="db-7-1-1" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft."}
 
-a) Die Tabelle `verein` erscheint mit ihren vier Spalten und deren Datentypen. Sie hat 0 Datensätze.
+a) Die Abfrage zeigt die vier Spalten der Tabelle `verein` und darunter *0 Zeilen*. `CREATE TABLE` legt nur den Aufbau fest, Daten kommen erst mit `INSERT` hinein.
 
 b) `table verein already exists` – eine Tabelle mit diesem Namen gibt es schon.
 
-c) Nein. Der Reset stellt den Ausgangszustand der Datenbank wieder her. Alles, was du hier anlegst, lebt nur in deinem Browser.
+c) Nein: `no such table: verein`. Jeder Start beginnt hier mit einer frischen Datenbank. Was deine Datei braucht, muss sie deshalb selbst anlegen. Ein Datenbanksystem im Betrieb behält die Tabelle dagegen, bis jemand sie löscht.
 
 :::
 
@@ -120,9 +122,9 @@ ausleihe(ausleih_id, rahmennummer→fahrrad, kundin_id→kundin, start, ende, pr
 Die Reihenfolge ist wichtig: Eine Tabelle kann nur auf eine Tabelle verweisen, die es **schon gibt**. Also erst `station`, dann `fahrrad`.
 :::
 
-:::sqlide{db="/datenbanken/klangwiese-leer.sqlite" height="760px" dock="SQL: Ein vollständiges Schema umsetzen"}
+:::codebude{id="677423b603075e64af162dcd99fb1d19420f761f71f8b65d2c8a43a6b53b96e3" db="/datenbanken/klangwiese-leer.sqlite" height="760px" dock="SQL: Ein vollständiges Schema umsetzen"}
 
-```mysql Verleih.sql
+```sql file="Verleih.sql"
 CREATE TABLE station (
     station_id    INTEGER PRIMARY KEY,
     name          VARCHAR(60) NOT NULL,
@@ -141,14 +143,8 @@ CREATE TABLE fahrrad (
 
 :::
 
-:::alert{info}
-Die IDE prüft deinen Text gegen die Tabellen, die es **im Moment** gibt. Solange `station` noch nicht angelegt ist, markiert sie die `FOREIGN KEY`-Zeile in `fahrrad` als Fehler.
-
-Führe die Anweisungen der Reihe nach aus – nach dem ersten `CREATE TABLE` verschwindet die Meldung von selbst.
-:::
-
 :::snippet{#aufgabe}
-a) Führe beide Anweisungen nacheinander aus.
+a) Führe die Datei aus. Beide Anweisungen laufen nacheinander.
 
 b) Ergänze die beiden fehlenden Tabellen `kundin` und `ausleihe`. Wähle für jedes Attribut einen passenden Datentyp.
 

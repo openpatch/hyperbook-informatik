@@ -37,9 +37,11 @@ Der entscheidende Schritt ist Nummer 4 – das **Zurücknehmen**. Er gibt der St
 
 Das Labyrinth aus dem Kapitel über zweidimensionale Felder – jetzt suchen wir einen Weg hindurch.
 
-:::onlineide{libraries="scratch" height="720px" speed="1000000" dock="Java: Das Labyrinth"}
+:::codebude{id="e941924a6b228b05f064b90a8e31c7d6aa8d7aba7afd42e54fb4c549384babc0" height="720px" dock="Java: Das Labyrinth"}
 
 ```java Main.java
+import org.openpatch.scratch.Window;
+
 void main() {
     Window fenster = new Window(480, 360);
     fenster.setStage(new Buehne());
@@ -47,6 +49,9 @@ void main() {
 ```
 
 ```java Buehne.java
+import org.openpatch.scratch.Pen;
+import org.openpatch.scratch.Stage;
+
 public class Buehne extends Stage {
 
     private char[][] plan = {
@@ -204,11 +209,11 @@ b) Beantworte die drei Fragen des Musters: Was ist eine Lösung, was ist ungült
 c) Setze es um, sodass die Tests grün werden.
 :::
 
-:::onlineide{height="720px" speed="1000000" dock="Java: Aufgabe 1: Das Acht-Damen-Problem"}
+:::codebude{id="83effd4a167dee73d24d6a15190323bb44e06b95be3ca8dfa60d5ec6d0fed5a5" height="720px" dock="Java: Aufgabe 1: Das Acht-Damen-Problem"}
 
 ```java Main.java
 void main() {
-    IO.println("Führe die Tests über den Reiter Testrunner aus.");
+    IO.println("Klicke auf Tests starten.");
 }
 ```
 
@@ -260,7 +265,9 @@ public class Damen {
 ```
 
 ```java DamenTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class DamenTest {
 
     @Test
@@ -418,7 +425,7 @@ b) Backtracking probiert weit weniger, weil es Zweige früh abschneidet. Zähle 
 c) Beurteile: Ist Backtracking damit ein schnelles Verfahren?
 :::
 
-:::onlineide{height="640px" speed="1000000" dock="Java: Aufgabe 2: Wie viel wird ausprobiert?"}
+:::codebude{id="6338404a43168b6346f42bb66060297a4af67de0ab95fe6b61f787b26bc8c572" height="640px" dock="Java: Aufgabe 2: Wie viel wird ausprobiert?"}
 
 ```java Main.java
 void main() {

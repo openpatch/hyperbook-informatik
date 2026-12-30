@@ -42,10 +42,10 @@ Das ist keine Kuriosität, sondern erklärt drei Dinge, die vorher wie willkürl
 
 ## Warum COUNT im WHERE nicht funktioniert
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="530px" dock="SQL: Warum COUNT im WHERE nicht funktioniert"}
+:::codebude{id="b0a0f5d728eaed65149baa021bc8ec345119ebba4f791d155df6c7569cc2d673" db="/datenbanken/klangwiese.sqlite" height="530px" dock="SQL: Warum COUNT im WHERE nicht funktioniert"}
 
-```mysql Aggregat.sql
--- Diese Abfrage scheitert absichtlich. Lies die Meldung im Reiter Ausgabe.
+```sql file="Aggregat.sql"
+-- Diese Abfrage scheitert absichtlich. Lies die Meldung in der Ausgabe.
 SELECT herkunftsland, COUNT(*) AS bands
   FROM band
  WHERE COUNT(*) > 1
@@ -70,7 +70,7 @@ c) Schreibe die Abfrage so um, dass sie läuft.
 
 :::protect{password="db-4-5-1" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft."}
 
-a) `misuse of aggregate: COUNT()` – sinngemäß: „COUNT steht hier an der falschen Stelle."
+a) `misuse of aggregate: COUNT()` – sinngemäß: „COUNT steht hier an der falschen Stelle." Die Erklärung darüber verrät sogar, wohin die Bedingung gehört.
 
 b) `WHERE` wird ausgewertet, **bevor** gruppiert wird. Zu diesem Zeitpunkt existiert keine einzige Gruppe – es gibt also auch nichts, dessen Größe man zählen könnte. `COUNT(*)` bezieht sich immer auf eine Gruppe, und die entsteht erst in Schritt 3.
 
@@ -89,9 +89,9 @@ HAVING COUNT(*) > 1;
 
 Dieselbe Erklärung, nur eine Stufe subtiler. Der Alias wird in Schritt 6 vergeben, `WHERE` ist Schritt 2 – zu diesem Zeitpunkt kennt die Abfrage den Namen noch nicht. Nach dem SQL-Standard ist das deshalb verboten, und die meisten Systeme lehnen es ab.
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="420px" dock="SQL: Warum Aliasnamen im WHERE heikel sind"}
+:::codebude{id="753037d2cba38b97f60276ec1acae688166947763c2fe743c1234a8d061433aa" db="/datenbanken/klangwiese.sqlite" height="420px" dock="SQL: Warum Aliasnamen im WHERE heikel sind"}
 
-```mysql Alias.sql
+```sql file="Alias.sql"
 SELECT name, 2026 - gruendungsjahr AS alter_jahre
   FROM band
  WHERE alter_jahre > 15;
@@ -121,9 +121,9 @@ Solche Abweichungen gibt es bei jedem Datenbanksystem. Wer portablen Code schrei
 
 ## Warum DISTINCT und GROUP BY sich ähneln
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="420px" dock="SQL: Warum DISTINCT und GROUP BY sich ähneln"}
+:::codebude{id="71990066909b632555a0ae12f209ff741e1ce9a0c420e50a641e60f3bd475d8c" db="/datenbanken/klangwiese.sqlite" height="420px" dock="SQL: Warum DISTINCT und GROUP BY sich ähneln"}
 
-```mysql Aehnlich.sql
+```sql file="Aehnlich.sql"
 SELECT DISTINCT herkunftsland FROM band ORDER BY herkunftsland;
 
 SELECT herkunftsland FROM band GROUP BY herkunftsland ORDER BY herkunftsland;
@@ -167,9 +167,9 @@ HAVING COUNT(*) >= 3
 ```
 :::
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Eine Abfrage vorlesen"}
+:::codebude{id="3f90f49fc604a32ebcf6d94d3f7573d34539eba049793d584b8ee2eb82aecd19" db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Eine Abfrage vorlesen"}
 
-```mysql Vorlesen.sql
+```sql file="Vorlesen.sql"
 SELECT s.name AS buehne, COUNT(*) AS lange_auftritte
   FROM auftritt AS a
   JOIN buehne AS s ON s.buehne_id = a.buehne_id

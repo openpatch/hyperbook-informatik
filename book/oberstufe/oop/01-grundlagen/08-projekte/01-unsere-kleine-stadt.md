@@ -30,9 +30,11 @@ Diese fünf Punkte sind eure **Schnittstellenvereinbarung**. Wer sich daran häl
 
 ## Das Gerüst
 
-:::onlineide{libraries="scratch" height="700px" dock="Java: Das Gerüst"}
+:::codebude{id="fe38b129e8e02d19d5f57365d5c033085a8ffb8253aeb513f4429949ab774b93" height="700px" dock="Java: Das Gerüst"}
 
 ```java Main.java
+import org.openpatch.scratch.Window;
+
 void main() {
     Window fenster = new Window(480, 360);
     fenster.setStage(new Stadt());
@@ -40,6 +42,8 @@ void main() {
 ```
 
 ```java Stadt.java
+import org.openpatch.scratch.Stage;
+
 public class Stadt extends Stage {
 
     public Stadt() {
@@ -53,6 +57,9 @@ public class Stadt extends Stage {
 ```
 
 ```java Haus.java
+import org.openpatch.scratch.Pen;
+import org.openpatch.scratch.Sprite;
+
 /**
  * Ein einfaches Haus mit Wand und Satteldach.
  */
@@ -95,6 +102,9 @@ public class Haus extends Sprite {
 ```
 
 ```java Baum.java
+import org.openpatch.scratch.Pen;
+import org.openpatch.scratch.Sprite;
+
 /**
  * Ein Baum mit Stamm und runder Krone.
  */
@@ -136,6 +146,9 @@ public class Baum extends Sprite {
 ```
 
 ```java Wolke.java
+import org.openpatch.scratch.Pen;
+import org.openpatch.scratch.Sprite;
+
 /**
  * Eine Wolke aus drei überlappenden Punkten.
  */

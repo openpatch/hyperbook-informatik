@@ -10,9 +10,11 @@ Bisher hast du Felder nur **gelesen**. Jetzt schreibst du hinein – füllst sie
 
 ## Ein Feld füllen
 
-:::onlineide{height="470px" speed="1000000" dock="Java: Ein Feld füllen"}
+:::codebude{id="4d044c3ec57e211a0ce41f0e6c8f6b2619bb7e23ef93ecaba3b823a619d9424d" height="470px" dock="Java: Ein Feld füllen"}
 
 ```java Main.java
+import java.util.Random;
+
 void main() {
     int[] quadrate = new int[10];
 
@@ -27,7 +29,7 @@ void main() {
 
     int[] wuerfe = new int[20];
     for (int i = 0; i < wuerfe.length; i++) {
-        wuerfe[i] = Random.randint(1, 6);
+        wuerfe[i] = new Random().nextInt(1, 7);
     }
 
     IO.println("20 Würfe:");
@@ -50,7 +52,7 @@ Mit der erweiterten for-Schleife geht das **nicht**: Sie gibt dir eine Kopie des
 
 Das brauchst du in Kapitel 7 beim Sortieren ständig.
 
-:::onlineide{height="470px" speed="1000000" dock="Java: Zwei Werte tauschen"}
+:::codebude{id="d99ad5d714a3f918a14985caa0c8a1ca4255f473d08d44626acad246f72347ab" height="470px" dock="Java: Zwei Werte tauschen"}
 
 ```java Main.java
 void main() {
@@ -86,7 +88,7 @@ Weil man das so oft braucht, lohnt sich eine eigene Methode dafür.
 
 Manchmal gehören mehrere Informationen zusammen. Solange du noch keine eigenen Klassen kennst, hilft ein Trick: **zwei Felder mit gleicher Länge**, bei denen derselbe Index zusammengehörige Daten trifft.
 
-:::onlineide{height="500px" speed="1000000" dock="Java: Parallele Felder"}
+:::codebude{id="c507998c31a7e4144fbe4a9da05c90bc50b1bce255839f43e04b2debeafe3dd2" height="500px" dock="Java: Parallele Felder"}
 
 ```java Main.java
 void main() {
@@ -136,7 +138,7 @@ Würfle 6000-mal und zähle, wie oft jede Augenzahl vorkommt. Gib die Statistik 
 Der Trick: Benutze ein Feld mit sechs Plätzen, bei dem der **Index** die Augenzahl darstellt.
 :::
 
-:::onlineide{height="500px" speed="1000000" dock="Java: Aufgabe 1: Würfelstatistik"}
+:::codebude{id="1aa45f1589f4cc9a3eb833811733879b2472e3206b8bd4c2a91e12c07ea98ed8" height="500px" dock="Java: Aufgabe 1: Würfelstatistik"}
 
 ```java Main.java
 void main() {
@@ -193,11 +195,11 @@ Erwartet werden ungefähr 1000 pro Augenzahl. Führe das Programm mehrfach aus u
 Ergänze die drei Methoden so, dass alle Tests grün werden.
 :::
 
-:::onlineide{height="620px" speed="1000000" dock="Java: Aufgabe 2: Getestete Methoden"}
+:::codebude{id="d73aa82f5484f5b7acb49e30fd38066ea18a5d8f574f3645c0e216640e8bfdc2" height="620px" dock="Java: Aufgabe 2: Getestete Methoden"}
 
 ```java Main.java
 void main() {
-    IO.println("Führe die Tests über den Reiter Testrunner aus.");
+    IO.println("Klicke auf Tests starten.");
 }
 ```
 
@@ -228,7 +230,9 @@ public class Felder2 {
 ```
 
 ```java Felder2Test.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class Felder2Test {
 
     @Test

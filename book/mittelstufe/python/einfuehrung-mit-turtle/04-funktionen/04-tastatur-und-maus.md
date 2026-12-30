@@ -22,7 +22,7 @@ c) Beim Aufruf von `onkey` steht hinter `vor` **keine** Klammer. Probiere aus, w
 d) Halte die Pfeiltaste nach oben eine Weile gedrückt und beobachte, wann die Turtle losfährt. Ersetze dann `onkey` durch `onkeypress` und vergleiche.
 :::
 
-:::pyide{canvas height="600px" id="910db2d376512ab38a37d612dbe9879911c5c928c82c358d9be8af852aa0d397" dock="Python: Aufgabe 1: Die Turtle fernsteuern"}
+:::codebude{id="910db2d376512ab38a37d612dbe9879911c5c928c82c358d9be8af852aa0d397" height="600px" dock="Python: Aufgabe 1: Die Turtle fernsteuern"}
 
 ```python
 from turtle import *
@@ -90,7 +90,7 @@ Erweitere das Programm aus Aufgabe 1 zu einer Zeichenmaschine:
 Zeichne damit ein Bild, das du jemandem zeigen willst.
 :::
 
-:::pyide{canvas height="600px" id="910db2d376512ab38a37d612dbe9879911c5c928c82c358d9be8af852aa0d397-2" dock="Python: Aufgabe 2: Die Zeichenmaschine"}
+:::codebude{id="910db2d376512ab38a37d612dbe9879911c5c928c82c358d9be8af852aa0d397-2" height="600px" dock="Python: Aufgabe 2: Die Zeichenmaschine"}
 
 ```python
 from turtle import *
@@ -217,7 +217,7 @@ a) Starte das Programm und klicke an verschiedene Stellen der Zeichenfläche.
 b) Die Funktion `klick` hat zwei Parameter, wird aber nirgends von dir aufgerufen. Erkläre, woher `x` und `y` ihre Werte bekommen.
 :::
 
-:::pyide{canvas height="600px" dock="Python: Aufgabe 3: Mausklicks"}
+:::codebude{id="385e821a78c3f8f562ecd76abf4a69fa531c0453a5fd5167c3ded9277de45c26" height="600px" dock="Python: Aufgabe 3: Mausklicks"}
 
 ```python
 from turtle import *
@@ -241,7 +241,7 @@ onscreenclick(klick)
 c) Verändere das Programm zu einem **Nachthimmel**: Jeder Klick setzt an der Klickstelle einen Punkt mit zufälliger Größe zwischen 5 und 25. Liegt die Klickstelle in der oberen Hälfte, ist der Punkt gelb (ein Stern), sonst grün (ein Busch). Es sollen keine Linien entstehen.
 :::
 
-:::pyide{canvas height="600px" dock="Python: Aufgabe 3: Mausklicks (2)"}
+:::codebude{id="94aab99d74cd30550d402a1304090ea39dd80aa147b38ccb5259c584193cdf0d" height="600px" dock="Python: Aufgabe 3: Mausklicks (2)"}
 
 ```python
 from turtle import *
@@ -305,7 +305,7 @@ b) Erläutere, warum die Turtle immer weiterläuft, obwohl im Programm keine Sch
 c) Im Moment läuft die Turtle aus dem Bild heraus. Verändere `schritt` so, dass sie **stehen bleibt**, sobald sie den Rand des Quadrats erreicht.
 :::
 
-:::pyide{canvas height="600px" dock="Python: Aufgabe 4: Die Turtle läuft von allein"}
+:::codebude{id="3df79a1195fbd3ee8cbf808de0b9fb0aa587c1f0fe2243db51f539f7c74fee57" height="600px" dock="Python: Aufgabe 4: Die Turtle läuft von allein"}
 
 ```python
 from turtle import *
@@ -401,7 +401,7 @@ b) Analysiere das Programm. Finde heraus, welche Funktion bei welchem Ereignis a
 c) Ändere das Spiel nach deinen Vorstellungen. Ideen findest du unter dem Programm.
 :::
 
-:::pyide{canvas height="650px" dock="Python: Aufgabe 5: Das Spiel „Hungrige Turtle"}
+:::codebude{id="55fbf66258bacdd6524a582a31aadf75a7c4bd0b969c1700877c9dd0dbaf371c" height="650px" dock="Python: Aufgabe 5: Das Spiel „Hungrige Turtle"}
 
 ```python
 from turtle import *

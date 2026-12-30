@@ -16,7 +16,7 @@ Modifiziere die Maximum-Funktion aus [Das Maximum finden](./04-maximum) so, dass
 Denke daran, das Problem mit den negativen Zahlen gleich mit zu lösen.
 :::
 
-:::pyide{id="71a23b60d299fd5db21299f580e1a32b569c32faa79bfb88abb97e17d0e750c0" dock="Python: Aufgabe 1: Das Maximum – noch einmal"}
+:::codebude{id="71a23b60d299fd5db21299f580e1a32b569c32faa79bfb88abb97e17d0e750c0" dock="Python: Aufgabe 1: Das Maximum – noch einmal"}
 
 ```python
 def maximum(zahlen):
@@ -28,27 +28,27 @@ print(maximum([40, 60, 20, 100, 80]))
 ```
 
 ```python file="test_1.py" role="test" hidden
-#SCRIPT#
-if maximum([40, 60, 20, 100, 80]) == 100:
-    print("Bestanden: Das Maximum ist 100")
-else:
-    print("Nicht bestanden: erwartet 100, erhalten", maximum([40, 60, 20, 100, 80]))
+from main import *
+
+
+def test_1_das_maximum_ist_100():
+    assert maximum([40, 60, 20, 100, 80]) == 100, f"erwartet 100, erhalten {maximum([40, 60, 20, 100, 80])}"
 ```
 
 ```python file="test_2.py" role="test" hidden
-#SCRIPT#
-if maximum([-5, -20, -3]) == -3:
-    print("Bestanden: Auch bei negativen Zahlen stimmt das Ergebnis")
-else:
-    print("Nicht bestanden: erwartet -3, erhalten", maximum([-5, -20, -3]))
+from main import *
+
+
+def test_2_auch_bei_negativen_zahlen_stimmt_das_ergebnis():
+    assert maximum([-5, -20, -3]) == -3, f"erwartet -3, erhalten {maximum([-5, -20, -3])}"
 ```
 
 ```python file="test_3.py" role="test" hidden
-#SCRIPT#
-if maximum([7]) == 7:
-    print("Bestanden: Einelementige Liste")
-else:
-    print("Nicht bestanden: erwartet 7, erhalten", maximum([7]))
+from main import *
+
+
+def test_3_einelementige_liste():
+    assert maximum([7]) == 7, f"erwartet 7, erhalten {maximum([7])}"
 ```
 
 :::
@@ -72,7 +72,7 @@ def maximum(zahlen):
 Entwickle eine Funktion `minimum(zahlen)`, die die **kleinste** Zahl einer Liste bestimmt.
 :::
 
-:::pyide{id="f8cdca12ee722dd8d0117334c92fdaaa4bf0db9e52f0e6ce18272682d9b3fb5c" dock="Python: Aufgabe 2: Das Minimum"}
+:::codebude{id="f8cdca12ee722dd8d0117334c92fdaaa4bf0db9e52f0e6ce18272682d9b3fb5c" dock="Python: Aufgabe 2: Das Minimum"}
 
 ```python
 def minimum(zahlen):
@@ -84,19 +84,19 @@ print(minimum([40, 60, 20, 100, 80]))
 ```
 
 ```python file="test_1.py" role="test" hidden
-#SCRIPT#
-if minimum([40, 60, 20, 100, 80]) == 20:
-    print("Bestanden: Das Minimum ist 20")
-else:
-    print("Nicht bestanden: erwartet 20, erhalten", minimum([40, 60, 20, 100, 80]))
+from main import *
+
+
+def test_1_das_minimum_ist_20():
+    assert minimum([40, 60, 20, 100, 80]) == 20, f"erwartet 20, erhalten {minimum([40, 60, 20, 100, 80])}"
 ```
 
 ```python file="test_2.py" role="test" hidden
-#SCRIPT#
-if minimum([-5, -20, -3]) == -20:
-    print("Bestanden: Auch bei negativen Zahlen stimmt das Ergebnis")
-else:
-    print("Nicht bestanden: erwartet -20, erhalten", minimum([-5, -20, -3]))
+from main import *
+
+
+def test_2_auch_bei_negativen_zahlen_stimmt_das_ergebnis():
+    assert minimum([-5, -20, -3]) == -20, f"erwartet -20, erhalten {minimum([-5, -20, -3])}"
 ```
 
 :::
@@ -115,7 +115,7 @@ Entwickle eine Funktion `mittelwert(zahlen)`, die den Mittelwert der Zahlen eine
 **Hinweis:** Sind in der Liste zum Beispiel die Zahlen 10, 20 und 60 gespeichert, ist das Ergebnis 30.
 :::
 
-:::pyide{id="cb630301a5804d9cca26c6cc70be613a8e9e96d7d322055af95640d04c6b4290" dock="Python: Aufgabe 3: Der Mittelwert"}
+:::codebude{id="cb630301a5804d9cca26c6cc70be613a8e9e96d7d322055af95640d04c6b4290" dock="Python: Aufgabe 3: Der Mittelwert"}
 
 ```python
 def mittelwert(zahlen):
@@ -127,27 +127,27 @@ print(mittelwert([10, 20, 60]))
 ```
 
 ```python file="test_1.py" role="test" hidden
-#SCRIPT#
-if mittelwert([10, 20, 60]) == 30:
-    print("Bestanden: Der Mittelwert ist 30")
-else:
-    print("Nicht bestanden: erwartet 30, erhalten", mittelwert([10, 20, 60]))
+from main import *
+
+
+def test_1_der_mittelwert_ist_30():
+    assert mittelwert([10, 20, 60]) == 30, f"erwartet 30, erhalten {mittelwert([10, 20, 60])}"
 ```
 
 ```python file="test_2.py" role="test" hidden
-#SCRIPT#
-if mittelwert([5, 5, 5, 5]) == 5:
-    print("Bestanden: Bei gleichen Werten ist der Mittelwert dieser Wert")
-else:
-    print("Nicht bestanden: erwartet 5, erhalten", mittelwert([5, 5, 5, 5]))
+from main import *
+
+
+def test_2_bei_gleichen_werten_ist_der_mittelwert_dieser_wert():
+    assert mittelwert([5, 5, 5, 5]) == 5, f"erwartet 5, erhalten {mittelwert([5, 5, 5, 5])}"
 ```
 
 ```python file="test_3.py" role="test" hidden
-#SCRIPT#
-if mittelwert([1, 2]) == 1.5:
-    print("Bestanden: Auch Kommaergebnisse stimmen")
-else:
-    print("Nicht bestanden: erwartet 1.5, erhalten", mittelwert([1, 2]))
+from main import *
+
+
+def test_3_auch_kommaergebnisse_stimmen():
+    assert mittelwert([1, 2]) == 1.5, f"erwartet 1.5, erhalten {mittelwert([1, 2])}"
 ```
 
 :::
@@ -188,7 +188,7 @@ In einer Liste sind positive Werte vorgegeben. Die Turtle zeichnet dazu ein Säu
 Jede Säule ist `wert * 1.6` hoch, die Säulen stehen 30 Pixel auseinander. Baue so das Zielbild nach.
 :::
 
-:::pyide{canvas compare pass=95 height="600px" dock="Python: Zusatzaufgabe 1: Das Maximum hervorheben"}
+:::codebude{id="0e436433fd6bb68ae8929ffb8a468daf7bb45d6df6bbe610dc581a317050348a" compare pass="95" height="600px" dock="Python: Zusatzaufgabe 1: Das Maximum hervorheben"}
 
 ```python
 from turtle import *

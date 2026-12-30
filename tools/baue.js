@@ -7,13 +7,17 @@ const fs = require("node:fs");
 const path = require("node:path");
 const { spawnSync } = require("node:child_process");
 
+// Ab 0.131.0 gibt es den codebude-Block. Aeltere Fassungen aus dem npx-Cache
+// geben ihn stillschweigend als normalen Text aus.
+const HYPERBOOK = "hyperbook@>=0.131.0";
+
 const root = path.resolve(__dirname, "..");
 
 const checkpoints = spawnSync("python3", ["tools/spielwerkstatt/erzeuge_checkpoints.py", "--check"], { cwd: root, stdio: "inherit" });
 if (checkpoints.status !== 0) process.exit(checkpoints.status ?? 1);
 
 fs.rmSync(path.join(root, ".hyperbook", "out"), { recursive: true, force: true });
-const result = spawnSync("npx", ["--yes", "hyperbook", "build", ...process.argv.slice(2)], {
+const result = spawnSync("npx", ["--yes", HYPERBOOK, "build", ...process.argv.slice(2)], {
   cwd: root,
   stdio: "inherit",
 });

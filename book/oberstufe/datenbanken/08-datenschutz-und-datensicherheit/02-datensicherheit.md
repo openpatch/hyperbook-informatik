@@ -57,13 +57,9 @@ Die Grundregel heißt **Prinzip der geringsten Rechte**: Jedes Konto bekommt gen
 
 Wo man Rechte nicht auf Spalten vergeben kann, hilft eine **Sicht**:
 
-:::alert{info}
-Der Editor kennt die Sichten noch nicht, solange du sie nicht angelegt hast, und markiert die `SELECT`-Anweisungen darauf als Fehler. Führe die Anweisungen der Reihe nach aus – danach ist der Reiter *Fehler* leer.
-:::
+:::codebude{id="8261c2caf6dea8eb456c85896229165610a4c37d54762d8265c95f7c0ccf873b" db="/datenbanken/klangwiese-uebung.sqlite" height="760px" dock="SQL: Rechte und Sichten"}
 
-:::sqlide{db="/datenbanken/klangwiese-uebung.sqlite" height="760px" dock="SQL: Rechte und Sichten"}
-
-```mysql Sichten.sql
+```sql file="Sichten.sql"
 -- Was die Einlasskontrolle braucht
 CREATE VIEW einlassliste AS
 SELECT t.ticket_id, t.kategorie, p.vorname, p.nachname

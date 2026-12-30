@@ -13,15 +13,17 @@ Der Name "boolean" leitet sich von George Boole ab, einem Mathematiker des 19. J
 
 Boolesche Werte sind äußerst nützlich, um Entscheidungen in Programmen zu treffen. Du kannst sie in sogenannten "if-Anweisungen" verwenden, um festzustellen, ob eine bestimmte Bedingung erfüllt ist, und je nachdem, ob die Bedingung wahr oder falsch ist, unterschiedliche Aktionen ausführen. Hier ist ein einfaches Beispiel in Python:
 
-:::onlineide{id="386498" dock="Java: Boolean (Datentyp)"}
+:::codebude{id="386498" dock="Java: Boolean (Datentyp)"}
 
 ```java Boolean.java
-boolean tuerOffen = true;
+void main() {
+    boolean tuerOffen = true;
 
-if (tuerOffen) {
-    System.out.println("Die Tür ist geöffnet.");
-} else {
-    System.out.println("Die Tür ist geschlossen.");
+    if (tuerOffen) {
+        System.out.println("Die Tür ist geöffnet.");
+    } else {
+        System.out.println("Die Tür ist geschlossen.");
+    }
 }
 ```
 

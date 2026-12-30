@@ -160,7 +160,7 @@ Außen läufst du durch die Liste `bestand`, innen durch die Schlange des aktuel
 
 In `Leihladen` schreibst du `gibZurueck` und `entferneMitglied`. `Main` spielt eine Rückgabe durch, die Tests prüfen beide Methoden.
 
-:::onlineide{libraries="nrw" height="640px" speed="1000000" id="knobel-leihladen" dock="Java: Leihladen"}
+:::codebude{id="knobel-leihladen" height="640px" dock="Java: Leihladen"}
 
 ```java Main.java
 void main() {
@@ -190,6 +190,8 @@ void main() {
 ```
 
 ```java Leihladen.java
+import nrw.List;
+
 public class Leihladen {
 
     private List<Gegenstand> bestand;
@@ -253,7 +255,9 @@ public class Leihladen {
 ```
 
 ```java LeihladenTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class LeihladenTest {
 
     Leihladen laden;
@@ -344,6 +348,8 @@ class LeihladenTest {
 ```
 
 ```java Gegenstand.java hidden
+import nrw.Queue;
+
 public class Gegenstand {
 
     private int nummer;
@@ -385,6 +391,8 @@ public class Gegenstand {
 ```
 
 ```java Mitglied.java hidden
+import nrw.Stack;
+
 public class Mitglied {
 
     private String name;
@@ -421,6 +429,8 @@ public class Mitglied {
 ```
 
 ```java Anzeige.java hidden
+import nrw.Queue;
+
 public class Anzeige {
 
     /** Liest die Namen aus und stellt die Schlange danach wieder her. */

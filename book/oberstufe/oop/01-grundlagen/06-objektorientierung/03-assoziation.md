@@ -40,7 +40,7 @@ Setze die Schritte im Diagramm um.
 
 ::jmp{id="fahrrad" src="fahrrad.jmp" height="520px"}
 
-:::onlineide{height="680px" speed="1000000" dock="Java: Ein Fahrrad hat Reifen"}
+:::codebude{id="b2a9be5ed02d6e93aaf12a26b5251be72d20e348e3f68b0a94ecf3808fe1bcd4" height="680px" dock="Java: Ein Fahrrad hat Reifen"}
 
 ```java Main.java
 void main() {
@@ -189,11 +189,11 @@ Setze die Klasse `Kurs` so um, dass alle Tests grün werden.
 Das ist die Aufgabe aus Kapitel 5 – nur dass Name und Punktzahl jetzt nicht mehr auseinanderlaufen können.
 :::
 
-:::onlineide{height="720px" speed="1000000" dock="Java: Aufgabe: Der Kurs"}
+:::codebude{id="61efc68a38e5764ee4a52867f74ad4dc631c5b61f246c3c59a3d6162a76d49b9" height="720px" dock="Java: Aufgabe: Der Kurs"}
 
 ```java Main.java
 void main() {
-    IO.println("Führe die Tests über den Reiter Testrunner aus.");
+    IO.println("Klicke auf Tests starten.");
 }
 ```
 
@@ -263,7 +263,9 @@ public class Schueler {
 ```
 
 ```java KursTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class KursTest {
 
     @Test

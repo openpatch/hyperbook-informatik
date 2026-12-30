@@ -15,7 +15,7 @@ Bilde die jeweiligen Objekte in OpenSCAD nach. Lies dir die Tipps durch, wenn du
 ::::snippet{#aufgabe}
 Baue die Spielfigur nach. Sie besteht aus einfachen 3D-Körpern.
 
-:::openscad{height="500px" dock="OpenSCAD: Modell: Spielfigur"}
+:::codebude{id="b15be2229586ac58e67162f0222660da366be353ebb04683dab0df7a999de655" height="500px" dock="OpenSCAD: Modell: Spielfigur"}
 ```scad
 // Beispiel: Grundgerüst
 // Rumpf
@@ -39,7 +39,7 @@ Verwende `sphere` für Kopf und Gelenke, `cylinder` für Rumpf und Beine. Nutze 
 ::::snippet{#aufgabe}
 Baue das Rad nach. Es besteht aus einem flachen Zylinder, aus dem mehrere Löcher ausgespart sind.
 
-:::openscad{height="500px" dock="OpenSCAD: Modell: Rad mit Aussparungen"}
+:::codebude{id="15101bbaeddb6594e1a65044dcd3528382813d77f835e6fe6d9ab41d4e2d28af" height="500px" dock="OpenSCAD: Modell: Rad mit Aussparungen"}
 ```scad
 // Beispiel: Grundform
 cylinder(h=5, r=30, center=true);
@@ -60,7 +60,7 @@ Nutze `difference()`. Das Rad ist ein flacher Zylinder (`cylinder`). Die Speiche
 ::::snippet{#aufgabe}
 Baue den Tetraeder nach. Er hat abgerundete Kanten und Ecken.
 
-:::openscad{height="500px" dock="OpenSCAD: Modell: Tetraeder mit abgerundeten Kanten"}
+:::codebude{id="761a35e43ab6c5e6235cc280b46211dad79b64e7c0e920d58231910a870b072f" height="500px" dock="OpenSCAD: Modell: Tetraeder mit abgerundeten Kanten"}
 ```scad
 // Beispiel: Tetraeder-Grundform
 polyhedron(
@@ -84,7 +84,7 @@ Nutze die Minkowski-Summe aus [Komplexe Transformationen](../03-transformationen
 ::::snippet{#aufgabe}
 Baue das Podest nach. Es ist ein Quader, der innen hohl ist – wie eine Box ohne Deckel.
 
-:::openscad{height="500px" dock="OpenSCAD: Modell: Podest, innen hohl"}
+:::codebude{id="d6ad897b305ea7b008a81a7a4966ee77e3e9aa6fcc600fe2173e9c70e11ebf7e" height="500px" dock="OpenSCAD: Modell: Podest, innen hohl"}
 ```scad
 // Beispiel: Äußerer Quader
 cube([50, 50, 20]);
@@ -105,7 +105,7 @@ Nutze `difference()`. Ziehe einen kleineren Quader von einem größeren ab. Der 
 ::::snippet{#aufgabe}
 Baue den Schlüsselanhänger nach. Er hat eine abgerundete Form und ein Loch für den Schlüsselring.
 
-:::openscad{height="500px" dock="OpenSCAD: Modell: Schlüsselanhänger"}
+:::codebude{id="9bc33117c75ed5e8ad8b21772fd68126e66ce3b968e310a265a6b3a8d9c14bdf" height="500px" dock="OpenSCAD: Modell: Schlüsselanhänger"}
 ```scad
 // Beispiel: Zwei Zylinder für hull()
 cylinder(h=3, r=10, center=true);

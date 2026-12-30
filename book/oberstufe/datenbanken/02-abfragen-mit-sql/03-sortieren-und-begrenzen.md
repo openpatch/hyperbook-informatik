@@ -14,9 +14,9 @@ Ohne `ORDER BY` ist die Reihenfolge des Ergebnisses **nicht garantiert**. Dass s
 
 ## ORDER BY
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="690px" dock="SQL: ORDER BY"}
+:::codebude{id="c8d76db80d5184ebfddd448c0a247d21aaf74ffdf849dc99e959ebe2f04acaf8" db="/datenbanken/klangwiese.sqlite" height="690px" dock="SQL: ORDER BY"}
 
-```mysql Sortieren.sql
+```sql file="Sortieren.sql"
 SELECT name, gruendungsjahr FROM band ORDER BY name;
 
 SELECT name, gruendungsjahr FROM band ORDER BY gruendungsjahr DESC;
@@ -63,9 +63,9 @@ Der erste Auftritt beginnt am 16. Juli um 17:30 Uhr auf der Waldbühne.
 
 ## Doppelte entfernen
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="690px" dock="SQL: Doppelte entfernen"}
+:::codebude{id="eb9fe9f60ddb6bf5d28d5437d077dcd7f479454a07d7c5119c6e166924bd8c4d" db="/datenbanken/klangwiese.sqlite" height="690px" dock="SQL: Doppelte entfernen"}
 
-```mysql Verschieden.sql
+```sql file="Verschieden.sql"
 SELECT herkunftsland FROM band;
 
 SELECT DISTINCT herkunftsland FROM band ORDER BY herkunftsland;
@@ -107,9 +107,9 @@ c) 16 statt 46 Zeilen. Jede Kombination aus Tag und Bühne kommt nur einmal vor 
 
 ## Die Ausgabe begrenzen
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="530px" dock="SQL: Die Ausgabe begrenzen"}
+:::codebude{id="60dcfbb3f30dd370b2e681c9a2508e13b2945354294bfdf185a68f952dda1a33" db="/datenbanken/klangwiese.sqlite" height="530px" dock="SQL: Die Ausgabe begrenzen"}
 
-```mysql Begrenzen.sql
+```sql file="Begrenzen.sql"
 SELECT name, gruendungsjahr FROM band ORDER BY gruendungsjahr LIMIT 3;
 
 SELECT band_id, datum, zuschauer FROM auftritt ORDER BY zuschauer DESC LIMIT 5;
@@ -133,9 +133,9 @@ Das ist typisch für SQL: Der Kern ist überall gleich, an den Rändern untersch
 
 ## Aufgaben
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Aufgaben"}
+:::codebude{id="datenbanken-abfragen-mit-sql-03-sortieren-und-begrenzen-4" db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Aufgaben"}
 
-```mysql Uebung.sql
+```sql file="Uebung.sql"
 -- UNGEPRUEFT: Platz für deine Lösungen.
 -- a)
 

@@ -91,7 +91,7 @@ In der üblichen Umsetzung erledigt man beides gleichzeitig: Man wandert vom Ein
 
 ## In Java
 
-:::onlineide{height="620px" speed="1000000" dock="Java: In Java"}
+:::codebude{id="f5032240b63e79d056c9037b4bd74a120201b0fcc6a7f35f7a69baca3ee37591" height="620px" dock="Java: In Java"}
 
 ```java Main.java
 void main() {
@@ -185,11 +185,11 @@ In der Praxis wird Sortieren durch Einfügen tatsächlich noch eingesetzt: Viele
 Ergänze die Methoden so, dass alle Tests grün werden.
 :::
 
-:::onlineide{height="660px" speed="1000000" dock="Java: Aufgabe: Selbst implementieren"}
+:::codebude{id="16307148280d1c9b2ec308f36bc066ca2c8319bed17a208e70f20b54d7d9bf33" height="660px" dock="Java: Aufgabe: Selbst implementieren"}
 
 ```java Main.java
 void main() {
-    IO.println("Führe die Tests über den Reiter Testrunner aus.");
+    IO.println("Klicke auf Tests starten.");
 }
 ```
 
@@ -222,7 +222,9 @@ public class Einfuegen {
 ```
 
 ```java EinfuegenTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class EinfuegenTest {
 
     @Test

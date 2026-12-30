@@ -50,7 +50,7 @@ c) Warum liefern die dritte und die vierte Zeile dasselbe? Welche der beiden wü
 d) Wie kommst du an das **zweite** Element?
 :::
 
-:::pyide{height="350px" dock="Python: Gemischte Aufgaben"}
+:::codebude{id="f4c1a7b58d8987819d085e71cb532c192ced22b1cd6709256e96ae3ef70dff4c" height="350px" dock="Python: Gemischte Aufgaben"}
 
 ```python
 noten = [2, 1, 3, 2, 5, 4, 2]
@@ -211,7 +211,7 @@ Erst musst du wissen, **welcher** der höchste Wert ist – und das weißt du er
 
 ::::
 
-:::pyide{canvas compare pass=95 height="600px" dock="Python: Gemischte Aufgaben (2)"}
+:::codebude{id="9f01f770edcf1bc7e410cccfbdbe4b27052e6cf2a9700f23103acebd4581029a" compare pass="95" height="600px" dock="Python: Gemischte Aufgaben (2)"}
 
 ```python
 from turtle import *

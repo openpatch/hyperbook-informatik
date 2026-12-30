@@ -37,9 +37,11 @@ die Koordinaten
 
   x = mx + r · cos(winkel)  und  y = my + r · sin(winkel).
 
-:::onlineide{libraries="scratch" height="640px" speed="1000000" dock="Java: Kreise als Objekte"}
+:::codebude{id="0fb045e444db33bb320a59660f0626a954d240a6ae0b276f23ccac636e69cf4b" height="640px" dock="Java: Kreise als Objekte"}
 
 ```java Main.java
+import org.openpatch.scratch.Window;
+
 void main() {
    Window fenster = new Window(400, 400);
    fenster.setStage(new CirclePacking());
@@ -47,6 +49,9 @@ void main() {
 ```
 
 ```java CirclePacking.java
+import org.openpatch.scratch.Pen;
+import org.openpatch.scratch.Stage;
+
 public class CirclePacking extends Stage {
 
    private static final int ANZAHL_KREISE = 30;
@@ -155,9 +160,11 @@ Der Ablauf für jeden neuen Kreis ist dann:
    `MAX_RADIUS` erreicht. Dann nimm den letzten Radius, bei dem noch Platz war.
 3. Lege ihn ins Feld und zeichne ihn.
 
-:::onlineide{libraries="scratch" height="720px" speed="1000000" dock="Java: Wachsen, bis es eng wird"}
+:::codebude{id="75b97b980f58ae3c43815802414e995f29e1f591a4e09317bc3896e90f1acb02" height="720px" dock="Java: Wachsen, bis es eng wird"}
 
 ```java Main.java
+import org.openpatch.scratch.Window;
+
 void main() {
    Window fenster = new Window(400, 400);
    fenster.setStage(new CirclePacking());
@@ -165,6 +172,9 @@ void main() {
 ```
 
 ```java CirclePacking.java
+import org.openpatch.scratch.Pen;
+import org.openpatch.scratch.Stage;
+
 public class CirclePacking extends Stage {
 
    private static final int MIN_RADIUS = 2;

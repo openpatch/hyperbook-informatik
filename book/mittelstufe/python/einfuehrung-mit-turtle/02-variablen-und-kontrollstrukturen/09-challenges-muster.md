@@ -83,7 +83,7 @@ c) Tausche die Figur aus: ein Dreieck, ein Sechseck, ein Kreis, eine Linie mit P
 d) Such dir **drei** Einstellungen, die dir gefallen, und notiere sie in der Tabelle unten.
 :::
 
-:::pyide{canvas height="650px" dock="Python: Challenge 1: Die Rosette"}
+:::codebude{id="eb5f6edfa74f5263c10b9ebc9e6e5281200d7c8191b53870b164ed767e3c9f1c" height="650px" dock="Python: Challenge 1: Die Rosette"}
 
 ```python
 from turtle import *
@@ -168,7 +168,7 @@ b) Finde einen Winkel, der ein **fünfzackiges** Muster ergibt.
 c) Dreh auch an `WACHSTUM` und `SCHRITTE`. Welcher der drei Regler verändert das Bild am stärksten?
 :::
 
-:::pyide{canvas height="650px" dock="Python: Challenge 2: Die entgleiste Spirale"}
+:::codebude{id="f9d2342a9f441f6e8068017f66badabcc5a4e540030c465e05569cb99400d960" height="650px" dock="Python: Challenge 2: Die entgleiste Spirale"}
 
 ```python
 from turtle import *
@@ -220,7 +220,7 @@ b) Erfinde eine Regel für die Farbe. Im Beispielbild ist es `spalte < zeile` �
 c) **Der Wettbewerb:** Finde eine Farbregel, auf die niemand sonst in der Klasse kommt.
 :::
 
-:::pyide{canvas height="650px" dock="Python: Challenge 3: Das lebendige Raster"}
+:::codebude{id="df6326b337ba6ba7dc8bf08d318932357a78662abd3c954f01ede25059330204" height="650px" dock="Python: Challenge 3: Das lebendige Raster"}
 
 ```python
 from turtle import *
@@ -277,7 +277,7 @@ Baue den Fächer nach. Du brauchst dafür nur `goto`, `setheading` und `forward`
 Dann experimentiere: Was passiert, wenn die Mittelpunkte weiter auseinanderrücken? Wenn du **drei** Fächer zeichnest? Wenn der zweite Fächer einen minimal anderen Winkelabstand hat als der erste?
 :::
 
-:::pyide{canvas dock="Python: Die Kür: Der Moiré-Fächer"}
+:::codebude{id="983ec2836112226714a569d86d6082deb38a9d8755c19d9779cc033f90feae6b" dock="Python: Die Kür: Der Moiré-Fächer"}
 ```python
 import turtle
 
@@ -312,7 +312,7 @@ Zum Abschluss: Such dir **eine** der Challenges aus und mach daraus eine **Serie
 4. Hängt die Serien in der Klasse auf. Könnt ihr bei den Bildern der anderen erraten, welche Regel dahintersteckt?
 :::
 
-:::pyide{canvas dock="Python: Deine Serie"}
+:::codebude{id="python-einfuehrung-mit-turtle-variablen-und-kontrollstrukturen-09-challenges-muster-5" dock="Python: Deine Serie"}
 ```python
 from turtle import *
 

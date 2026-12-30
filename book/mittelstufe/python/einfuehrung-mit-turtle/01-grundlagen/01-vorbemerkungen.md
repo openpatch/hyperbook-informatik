@@ -11,7 +11,7 @@ In diesem Lernpfad wirst du zwei Kategorien von Programmen kennenlernen:
 - **Gewöhnliche Programme** in Python, die etwas berechnen und ausgeben, und
 - **Turtle-Programme**, in denen etwas gezeichnet wird.
 
-Du erkennst den Unterschied sofort: Turtle-Programme beginnen mit der Zeile `from turtle import *` und haben neben der Ausgabe zusätzlich einen Reiter **Canvas**, auf dem gezeichnet wird.
+Du erkennst den Unterschied sofort: Turtle-Programme beginnen mit der Zeile `from turtle import *` und zeigen in der Ausgabe eine Zeichenfläche, die **Bühne**.
 
 :::snippet{#aufgabe}
 Führe die beiden folgenden Programme aus und beobachte, was passiert.
@@ -21,7 +21,7 @@ Formuliere dann Vermutungen darüber, was die einzelnen Anweisungen bedeuten. Ha
 
 ## Ein gewöhnliches Programm
 
-:::pyide{dock="Python: Ein gewöhnliches Programm"}
+:::codebude{id="e4e25d4589f93a53c744a21744e155b3b7356caf814ec6521f1b6d6f0b3d701c" dock="Python: Ein gewöhnliches Programm"}
 
 ```python
 # Addition
@@ -32,9 +32,9 @@ print(10 + 5)
 
 ## Ein Turtle-Programm
 
-Klicke nach dem Ausführen auf den Reiter **Canvas**, um der Turtle zuzusehen.
+Klicke auf **Starten**, um der Turtle zuzusehen.
 
-:::pyide{canvas height="500px" dock="Python: Ein Turtle-Programm"}
+:::codebude{id="1dbaca0092a41aaa4df07c5f9fd89465a4c6a4e53221538443426be15a7733f3" height="500px" dock="Python: Ein Turtle-Programm"}
 
 ```python
 from turtle import *
@@ -66,7 +66,7 @@ Beschreibe, was sich jeweils ändert.
 
 ::::collapsible{title="Tipp: Ich sehe die Zeichnung gar nicht"}
 
-Nach dem Klick auf **Ausführen** wird zunächst die Textausgabe angezeigt. Klicke auf den Reiter **Canvas**, dann siehst du die Zeichenfläche.
+Die Bühne erscheint erst, wenn du auf **Starten** klickst. Steht in der Ausgabe eine rote Meldung, hat sich beim Ändern ein Fehler eingeschlichen: Mit **Zurücksetzen** unter dem Editor bekommst du das ursprüngliche Programm zurück.
 
 ::::
 

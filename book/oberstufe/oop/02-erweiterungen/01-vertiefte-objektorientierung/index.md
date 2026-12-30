@@ -37,8 +37,8 @@ Ob das noch sitzt, findest du im [Check-in](../00-check-in) heraus. Er dauert ei
 Jede Lektion dieses Kapitels hat denselben Zuschnitt – so wie der [Check-in](../00-check-in):
 
 1. **Erarbeitung** – Erklärung, Merksätze und ein Programmierbereich, in dem etwas läuft, das du verändern kannst.
-2. **Teil 1: Lesen** – Aufgaben **ohne Rechner**. Der Quelltext steht als normaler Textblock da; du sagst auf Papier voraus, was passiert, und prüfst es erst danach in der Online-IDE nach. Wenn Vorhersage und Ergebnis auseinandergehen, hast du gerade das Wichtigste gelernt.
-3. **Teil 2: Schreiben** – Aufgaben am Rechner. Zu jeder liegen **Tests** bereit: Über den Reiter *Testrunner* siehst du selbst, ob deine Lösung stimmt.
+2. **Teil 1: Lesen** – Aufgaben **ohne Rechner**. Der Quelltext steht als normaler Textblock da; du sagst auf Papier voraus, was passiert, und prüfst es erst danach am Rechner nach. Wenn Vorhersage und Ergebnis auseinandergehen, hast du gerade das Wichtigste gelernt.
+3. **Teil 2: Schreiben** – Aufgaben am Rechner. Zu jeder liegen **Tests** bereit: Mit dem Knopf *Tests starten* siehst du selbst, ob deine Lösung stimmt.
 4. **Zum Weiterdenken** – Aufgaben, die niemand braucht, um weiterzukommen. Sie führen an Fragen heran, die in der Informatik echte Entwurfsfragen sind.
 5. **Selbsttest** – ein paar kurze Fragen über die Lektion.
 

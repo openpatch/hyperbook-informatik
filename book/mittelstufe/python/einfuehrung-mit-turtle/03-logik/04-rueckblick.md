@@ -39,7 +39,7 @@ c) Prüfe deine Antworten im Übungsbereich.
 d) Formuliere die Vorfahrtsregel in einem Satz und vergleiche sie mit der Regel „Punkt vor Strich".
 :::
 
-:::pyide{height="300px" dock="Python: Gemischte Aufgaben"}
+:::codebude{id="fee0bf41a3b9bda18e3b3b0b52813e2c614531965d4ac1af92d8aaba69014ef9" height="300px" dock="Python: Gemischte Aufgaben"}
 
 ```python
 print(not True and False or True)
@@ -164,7 +164,7 @@ So steht die Entscheidung an einer Stelle und das Zeichnen an einer anderen – 
 
 ::::
 
-:::pyide{canvas dock="Python: Gemischte Aufgaben (2)"}
+:::codebude{id="66b8dcce8224ac9a118e5be9103e0699d5a0890658e906e48947bcfeb6e0052f" dock="Python: Gemischte Aufgaben (2)"}
 
 ```python
 from turtle import *

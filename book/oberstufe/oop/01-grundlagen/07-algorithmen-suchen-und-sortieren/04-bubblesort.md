@@ -65,7 +65,7 @@ c) Setze zurück und sortiere das bereits sortierte Feld noch einmal im Kopf: Wi
 
 ## Die einfache Fassung
 
-:::onlineide{height="600px" speed="1000000" dock="Java: Die einfache Fassung"}
+:::codebude{id="0b4889c0c08f59d8dd16e0cbcbcf848ac624b7cee926a2aad3fb05c7733bf16d" height="600px" dock="Java: Die einfache Fassung"}
 
 ```java Main.java
 void main() {
@@ -152,7 +152,7 @@ Bei einem bereits sortierten Feld braucht das Verfahren damit nur **einen** Durc
 
 ## Die verbesserte Fassung
 
-:::onlineide{height="640px" speed="1000000" dock="Java: Die verbesserte Fassung"}
+:::codebude{id="459afc0f09a6a4de15a118162f12b91eb749b7abf5e52797973e373e0c358ec5" height="640px" dock="Java: Die verbesserte Fassung"}
 
 ```java Main.java
 void main() {
@@ -249,11 +249,11 @@ Dass es kein bestes Verfahren gibt, sondern nur passende, ist eine Erkenntnis, d
 Setze beide Verbesserungen um, sodass alle Tests grün werden.
 :::
 
-:::onlineide{height="640px" speed="1000000" dock="Java: Aufgabe: Selbst implementieren"}
+:::codebude{id="85b894d836e844630bc75c32c3f9df78be69f075a82e58baf6f2d530a5666686" height="640px" dock="Java: Aufgabe: Selbst implementieren"}
 
 ```java Main.java
 void main() {
-    IO.println("Führe die Tests über den Reiter Testrunner aus.");
+    IO.println("Klicke auf Tests starten.");
 }
 ```
 
@@ -280,7 +280,9 @@ public class Bubble {
 ```
 
 ```java BubbleTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class BubbleTest {
 
     @Test

@@ -106,7 +106,7 @@ In diesem Lernpfad kommt es deshalb nicht mehr vor.
 
 ## Ausprobieren
 
-:::webide{id="web-4-1-erste-regeln" height="370px" dock="Web: Ausprobieren"}
+:::codebude{id="web-4-1-erste-regeln" height="370px" dock="Web: Ausprobieren"}
 
 ```html
 <!DOCTYPE html>
@@ -173,7 +173,7 @@ c) **Nichts** – die Deklaration wird stillschweigend übersprungen. Der Rest d
 
 d) Ohne Semikolon wird die Deklaration mit der **folgenden** verschmolzen. Das Ergebnis ist ungültig, und **beide** verschwinden.
 
-**Merke:** CSS verhält sich wie HTML – es meldet keine Fehler, es lässt weg. Wenn eine Gestaltung nicht wirkt, ist ein Tippfehler die wahrscheinlichste Ursache.
+**Merke:** Bei CSS verhält sich der Browser wie bei HTML – er meldet keine Fehler, er lässt weg. Der Editor hier im Buch markiert nur einen Teil davon. Wenn eine Gestaltung nicht wirkt, ist ein Tippfehler die wahrscheinlichste Ursache.
 
 **Der Trick zum Finden:** Öffne die Entwicklerwerkzeuge, wähle das Element aus und sieh unter *Styles* nach. Der Browser zeigt dort verworfene Deklarationen durchgestrichen und mit einem Warnzeichen an.
 

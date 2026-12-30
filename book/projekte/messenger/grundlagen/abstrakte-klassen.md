@@ -146,12 +146,12 @@ In der Klasse Kuehlware hingegen nicht, da diese Klasse selbst abstrakt ist. Das
 
 ## Aufgabe: Warensystem
 
-1. Überführe das obrige Implementationsdiagramm in Java Quelltext. Nutze dazu die Online-IDE. Die Methoden `gibInformation` sollen jeweils die Namen, den Preis und weitere Eigenschaften, z. B. die Getreideart, als zusammengesetzten String zurückgeben. Z. B.: `Backboard-Körner;3,99;Dinkel`.
+1. Überführe das obrige Implementationsdiagramm in Java Quelltext. Nutze dazu den Programmierbereich. Die Methoden `gibInformation` sollen jeweils die Namen, den Preis und weitere Eigenschaften, z. B. die Getreideart, als zusammengesetzten String zurückgeben. Z. B.: `Backboard-Körner;3,99;Dinkel`.
 2. Erstelle in der Klasse Warensystem weitere Objekte und füge sie dem Array `waren` hinzu.
 3. Implementiere die Methode istVoll der Klasse Warensystem. Diese Methode soll ermitteln, ob das Array `waren` voll ist.
 4. Implementiere die Methode gibWert der Klasse Warensystem. Diese Methode soll die Preise aller waren zusammenrechnen und somit den Wert aller Waren ermitteln.
 
-:::onlineide{dock="Java: Aufgabe: Warensystem"}
+:::codebude{id="7de61fdfcc017798ea6c6069f9b0903b60bd69d5ac139b9b8a656cd23a121d52" dock="Java: Aufgabe: Warensystem"}
 
 ```java Warensystem.java
 

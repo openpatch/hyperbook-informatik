@@ -22,9 +22,9 @@ So sah der Spielplan im ersten Jahr aus:
 
 Das lässt sich lesen, sortieren und ausdrucken. Und es geht trotzdem schief.
 
-:::sqlide{db="/datenbanken/klangwiese-roh.sqlite" height="420px" dock="SQL: Eine Tabelle für alles"}
+:::codebude{id="6b670e021e90d48a8b88669da1da50dfa99ec3a87cddde4339922df836282de9" db="/datenbanken/klangwiese-roh.sqlite" height="420px" dock="SQL: Eine Tabelle für alles"}
 
-```mysql Spielplan.sql
+```sql file="Spielplan.sql"
 SELECT * FROM auftrittsliste;
 ```
 
@@ -97,9 +97,9 @@ Ein **Datenbanksystem** ist ein Programm, das Daten verwaltet und dabei mehr lei
 
 Die Sprache, mit der man mit einem relationalen Datenbanksystem redet, heißt **SQL**. Ein Vorgeschmack:
 
-:::sqlide{db="/datenbanken/klangwiese-roh.sqlite" height="450px" dock="SQL: Was ein Datenbanksystem anders macht"}
+:::codebude{id="a970f90b49520b0975c5e1d4fa623cd40d85455a22b8535026077259b810044f" db="/datenbanken/klangwiese-roh.sqlite" height="450px" dock="SQL: Was ein Datenbanksystem anders macht"}
 
-```mysql Erste_Abfrage.sql
+```sql file="Erste_Abfrage.sql"
 SELECT band, buehne, beginn
   FROM auftrittsliste
  WHERE datum = '2026-07-18'
@@ -120,7 +120,7 @@ c) Beschreibe in einem Satz, was die drei Zeilen der Abfrage jeweils tun.
 
 ::::collapsible{title="Tipp: Wo steht die Anzahl?"}
 
-Über der Ergebnistabelle steht eine Angabe wie *1-13/13*. Die letzte Zahl ist die Anzahl der Zeilen im Ergebnis.
+Unter der Ergebnistabelle steht die Anzahl der Zeilen im Ergebnis, zum Beispiel *10 Zeilen*.
 
 ::::
 

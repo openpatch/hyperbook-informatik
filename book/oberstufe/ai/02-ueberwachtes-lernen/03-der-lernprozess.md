@@ -29,7 +29,7 @@ $$\text{Trefferquote} = \frac{\text{richtige Klassifizierungen}}{\text{alle Test
 Bevor du das Programm ausführst: In den Trainingsdaten steht ein ungewöhnlich kleiner Apfel bei (115, 4) — direkt zwischen den Birnen. Der fünfte Testpunkt (116, 4) liegt dicht daneben und ist in Wirklichkeit eine Birne. Wird er richtig klassifiziert? Schreibe deine Vermutung auf.
 :::
 
-:::onlineide{height="720px" speed="1000000" dock="Java: Trefferquote berechnen"}
+:::codebude{id="c8c90487780a188d5d3053fe9cfb3026bd5d924857e1a93bd774f0a7a89b17a9" height="720px" dock="Java: Trefferquote berechnen"}
 
 ```java Main.java
 void main() {
@@ -155,10 +155,6 @@ public class Datenpunkt {
 }
 ```
 
-:::
-
-:::alert{info}
-**Die Ausgabe der Trefferquote sieht anders aus, als du sie auf Papier schreibst.** Die Online-IDE gibt Kommazahlen ohne `.0` aus: Aus 100.0 wird auf dem Bildschirm `100`, aus 80.0 wird `80`. Wenn du also `80 %` liest, obwohl du `80.0 %` erwartet hast, ist alles in Ordnung.
 :::
 
 :::alert{info}

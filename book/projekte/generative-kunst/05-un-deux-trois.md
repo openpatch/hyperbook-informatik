@@ -41,9 +41,11 @@ Die Methode `zeichne` bekommt das passende Feld als Parameter und zieht für
 jede Position einen senkrechten Strich durch die Zelle. Sie muss dafür nicht
 wissen, wie viele Striche es sind – `pPositionen.length` verrät es ihr.
 
-:::onlineide{libraries="scratch" height="640px" speed="1000000" dock="Java: Striche in Zellen"}
+:::codebude{id="46bcef152c8b3627f68a4bc54a6d4cb6df3071bbe136b70cc2a1de4db6ec0237" height="640px" dock="Java: Striche in Zellen"}
 
 ```java Main.java
+import org.openpatch.scratch.Window;
+
 void main() {
    Window fenster = new Window(400, 400);
    fenster.setStage(new UnDeuxTrois());
@@ -51,6 +53,9 @@ void main() {
 ```
 
 ```java UnDeuxTrois.java
+import org.openpatch.scratch.Pen;
+import org.openpatch.scratch.Stage;
+
 public class UnDeuxTrois extends Stage {
 
    private static final int SCHRITT = 20;
@@ -133,9 +138,11 @@ Diesmal stecken die beiden Formeln in eigenen Methoden `drehX` und `drehY`.
 Der Winkel ist schon im Bogenmaß: `Math.random() * 5` ergibt einen Winkel
 zwischen 0 und 5, und 5 im Bogenmaß sind fast eine volle Umdrehung.
 
-:::onlineide{libraries="scratch" height="700px" speed="1000000" dock="Java: Jede Zelle dreht sich"}
+:::codebude{id="9905e6aeef2b19f6f29552de99c5e30f30d52f74b45e2926fae3f25e4f6539d6" height="700px" dock="Java: Jede Zelle dreht sich"}
 
 ```java Main.java
+import org.openpatch.scratch.Window;
+
 void main() {
    Window fenster = new Window(400, 400);
    fenster.setStage(new UnDeuxTrois());
@@ -143,6 +150,9 @@ void main() {
 ```
 
 ```java UnDeuxTrois.java
+import org.openpatch.scratch.Pen;
+import org.openpatch.scratch.Stage;
+
 public class UnDeuxTrois extends Stage {
 
    private static final int SCHRITT = 20;

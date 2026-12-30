@@ -16,7 +16,7 @@ Wie kann das sein? `mautSumme()` steht in `Fahrzeug`, und `Fahrzeug` kennt weder
 
 ## Ein Feld, drei Sorten
 
-:::onlineide{height="720px" speed="1000000" dock="Java: Ein Feld, drei Sorten"}
+:::codebude{id="97178503c62491c19550ff5d9125ac6617ed0f6acf6692ccc7830a97e60ff21c" height="720px" dock="Java: Ein Feld, drei Sorten"}
 
 ```java Main.java
 void main() {
@@ -129,7 +129,7 @@ Der Aufruf `maut()` steht in `Fahrzeug`. Ausgeführt wird trotzdem die Fassung d
 
 Eine Variable hat zwei Typen – und die beiden entscheiden Verschiedenes.
 
-:::onlineide{height="620px" speed="1000000" dock="Java: Statischer und dynamischer Typ"}
+:::codebude{id="4a66c9f23e65a6edd8e8dba4aeff25ebac5df94d57417362b83b15a566a71cc0" height="620px" dock="Java: Statischer und dynamischer Typ"}
 
 ```java Main.java
 void main() {
@@ -360,7 +360,7 @@ d) Jemand ergänzt eine Klasse `Gasmelder extends Alarm` mit `lautstaerke()` = 1
 
 Prüf deine Vorhersage erst danach nach.
 
-:::onlineide{height="700px" speed="1000000" dock="Java: Aufgabe 1: Welche Fassung läuft?"}
+:::codebude{id="a450402bc3bc206e07364d80a4a12c1b47d2765b54b3ff5a6ba1bc1b8931e3fd" height="700px" dock="Java: Aufgabe 1: Welche Fassung läuft?"}
 
 ```java Main.java
 void main() {
@@ -574,11 +574,11 @@ classDiagram
     Form <|-- Kreis
 ```
 
-:::onlineide{height="760px" speed="1000000" dock="Java: Aufgabe 3: Formen"}
+:::codebude{id="0020f27c09bd75aa2cd10bf24c2a20e0071f527fe216d3ef0c65a985d922fd6c" height="760px" dock="Java: Aufgabe 3: Formen"}
 
 ```java Main.java
 void main() {
-    IO.println("Führe die Tests über den Reiter Testrunner aus.");
+    IO.println("Klicke auf Tests starten.");
 }
 ```
 
@@ -651,7 +651,9 @@ public class Kreis extends Form {
 ```
 
 ```java FormenTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class FormenTest {
 
     @Test
@@ -811,7 +813,7 @@ c) Ergänze die Regel: *Überschreiben wird … gebunden, Überladen wird … ge
 d) Beurteile: Warum ist das so gebaut? Was müsste der Übersetzer sonst können?
 :::
 
-:::onlineide{height="620px" speed="1000000" dock="Java: Vertiefung 1: Überschreiben ist nicht Überladen"}
+:::codebude{id="7a5178165cd8ed156a2b75948c26bf27cb770087732e21aeb8e80f949ad68679" height="620px" dock="Java: Vertiefung 1: Überschreiben ist nicht Überladen"}
 
 ```java Main.java
 void main() {
@@ -903,7 +905,7 @@ c) Warum ist dieser Fehler besonders schwer zu finden? Denk daran, wann er auff�
 d) Nenne zwei Regeln, mit denen man ihn vermeidet.
 :::
 
-:::onlineide{height="620px" speed="1000000" dock="Java: Vertiefung 2: Ein Konstruktor, der zu früh fragt"}
+:::codebude{id="275c11411c5ba2b8c17c67bd74cc5481375bff23a5e399cfc49047537f31d0d1" height="620px" dock="Java: Vertiefung 2: Ein Konstruktor, der zu früh fragt"}
 
 ```java Main.java
 void main() {

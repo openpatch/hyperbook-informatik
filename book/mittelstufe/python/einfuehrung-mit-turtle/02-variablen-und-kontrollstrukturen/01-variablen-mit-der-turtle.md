@@ -8,7 +8,7 @@ permaid: turtle-variablen-mit-turtle
 
 Wir beginnen mit einem Beispiel. Es zeichnet zweimal dasselbe Quadrat – aber auf zwei unterschiedliche Arten.
 
-:::pyide{canvas dock="Python: Variablen mit der Turtle"}
+:::codebude{id="bffd415310918f4ced9feeac3cada3d6d0dfd3ca68cbc598bcbfba1f35c8a7b6" dock="Python: Variablen mit der Turtle"}
 
 ```python
 from turtle import *
@@ -86,7 +86,7 @@ b) Modifiziere sie anschließend so, dass zusätzlich **in jeder Ecke ein Punkt*
 
 ![Ein Rechteck mit einem Punkt in jeder Ecke](./01-rechteck-mit-punkten.png)
 
-:::pyide{canvas dock="Python: Aufgabe 2: Ein Rechteck"}
+:::codebude{id="a4303929e604df573dcaed26f3a1c80247804202b80f796c0793f3541c0a44c9" dock="Python: Aufgabe 2: Ein Rechteck"}
 
 ```python
 from turtle import *
@@ -151,7 +151,7 @@ Analysiere den folgenden Programmtext. Erkläre Schritt für Schritt die Befehle
 Sage voraus, was passiert, **bevor** du das Programm ausführst.
 :::
 
-:::pyide{canvas dock="Python: Aufgabe 3: Nicht nur Zahlen"}
+:::codebude{id="86ee80e3effd625a3cabaa381af40c6deebd7b6a036c6f092e870e79888bcd64" dock="Python: Aufgabe 3: Nicht nur Zahlen"}
 
 ```python
 from turtle import *

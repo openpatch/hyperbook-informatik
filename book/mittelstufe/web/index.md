@@ -26,9 +26,9 @@ Gearbeitet wird direkt im Browser – du musst nichts installieren und kannst ni
 ## Wie du mit diesem Lernpfad arbeitest
 
 :::snippet{#merken}
-- **Übungsbereiche** kannst du sofort verändern. Was du tippst, erscheint in der Vorschau – ohne Speichern, ohne Neuladen.
-- **Verändere die Beispiele!** Über den Zurücksetzen-Knopf kommst du zum Ausgangszustand zurück.
-- Der Browser zeigt bei fehlerhaftem :t[HTML]{#html} **keine Fehlermeldung**. Er versucht zu retten, was zu retten ist. Deine Rückmeldung ist deshalb immer die **Vorschau**: Sieht es aus wie gedacht?
+- **Übungsbereiche** kannst du sofort verändern. Drücke einmal auf **Starten**. Danach erscheint alles, was du tippst, sofort in der Vorschau – ohne Speichern, ohne Neuladen.
+- **Verändere die Beispiele!** Über **Zurücksetzen** unter dem Editor kommst du zum Ausgangszustand zurück.
+- Der Browser zeigt bei fehlerhaftem :t[HTML]{#html} **keine Fehlermeldung**. Er versucht zu retten, was zu retten ist. Der Editor hier im Buch hilft dir und unterstreicht viele Fehler. Verlass dich trotzdem zuerst auf die **Vorschau**: Sieht es aus wie gedacht?
 - **Tipps** sind eingeklappt. Öffne sie erst, wenn du wirklich nicht weiterkommst – und immer nur den nächsten.
 - **Lösungen** sind mit einem Passwort geschützt. Alle Passwörter stehen auf der Seite [Lösungspasswörter](/loesungen) – sieh dort erst nach, wenn du die Aufgabe wirklich versucht und die Tipps geöffnet hast.
 - Am Ende jeder Lektion findest du einen **Selbsttest**.

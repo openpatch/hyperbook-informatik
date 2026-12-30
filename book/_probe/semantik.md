@@ -6,7 +6,7 @@ hide: true
 
 # Probe: Laufzeitverhalten per Testrunner
 
-:::onlineide{height="700px" speed="1000000" dock="Java: Probe: Laufzeitverhalten per Testrunner"}
+:::codebude{id="1dbad41eade595abe5f10cfca6bc90f24d1d94f6e300985ca210c46645930a74" height="700px" dock="Java: Probe: Laufzeitverhalten per Testrunner"}
 
 ```java Main.java
 void main() {
@@ -104,7 +104,9 @@ public class Waehler {
 ```
 
 ```java SemantikTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class SemantikTest {
 
     @Test

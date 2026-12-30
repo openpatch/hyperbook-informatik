@@ -46,9 +46,11 @@ ausschlagen, je näher er an der Mitte liegt. Ganz außen ist sein
 Die tatsächliche Höhe ist dann eine Zufallszahl zwischen 0 und dem halben
 Spielraum.
 
-:::onlineide{libraries="scratch" height="600px" speed="1000000" dock="Java: Die Linien als Gitter"}
+:::codebude{id="941e9cafa125ff519e00b87b400861be6d5af75c673c41b82a763dda5466191a" height="600px" dock="Java: Die Linien als Gitter"}
 
 ```java Main.java
+import org.openpatch.scratch.Window;
+
 void main() {
    Window fenster = new Window(400, 400);
    fenster.setStage(new JoyDivision());
@@ -56,6 +58,9 @@ void main() {
 ```
 
 ```java JoyDivision.java
+import org.openpatch.scratch.Pen;
+import org.openpatch.scratch.Stage;
+
 public class JoyDivision extends Stage {
 
    private static final int SCHRITT = 10;
@@ -144,9 +149,11 @@ indem wir jeden Punkt durch den Mittelwert aus ihm und seinen beiden
 Nachbarn ersetzen. Dafür brauchen wir eine Kopie – sonst würde der zweite
 Punkt schon mit dem geänderten ersten rechnen.
 
-:::onlineide{libraries="scratch" height="700px" speed="1000000" dock="Java: Wer hinten liegt, wird verdeckt"}
+:::codebude{id="e6373adb5e041ba6a13b02a386a80bf53ccaa320fe630a0eca11053a57d09a30" height="700px" dock="Java: Wer hinten liegt, wird verdeckt"}
 
 ```java Main.java
+import org.openpatch.scratch.Window;
+
 void main() {
    Window fenster = new Window(400, 400);
    fenster.setStage(new JoyDivision());
@@ -154,6 +161,9 @@ void main() {
 ```
 
 ```java JoyDivision.java
+import org.openpatch.scratch.Pen;
+import org.openpatch.scratch.Stage;
+
 public class JoyDivision extends Stage {
 
    private static final int SCHRITT = 10;

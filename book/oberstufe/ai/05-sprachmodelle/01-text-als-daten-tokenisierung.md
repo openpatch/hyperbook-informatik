@@ -24,7 +24,7 @@ Ein Token kann ein Wort, ein Zeichen oder ein Wortteil sein. Die einfachste Form
 Bevor du das Programm ausführst: Wie viele Tokens hat der Text „Der Apfel ist süß und rot"? Zähle die Wörter.
 :::
 
-:::onlineide{height="500px" speed="1000000" dock="Java: Ein einfacher Tokenizer"}
+:::codebude{id="86ef3a4e16ff0aaddae393741ec2bad27ed1ee232e1694dd9aca609f706a3132" height="500px" dock="Java: Ein einfacher Tokenizer"}
 
 ```java Main.java
 void main() {

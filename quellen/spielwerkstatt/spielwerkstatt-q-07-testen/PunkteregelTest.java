@@ -1,7 +1,9 @@
-/// Tests für die Punkteregel. Starte sie in der Online-IDE über den Reiter Testrunner.
-/// In Studio: Ausführen > Verhaltenstests ausführen. Die Quelldatei bleibt unverändert.
-/// Andere Java-IDEs: JUnit 5 hinzufügen, Klassen-@Test entfernen und JUnit-Imports ergänzen.
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
+/// Tests für die Punkteregel. Im Buch startest du sie mit „Tests starten“.
+/// In Studio: Ausführen > Verhaltenstests ausführen.
+/// Andere Java-IDEs: JUnit 5 hinzufügen.
 class PunkteregelTest {
 
    @Test

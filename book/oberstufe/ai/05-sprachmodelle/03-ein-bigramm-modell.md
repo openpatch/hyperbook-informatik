@@ -20,7 +20,7 @@ Jetzt baust du ein Bigramm-Modell in Java. Es trainiert auf einem kleinen Korpus
 Bevor du das Programm ausführst: Lies den Korpus im Programm unten. Welche Wörter kommen nach „die"? Welches ist am häufigsten? Schreibe deine Vermutung auf.
 :::
 
-:::onlineide{height="780px" speed="1000000" dock="Java: Die Idee"}
+:::codebude{id="22b0e593bdff4656689bc1036593832f46f1d7381a090860a04d51250075f323" height="780px" dock="Java: Die Idee"}
 
 ```java Main.java
 void main() {
@@ -36,6 +36,8 @@ void main() {
 ```
 
 ```java BigrammModell.java
+import java.util.Random;
+
 public class BigrammModell {
     private String[] tokens;
     private int[][] haeufigkeit;
@@ -98,7 +100,7 @@ public class BigrammModell {
             if (summe == 0) { break; }
 
             // Zufällige Auswahl nach Wahrscheinlichkeit
-            int zufall = Random.randint(1, summe);
+            int zufall = new Random().nextInt(1, summe + 1);
             int kumuliert = 0;
             int gewaehlt = 0;
             for (int j = 0; j < vocabSize; j++) {

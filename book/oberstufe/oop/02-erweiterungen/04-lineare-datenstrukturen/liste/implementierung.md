@@ -37,10 +37,10 @@ Halte dich an die [Dokumentation](./dokumentation): next rückt nur weiter, wenn
 :::
 
 :::alert{info}
-Da in der Online-IDE bereits eine Klasse List existiert, benennen wir die Klasse in NRWList um.
+Eine Klasse `List` gibt es schon in der NRW-Bibliothek. Damit wir die beiden nicht verwechseln, nennen wir unsere Klasse `NRWList`.
 :::
 
-:::onlineide{dock="Java: Aufgaben"}
+:::codebude{id="902e6ae57ac12f32f7b8150d8fb272fe0ee2967abd57c7ced89368c254776ce2" dock="Java: Aufgaben"}
 ```java Main.java
 void main() {
     NRWList meineListe = new NRWList();
@@ -185,7 +185,7 @@ Danach hängst du den Verweis von vorgaenger um – und beachtest, dass last neu
 
 ::::protect{password="java-q-4-l-1" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft."}
 
-:::onlineide{dock="Java: Aufgaben (2)"}
+:::codebude{id="ca2a83fc347906c659b79fbd642cdba147a36b930b86d29311b4436ade02cf00" dock="Java: Aufgaben (2)"}
 
 ```java Main.java
 void main() {

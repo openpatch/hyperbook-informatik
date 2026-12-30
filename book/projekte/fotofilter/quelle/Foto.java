@@ -1,3 +1,5 @@
+import org.openpatch.scratch.Pixels;
+
 public class Foto {
 
     private static final String DATEINAME = "fotofilter.png";
@@ -6,20 +8,16 @@ public class Foto {
 
     /** Laedt das Foto und liest seine Bildpunkte in ein Gitter ein. */
     public Foto() {
-        Bitmap bild = new Bitmap(DATEINAME);
-        int hoehe = bild.getResolutionY();
-        int breite = bild.getResolutionX();
+        Pixels bild = Pixels.of(DATEINAME);
+        int hoehe = bild.getHeight();
+        int breite = bild.getWidth();
         farben = new int[hoehe][breite];
 
         for (int zeile = 0; zeile < hoehe; zeile++) {
             for (int spalte = 0; spalte < breite; spalte++) {
-                farben[zeile][spalte] = bild.getColorAsInt(spalte, zeile);
+                farben[zeile][spalte] = bild.getArgb(spalte, zeile);
             }
         }
-
-        // Das Bitmap wird nur zum Einlesen gebraucht. Angezeigt werden spaeter
-        // die Gitter, die die Filter aus seinen Bildpunkten berechnen.
-        bild.destroy();
     }
 
     /** Die Breite des Fotos in Bildpunkten. */

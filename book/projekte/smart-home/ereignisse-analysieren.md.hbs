@@ -18,12 +18,12 @@ Im Übungsbereich liegt das Projekt vollständig: die Klasse `Event` mit ihren d
 Die vier Methoden von `SmartHome` sind noch **leer** – die füllst du in den Aufgaben.
 
 :::alert{info}
-Du kannst hier im Browser arbeiten **oder** dir das Projekt herunterladen und in deinem eigenen Editor öffnen – du brauchst dafür ein **JDK 25**. Der Quelltext ist in beiden Fällen derselbe: Die Dateien unten werden beim Bauen des Buches aus dem Archiv gelesen.
+Du kannst hier im Browser arbeiten **oder** dir das Projekt herunterladen und in deinem eigenen Editor öffnen – du brauchst dafür ein **JDK 25**. Der Quelltext ist in beiden Fällen derselbe. Nur `LocalDateTime` ist hier ein einfacher Nachbau, weil die Klasse im Browser noch nicht vollständig ist. Auf dem Rechner gehört `import java.time.LocalDateTime;` an den Anfang jeder Datei, die sie benutzt.
 
 ::archive[Projekt: Ereignisse]{name="smart-home-ereignisse"}
 :::
 
-:::onlineide{height="720px" speed="1000000" dock="Java: Der Ausgangspunkt"}
+:::codebude{id="smart-home-ereignisse" height="720px" dock="Java: Der Ausgangspunkt"}
 
 ```java Main.java
 void main() {
@@ -61,6 +61,32 @@ void main() {
 
 ```java SmartHome.java
 {{{rfile "/archives/smart-home-ereignisse/SmartHome.java" "reg:^import "}}}
+```
+
+```java LocalDateTime.java hidden
+/**
+ * Vereinfachter Nachbau von java.time.LocalDateTime für den Browser.
+ */
+public class LocalDateTime {
+
+    private String text;
+
+    private LocalDateTime(String pText) {
+        text = pText;
+    }
+
+    public static LocalDateTime of(int pJahr, int pMonat, int pTag, int pStunde, int pMinute, int pSekunde) {
+        String t = String.format("%04d-%02d-%02dT%02d:%02d", pJahr, pMonat, pTag, pStunde, pMinute);
+        if (pSekunde > 0) {
+            t = t + String.format(":%02d", pSekunde);
+        }
+        return new LocalDateTime(t);
+    }
+
+    public String toString() {
+        return text;
+    }
+}
 ```
 :::
 

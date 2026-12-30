@@ -163,7 +163,7 @@ Was passiert, wenn du **alle** Spieler aus der Reihe auf einen Stapel legst und 
 
 `Main` spielt genau die Lage aus b) durch und gibt nach jedem Aufruf alles aus. Vollständig stimmt die Ausgabe erst, wenn `mischeNach` und `kehreUm` fertig sind. Die Tests prüfen diese beiden Methoden.
 
-:::onlineide{libraries="nrw" height="640px" speed="1000000" id="knobel-kartenspiel" dock="Java: Kartenspiel"}
+:::codebude{id="knobel-kartenspiel" height="640px" dock="Java: Kartenspiel"}
 
 ```java Main.java
 void main() {
@@ -196,6 +196,10 @@ void main() {
 ```
 
 ```java Spiel.java
+import nrw.List;
+import nrw.Queue;
+import nrw.Stack;
+
 public class Spiel {
 
     private Queue<Spieler> reihe;
@@ -281,7 +285,9 @@ public class Spiel {
 ```
 
 ```java SpielTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class SpielTest {
 
     Spiel mitSpielern(String[] pNamen) {
@@ -341,6 +347,8 @@ class SpielTest {
 ```
 
 ```java Spieler.java hidden
+import nrw.List;
+
 public class Spieler {
 
     private String name;
@@ -383,6 +391,10 @@ public class Karte {
 ```
 
 ```java Anzeige.java hidden
+import nrw.List;
+import nrw.Queue;
+import nrw.Stack;
+
 public class Anzeige {
 
     /** Liest die Namen aus und stellt die Schlange danach wieder her. */

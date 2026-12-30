@@ -32,7 +32,7 @@ Beim k-NN bedeutet **k = 1** Überanpassung: Jeder Testpunkt wird nach einem ein
 Bevor du das Programm ausführst: Bei k = 1 ist jeder Trainingspunkt sein eigener nächster Nachbar — seine Distanz zu sich selbst ist 0. Was bedeutet das für die Trefferquote **auf den Trainingsdaten**? Überlege, bevor du weiterliest.
 :::
 
-:::onlineide{height="600px" speed="1000000" dock="Java: Überanpassung beim k-NN"}
+:::codebude{id="3fed28bb3ac4840b96354d6e86ad6d63be16043c1d0497b380c6eccdc9673d61" height="600px" dock="Java: Überanpassung beim k-NN"}
 
 ```java Main.java
 void main() {

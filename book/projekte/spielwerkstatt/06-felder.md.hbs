@@ -18,7 +18,7 @@ Im Kapitel [Felder](../../oberstufe/oop/01-grundlagen/05-felder) hast du gelernt
 **Die Leitfrage für dein Spiel:** Wo hast du viele Dinge derselben Art, die du einzeln anlegst? Und wo möchtest du über alle diese Dinge hinweg etwas zählen, suchen oder summieren?
 :::
 
-Die **MVPs** sind kleine, eigenständig lauffähige Beispiele. Starte ein Beispiel mit ▶ und klicke für die Tastensteuerung in seine Ausgabe. Im Reiter `Beispiel.java` steht die jeweilige Idee. Falls ein Reiter `Baukasten.java` dabei ist, enthält er vorbereitete Hilfen für Figuren, Texte und Steuerung. Probiere zuerst die angegebene Änderung aus und übertrage dann die Idee in [deine Werkstatt](./00-werkstatt).
+Die **MVPs** sind kleine, eigenständig lauffähige Beispiele. Klicke auf **Starten** und für die Tastensteuerung einmal in die Ausgabe. In `Beispiel.java` steht die jeweilige Idee. Liegt unter **Dateien** (Ordnersymbol) auch `Baukasten.java`, enthält sie vorbereitete Hilfen für Figuren, Texte und Steuerung. Probiere zuerst die angegebene Änderung aus und übertrage dann die Idee in [deine Werkstatt](./00-werkstatt).
 
 ## Mechaniken
 
@@ -60,13 +60,20 @@ Aufwand: ★★☆
 
 **MVP zum Ausprobieren:** Versetze ein # oder ein M im Plan und starte neu.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-06-plan" dock="Java: Die Welt als Plan"}
+::::codebude{id="spielwerkstatt-mvp-06-plan" assets="assets" height="560px" dock="Java: Die Welt als Plan"}
 
 ```java Beispiel.java
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/06-plan.java"}}}
 ```
 
 ```java Baukasten.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/Baukasten.java"}}}
 ```
 
@@ -90,13 +97,21 @@ Aufwand: ★★★
 
 **MVP zum Ausprobieren:** Drücke rechts oder links, um den anderen Raum aus seinem Plan aufzubauen.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-06-raeume" dock="Java: Mehrere Räume"}
+::::codebude{id="spielwerkstatt-mvp-06-raeume" assets="assets" height="560px" dock="Java: Mehrere Räume"}
 
 ```java Beispiel.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/06-raeume.java"}}}
 ```
 
 ```java Baukasten.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/Baukasten.java"}}}
 ```
 
@@ -124,13 +139,22 @@ Aufwand: ★★☆
 
 **MVP zum Ausprobieren:** Laufe mit den Pfeiltasten nach rechts. Beobachte auch die Textzeile.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-06-kamera" dock="Java: Eine Welt größer als der Bildschirm"}
+::::codebude{id="spielwerkstatt-mvp-06-kamera" assets="assets" height="560px" dock="Java: Eine Welt größer als der Bildschirm"}
 
 ```java Beispiel.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/06-kamera.java"}}}
 ```
 
 ```java Baukasten.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/Baukasten.java"}}}
 ```
 
@@ -162,13 +186,22 @@ Aufwand: ★☆☆
 
 **MVP zum Ausprobieren:** Starte mehrfach oder drücke Leertaste für einen neuen zufälligen Spruch.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-06-sprueche" dock="Java: Ein Händler mit Sprüchen"}
+::::codebude{id="spielwerkstatt-mvp-06-sprueche" assets="assets" height="560px" dock="Java: Ein Händler mit Sprüchen"}
 
 ```java Beispiel.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/06-sprueche.java"}}}
 ```
 
 ```java Baukasten.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/Baukasten.java"}}}
 ```
 
@@ -190,13 +223,22 @@ Aufwand: ★☆☆
 
 **MVP zum Ausprobieren:** Drücke viermal Leertaste. Nach drei Münzen wird nicht mehr ins Feld gegriffen.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-06-werte" dock="Java: Münzen mit verschiedenen Werten"}
+::::codebude{id="spielwerkstatt-mvp-06-werte" assets="assets" height="560px" dock="Java: Münzen mit verschiedenen Werten"}
 
 ```java Beispiel.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Text;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/06-werte.java"}}}
 ```
 
 ```java Baukasten.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/Baukasten.java"}}}
 ```
 
@@ -218,13 +260,20 @@ Aufwand: ★☆☆
 
 **MVP zum Ausprobieren:** Ändere xs[2] und ys[2], indem du die dritten Werte im Code austauschst.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-06-koordinaten" dock="Java: Wege aus parallelen Feldern"}
+::::codebude{id="spielwerkstatt-mvp-06-koordinaten" assets="assets" height="560px" dock="Java: Wege aus parallelen Feldern"}
 
 ```java Beispiel.java
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/06-koordinaten.java"}}}
 ```
 
 ```java Baukasten.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/Baukasten.java"}}}
 ```
 
@@ -246,13 +295,22 @@ Aufwand: ★★★
 
 **MVP zum Ausprobieren:** Drücke dreimal Leertaste mit verschieden langen Pausen.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-06-statistik" dock="Java: Statistik nach dem Spiel"}
+::::codebude{id="spielwerkstatt-mvp-06-statistik" assets="assets" height="560px" dock="Java: Statistik nach dem Spiel"}
 
 ```java Beispiel.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Text;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/06-statistik.java"}}}
 ```
 
 ```java Baukasten.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/Baukasten.java"}}}
 ```
 
@@ -274,6 +332,6 @@ Wo legst du in deinem Code noch viele Dinge einzeln an? Bäume, Gegner, Schilder
 
 Im Checkpoint nach diesem Kapitel entsteht die ganze Welt aus einem Plan: Steine, Pflanzen, Münzen und der Startplatz. Wie du ihn lädst, steht auf der [Startseite der Werkstatt](./#checkpoints).
 
-:download[Checkpoint: Felder (Online-IDE)]{src="./checkpoints/spielwerkstatt-ef-05-felder.json"}
+:download[Checkpoint: Felder]{src="./checkpoints/spielwerkstatt-ef-05-felder.zip"}
 
 Weiterbauen kannst du in [deiner Werkstatt](./00-werkstatt).

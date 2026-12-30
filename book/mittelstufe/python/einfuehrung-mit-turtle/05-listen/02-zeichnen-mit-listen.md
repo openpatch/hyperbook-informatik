@@ -28,7 +28,7 @@ Zeichne mithilfe einer Schleife Punkte mit den entsprechenden Durchmessern neben
 - Halte **Ziel** gedrückt, um das ganze Zielbild auf einmal zu sehen.
 :::
 
-:::pyide{canvas compare pass=95 height="600px" dock="Python: Aufgabe 1: Punkte aus einer Liste"}
+:::codebude{id="22ad3dc9ed05aab2f8786ff00b9b0941e41f9cbb4ab98ffca7a7ae287d01c235" compare pass="95" height="600px" dock="Python: Aufgabe 1: Punkte aus einer Liste"}
 
 ```python
 from turtle import *
@@ -109,7 +109,7 @@ a) Finde die Liste `hoehen`, aus der das Zielbild entstanden ist. Ändere dafür
 b) Woran erkennst du am Zielbild, wie viele Elemente die Liste hat?
 :::
 
-:::pyide{canvas compare pass=95 height="600px" dock="Python: Aufgabe 2: Die Liste hinter dem Bild"}
+:::codebude{id="91082e91a74a54a419241281e11664cb3aeaaa30b8b5e9a7ae4aad5c0162f61c" compare pass="95" height="600px" dock="Python: Aufgabe 2: Die Liste hinter dem Bild"}
 
 ```python
 from turtle import *
@@ -196,7 +196,7 @@ farben = ["red", "green", "red", "blue", "magenta"]
 Zeichne mithilfe dieser Liste verschiedenfarbige Punkte wie im Zielbild. Jeder Punkt hat den Durchmesser 40, die Mittelpunkte liegen 80 Pixel auseinander.
 :::
 
-:::pyide{canvas compare pass=95 height="600px" dock="Python: Aufgabe 3: Texte in Listen"}
+:::codebude{id="31c9b587a4ff4899fde655b0741c01d673826f2d37c650dbdbca4cbccd78924a" compare pass="95" height="600px" dock="Python: Aufgabe 3: Texte in Listen"}
 
 ```python
 from turtle import *

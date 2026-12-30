@@ -36,9 +36,9 @@ Alle drei Versuche scheitern an derselben Stelle: Eine viele-zu-viele-Beziehung 
 
 ## Die Lösung: eine eigene Tabelle
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="420px" dock="SQL: Die Lösung: eine eigene Tabelle"}
+:::codebude{id="287dc5ec6e79d475e101283cb692500f01eb158624efbe8007ad0060f1cf4bca" db="/datenbanken/klangwiese.sqlite" height="420px" dock="SQL: Die Lösung: eine eigene Tabelle"}
 
-```mysql Zuordnung.sql
+```sql file="Zuordnung.sql"
 SELECT * FROM band_genre ORDER BY band_id, genre_id;
 ```
 
@@ -52,9 +52,9 @@ Jede Zeile bedeutet: „Dieses Paar gehört zusammen."
 
 Eine Zeile `(1, 2)` in `band_genre` heißt also: Die Band mit `band_id = 1` gehört zum Genre mit `genre_id = 2`. Um daraus Namen zu machen, braucht man **beide** Verbunde:
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="530px" dock="SQL: Die Lösung: eine eigene Tabelle (2)"}
+:::codebude{id="52f56ef1634f992044017e6f0af2143d044be3a3ef68f51ca8cf9a5499c53cdf" db="/datenbanken/klangwiese.sqlite" height="530px" dock="SQL: Die Lösung: eine eigene Tabelle (2)"}
 
-```mysql Genres.sql
+```sql file="Genres.sql"
 SELECT b.name AS band, g.name AS genre
   FROM band AS b
   JOIN band_genre AS bg ON b.band_id = bg.band_id
@@ -118,9 +118,9 @@ SELECT b.name AS band, b.gruendungsjahr
 
 Sieh dir `mitgliedschaft` an:
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="530px" dock="SQL: Eine Zuordnungstabelle mit eigenen Attributen"}
+:::codebude{id="c3b7956f98c421c882481bb3f6cea48986872c31ec5d973a1597d937dd2f3e4b" db="/datenbanken/klangwiese.sqlite" height="530px" dock="SQL: Eine Zuordnungstabelle mit eigenen Attributen"}
 
-```mysql Mitglieder.sql
+```sql file="Mitglieder.sql"
 SELECT p.vorname, p.nachname, b.name AS band, m.instrument, m.seit
   FROM mitgliedschaft AS m
   JOIN person AS p ON p.person_id = m.person_id
@@ -142,9 +142,9 @@ Prüfe an der Datenbank nach: Findest du eine Person, die in zwei Bands verschie
 
 ## Aufgaben
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Aufgaben"}
+:::codebude{id="datenbanken-mehrere-tabellen-02-viele-zu-viele-4" db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Aufgaben"}
 
-```mysql Uebung.sql
+```sql file="Uebung.sql"
 -- UNGEPRUEFT: Platz für deine Lösungen.
 -- a)
 

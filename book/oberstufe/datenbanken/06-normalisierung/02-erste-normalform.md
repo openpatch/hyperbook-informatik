@@ -22,9 +22,9 @@ Verstöße sind:
 
 ## Der Verstoß in der Auftrittsliste
 
-:::sqlide{db="/datenbanken/klangwiese-roh.sqlite" height="420px" dock="SQL: Der Verstoß in der Auftrittsliste"}
+:::codebude{id="b90e3a77f68ca0666384dd090a9bb9ff1155849846af9d2f55eab7fa81a6ae9a" db="/datenbanken/klangwiese-roh.sqlite" height="420px" dock="SQL: Der Verstoß in der Auftrittsliste"}
 
-```mysql Verstoss.sql
+```sql file="Verstoss.sql"
 SELECT band, genres FROM auftrittsliste ORDER BY band;
 ```
 
@@ -32,9 +32,9 @@ SELECT band, genres FROM auftrittsliste ORDER BY band;
 
 In `genres` steht bei vielen Bands mehr als ein Wert. Was daran praktisch stört, merkt man beim Abfragen:
 
-:::sqlide{db="/datenbanken/klangwiese-roh.sqlite" height="530px" dock="SQL: Der Verstoß in der Auftrittsliste (2)"}
+:::codebude{id="098a5390309f677691c94d030d3a0853a31ba97a5b4fe92c511f4c6df6bad746" db="/datenbanken/klangwiese-roh.sqlite" height="530px" dock="SQL: Der Verstoß in der Auftrittsliste (2)"}
 
-```mysql Probleme.sql
+```sql file="Probleme.sql"
 -- Versuch: alle Indie-Bands finden
 SELECT DISTINCT band, genres FROM auftrittsliste WHERE genres LIKE '%Indie%';
 
@@ -121,9 +121,9 @@ Zähle für jeden Auftritt, wie viele Genres seine Band hat, und summiere.
 
 ::::
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="450px" dock="SQL: Die Überführung"}
+:::codebude{id="a00e6334fbea89f4b96a06bd490815757e94a5d712ca57aba54ad2c592db39d0" db="/datenbanken/klangwiese.sqlite" height="450px" dock="SQL: Die Überführung"}
 
-```mysql Nachzaehlen.sql
+```sql file="Nachzaehlen.sql"
 -- Zaehlt, wie viele Zeilen die Auftrittsliste in 1NF haette
 SELECT COUNT(*) AS zeilen_in_1nf
   FROM auftritt AS a

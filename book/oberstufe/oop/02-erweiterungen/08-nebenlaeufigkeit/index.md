@@ -38,7 +38,7 @@ Ein **Thread** ist ein Ausführungsstrang innerhalb eines Programms. Mehrere Thr
 
 ## Zwei Threads
 
-:::onlineide{height="600px" speed="1000000" dock="Java: Zwei Threads"}
+:::codebude{id="java-q-08-zwei-threads" height="600px" dock="Java: Zwei Threads"}
 
 ```java Main.java
 void main() {
@@ -73,6 +73,21 @@ public class Zaehler implements Runnable {
     public void run() {
         for (int i = 1; i <= bis; i++) {
             IO.println(name + ": " + i);
+            Pause.fuer((int) (Math.random() * 20));
+        }
+    }
+}
+```
+
+```java Pause.java hidden
+/** Lässt den aktuellen Thread kurz warten. */
+public class Pause {
+
+    public static void fuer(int pMillisekunden) {
+        try {
+            Thread.sleep(pMillisekunden);
+        } catch (InterruptedException e) {
+            Thread.currentThread().interrupt();
         }
     }
 }
@@ -96,6 +111,10 @@ Fehler in nebenläufigen Programmen zeigen sich oft erst nach Tagen – und lass
 
 ::::
 
+:::alert{info}
+**Pausen im Beispiel.** Im Browser wechselt Java nur dann zu einem anderen Thread, wenn der laufende Thread wartet oder fertig ist. Damit du das Verzahnen siehst, wartet ein `Zaehler` nach jeder Zahl zufällig lange: `Pause.fuer(...)` ruft dafür `Thread.sleep(...)` auf. Auf deinem Rechner kann der Wechsel **jederzeit** passieren, auch ohne Pause.
+:::
+
 :::snippet{#merken}
 Der Ablauf in Java:
 
@@ -109,19 +128,19 @@ Ein häufiger Anfängerfehler: `run()` direkt aufzurufen statt `start()`. Dann l
 ## Das Kernproblem: gemeinsame Daten
 
 :::snippet{#aufgabe}
-Zwei Threads erhöhen dieselbe Zählvariable je 10 000 Mal. Am Ende sollten 20 000 dastehen.
+Zwei Threads erhöhen dieselbe Zählvariable je 50 Mal. Am Ende sollten 100 dastehen.
 
 Sage voraus, was herauskommt. Führe das Programm dann **mehrmals** aus.
 :::
 
-:::onlineide{height="640px" speed="1000000" dock="Java: Das Kernproblem: gemeinsame Daten"}
+:::codebude{id="java-q-08-wettlauf" height="640px" dock="Java: Das Kernproblem: gemeinsame Daten"}
 
 ```java Main.java
 void main() {
     Konto k = new Konto();
 
-    Einzahler a = new Einzahler(k, 10000);
-    Einzahler b = new Einzahler(k, 10000);
+    Einzahler a = new Einzahler(k, 50);
+    Einzahler b = new Einzahler(k, 50);
 
     Thread t1 = new Thread(a);
     Thread t2 = new Thread(b);
@@ -129,9 +148,11 @@ void main() {
     t1.start();
     t2.start();
 
-    Thread.sleep(2000);
+    while (t1.isAlive() || t2.isAlive()) {
+        Pause.fuer(10);
+    }
 
-    IO.println("Erwartet: 20000");
+    IO.println("Erwartet: 100");
     IO.println("Tatsächlich: " + k.getStand());
 }
 ```
@@ -145,9 +166,11 @@ public class Konto {
         stand = 0;
     }
 
-    /** Erhöht den Stand um eins. */
+    /** Erhöht den Stand um eins: lesen, rechnen, zurückschreiben. */
     public void zahleEin() {
-        stand = stand + 1;
+        int neu = stand + 1;
+        Pause.vielleicht();
+        stand = neu;
     }
 
     public int getStand() {
@@ -170,6 +193,28 @@ public class Einzahler implements Runnable {
     public void run() {
         for (int i = 0; i < anzahl; i++) {
             konto.zahleEin();
+            Pause.vielleicht();
+        }
+    }
+}
+```
+
+```java Pause.java hidden
+/** Lässt den aktuellen Thread kurz warten. */
+public class Pause {
+
+    public static void fuer(int pMillisekunden) {
+        try {
+            Thread.sleep(pMillisekunden);
+        } catch (InterruptedException e) {
+            Thread.currentThread().interrupt();
+        }
+    }
+
+    /** Wartet mal kurz, mal gar nicht. */
+    public static void vielleicht() {
+        if (Math.random() < 0.5) {
+            fuer(1);
         }
     }
 }
@@ -179,15 +224,15 @@ public class Einzahler implements Runnable {
 
 ::::collapsible{title="Auflösung"}
 
-Häufig kommt weniger als 20 000 heraus – und bei jedem Lauf etwas anderes.
+Es kommt deutlich weniger als 100 heraus – und bei jedem Lauf etwas anderes.
 
-Der Grund steckt in einer einzigen Zeile: `stand = stand + 1;`
-
-Das sieht aus wie ein Schritt, sind aber **drei**:
+Der Grund steckt in der Methode `zahleEin`. Sie erledigt nacheinander **drei** Schritte:
 
 1. den aktuellen Wert von `stand` lesen,
 2. eins dazuzählen,
 3. das Ergebnis zurückschreiben.
+
+Im Beispiel stehen die Schritte auf mehreren Zeilen, und dazwischen liegt mal eine kleine Pause und mal keine (`Pause.vielleicht()`), damit der Fehler im Browser sichtbar wird. Die kurze Fassung `stand = stand + 1;` rettet dich aber nicht: Sie sieht aus wie ein Schritt, besteht jedoch aus denselben drei. Auf deinem Rechner geht auch damit ab und zu eine Einzahlung verloren – nur seltener, und das macht den Fehler tückischer.
 
 Passiert nun Folgendes:
 
@@ -228,21 +273,23 @@ Der Abschnitt, in dem auf gemeinsame Daten zugegriffen wird, heißt **kritischer
 
 ## Die Lösung
 
-:::onlineide{height="620px" speed="1000000" dock="Java: Die Lösung"}
+:::codebude{id="java-q-08-schloss" height="620px" dock="Java: Die Lösung"}
 
 ```java Main.java
 void main() {
     Konto k = new Konto();
 
-    Thread t1 = new Thread(new Einzahler(k, 10000));
-    Thread t2 = new Thread(new Einzahler(k, 10000));
+    Thread t1 = new Thread(new Einzahler(k, 50));
+    Thread t2 = new Thread(new Einzahler(k, 50));
 
     t1.start();
     t2.start();
 
-    Thread.sleep(3000);
+    while (t1.isAlive() || t2.isAlive()) {
+        Pause.fuer(10);
+    }
 
-    IO.println("Erwartet: 20000");
+    IO.println("Erwartet: 100");
     IO.println("Tatsächlich: " + k.getStand());
 }
 ```
@@ -264,7 +311,9 @@ public class Konto {
      */
     public void zahleEin() {
         schloss.acquire();
-        stand = stand + 1;
+        int neu = stand + 1;
+        Pause.vielleicht();
+        stand = neu;
         schloss.release();
     }
 
@@ -288,7 +337,63 @@ public class Einzahler implements Runnable {
     public void run() {
         for (int i = 0; i < anzahl; i++) {
             konto.zahleEin();
+            Pause.vielleicht();
         }
+    }
+}
+```
+
+```java Pause.java hidden
+/** Lässt den aktuellen Thread kurz warten. */
+public class Pause {
+
+    public static void fuer(int pMillisekunden) {
+        try {
+            Thread.sleep(pMillisekunden);
+        } catch (InterruptedException e) {
+            Thread.currentThread().interrupt();
+        }
+    }
+
+    /** Wartet mal kurz, mal gar nicht. */
+    public static void vielleicht() {
+        if (Math.random() < 0.5) {
+            fuer(1);
+        }
+    }
+}
+```
+
+```java Semaphore.java hidden
+/**
+ * Vereinfachter Nachbau von java.util.concurrent.Semaphore.
+ */
+public class Semaphore {
+
+    private int frei;
+
+    public Semaphore(int pFrei) {
+        frei = pFrei;
+    }
+
+    /** Wartet, bis ein Platz frei ist, und belegt ihn. */
+    public void acquire() {
+        while (!nimm()) {
+            Pause.fuer(1);
+        }
+    }
+
+    /** Gibt den Platz wieder frei. */
+    public synchronized void release() {
+        frei = frei + 1;
+    }
+
+    private synchronized boolean nimm() {
+        if (frei == 0) {
+            return false;
+        }
+        frei = frei - 1;
+        return true;
     }
 }
 ```
@@ -302,6 +407,8 @@ Ein **Semaphor** ist ein Zähler mit zwei Operationen:
 - `release()` – „ich bin fertig“. Ein wartender Thread darf hinein.
 
 `new Semaphore(1)` erlaubt genau **einen** Thread gleichzeitig. Solche Semaphore heißen auch **Schloss** oder *mutex*.
+
+In Java gibt es die Klasse fertig: `import java.util.concurrent.Semaphore;`. Im Browser fehlt sie, deshalb liegt dem Beispiel ein einfacher Nachbau mit denselben Methoden bei. Beim Original musst du bei `acquire()` zusätzlich eine `InterruptedException` behandeln.
 
 Wichtig ist die Regel: **Was zwischen `acquire` und `release` steht, sollte so kurz wie möglich sein.** Je länger der kritische Abschnitt, desto mehr Zeit verbringen die anderen Threads mit Warten – und desto weniger bringt die Nebenläufigkeit.
 :::
@@ -322,7 +429,7 @@ a) Die gesicherte Fassung ist deutlich **langsamer**. Jedes `acquire` und `relea
 
 Das ist der Grundkonflikt der Nebenläufigkeit: **Korrektheit kostet Geschwindigkeit.** Wer alles absichert, ist am Ende langsamer als ein sequenzielles Programm.
 
-b) Das Ergebnis wäre korrekt – aber die Threads liefen faktisch nacheinander. Der zweite wartete, bis der erste seine 10 000 Durchläufe fertig hat. Man hätte den ganzen Aufwand betrieben, ohne etwas zu gewinnen.
+b) Das Ergebnis wäre korrekt – aber die Threads liefen faktisch nacheinander. Der zweite wartete, bis der erste seine 50 Durchläufe fertig hat. Man hätte den ganzen Aufwand betrieben, ohne etwas zu gewinnen.
 
 c) Ein **Verklemmung** (englisch *deadlock*): Thread 1 hält Schloss A und wartet auf B, Thread 2 hält B und wartet auf A. Beide warten für immer.
 

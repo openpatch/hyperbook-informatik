@@ -32,9 +32,11 @@ von A nach B braucht man davon gleich vier Anweisungen. Weil wir in diesem
 Projekt Tausende Linien ziehen, packen wir die vier in eine Methode `linie` –
 die wirst du auf jeder Seite wiedersehen.
 
-:::onlineide{libraries="scratch" height="500px" speed="1000000" dock="Java: Eine Linie"}
+:::codebude{id="4d4e70619ee66596b55d56e607203253eb5eb01f1d36907d61e62e7fd7b97000" height="500px" dock="Java: Eine Linie"}
 
 ```java Main.java
+import org.openpatch.scratch.Window;
+
 void main() {
    Window fenster = new Window(400, 400);
    fenster.setStage(new TiledLines());
@@ -42,6 +44,9 @@ void main() {
 ```
 
 ```java TiledLines.java
+import org.openpatch.scratch.Pen;
+import org.openpatch.scratch.Stage;
+
 public class TiledLines extends Stage {
 
    private Pen stift;
@@ -102,9 +107,11 @@ flowchart LR
 Damit die ganze Leinwand voll wird, laufen zwei geschachtelte Schleifen über
 alle Zellen: die äußere von links nach rechts, die innere von unten nach oben.
 
-:::onlineide{libraries="scratch" height="560px" speed="1000000" dock="Java: Der Zufall entscheidet"}
+:::codebude{id="ca548abfa0063b3a0addc9ab05e75f40fff035188885b3b3983afed35b2ad79a" height="560px" dock="Java: Der Zufall entscheidet"}
 
 ```java Main.java
+import org.openpatch.scratch.Window;
+
 void main() {
    Window fenster = new Window(400, 400);
    fenster.setStage(new TiledLines());
@@ -112,6 +119,9 @@ void main() {
 ```
 
 ```java TiledLines.java
+import org.openpatch.scratch.Pen;
+import org.openpatch.scratch.Stage;
+
 public class TiledLines extends Stage {
 
    private static final int SCHRITT = 20;

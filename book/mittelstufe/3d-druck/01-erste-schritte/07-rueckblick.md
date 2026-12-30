@@ -101,7 +101,7 @@ Damit er zur Seite zeigt, drehst du ihn mit `rotate([90, 0, 0])`.
 
 ::::
 
-:::openscad{height="500px" dock="OpenSCAD: Gemischte Aufgaben"}
+:::codebude{id="269076d78bd5e93ad14a3b4e4d92470cba4160626e98389c93a664e3d731a200" height="500px" dock="OpenSCAD: Gemischte Aufgaben"}
 
 ```scad
 // Dein Schneemann:

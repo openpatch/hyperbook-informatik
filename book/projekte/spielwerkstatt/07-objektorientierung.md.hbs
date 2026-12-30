@@ -35,7 +35,7 @@ Damit kannst du jetzt die Klassen lesen, die bisher „fertig für dich“ waren
 | `Spieler` | `run()` mit den Pfeiltasten. Das Attribut `tempo` ist `private` und nur über `setTempo` änderbar, das ist das Geheimnisprinzip. Die Ereignisblöcke der Welt ruft er selbst auf: `(Welt) this.getStage()` liefert die Bühne, auf der er steht. |
 | `Spielwelt` | die Oberklasse deiner `Welt`. Dein `Welt`-Konstruktor ruft ihren Konstruktor zuerst auf, so liegt die Wiese, bevor deine Dinge daraufkommen. Sie schaltet auch die Sortierung nach y ein. |
 
-Die **MVPs** sind kleine, eigenständig lauffähige Beispiele. Starte ein Beispiel mit ▶ und klicke für die Tastensteuerung in seine Ausgabe. Im Reiter `Beispiel.java` steht die jeweilige Idee. Falls ein Reiter `Baukasten.java` dabei ist, enthält er vorbereitete Hilfen für Figuren, Texte und Steuerung. Probiere zuerst die angegebene Änderung aus und übertrage dann die Idee in [deine Werkstatt](./00-werkstatt).
+Die **MVPs** sind kleine, eigenständig lauffähige Beispiele. Klicke auf **Starten** und für die Tastensteuerung einmal in die Ausgabe. In `Beispiel.java` steht die jeweilige Idee. Liegt unter **Dateien** (Ordnersymbol) auch `Baukasten.java`, enthält sie vorbereitete Hilfen für Figuren, Texte und Steuerung. Probiere zuerst die angegebene Änderung aus und übertrage dann die Idee in [deine Werkstatt](./00-werkstatt).
 
 ## Mechaniken
 
@@ -64,13 +64,21 @@ Aufwand: ★☆☆
 
 **MVP zum Ausprobieren:** Laufe mit den Pfeiltasten gegen die Kiste. Ergänze eine weitere Stein-Instanz.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-07-hindernisse" dock="Java: Eigene Hindernisse"}
+::::codebude{id="spielwerkstatt-mvp-07-hindernisse" assets="assets" height="560px" dock="Java: Eigene Hindernisse"}
 
 ```java Beispiel.java
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/07-hindernisse.java"}}}
 ```
 
 ```java Baukasten.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/Baukasten.java"}}}
 ```
 
@@ -103,13 +111,21 @@ Aufwand: ★★☆
 
 **MVP zum Ausprobieren:** Beobachte die Richtungswechsel an den beiden Kisten.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-07-gegner" dock="Java: Ein Gegner"}
+::::codebude{id="spielwerkstatt-mvp-07-gegner" assets="assets" height="560px" dock="Java: Ein Gegner"}
 
 ```java Beispiel.java
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/07-gegner.java"}}}
 ```
 
 ```java Baukasten.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/Baukasten.java"}}}
 ```
 
@@ -139,13 +155,22 @@ Aufwand: ★★☆
 
 **MVP zum Ausprobieren:** Laufe nach rechts in die Kiste. Nach jedem Treffer geht es zurück zum Start.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-07-leben" dock="Java: Leben und Treffer"}
+::::codebude{id="spielwerkstatt-mvp-07-leben" assets="assets" height="560px" dock="Java: Leben und Treffer"}
 
 ```java Beispiel.java
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Text;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/07-leben.java"}}}
 ```
 
 ```java Baukasten.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/Baukasten.java"}}}
 ```
 
@@ -167,13 +192,21 @@ Aufwand: ★★☆
 
 **MVP zum Ausprobieren:** Steuere den Hasen mit den Pfeiltasten. Die rote Kiste verfolgt ihn.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-07-verfolger" dock="Java: Ein Verfolger"}
+::::codebude{id="spielwerkstatt-mvp-07-verfolger" assets="assets" height="560px" dock="Java: Ein Verfolger"}
 
 ```java Beispiel.java
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/07-verfolger.java"}}}
 ```
 
 ```java Baukasten.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/Baukasten.java"}}}
 ```
 
@@ -195,13 +228,22 @@ Aufwand: ★★★
 
 **MVP zum Ausprobieren:** Sammle mit den Pfeiltasten Münze und Trank.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-07-gegenstaende" dock="Java: Gegenstände mit gemeinsamer Oberklasse"}
+::::codebude{id="spielwerkstatt-mvp-07-gegenstaende" assets="assets" height="560px" dock="Java: Gegenstände mit gemeinsamer Oberklasse"}
 
 ```java Beispiel.java
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Text;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/07-gegenstaende.java"}}}
 ```
 
 ```java Baukasten.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/Baukasten.java"}}}
 ```
 
@@ -223,13 +265,21 @@ Aufwand: ★★★
 
 **MVP zum Ausprobieren:** Bewege dich zur Münze, die hier den Schlüssel darstellt. Die zugehörige Tür verschwindet.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-07-tuer" dock="Java: Tür und Schlüssel"}
+::::codebude{id="spielwerkstatt-mvp-07-tuer" assets="assets" height="560px" dock="Java: Tür und Schlüssel"}
 
 ```java Beispiel.java
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/07-tuer.java"}}}
 ```
 
 ```java Baukasten.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/Baukasten.java"}}}
 ```
 
@@ -251,13 +301,21 @@ Aufwand: ★★☆
 
 **MVP zum Ausprobieren:** Nähere dich der Kiste mit den Pfeiltasten und gehe wieder weg.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-07-npc" dock="Java: Figuren, die etwas zu sagen haben"}
+::::codebude{id="spielwerkstatt-mvp-07-npc" assets="assets" height="560px" dock="Java: Figuren, die etwas zu sagen haben"}
 
 ```java Beispiel.java
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/07-npc.java"}}}
 ```
 
 ```java Baukasten.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/Baukasten.java"}}}
 ```
 
@@ -279,13 +337,21 @@ Aufwand: ★★☆
 
 **MVP zum Ausprobieren:** Beobachte beide Hasen. Verkürze die Zeit zwischen zwei Richtungswechseln.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-07-tiere" dock="Java: Tiere, die umherstreifen"}
+::::codebude{id="spielwerkstatt-mvp-07-tiere" assets="assets" height="560px" dock="Java: Tiere, die umherstreifen"}
 
 ```java Beispiel.java
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/07-tiere.java"}}}
 ```
 
 ```java Baukasten.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/Baukasten.java"}}}
 ```
 
@@ -323,9 +389,14 @@ Aufwand: ★★★
 
 **MVP zum Ausprobieren:** Sammle mit Leertaste eine Münze. Wechsle mit rechts den Raum und mit links zurück.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-07-buehnen" dock="Java: Räume als eigene Bühnen"}
+::::codebude{id="spielwerkstatt-mvp-07-buehnen" assets="assets" height="560px" dock="Java: Räume als eigene Bühnen"}
 
 ```java Beispiel.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/07-buehnen.java"}}}
 ```
 
@@ -347,6 +418,6 @@ Welche Figur, welches Ding oder welches Hindernis in deinem Spiel soll sich selb
 
 Im Checkpoint nach diesem Kapitel gibt es eigene Klassen `Stein` und `Pflanze`, zwei Schleime als `Gegner` und drei Leben. Der `Spieler` meldet Treffer an die Welt. Wie du ihn lädst, steht auf der [Startseite der Werkstatt](./#checkpoints).
 
-:download[Checkpoint: Objektorientierung (Online-IDE)]{src="./checkpoints/spielwerkstatt-ef-06-objektorientierung.json"}
+:download[Checkpoint: Objektorientierung]{src="./checkpoints/spielwerkstatt-ef-06-objektorientierung.zip"}
 
 Weiterbauen kannst du in [deiner Werkstatt](./00-werkstatt).

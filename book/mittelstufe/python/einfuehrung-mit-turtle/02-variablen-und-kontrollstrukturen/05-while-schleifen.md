@@ -30,7 +30,7 @@ a) Analysiere das Flussdiagramm und die zugehörige Implementierung. Führe das 
 b) Erkläre, warum sich ein solcher Ablauf mit einer `for`-Schleife **nicht** umsetzen ließe.
 :::
 
-:::pyide{dock="Python: Ein neues Element im Flussdiagramm"}
+:::codebude{id="5106c11c6b15784f9fa733d9b1d0248a09c2df3c1afe7583da5225f956829b32" dock="Python: Ein neues Element im Flussdiagramm"}
 
 ```python
 zahl = 0
@@ -85,7 +85,7 @@ flowchart TD
     O --> E([Ende])
 ```
 
-:::pyide{dock="Python: Aufgabe 1: Ein Flussdiagramm umsetzen"}
+:::codebude{id="ea9f6d162173b55886039e122ed4004eaea87cc6bcdc9821906734401ed2929b" dock="Python: Aufgabe 1: Ein Flussdiagramm umsetzen"}
 
 ```python
 # Dein Code hier
@@ -134,7 +134,7 @@ b) Implementiere dann deinen Ansatz.
 
 ![Eine Reihe verschiedenfarbiger Punkte](./05-punkte-farbwunsch.png)
 
-:::pyide{canvas dock="Python: Aufgabe 2: Punkte nach Wunsch"}
+:::codebude{id="a6d042b7d190c7803368f2cf30ae89f9b06a203930a79bfe191b6c99dfb8cb3c" dock="Python: Aufgabe 2: Punkte nach Wunsch"}
 
 ```python
 from turtle import *
@@ -227,7 +227,7 @@ while xcor() < 280:
 ```
 :::
 
-:::pyide{canvas dock="Python: Zusatzaufgabe"}
+:::codebude{id="852da0f7eda530fb8f7639d582f7e88aa1d1abb9f31ac2848684e5eceb5d5c24" dock="Python: Zusatzaufgabe"}
 
 ```python
 from turtle import *

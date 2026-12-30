@@ -130,7 +130,7 @@ gib maximum zurück
 
 **Als Java-Programm** – ausführbar:
 
-:::onlineide{height="480px" speed="1000000" dock="Java: Drei Darstellungsformen"}
+:::codebude{id="ce45b7ddcacb1913a327ccdebf1b138f1d8ea743b156387ac63e3e27c02e8d48" height="480px" dock="Java: Drei Darstellungsformen"}
 
 ```java Main.java
 void main() {
@@ -237,11 +237,11 @@ b) Warum wird der Fall `anzahl = 0` gesondert behandelt?
 c) Setze ihn um, sodass die Tests grün werden.
 :::
 
-:::onlineide{height="600px" speed="1000000" dock="Java: Aufgabe 2: Vom Pseudocode zum Programm"}
+:::codebude{id="75baca7f76714cd6c2452404612548dde3f6cc542886eec1a024cf9f381430e2" height="600px" dock="Java: Aufgabe 2: Vom Pseudocode zum Programm"}
 
 ```java Main.java
 void main() {
-    IO.println("Führe die Tests über den Reiter Testrunner aus.");
+    IO.println("Klicke auf Tests starten.");
 }
 ```
 
@@ -259,7 +259,9 @@ public class Algo {
 ```
 
 ```java AlgoTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class AlgoTest {
 
     @Test

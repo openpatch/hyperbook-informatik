@@ -121,9 +121,9 @@ c) Zeige an dieser Tabelle je einen Fall von Einfüge-, Änderungs- und Löschan
 d) Nenne eine Frage, die sich mit `auftrittsliste` **schneller** beantworten lässt als mit der normalisierten Datenbank. Begründe.
 :::
 
-:::sqlide{db="/datenbanken/klangwiese-roh.sqlite" height="500px" dock="SQL: Gemischte Aufgaben"}
+:::codebude{id="fbb660107266c706ea75a492d7cfc0adac20d4f93a03f89b7d35ea77ec167cea" db="/datenbanken/klangwiese-roh.sqlite" height="500px" dock="SQL: Gemischte Aufgaben"}
 
-```mysql Rohdaten.sql
+```sql file="Rohdaten.sql"
 SELECT band, buehne, buehnen_kapazitaet, genres FROM auftrittsliste LIMIT 12;
 
 SELECT COUNT(*) AS zeilen, COUNT(DISTINCT buehne) AS buehnen FROM auftrittsliste;

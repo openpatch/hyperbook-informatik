@@ -37,9 +37,11 @@ Zehn Kreuze bei n = 5 – genau die Zahl, die wir ausgerechnet haben. Und man si
 
 ## Zugang 3: Messen
 
-:::onlineide{height="640px" speed="1000000" dock="Java: Zugang 3: Messen"}
+:::codebude{id="5386689010e737de3a0b28dda05765554bed96bd03e980a17bfd635149d453e6" height="640px" dock="Java: Zugang 3: Messen"}
 
 ```java Main.java
+import java.util.Random;
+
 void main() {
     IO.println("      n | Vergleiche |   Dauer in ms");
     IO.println("--------|------------|--------------");
@@ -65,7 +67,7 @@ void messe(int pN) {
 int[] zufallsfeld(int pAnzahl) {
     int[] feld = new int[pAnzahl];
     for (int i = 0; i < feld.length; i++) {
-        feld[i] = Random.randint(1, 100000);
+        feld[i] = new Random().nextInt(1, 100001);
     }
     return feld;
 }
@@ -197,9 +199,11 @@ b) Wiederhole die Messung mit einem **bereits sortierten** Feld. Was ändert sic
 c) Beurteile: Welches Verfahren würdest du wofür empfehlen?
 :::
 
-:::onlineide{height="620px" speed="1000000" dock="Java: Aufgabe 2: Die drei Verfahren messen"}
+:::codebude{id="0cf26a99b4fdedafd7d20eb6c4f6778345df9eeea8d45bc02945b85693f302bd" height="620px" dock="Java: Aufgabe 2: Die drei Verfahren messen"}
 
 ```java Main.java
+import java.util.Random;
+
 void main() {
     int[] original = zufallsfeld(4000);
 
@@ -212,7 +216,7 @@ void main() {
 int[] zufallsfeld(int pAnzahl) {
     int[] feld = new int[pAnzahl];
     for (int i = 0; i < feld.length; i++) {
-        feld[i] = Random.randint(1, 100000);
+        feld[i] = new Random().nextInt(1, 100001);
     }
     return feld;
 }

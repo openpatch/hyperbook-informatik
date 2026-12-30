@@ -40,8 +40,8 @@ public abstract class Filter {
 Was ein Filter darüber hinaus braucht – eine Grenze, eine Anzahl Stufen –,
 speichert er in eigenen Attributen und bekommt es im **Konstruktor**.
 
-:::onlineide{height="760px" speed="1000000" dock="Java: Ein Filter wird ein Objekt"}
-@file dest="fotofilter.png" src="/images/fotofilter.png"
+:::codebude{height="760px" dock="Java: Ein Filter wird ein Objekt"}
+::file{path="fotofilter.png" src="/images/fotofilter.png"}
 
 ```java Main.java
 void main() {
@@ -107,9 +107,9 @@ Drei Dinge sind hier passiert:
 :::
 
 :::alert{info}
-In der Online-IDE wird `@Override` vor der überschreibenden Methode nicht
-verwendet. In echtem Java gehört es dorthin; es ändert nichts am Ablauf, lässt
-den Übersetzer aber prüfen, ob wirklich etwas überschrieben wird.
+Vor eine überschreibende Methode kannst du `@Override` schreiben. Am Ablauf
+ändert das nichts, der Übersetzer prüft dann aber, ob wirklich etwas
+überschrieben wird. In diesen Beispielen fehlt es, damit sie kurz bleiben.
 :::
 
 ## Aufgabe 1: Die Filterkette
@@ -137,8 +137,8 @@ leere Hüllen bereit. Ihr Rechenteil steht schon fertig auf den Seiten
 du musst ihn nur noch in die Form einer Klasse bringen.
 :::
 
-:::onlineide{height="800px" speed="1000000" dock="Java: Aufgabe 1: Die Filterkette"}
-@file dest="fotofilter.png" src="/images/fotofilter.png"
+:::codebude{height="800px" dock="Java: Aufgabe 1: Die Filterkette"}
+::file{path="fotofilter.png" src="/images/fotofilter.png"}
 
 ```java Main.java
 void main() {
@@ -309,8 +309,8 @@ c) Warum ist das keine Vererbung? Beschreibe in einem Satz den Unterschied
    Filter". Beides trifft hier zu.
 :::
 
-:::onlineide{height="800px" speed="1000000" dock="Java: Aufgabe 2: Ein Filter, der Filter enthält"}
-@file dest="fotofilter.png" src="/images/fotofilter.png"
+:::codebude{height="800px" dock="Java: Aufgabe 2: Ein Filter, der Filter enthält"}
+::file{path="fotofilter.png" src="/images/fotofilter.png"}
 
 ```java Main.java
 void main() {

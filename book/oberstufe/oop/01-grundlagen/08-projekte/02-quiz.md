@@ -73,7 +73,7 @@ Wichtig: **`Frage` gibt nicht selbst aus, welche Antwort richtig war** – sie b
 
 ## Das Gerüst
 
-:::onlineide{height="740px" speed="1000000" dock="Java: Das Gerüst"}
+:::codebude{id="d61c1f02a5b69bd79662fda5a60f9b8455d38b63818a0598c45892ce1f1f4abf" height="740px" dock="Java: Das Gerüst"}
 
 ```java Main.java
 void main() {

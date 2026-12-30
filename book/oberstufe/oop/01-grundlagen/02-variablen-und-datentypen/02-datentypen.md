@@ -23,7 +23,7 @@ Jede :t[Variable]{#variable} hat einen :t[Datentyp]{#datentyp}. Er legt fest, we
 Diese vier heißen **elementare** oder **primitive** Datentypen: Der Wert steckt direkt in der Variablen.
 :::
 
-:::onlineide{height="420px" dock="Java: Die elementaren Datentypen"}
+:::codebude{id="3af47a6c3cd8d80f4d137866e986ae46929a55a7d76d2ce5e23c6c7b4fe5662d" height="420px" dock="Java: Die elementaren Datentypen"}
 
 ```java Main.java
 void main() {
@@ -54,7 +54,7 @@ Neben den elementaren Typen gibt es **Objekttypen** (auch: Referenzdatentypen). 
 
 `String` ist der Objekttyp, dem du am häufigsten begegnest. Auch `Sprite` und `Pen` aus dem letzten Kapitel sind Objekttypen.
 
-:::onlineide{height="360px" dock="Java: Objekttypen"}
+:::codebude{id="c34440cc5fb7b213f22b9aa87657525346a48cfac8db7d0626f05f553b88f06d" height="360px" dock="Java: Objekttypen"}
 
 ```java Main.java
 void main() {
@@ -83,7 +83,7 @@ Was dieser Unterschied praktisch bedeutet, wird in Kapitel 6 und im Lernpfad *Er
 Sage **ohne Rechner** voraus, was die vier Zeilen ausgeben. Achte besonders auf die letzte.
 :::
 
-:::onlineide{height="380px" dock="Java: Was passiert bei gemischten Typen?"}
+:::codebude{id="2505936b8c207309f8f22b0d3b93a97a126fa204f3ccce54aa7a9d988f3e900d" height="380px" dock="Java: Was passiert bei gemischten Typen?"}
 
 ```java Main.java
 void main() {
@@ -123,7 +123,7 @@ Willst du 9 sehen, musst du klammern: `"Ergebnis: " + (ganz + 2)`.
 
 Manchmal musst du einen Wert von einem Typ in einen anderen überführen.
 
-:::onlineide{height="400px" dock="Java: Typumwandlung"}
+:::codebude{id="c774a99fe4e5df84c544ac75942f67cee7b35719052a00742106dc1c487346e8" height="400px" dock="Java: Typumwandlung"}
 
 ```java Main.java
 void main() {
@@ -155,7 +155,7 @@ Drei Klausuren wurden mit 11, 8 und 14 Notenpunkten bewertet. Berechne den Durch
 Achtung: Das naive Programm gibt 11 aus. Der richtige Wert ist 11,0 – aber prüfe selbst, ob dein Programm auch bei 11, 8 und 13 noch stimmt.
 :::
 
-:::onlineide{height="400px" dock="Java: Aufgabe 1: Notendurchschnitt"}
+:::codebude{id="a9f9b341e3bcb8e3aa9b8b9e3873a99582aa9c58edde2536f44e4cb30f0a866d" height="400px" dock="Java: Aufgabe 1: Notendurchschnitt"}
 
 ```java Main.java
 void main() {

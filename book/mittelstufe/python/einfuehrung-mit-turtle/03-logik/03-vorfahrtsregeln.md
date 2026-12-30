@@ -34,7 +34,7 @@ Ermittle **zuerst selbst**, welchen Wert die folgenden Ausdrücke jeweils haben.
 Kontrolliere sie danach mit Python.
 :::
 
-:::pyide{dock="Python: Aufgabe 1: Werte bestimmen"}
+:::codebude{id="34607ce1cebbd0903c43674c4fc9b4bc8989d3d552a578dd3a8b6148d996f630" dock="Python: Aufgabe 1: Werte bestimmen"}
 
 ```python
 print(not True and False)          # Ergebnis:
@@ -92,7 +92,7 @@ b) Erkläre mithilfe der Vorfahrtsregeln, warum das so ist.
 c) Setze eine Klammer so, dass die Regel lautet: *„Es gibt Eis, wenn nicht Montag ist **und** außerdem entweder die Sonne scheint oder ich mehr als zehn Euro dabeihabe."*
 :::
 
-:::pyide{dock="Python: Aufgabe 2: Das Eis-Programm reparieren"}
+:::codebude{id="8fbfec8159f8baa075b58d90dd033237c54d3a27bf29905c567c148d331af7e5" dock="Python: Aufgabe 2: Das Eis-Programm reparieren"}
 
 ```python
 heute_ist_montag = False

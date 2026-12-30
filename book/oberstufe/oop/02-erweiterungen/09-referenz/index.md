@@ -128,7 +128,7 @@ public class Behaelter<T> {
     private T[] inhalt;
 
     public Behaelter(int pMax) {
-        inhalt = new T[pMax];
+        inhalt = (T[]) new Object[pMax];
     }
 
     public T gib(int pI) {
@@ -140,7 +140,7 @@ Behaelter<String> b = new Behaelter<String>(5);
 ```
 
 :::alert{info}
-`new T[n]` funktioniert in dieser Umgebung, in echtem Java **nicht**. Dort behilft man sich mit einem `Object[]` und einer Typumwandlung. Der Cast `(T) objekt` geht hier umgekehrt **nicht**.
+`new T[n]` ist in Java **nicht** erlaubt. Deshalb legt man ein `Object[]` an und wandelt es mit `(T[])` um.
 :::
 
 Ein Typparameter muss ein **Objekttyp** sein: `Integer` statt `int`, `Double` statt `double`, `Boolean` statt `boolean`.
@@ -183,10 +183,10 @@ boolean loese(Zustand):
 
 ## Die NRW-Klassenbibliothek
 
-Wird über `libraries="nrw"` geladen. Es sind dieselben Klassen, die im Zentralabitur vorausgesetzt werden.
+Sie ist überall eingebaut. Du holst jede Klasse mit einem Import dazu, zum Beispiel `import nrw.List;`. Es sind dieselben Klassen, die im Zentralabitur vorausgesetzt werden.
 
 :::alert{info}
-Die Namen `List`, `Stack` und `Queue` sind in der Online-IDE bereits durch eigene Klassen belegt. Wenn du sie **selbst** implementierst, nenne deine Klassen deshalb `NRWList`, `NRWStack` und `NRWQueue`.
+Die Namen `List`, `Stack` und `Queue` gehören schon zur Bibliothek. Wenn du die Klassen **selbst** implementierst, nenne sie `NRWList`, `NRWStack` und `NRWQueue`. So ist immer klar, welche gemeint ist.
 :::
 
 ### List
@@ -288,20 +288,22 @@ public interface ComparableContent<ContentType> {
 
 ## Scratch for Java
 
-Wird über `libraries="scratch"` geladen; `import`-Zeilen gibt es nicht. Einzelne Seiten dieses Lernpfads benutzen die Bibliothek, um einen Entwurf **sichtbar** zu machen – gebraucht wird sie für den Lernpfad nicht. Wer sie aus der Einführungsphase nicht kennt, findet hier das Nötigste; ausführlich steht es in der [Referenz der Grundlagen](../../01-grundlagen/09-referenz#scratch-for-java).
-
-Beide Bibliotheken zusammen lädt man kommasepariert: `libraries="nrw,scratch"`.
+Auch sie ist eingebaut; die Klassen holst du mit `import org.openpatch.scratch.…;` dazu. Einzelne Seiten dieses Lernpfads benutzen die Bibliothek, um einen Entwurf **sichtbar** zu machen – gebraucht wird sie für den Lernpfad nicht. Wer sie aus der Einführungsphase nicht kennt, findet hier das Nötigste; ausführlich steht es in der [Referenz der Grundlagen](../../01-grundlagen/09-referenz#scratch-for-java).
 
 ### Aufbau
 
 ```java
 // Main.java
+import org.openpatch.scratch.Window;
+
 void main() {
     Window fenster = new Window(480, 360);
     fenster.setStage(new Spiel());
 }
 
 // Spiel.java
+import org.openpatch.scratch.Stage;
+
 public class Spiel extends Stage {
     public Spiel() {
         this.add(new Spieler());
@@ -309,6 +311,9 @@ public class Spiel extends Stage {
 }
 
 // Spieler.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+
 public class Spieler extends Sprite {
     public Spieler() {
         this.addCostume("bunny1_stand");

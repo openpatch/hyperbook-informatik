@@ -12,7 +12,21 @@ Das ist bequem und gefährlich zugleich: Ein Fehler fällt nicht auf, wenn du da
 
 ## Der Browser repariert
 
-:::webide{id="web-3-2-repariert" height="300px" dock="Web: Der Browser repariert"}
+Sieh dir diesen Quelltext zuerst nur an, ohne ihn auszuführen:
+
+```html
+<p>Erster Absatz
+<p>Zweiter Absatz</p>
+<div><span>Text</div></span>
+```
+
+:::snippet{#aufgabe}
+Zähle nach: Wie viele Fehler stecken darin? Notiere sie, bevor du weiterliest.
+:::
+
+Hier ist derselbe Quelltext zum Ausführen. Der Editor unterstreicht Stellen, die ihm auffallen. Der Browser zeigt davon nichts.
+
+:::codebude{id="web-3-2-repariert" height="300px" dock="Web: Der Browser repariert"}
 
 ```html
 <!DOCTYPE html>
@@ -43,7 +57,7 @@ html, body {
 :::
 
 :::snippet{#aufgabe}
-a) Zähle im Quelltext nach: Wie viele Fehler stecken darin?
+a) Vergleiche deine Liste mit den unterstrichenen Stellen. Hat der Editor alle Fehler gefunden? Steht die Markierung dort, wo der Fehler entstanden ist?
 
 b) Öffne die Entwicklerwerkzeuge und sieh im Reiter *Elemente* nach, was der Browser daraus gemacht hat. Schreibe den reparierten Quelltext ab.
 
@@ -98,7 +112,21 @@ Der Browser entscheidet sich für eine Deutung, weil er muss. Aber die Vorschrif
 
 ## Wo dann der Fehler auffällt
 
-:::webide{id="web-3-2-liste" height="310px" dock="Web: Wo dann der Fehler auffällt"}
+Auch hier zuerst nur lesen:
+
+```html
+<h2>Einkaufsliste</h2>
+<ul>
+  <li>Mehl</li>
+  <li>Eier
+    <ul>
+      <li>möglichst frisch</li>
+  </li>
+  <li>Milch</li>
+</ul>
+```
+
+:::codebude{id="web-3-2-liste" height="310px" dock="Web: Wo dann der Fehler auffällt"}
 
 ```html
 <!DOCTYPE html>
@@ -130,11 +158,11 @@ html, body {
 :::
 
 :::snippet{#aufgabe}
-a) Sag **vor** dem Ansehen voraus, wie die Liste aussehen sollte, wenn sie richtig wäre.
+a) Sag **vor** dem Starten voraus, wie die Liste aussehen sollte, wenn sie richtig wäre. Und wo steckt der Fehler?
 
-b) Sieh dir die Vorschau an. Wo steht *Milch*?
+b) Starte die Vorschau. Wo steht *Milch*?
 
-c) Finde den Fehler und behebe ihn.
+c) Behebe den Fehler.
 :::
 
 ::::collapsible{title="Tipp"}
@@ -164,7 +192,7 @@ c) Die innere Liste wird nie geschlossen. Richtig ist:
 </ul>
 ```
 
-**Das ist der typische Fall:** keine Fehlermeldung, aber eine falsche Aussage. Wer die Liste nur überfliegt, hält Milch für eine Anmerkung zu den Eiern.
+**Das ist der typische Fall:** im Browser keine Fehlermeldung, aber eine falsche Aussage. Wer die Liste nur überfliegt, hält Milch für eine Anmerkung zu den Eiern.
 
 Deshalb ist die Vorschau deine Fehlermeldung – und deshalb lohnt es sich, vorher vorherzusagen, wie sie aussehen soll.
 
@@ -182,7 +210,9 @@ Er findet:
 - ein `img` ohne `alt`
 - doppelt vergebene `id`-Attribute
 
-Er findet **nicht**, ob deine Auszeichnung sinnvoll ist. Eine Seite aus lauter `<div>` ist gültiges HTML.
+Auch der Editor hier im Buch prüft mit und unterstreicht einen Teil dieser Verstöße. Ein einfacher Texteditor tut das nicht.
+
+Ein Prüfprogramm findet **nicht**, ob deine Auszeichnung sinnvoll ist. Eine Seite aus lauter `<div>` ist gültiges HTML.
 :::
 
 ## Quelltexte beurteilen

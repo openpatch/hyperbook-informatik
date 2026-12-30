@@ -32,7 +32,7 @@ Als Struktogramm:
 └──────────────────────────────────────────────┘
 ```
 
-:::onlineide{height="540px" speed="1000000" dock="Java: Das Verfahren"}
+:::codebude{id="62cd69062ab42e60c41ef07696e876affbd70ecc4516e92a77b8d8c78a1b07b6" height="540px" dock="Java: Das Verfahren"}
 
 ```java Main.java
 void main() {
@@ -91,9 +91,11 @@ c) Im Mittel etwa **50**. Wenn der Wert gleich wahrscheinlich an jeder Stelle st
 
 Wie schnell ein Programm läuft, hängt vom Rechner ab. Wie viele **Vergleiche** ein Algorithmus macht, hängt nur vom Algorithmus ab. Deshalb zählt man in der Informatik Operationen, nicht Sekunden.
 
-:::onlineide{height="580px" speed="1000000" dock="Java: Vergleiche zählen statt Sekunden messen"}
+:::codebude{id="2be09cfdf06e3352fc8bdb94c005c544d9fd6cf7c372e2169b375b934fa4c3ce" height="580px" dock="Java: Vergleiche zählen statt Sekunden messen"}
 
 ```java Main.java
+import java.util.Random;
+
 void main() {
     int[] klein = zufallsfeld(100);
     int[] gross = zufallsfeld(200);
@@ -106,7 +108,7 @@ void main() {
 int[] zufallsfeld(int pAnzahl) {
     int[] feld = new int[pAnzahl];
     for (int i = 0; i < feld.length; i++) {
-        feld[i] = Random.randint(1, 1000);
+        feld[i] = new Random().nextInt(1, 1001);
     }
     return feld;
 }
@@ -140,11 +142,11 @@ c) Was ändert sich, wenn der gesuchte Wert **enthalten** ist? Probiere es aus, 
 Erweitere die lineare Suche so, dass alle Tests grün werden. Beachte besonders die Sonderfälle.
 :::
 
-:::onlineide{height="640px" speed="1000000" dock="Java: Aufgabe 1: Suche mit Rückmeldung"}
+:::codebude{id="75ef0b7a43e4f8f3f1aa77154e50d47806813b144fda248e007c9656da4e4135" height="640px" dock="Java: Aufgabe 1: Suche mit Rückmeldung"}
 
 ```java Main.java
 void main() {
-    IO.println("Führe die Tests über den Reiter Testrunner aus.");
+    IO.println("Klicke auf Tests starten.");
 }
 ```
 
@@ -180,7 +182,9 @@ public class Suche {
 ```
 
 ```java SucheTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class SucheTest {
 
     @Test

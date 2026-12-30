@@ -32,7 +32,7 @@ a) Analysiere das folgende Beispiel und erläutere die Neuerungen.
 b) Erweitere es schrittweise so, dass die Punkte in der oberen und in der unteren Bildschirmhälfte unterschiedliche **Größen** bekommen. Verwende dazu `ycor()`.
 :::
 
-:::pyide{canvas id="pyide-1" dock="Python: Aufgabe 1: Die Position abfragen"}
+:::codebude{id="python-einfuehrung-mit-turtle-funktionen-03-funktionen-mit-rueckgabewert-1" dock="Python: Aufgabe 1: Die Position abfragen"}
 
 ```python
 from turtle import *
@@ -87,7 +87,7 @@ Entwickle ein geeignetes Programm.
 
 ![Hundert rote und blaue Punkte, links rot und rechts blau](./03-zufallspunkte.png)
 
-:::pyide{canvas height="600px" id="pyide-2" dock="Python: Aufgabe 2: Zufällige Sprünge"}
+:::codebude{id="python-einfuehrung-mit-turtle-funktionen-03-funktionen-mit-rueckgabewert-2" height="600px" dock="Python: Aufgabe 2: Zufällige Sprünge"}
 
 ```python
 from turtle import *
@@ -155,7 +155,7 @@ Entwickle ein geeignetes Programm. Nutze dabei `xcor()` und `ycor()` in den Schl
 
 ![Ein Rahmen aus Punkten am Rand der Zeichenfläche](./03-rand-mit-punkten.png)
 
-:::pyide{canvas height="600px" id="pyide-3" dock="Python: Aufgabe 3: Den Rand schmücken"}
+:::codebude{id="python-einfuehrung-mit-turtle-funktionen-03-funktionen-mit-rueckgabewert-3" height="600px" dock="Python: Aufgabe 3: Den Rand schmücken"}
 
 ```python
 from turtle import *
@@ -234,7 +234,7 @@ Jetzt schreiben wir selbst eine Funktion, die ein Ergebnis zurückgibt.
 Analysiere das folgende Beispiel. Notiere Fragen, wenn etwas unklar bleibt.
 :::
 
-:::pyide{id="pyide-4" dock="Python: Eigene Funktionen mit Rückgabewert"}
+:::codebude{id="python-einfuehrung-mit-turtle-funktionen-03-funktionen-mit-rueckgabewert-4" dock="Python: Eigene Funktionen mit Rückgabewert"}
 
 ```python
 def fakultaet(zahl):
@@ -271,7 +271,7 @@ Zur Kontrolle: `summe(10)` soll das Ergebnis 55 liefern.
 **Tipp:** Klicke auf den Testen-Knopf, um deine Lösung automatisch überprüfen zu lassen.
 :::
 
-:::pyide{id="pyide-5" dock="Python: Aufgabe 4: Die Summe"}
+:::codebude{id="python-einfuehrung-mit-turtle-funktionen-03-funktionen-mit-rueckgabewert-5" dock="Python: Aufgabe 4: Die Summe"}
 
 ```python
 def summe(zahl):
@@ -280,27 +280,27 @@ def summe(zahl):
 ```
 
 ```python file="test_1.py" role="test" hidden
-#SCRIPT#
-if summe(10) == 55:
-    print("Bestanden: summe(10) ist 55")
-else:
-    print("Nicht bestanden: summe(10) ergibt", summe(10), "statt 55")
+from main import *
+
+
+def test_1_summe_10_ist_55():
+    assert summe(10) == 55, " ".join(map(str, ("summe(10) ergibt", summe(10), "statt 55")))
 ```
 
 ```python file="test_2.py" role="test" hidden
-#SCRIPT#
-if summe(1) == 1:
-    print("Bestanden: summe(1) ist 1")
-else:
-    print("Nicht bestanden: summe(1) ergibt", summe(1), "statt 1")
+from main import *
+
+
+def test_2_summe_1_ist_1():
+    assert summe(1) == 1, " ".join(map(str, ("summe(1) ergibt", summe(1), "statt 1")))
 ```
 
 ```python file="test_3.py" role="test" hidden
-#SCRIPT#
-if summe(100) == 5050:
-    print("Bestanden: summe(100) ist 5050")
-else:
-    print("Nicht bestanden: summe(100) ergibt", summe(100), "statt 5050")
+from main import *
+
+
+def test_3_summe_100_ist_5050():
+    assert summe(100) == 5050, " ".join(map(str, ("summe(100) ergibt", summe(100), "statt 5050")))
 ```
 
 :::
@@ -344,7 +344,7 @@ Entwickle eine Funktion `ist_gerade(zahl)`, die `True` zurückgibt, falls `zahl`
 Lass deine Lösung wieder automatisch testen.
 :::
 
-:::pyide{id="pyide-6" dock="Python: Aufgabe 5: Gerade oder ungerade?"}
+:::codebude{id="python-einfuehrung-mit-turtle-funktionen-03-funktionen-mit-rueckgabewert-6" dock="Python: Aufgabe 5: Gerade oder ungerade?"}
 
 ```python
 def ist_gerade(zahl):
@@ -353,27 +353,27 @@ def ist_gerade(zahl):
 ```
 
 ```python file="test_1.py" role="test" hidden
-#SCRIPT#
-if ist_gerade(4) == True:
-    print("Bestanden: 4 ist gerade")
-else:
-    print("Nicht bestanden: 4 sollte als gerade erkannt werden")
+from main import *
+
+
+def test_1_4_ist_gerade():
+    assert ist_gerade(4) == True, "4 sollte als gerade erkannt werden"
 ```
 
 ```python file="test_2.py" role="test" hidden
-#SCRIPT#
-if ist_gerade(7) == False:
-    print("Bestanden: 7 ist ungerade")
-else:
-    print("Nicht bestanden: 7 sollte als ungerade erkannt werden")
+from main import *
+
+
+def test_2_7_ist_ungerade():
+    assert ist_gerade(7) == False, "7 sollte als ungerade erkannt werden"
 ```
 
 ```python file="test_3.py" role="test" hidden
-#SCRIPT#
-if ist_gerade(0) == True:
-    print("Bestanden: 0 ist gerade")
-else:
-    print("Nicht bestanden: 0 sollte als gerade erkannt werden")
+from main import *
+
+
+def test_3_0_ist_gerade():
+    assert ist_gerade(0) == True, "0 sollte als gerade erkannt werden"
 ```
 
 :::
@@ -425,7 +425,7 @@ Zum Beispiel:
 - ein Muster deiner Wahl.
 :::
 
-:::pyide{canvas height="600px" id="pyide-7" dock="Python: Zusatzaufgabe"}
+:::codebude{id="python-einfuehrung-mit-turtle-funktionen-03-funktionen-mit-rueckgabewert-7" height="600px" dock="Python: Zusatzaufgabe"}
 
 ```python
 from turtle import *

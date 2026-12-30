@@ -113,7 +113,7 @@ Prüfe deine Lösungen erst, wenn die 45 Minuten um sind.
 
 **Aufgabe 1 und 2:** Gib das Programm ein und vergleiche.
 
-:::pyide{canvas height="500px" dock="Python: Probearbeit – Aufgabe 1 und 2"}
+:::codebude{id="c1c488a14715191f2bcd59281a62e1b5e67b0a0a2622796cc35657d67fdd1e18" height="500px" dock="Python: Probearbeit – Aufgabe 1 und 2"}
 
 ```python
 from turtle import *
@@ -142,7 +142,7 @@ for i in range(6):
 
 **Aufgabe 3 und 4:** Übertrage deine Funktionen und klicke auf **Testen**.
 
-:::pyide{height="450px" dock="Python: Probearbeit – Aufgabe 3 und 4"}
+:::codebude{id="837c8daae094c150957f5578a32f00681a8bd2c43b170b93536568ff9f596eac" height="450px" dock="Python: Probearbeit – Aufgabe 3 und 4"}
 
 ```python
 def eintritt(alter, schueler):
@@ -161,51 +161,51 @@ def mittelwert(werte):
 ```
 
 ```python file="test_1.py" role="test" hidden
-#SCRIPT#
-fehler = []
-if eintritt(5, False) != 0:
-    fehler.append("eintritt(5, False) sollte 0 sein")
-if eintritt(6, False) != 5:
-    fehler.append("eintritt(6, False) sollte 5 sein")
-if eintritt(64, False) != 5:
-    fehler.append("eintritt(64, False) sollte 5 sein")
-if eintritt(65, False) != 0:
-    fehler.append("eintritt(65, False) sollte 0 sein")
-if len(fehler) == 0:
-    print("Bestanden: Freier Eintritt und die Grenzen 6 und 65 stimmen")
-else:
-    print("Nicht bestanden:", fehler[0])
+from main import *
+
+
+def test_1_freier_eintritt_und_die_grenzen_6_und_65_stimmen():
+    fehler = []
+    if eintritt(5, False) != 0:
+        fehler.append("eintritt(5, False) sollte 0 sein")
+    if eintritt(6, False) != 5:
+        fehler.append("eintritt(6, False) sollte 5 sein")
+    if eintritt(64, False) != 5:
+        fehler.append("eintritt(64, False) sollte 5 sein")
+    if eintritt(65, False) != 0:
+        fehler.append("eintritt(65, False) sollte 0 sein")
+    assert len(fehler) == 0, f"{fehler[0]}"
 ```
 
 ```python file="test_2.py" role="test" hidden
-#SCRIPT#
-fehler = []
-if eintritt(14, True) != 3:
-    fehler.append("eintritt(14, True) sollte 3 sein")
-if eintritt(30, False) != 5:
-    fehler.append("eintritt(30, False) sollte 5 sein")
-if eintritt(4, True) != 0:
-    fehler.append("eintritt(4, True) sollte 0 sein – freier Eintritt geht vor")
-if len(fehler) == 0:
-    print("Bestanden: Schülerpreis und Normalpreis stimmen")
-else:
-    print("Nicht bestanden:", fehler[0])
+from main import *
+
+
+def test_2_schuelerpreis_und_normalpreis_stimmen():
+    fehler = []
+    if eintritt(14, True) != 3:
+        fehler.append("eintritt(14, True) sollte 3 sein")
+    if eintritt(30, False) != 5:
+        fehler.append("eintritt(30, False) sollte 5 sein")
+    if eintritt(4, True) != 0:
+        fehler.append("eintritt(4, True) sollte 0 sein – freier Eintritt geht vor")
+    assert len(fehler) == 0, f"{fehler[0]}"
 ```
 
 ```python file="test_3.py" role="test" hidden
-#SCRIPT#
-if frosttage([3, -2, 5, 8, -1, 0, 4]) == 2:
-    print("Bestanden: Es gab 2 Frosttage (0 zählt nicht)")
-else:
-    print("Nicht bestanden: erwartet 2, erhalten", frosttage([3, -2, 5, 8, -1, 0, 4]))
+from main import *
+
+
+def test_3_es_gab_2_frosttage_0_zaehlt_nicht():
+    assert frosttage([3, -2, 5, 8, -1, 0, 4]) == 2, f"erwartet 2, erhalten {frosttage([3, -2, 5, 8, -1, 0, 4])}"
 ```
 
 ```python file="test_4.py" role="test" hidden
-#SCRIPT#
-if mittelwert([3, -2, 5, 8, -1, 0, 4]) == 17 / 7:
-    print("Bestanden: Der Mittelwert stimmt")
-else:
-    print("Nicht bestanden: erwartet", 17 / 7, "erhalten", mittelwert([3, -2, 5, 8, -1, 0, 4]))
+from main import *
+
+
+def test_4_der_mittelwert_stimmt():
+    assert mittelwert([3, -2, 5, 8, -1, 0, 4]) == 17 / 7, " ".join(map(str, ("erwartet", 17 / 7, "erhalten", mittelwert([3, -2, 5, 8, -1, 0, 4]))))
 ```
 
 :::

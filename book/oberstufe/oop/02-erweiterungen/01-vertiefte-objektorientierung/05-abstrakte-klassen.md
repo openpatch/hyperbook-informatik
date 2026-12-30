@@ -26,7 +26,7 @@ Eine **abstrakte Klasse** kann nicht instanziiert werden – von ihr lässt sich
 Eine **abstrakte Methode** hat **keinen Rumpf**, sondern endet nach dem Kopf mit einem Semikolon. Sie legt fest, dass es die Methode geben **muss**, und verpflichtet jede nicht-abstrakte Unterklasse, sie zu überschreiben.
 :::
 
-:::onlineide{height="740px" speed="1000000" dock="Java: Zwei neue Schlüsselwörter"}
+:::codebude{id="8822ffeebe36b24ce7c921bccaeea9fc574610e4ee99db89ba4f72ded26957dc" height="740px" dock="Java: Zwei neue Schlüsselwörter"}
 
 ```java Main.java
 void main() {
@@ -363,11 +363,11 @@ classDiagram
     Firma "1" --> "0..*" Mitarbeiter : beschäftigt
 ```
 
-:::onlineide{height="800px" speed="1000000" dock="Java: Aufgabe 3: Die Firma"}
+:::codebude{id="0a41d50533d4cabf014108749e6db46d78c3947da827246aa1390bf1c0fb2d90" height="800px" dock="Java: Aufgabe 3: Die Firma"}
 
 ```java Main.java
 void main() {
-    IO.println("Führe die Tests über den Reiter Testrunner aus.");
+    IO.println("Klicke auf Tests starten.");
 }
 ```
 
@@ -462,7 +462,9 @@ public class Firma {
 ```
 
 ```java FirmaTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class FirmaTest {
 
     @Test
@@ -664,11 +666,11 @@ b) Zeichne das Implementationsdiagramm.
 c) Setze es im Programmierbereich um und schreib eine Testklasse mit mindestens **sechs** Testfällen, darunter mindestens zwei **Sonderfälle**.
 :::
 
-:::onlineide{height="620px" speed="1000000" dock="Java: Aufgabe 4: Die Eisdiele"}
+:::codebude{id="c1b036eb0311f0ac76eb8871f4a6fd5487a374993a6be1752c67056f5205452c" height="620px" dock="Java: Aufgabe 4: Die Eisdiele"}
 
 ```java Main.java
 void main() {
-    IO.println("Führe die Tests über den Reiter Testrunner aus.");
+    IO.println("Klicke auf Tests starten.");
 }
 ```
 
@@ -679,7 +681,9 @@ public abstract class Eisbecher {
 ```
 
 ```java EisbecherTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class EisbecherTest {
 
     @Test
@@ -873,7 +877,7 @@ c) Was passierte, wenn `fuehreAus()` **nicht** in der Oberklasse stünde, sonder
 d) `fuehreAus()` ist bewusst **nicht** abstrakt und soll auch nicht überschrieben werden. Java kennt dafür das Schlüsselwort `final` vor einer Methode. Erkläre, warum das hier passt – und welchen Nachteil es hat.
 :::
 
-:::onlineide{height="680px" speed="1000000" dock="Java: Vertiefung 1: Die Oberklasse gibt den Ablauf vor"}
+:::codebude{id="2776934d0bc9fd611cd9abb0b749c398105edfa2c66c893508b6b8945749db91" height="680px" dock="Java: Vertiefung 1: Die Oberklasse gibt den Ablauf vor"}
 
 ```java Main.java
 void main() {

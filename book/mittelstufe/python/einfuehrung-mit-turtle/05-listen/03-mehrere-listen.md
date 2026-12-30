@@ -21,7 +21,7 @@ hoehen = [40, 60, 20, 100, 80]
 Zeichne damit Bäume wie im Zielbild. Der erste Baum hat also eine grüne Krone mit Durchmesser 50 auf einem braunen, 40 Pixel hohen Stamm. Die Stämme sind 12 Pixel dick und stehen 110 Pixel auseinander.
 :::
 
-:::pyide{canvas compare pass=95 height="600px" dock="Python: Aufgabe 1: Zwei Listen gleichzeitig"}
+:::codebude{id="6e202ef35505bcd71dd952bbe5167da73d215b98765efd3a73fe20c6f92c23a1" compare pass="95" height="600px" dock="Python: Aufgabe 1: Zwei Listen gleichzeitig"}
 
 ```python
 from turtle import *
@@ -122,7 +122,7 @@ Damit soll eine Reihe von Bäumen gezeichnet werden. `True` steht für einen Bau
 Entwickle ein Programm, das das Zielbild nachbaut. Ein Baum hat einen braunen Stamm (60 hoch, 12 dick) und eine grüne Krone mit Durchmesser 50. Die Plätze liegen 80 Pixel auseinander.
 :::
 
-:::pyide{canvas compare pass=95 height="600px" dock="Python: Aufgabe 2: Wahrheitswerte in Listen"}
+:::codebude{id="0b575f8fae6c620a305be21c631585b371b5eb3da7f0e454ba049c1cfc642ca8" compare pass="95" height="600px" dock="Python: Aufgabe 2: Wahrheitswerte in Listen"}
 
 ```python
 from turtle import *

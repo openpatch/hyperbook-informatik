@@ -11,21 +11,30 @@ Am Anfang steht ein einziger Donut, der dem Mauszeiger hinterherrollt. Dafür
 brauchst du zwei Klassen: `Donut` für alles, was jeder Donut kann, und
 `SpielerDonut` für das, was nur deiner kann.
 
-:::onlineide{libraries="scratch" height="640px" outputWidth="60%" speed="1000000" id="donut-io-1-maus" dock="Java: Dem Mauszeiger folgen"}
+:::codebude{id="donut-io-1-maus" height="640px" dock="Java: Dem Mauszeiger folgen"}
 
 ```java Main.java
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/donut-io/quelle/1-maus/Main.java"}}}
 ```
 
 ```java SpielerDonut.java
+import org.openpatch.scratch.Vector2;
+
 {{{rfile "/book/projekte/donut-io/quelle/1-maus/SpielerDonut.java"}}}
 ```
 
 ```java Donut.java
+import org.openpatch.scratch.Random;
+import org.openpatch.scratch.Sprite;
+
 {{{rfile "/book/projekte/donut-io/quelle/1-maus/Donut.java"}}}
 ```
 
 ```java Welt.java
+import org.openpatch.scratch.Stage;
+
 {{{rfile "/book/projekte/donut-io/quelle/1-maus/Welt.java"}}}
 ```
 

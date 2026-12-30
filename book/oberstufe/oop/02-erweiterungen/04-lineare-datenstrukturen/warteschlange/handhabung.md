@@ -9,7 +9,7 @@ permaid: java-warteschlange-handhabung
 
 Im Abitur baust du die Schlange nicht nach, sondern **benutzt** sie: Du bekommst eine Schlange übergeben und schreibst eine Methode, die etwas mit ihr macht. Dafür gibt es nur vier Werkzeuge – `enqueue`, `front`, `dequeue` und `isEmpty` aus der [Dokumentation](./dokumentation).
 
-In der Online-IDE steht die Abiturklasse `Queue` bereit, sobald ein Block die NRW-Bibliothek lädt. Du musst sie nicht selbst schreiben.
+Hier im Buch steht die Abiturklasse `Queue` bereit, sobald oben im Programm `import nrw.Queue;` steht. Du musst sie nicht selbst schreiben.
 
 :::snippet{#merken}
 **Werkzeugkasten: zwei Muster**
@@ -53,9 +53,11 @@ b) Ergänze am Ende eine Zeile, die ausgibt, ob `wartende` jetzt leer ist. Was i
 c) Vertausche die beiden Zeilen in der Schleife, sodass `dequeue()` vor `front()` steht. Sage voraus, was nun ausgegeben wird, und prüfe.
 :::
 
-:::onlineide{libraries="nrw" height="420px" id="schlange-abarbeiten" dock="Java: Aufgabe 1: Abarbeiten"}
+:::codebude{id="schlange-abarbeiten" height="420px" dock="Java: Aufgabe 1: Abarbeiten"}
 
 ```java Main.java
+import nrw.Queue;
+
 void main() {
     Queue<String> wartende = new Queue<String>();
     wartende.enqueue("Anna");
@@ -104,7 +106,7 @@ funktion anzahl(pSchlange):
 :::snippet{#aufgabe}
 a) Erläutere, wozu die zweite Schleife da ist. Was wäre ohne sie nach dem Aufruf mit der Schlange?
 
-b) Setze das Struktogramm in der Klasse `Schlangenwerkzeug` unten als Methode `int anzahl(Queue<String> pSchlange)` in Java um. Prüfe mit dem Reiter **Testrunner**.
+b) Setze das Struktogramm in der Klasse `Schlangenwerkzeug` unten als Methode `int anzahl(Queue<String> pSchlange)` in Java um. Prüfe mit **Tests starten**.
 :::
 
 ## Aufgabe 3: Suchen – erst das Struktogramm
@@ -131,9 +133,11 @@ c) `String letztes(Queue<String> pSchlange)` liefert das hinterste Element, bei 
 d) `Queue<String> reissverschluss(Queue<String> pErste, Queue<String> pZweite)` liefert eine neue Schlange, in der die Elemente abwechselnd aus beiden Schlangen kommen – erst aus `pErste`, dann aus `pZweite`, dann wieder aus `pErste` usw. Ist eine der beiden leer, kommt der Rest der anderen hinten an. Die beiden übergebenen Schlangen dürfen dabei leer werden.
 :::
 
-:::onlineide{libraries="nrw" height="640px" speed="1000000" id="schlange-werkzeug" dock="Java: Aufgabe 3: Suchen – erst das Struktogramm"}
+:::codebude{id="schlange-werkzeug" height="640px" dock="Java: Aufgabe 3: Suchen – erst das Struktogramm"}
 
 ```java Main.java
+import nrw.Queue;
+
 void main() {
     Queue<String> wartende = new Queue<String>();
     wartende.enqueue("Anna");
@@ -148,6 +152,8 @@ void main() {
 ```
 
 ```java Schlangenwerkzeug.java
+import nrw.Queue;
+
 public class Schlangenwerkzeug {
 
     /** Liefert die Anzahl der Elemente. Die Schlange bleibt unveraendert. */
@@ -173,7 +179,10 @@ public class Schlangenwerkzeug {
 ```
 
 ```java SchlangenwerkzeugTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import nrw.Queue;
+import org.junit.jupiter.api.Test;
+
 class SchlangenwerkzeugTest {
 
     Queue<String> baue(String[] pNamen) {

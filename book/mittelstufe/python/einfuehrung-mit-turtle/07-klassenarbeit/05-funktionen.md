@@ -41,7 +41,7 @@ c) Warum gibt die letzte Zeile nicht 24 aus, obwohl `verdopple(a)` vorher aufger
 d) Welche der drei Funktionen kann man in einer Rechnung weiterverwenden? Begründe.
 :::
 
-:::pyide{height="450px" dock="Python: Aufgabe 1: Was wird ausgegeben?"}
+:::codebude{id="ca73ca873c4eef7dd4b6a64a521d0a8d2698606d4ba75150856f479636fc3c7f" height="450px" dock="Python: Aufgabe 1: Was wird ausgegeben?"}
 
 ```python
 def flaeche(breite, hoehe):
@@ -95,7 +95,7 @@ b) Schreibe die Funktion `ist_teilbar(zahl, teiler)`. Sie gibt `True` zurück, w
 Klicke auf **Testen**, um beide Funktionen zu prüfen.
 :::
 
-:::pyide{height="450px" dock="Python: Aufgabe 2: Funktionen mit Rückgabewert"}
+:::codebude{id="36feee8956e01726e55007e1efab8b1f4df7025b12fd4d360ada48ac3d7b45ac" height="450px" dock="Python: Aufgabe 2: Funktionen mit Rückgabewert"}
 
 ```python
 def umfang(breite, hoehe):
@@ -113,43 +113,43 @@ print(ist_teilbar(12, 4))
 ```
 
 ```python file="test_1.py" role="test" hidden
-#SCRIPT#
-if umfang(3, 4) == 14:
-    print("Bestanden: Ein Rechteck mit 3 und 4 hat den Umfang 14")
-else:
-    print("Nicht bestanden: umfang(3, 4) ergibt", umfang(3, 4), "statt 14")
+from main import *
+
+
+def test_1_ein_rechteck_mit_3_und_4_hat_den_umfang_14():
+    assert umfang(3, 4) == 14, " ".join(map(str, ("umfang(3, 4) ergibt", umfang(3, 4), "statt 14")))
 ```
 
 ```python file="test_2.py" role="test" hidden
-#SCRIPT#
-if umfang(10, 10) == 40:
-    print("Bestanden: Ein Quadrat mit Seite 10 hat den Umfang 40")
-else:
-    print("Nicht bestanden: umfang(10, 10) ergibt", umfang(10, 10), "statt 40")
+from main import *
+
+
+def test_2_ein_quadrat_mit_seite_10_hat_den_umfang_40():
+    assert umfang(10, 10) == 40, " ".join(map(str, ("umfang(10, 10) ergibt", umfang(10, 10), "statt 40")))
 ```
 
 ```python file="test_3.py" role="test" hidden
-#SCRIPT#
-if ist_teilbar(12, 4) == True:
-    print("Bestanden: 12 ist durch 4 teilbar")
-else:
-    print("Nicht bestanden: 12 ist durch 4 teilbar")
+from main import *
+
+
+def test_3_12_ist_durch_4_teilbar():
+    assert ist_teilbar(12, 4) == True, "12 ist durch 4 teilbar"
 ```
 
 ```python file="test_4.py" role="test" hidden
-#SCRIPT#
-if ist_teilbar(13, 4) == False:
-    print("Bestanden: 13 ist nicht durch 4 teilbar")
-else:
-    print("Nicht bestanden: 13 ist nicht durch 4 teilbar")
+from main import *
+
+
+def test_4_13_ist_nicht_durch_4_teilbar():
+    assert ist_teilbar(13, 4) == False, "13 ist nicht durch 4 teilbar"
 ```
 
 ```python file="test_5.py" role="test" hidden
-#SCRIPT#
-if ist_teilbar(7, 7) == True:
-    print("Bestanden: Jede Zahl ist durch sich selbst teilbar")
-else:
-    print("Nicht bestanden: 7 ist durch 7 teilbar")
+from main import *
+
+
+def test_5_jede_zahl_ist_durch_sich_selbst_teilbar():
+    assert ist_teilbar(7, 7) == True, "7 ist durch 7 teilbar"
 ```
 
 :::
@@ -183,7 +183,7 @@ Das Hauptprogramm unten ist fertig. Es ruft die Funktion `quadrat(x, y, seite, f
 Schreibe die Funktion so, dass sie ein gefülltes Quadrat zeichnet. Seine **linke untere Ecke** liegt bei (x, y). Vergleiche dein Bild mit dem Zielbild.
 :::
 
-:::pyide{canvas compare pass=95 height="600px" dock="Python: Aufgabe 3: Quadrate mit Parametern"}
+:::codebude{id="2859d145d6ce91624cb6ea18912d61c5d0052125ba393933f74fe1618d288417" compare pass="95" height="600px" dock="Python: Aufgabe 3: Quadrate mit Parametern"}
 
 ```python
 from turtle import *

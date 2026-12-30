@@ -42,7 +42,7 @@ b) Bei welchem deiner Testfälle liefert die Methode ein falsches Ergebnis? Waru
 
 c) Berichtige die Methode.
 
-d) Schreib die Testklasse mit `@Test` und lass sie im Testrunner laufen. Alle Tests müssen grün sein.
+d) Schreib die Testklasse mit `@Test` und lass sie mit **Tests starten** laufen. Alle Tests müssen grün sein.
 
 e) Ein Sonderfall lässt sich nicht durch Berichtigen retten. Welcher, und wie geht man damit um?
 :::
@@ -57,7 +57,7 @@ Immer an denselben Stellen:
 
 ::::
 
-:::onlineide{height="720px" speed="1000000" dock="Java: Gemischte Aufgaben"}
+:::codebude{id="dcb691dd8427b44f1dbbf41ea3f424ac3323a09e9a050274c6dba93a79b0e863" height="720px" dock="Java: Gemischte Aufgaben"}
 
 ```java Main.java
 void main() {
@@ -83,7 +83,9 @@ public class Rechner {
 ```
 
 ```java RechnerTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class RechnerTest {
 
     @Test

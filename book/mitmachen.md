@@ -238,7 +238,7 @@ Auch sie folgt einem festen Muster:
 Eine Lektion behandelt **einen** Gedanken und ist in einer Unterrichtsstunde zu schaffen. Ihr Aufbau:
 
 1. **Einstieg** – ein bis zwei Sätze, die das Problem aufwerfen. Keine Inhaltsangabe.
-2. **Erarbeitung** im Wechsel aus Erklärung, `:::snippet{#definition}` beziehungsweise `{#merken}` und einem **Übungsbereich** (`onlineide`, `sqlide`, `webide`, `pyide`, `openscad`), in dem etwas läuft, das man verändern kann.
+2. **Erarbeitung** im Wechsel aus Erklärung, `:::snippet{#definition}` beziehungsweise `{#merken}` und einem **Übungsbereich** (`codebude`), in dem etwas läuft, das man verändern kann.
 3. **Aufgaben** als `:::snippet{#aufgabe}` – möglichst mit einer **Vorhersage** vor dem Ausprobieren.
 4. **Gestufte Tipps** als `:::collapsible{title="Tipp 1: …"}`. Der erste gibt einen Denkanstoß, der letzte ein Gerüst. Sie ersetzen die Lehrkraft für den Moment, in dem sie gerade woanders steht.
 5. **Lösung** in einem `:::protect`-Block.
@@ -276,11 +276,11 @@ Im `multievent`-Block darf **kein Inline-Code** mit Backticks stehen – die Syn
 :::
 
 :::snippet{#merken}
-**„Finde den Fehler“ funktioniert nicht in einem Editor mit Fehleranzeige.** Die Online-IDE markiert Syntaxfehler schon beim Tippen – eine Aufgabe, bei der Lernende genau diese Fehler suchen sollen, ist damit erledigt, bevor sie beginnt.
+**„Finde den Fehler“ funktioniert nicht in einem Editor mit Fehleranzeige.** Codebude markiert Syntaxfehler schon beim Tippen – eine Aufgabe, bei der Lernende genau diese Fehler suchen sollen, ist damit erledigt, bevor sie beginnt.
 
 Zwei Wege führen daran vorbei:
 
-1. Den fehlerhaften Quelltext als **normalen Code-Block** zeigen und auf Papier analysieren lassen. Erst danach kommt derselbe Code in einen `onlineide`-Block, wo die Vorhersage mit der Fehlerliste verglichen und repariert wird.
+1. Den fehlerhaften Quelltext als **normalen Code-Block** zeigen und auf Papier analysieren lassen. Erst danach kommt derselbe Code in einen `codebude`-Block, wo die Vorhersage mit den Meldungen verglichen und repariert wird.
 2. **Logikfehler** statt Syntaxfehler einbauen – falsche Grenzen, fehlende Sonderfälle, vertauschte Operatoren. Die findet kein Übersetzer, sondern nur ein Test oder ein Durchspielen von Hand.
 :::
 
@@ -290,26 +290,26 @@ Gebaut wird das Buch mit `npx hyperbook build`, lokal angesehen mit `npx hyperbo
 
 ### Web-Lernpfad
 
-Der Lernpfad [Webentwicklung](/mittelstufe/web) nutzt das [`webide`-Element](https://hyperbook.openpatch.org/elements/web-ide). Was es kann, steht in der Hyperbook-Dokumentation.
+Der Lernpfad [Webentwicklung](/mittelstufe/web) nutzt [Codebude](https://hyperbook.openpatch.org/elements/codebude) mit einer HTML- und einer CSS-Datei.
 
 Zwei Regeln sind dort besonders wichtig:
 
 - **Jeder Block braucht eine feste `id`.** Darunter wird die Arbeit der Lernenden gespeichert. Ändert sich die `id`, ist sie weg – also nie nachträglich anfassen.
-- **JavaScript wird nicht verwendet.** Ein `js`-Fence läuft einmal gegen einen noch leeren `body` und wirft dabei einen Fehler; im Unterrichtsvorhaben ist JavaScript ohnehin nicht vorgesehen.
+- **JavaScript wird nicht verwendet.** Im Unterrichtsvorhaben ist es nicht vorgesehen.
 
 :::snippet{#merken}
-**Bei HTML und CSS funktioniert „finde den Fehler" – anders als bei Java und SQL.**
+**Auch bei HTML und CSS verrät der Editor viele Fehler.**
 
-Der Browser zeigt weder für fehlerhaftes HTML noch für ungültiges CSS eine Meldung an. Er repariert still und verwirft still. Die Rückmeldung ist deshalb die **falsche Darstellung**, nicht ein Text, der den Fehler schon benennt.
+Der Browser zeigt weder für fehlerhaftes HTML noch für ungültiges CSS eine Meldung an. Er repariert still und verwirft still. Codebude unterstreicht dagegen offene Endtags, unbekannte Eigenschaften und Links auf fehlende Dateien.
 
-Solche Aufgaben brauchen dann aber zwei Dinge: eine **Vorhersage** vorher („Wie sollte es aussehen?") und einen Fehler, dessen Wirkung man **sieht** – ein vergessenes `</ul>` mitten in einer verschachtelten Liste taugt, ein fehlendes Semikolon in einer unsichtbaren Regel nicht.
+Für „Finde den Fehler“ gilt deshalb dieselbe Regel wie bei Java: den Quelltext zuerst als normalen Code-Block zeigen, erst danach als Übungsbereich. Gut sind Fehler, deren Wirkung man in der Vorschau **sieht** – ein vergessenes `</ul>` mitten in einer verschachtelten Liste taugt, ein fehlendes Semikolon in einer unsichtbaren Regel nicht. Dazu gehört immer eine **Vorhersage** („Wie sollte es aussehen?“).
 
-Für die Qualitätssicherung gilt die Kehrseite: HTML- und CSS-Fehler meldet der Browser nicht von selbst. Solche Aufgaben brauchen deshalb eine Vorhersage und einen Fehler mit sichtbarem Effekt.
+Verlinkt ein Beispiel auf eine weitere Seite, leg sie als versteckte Datei dazu (`html file="impressum.html" hidden`). Sonst steht beim Start eine rote Meldung in der Ausgabe.
 :::
 
 ### Datenbank-Lernpfad
 
-Der Lernpfad [Datenbanken](/oberstufe/datenbanken) nutzt die [SQL-IDE](https://hyperbook.openpatch.org/elements/sql-ide) und arbeitet durchgehend mit einer erfundenen Festivaldatenbank.
+Der Lernpfad [Datenbanken](/oberstufe/datenbanken) nutzt [Codebude](https://hyperbook.openpatch.org/elements/codebude) mit dem Attribut `db` und arbeitet durchgehend mit einer erfundenen Festivaldatenbank.
 
 Die vier SQLite-Dateien unter `public/datenbanken/` sind **erzeugt**, nicht von Hand gepflegt:
 
@@ -319,14 +319,23 @@ python3 tools/datenbank-lernpfad/erzeuge_datenbanken.py
 
 Das Skript läuft mit festem Startwert und liefert byte-gleiche Dateien. Wer es ändert, muss anschließend alle Ergebniszahlen im Text neu prüfen.
 
-Was die IDE kann und – wichtiger – was sie nicht kann, steht in der [Dokumentation der SQL-IDE](https://hyperbook.openpatch.org/elements/sql-ide). Sie versteht unter anderem kein `IS NULL`, kein `CASE WHEN` und kein `EXISTS`; Anweisungen mit solchen Konstrukten werden gar nicht erst ausgeführt.
+Dahinter steckt ein echtes SQLite. Zwei Eigenheiten bestimmen, wie man Beispiele baut:
+
+- **Jeder Start führt die ganze geöffnete Datei aus** und bricht beim ersten Fehler ab. Mehrere Anweisungen, die scheitern sollen, gehören deshalb in mehrere Dateien.
+- **Jeder Start beginnt mit einer frischen Kopie der Datenbank.** Nur `setup.sql` läuft vor jeder anderen Datei automatisch mit.
 
 :::alert{info}
-Nur ein ` ```sql `-Fence **mit Dateinamen** wird ausgeführt. Ein Fence ohne Dateinamen gilt als Schema mit Platzhaltern und wird übersprungen. Anweisungen, die scheitern sollen, bekommen den Kommentar `-- scheitert absichtlich`, Aufgabengerüste den Kommentar `-- UNGEPRUEFT`.
+Anweisungen, die scheitern sollen, bekommen den Kommentar `-- scheitert absichtlich`, Aufgabengerüste den Kommentar `-- UNGEPRUEFT`.
 :::
 
 ### Java-Lernpfade
 
-Die beiden Java-Lernpfade nutzen die [Online-IDE](https://hyperbook.openpatch.org/elements/online-ide) und für alles Grafische [Scratch for Java](https://scratch4j.openpatch.org).
+Die beiden Java-Lernpfade nutzen [Codebude](https://hyperbook.openpatch.org/elements/codebude) und für alles Grafische [Scratch for Java](https://scratch4j.openpatch.org).
 
-Die Online-IDE ist eine Java-**ähnliche** Sprache, keine echte Java-Umgebung. Was dort geht und was nicht, steht in der [Dokumentation der Online-IDE](https://hyperbook.openpatch.org/elements/online-ide).
+Übersetzt wird mit dem echten Java-Übersetzer, aber nicht jede Klasse der Java-Bibliothek ist im Browser vorhanden. Es fehlen zum Beispiel `Semaphore` und Teile von `LocalDateTime`. Codebude meldet das beim Start. Dann hilft ein kleiner Nachbau in einer versteckten Datei, wie im Kapitel [Nebenläufigkeit](/oberstufe/oop/02-erweiterungen/08-nebenlaeufigkeit).
+
+Darauf ist außerdem zu achten:
+
+- Klassen aus Bibliotheken brauchen in **jeder** Datei ihren `import` (`org.openpatch.scratch.…`, `nrw.…`, `org.junit.jupiter.api.…`).
+- **Tests** stehen in einer eigenen Datei und prüfen Klassen aus eigenen Dateien. Klassen in der Datei mit `void main()` kann JUnit nicht erzeugen.
+- Threads wechseln im Browser nur an Wartestellen wie `Thread.sleep`.

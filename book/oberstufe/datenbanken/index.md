@@ -28,17 +28,19 @@ Gearbeitet wird durchgehend an **einer** Datenbank: der eines erfundenen Musikfe
 ## Wie du mit diesem Lernpfad arbeitest
 
 :::snippet{#merken}
-- **Abfragebereiche** kannst du direkt ausführen. Setze den Cursor in eine Anweisung und drücke den Startknopf ▷ – es läuft immer genau die Anweisung, in der der Cursor steht.
-- Wird es im Editor eng, hilft der Knopf **Fullscreen** unter dem Abfragebereich. Die Trennlinie zwischen Editor und Ausgabe lässt sich außerdem mit der Maus verschieben.
-- **Verändere die Beispiele!** Über *Datenbank Reset* kommst du jederzeit zum Ausgangszustand zurück.
-- Der Reiter **Fehler** zeigt dir schon beim Tippen, wenn ein Tabellen- oder Spaltenname nicht stimmt. Lies die Meldung, statt sie wegzuklicken.
+- **Abfragebereiche** kannst du direkt ausführen. Drücke auf **Starten** – dann laufen alle Anweisungen der geöffneten Datei von oben nach unten. Bei der ersten fehlerhaften Anweisung ist Schluss.
+- **Jeder Start beginnt mit einer frischen Datenbank.** Du kannst also nichts kaputt machen: Was du einfügst, änderst oder löschst, ist beim nächsten Start wieder im Ausgangszustand.
+- In der Zeile **„SQL, dann Enter“** unter dem Ergebnis kannst du eine weitere Abfrage eintippen. Sie arbeitet mit dem Stand nach dem letzten Start.
+- Wird es eng, hilft der Knopf **Vollbild** unten rechts. Die Trennlinie zwischen Ausgabe und Editor lässt sich außerdem mit der Maus verschieben.
+- **Verändere die Beispiele!** Mit *Zurücksetzen* unter dem Editor kommst du zum ursprünglichen Quelltext zurück.
+- **Fehlermeldungen** stehen in der Ausgabe: oben eine Erklärung auf Deutsch, darunter der Originaltext von SQLite. Lies beides, statt es wegzuklicken.
 - **Tipps** sind eingeklappt. Öffne sie erst, wenn du wirklich nicht weiterkommst – und immer nur den nächsten.
 - **Lösungen** sind mit einem Passwort geschützt. Alle Passwörter stehen auf der Seite [Lösungspasswörter](/loesungen) – sieh dort erst nach, wenn du die Aufgabe wirklich versucht und die Tipps geöffnet hast.
 - Am Ende jeder Lektion findest du einen **Selbsttest**.
 :::
 
 :::snippet{#brain}
-Eine Regel begleitet dich durch den ganzen Lernpfad: **Erst denken, dann ausführen.** Sag bei jeder Abfrage zuerst voraus, wie viele Zeilen und welche Spalten herauskommen. Erst danach drückst du auf ▷. Wenn Vorhersage und Ergebnis auseinandergehen, hast du gerade am meisten gelernt.
+Eine Regel begleitet dich durch den ganzen Lernpfad: **Erst denken, dann ausführen.** Sag bei jeder Abfrage zuerst voraus, wie viele Zeilen und welche Spalten herauskommen. Erst danach drückst du auf *Starten*. Wenn Vorhersage und Ergebnis auseinandergehen, hast du gerade am meisten gelernt.
 :::
 
 ## Die Kapitel

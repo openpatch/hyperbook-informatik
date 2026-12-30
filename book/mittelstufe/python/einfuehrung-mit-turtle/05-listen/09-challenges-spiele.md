@@ -71,7 +71,7 @@ d) Ab hier gilt die Regel nicht mehr: Jeder Stein soll sein **eigenes Tempo** be
 e) Jeder Stein, der unten ankommt, ohne dich zu treffen, gibt einen **Punkt**. Wo baust du das ein?
 :::
 
-:::pyide{canvas height="650px" dock="Python: Challenge 1: Steinregen"}
+:::codebude{id="f9eda3953708de7aab9e199140af3d0b7370652d365093d7916175ce158f6cdc" height="650px" dock="Python: Challenge 1: Steinregen"}
 
 ```python
 from turtle import *
@@ -235,7 +235,7 @@ d) Ab hier gilt die Regel nicht mehr: Bau ein **Zeitlimit** ein. Nach 10 Sekunde
 e) **Der Wettbewerb:** Baut euch gegenseitig Levels – nur durch Ändern der Listen. Wer baut das schwerste Level, das trotzdem schaffbar ist?
 :::
 
-:::pyide{canvas height="650px" dock="Python: Challenge 2: Zielscheiben"}
+:::codebude{id="8e88a3e3057aabdc1321644d85ade0b7f54b77a4b56da75350637393a9952c81" height="650px" dock="Python: Challenge 2: Zielscheiben"}
 
 ```python
 from turtle import *
@@ -361,7 +361,7 @@ e) Bau ein **fünftes Feld** ein. Welche Listen musst du dafür verlängern?
 f) **Die Kür:** Nach jeder geschafften Runde wird die Folge um ein Feld länger und von vorn vorgespielt. Dafür brauchst du einen neuen Befehl: `folge.append(randint(0, 3))` hängt ein Element hinten an die Liste an.
 :::
 
-:::pyide{canvas height="650px" dock="Python: Challenge 3: Farbfolge"}
+:::codebude{id="407527ce826f782403c33c5f97f244eadf0ec28589833a61695f0d96c76be7f9" height="650px" dock="Python: Challenge 3: Farbfolge"}
 
 ```python
 from turtle import *
@@ -494,7 +494,7 @@ Zum Abschluss: Bau aus einer der Challenges **dein eigenes** Spiel.
 4. Bau ein zweites Level, indem du **nur die Listen** änderst. Klappt das?
 :::
 
-:::pyide{canvas height="650px" dock="Python: Dein Spiel"}
+:::codebude{id="5d28e06955a6514ed118d62bac5eb52c9d95a927fc6e9e74c25c23d70944591a" height="650px" dock="Python: Dein Spiel"}
 
 ```python
 from turtle import *

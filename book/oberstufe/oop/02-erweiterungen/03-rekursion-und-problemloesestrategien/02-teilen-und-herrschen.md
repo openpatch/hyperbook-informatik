@@ -61,7 +61,7 @@ Der Unterschied wirkt klein – bei 10 Einträgen ist er das auch. Bei einer Mil
 
 ## Die Umsetzung
 
-:::onlineide{height="700px" speed="1000000" dock="Java: Die Umsetzung"}
+:::codebude{id="4fe6d7f5269f53b825c58078bc2fc0c6cd3315c960d66ad23f625e753b9828a7" height="700px" dock="Java: Die Umsetzung"}
 
 ```java Main.java
 void main() {
@@ -171,11 +171,11 @@ Das ist der dramatischste Unterschied, den du in diesem Lernpfad siehst. Und er 
 Ergänze beide Fassungen so, dass alle Tests grün werden.
 :::
 
-:::onlineide{height="720px" speed="1000000" dock="Java: Aufgabe 1: Selbst implementieren"}
+:::codebude{id="56ed46623bfe42882f984a55a30c79ae3bc5e45f3ad5c435aeb4dbc60694fff2" height="720px" dock="Java: Aufgabe 1: Selbst implementieren"}
 
 ```java Main.java
 void main() {
-    IO.println("Führe die Tests über den Reiter Testrunner aus.");
+    IO.println("Klicke auf Tests starten.");
 }
 ```
 
@@ -211,7 +211,9 @@ public class Suche {
 ```
 
 ```java SucheTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class SucheTest {
 
     @Test
@@ -381,7 +383,7 @@ c) Trage die Vergleichszahlen in eine Tabelle ein. Wie verhält sich jede der be
 d) Beurteile: Ab welcher Feldgröße lohnt sich der Aufwand, die Daten vorher zu sortieren?
 :::
 
-:::onlineide{height="640px" speed="1000000" dock="Java: Aufgabe 2: Messen"}
+:::codebude{id="1430ae19a92dc5fe5fb58e17713f77190d732ecff5a82c6b0d9dcee2d37dfdcb" height="640px" dock="Java: Aufgabe 2: Messen"}
 
 ```java Main.java
 void main() {

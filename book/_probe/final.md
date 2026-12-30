@@ -8,7 +8,7 @@ hide: true
 
 ## A: nur Konstante
 
-:::onlineide{height="420px" speed="1000000" dock="Java: A: nur Konstante"}
+:::codebude{id="15447584a38c08057d29c7be24450a145b139d18666d7a2cb5e641e1835a6774" height="420px" dock="Java: A: nur Konstante"}
 
 ```java Main.java
 void main() {
@@ -23,7 +23,9 @@ public class VorratA {
 ```
 
 ```java ATest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class ATest {
     @Test
     void testKonstante() {
@@ -36,7 +38,7 @@ class ATest {
 
 ## B: Konstante ueber ein Objekt
 
-:::onlineide{height="420px" speed="1000000" dock="Java: B: Konstante ueber ein Objekt"}
+:::codebude{id="13698b121e454a32b8479f1a593f16f09feb4cb622c4808080fe8c5c26e7225c" height="420px" dock="Java: B: Konstante ueber ein Objekt"}
 
 ```java Main.java
 void main() {
@@ -51,7 +53,9 @@ public class VorratB {
 ```
 
 ```java BTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class BTest {
     @Test
     void testUeberObjekt() {
@@ -68,7 +72,7 @@ class BTest {
 Die Testklasse erbt von `VorratC` und liest das geschützte Attribut als
 Unterklasse. Damit braucht die Probe keinen Zugriff über ein gemeinsames Paket.
 
-:::onlineide{height="420px" speed="1000000" dock="Java: C: protected static"}
+:::codebude{id="d06babb49d95bf5a87b9074918c98d620aeb7f8ef0a03518e727a35331cb34bd" height="420px" dock="Java: C: protected static"}
 
 ```java Main.java
 void main() {
@@ -87,7 +91,9 @@ public class VorratC {
 ```
 
 ```java CTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class CTest extends VorratC {
     @Test
     void testProtectedStatic() {
@@ -102,7 +108,7 @@ class CTest extends VorratC {
 
 ## D: static final Feld
 
-:::onlineide{height="480px" speed="1000000" dock="Java: D: static final Feld"}
+:::codebude{id="206f17501f14fd4c33c61ff73afb10f30c9c28a1f8d1303402e0fed67fe1aff8" height="480px" dock="Java: D: static final Feld"}
 
 ```java Main.java
 void main() {
@@ -125,7 +131,9 @@ public class VorratD {
 ```
 
 ```java DTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class DTest {
     @Test
     void testInhaltAenderbar() {

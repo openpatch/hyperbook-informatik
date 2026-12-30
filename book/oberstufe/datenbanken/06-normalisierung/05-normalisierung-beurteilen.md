@@ -26,9 +26,9 @@ Der gemeinsame Preis: **mehr Tabellen und damit mehr Verbunde** in jeder Abfrage
 
 Dieselbe Frage – „Wer spielt wann auf welcher Bühne?" – einmal an der unnormalisierten und einmal an der normalisierten Datenbank:
 
-:::sqlide{db="/datenbanken/klangwiese-roh.sqlite" height="420px" dock="SQL: Der Preis, konkret"}
+:::codebude{id="f714e2490364a0973a41132faf80b53322089b15891ff2ffb4e904a4f5313dca" db="/datenbanken/klangwiese-roh.sqlite" height="420px" dock="SQL: Der Preis, konkret"}
 
-```mysql Unnormalisiert.sql
+```sql file="Unnormalisiert.sql"
 SELECT band, buehne, datum, beginn
   FROM auftrittsliste
  ORDER BY datum, beginn;
@@ -36,9 +36,9 @@ SELECT band, buehne, datum, beginn
 
 :::
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="530px" dock="SQL: Der Preis, konkret (2)"}
+:::codebude{id="2550956bb4a28e2c7c0047855019b9a969665c6748a46e0d86686e841a92b4e2" db="/datenbanken/klangwiese.sqlite" height="530px" dock="SQL: Der Preis, konkret (2)"}
 
-```mysql Normalisiert.sql
+```sql file="Normalisiert.sql"
 SELECT b.name AS band, s.name AS buehne, a.datum, a.beginn
   FROM auftritt AS a
   JOIN band AS b ON b.band_id = a.band_id

@@ -6,7 +6,7 @@ permaid: datenbanken-referenz
 
 # Referenz
 
-Zum Nachschlagen. Alles hier funktioniert in der SQL-IDE dieses Lernpfads.
+Zum Nachschlagen. Alles hier funktioniert in den Abfragebereichen dieses Lernpfads. Dahinter steckt das Datenbanksystem **SQLite**.
 
 ## Abfragen
 
@@ -279,22 +279,28 @@ graph LR
     besucherin -->|bewertung| auftritt
 ```
 
-## Was die IDE dieses Lernpfads **nicht** kann
+## Was es sonst noch gibt
 
-Der eingebaute Übersetzer lehnt diese Konstrukte ab; die Anweisung läuft dann gar nicht erst.
+Diese Konstrukte kommen im Lernpfad nicht vor. Du triffst sie aber oft an, und in den Abfragebereichen funktionieren sie alle.
 
-| Nicht verwendbar | Ausweg |
+| Konstrukt | Wirkung |
 | --- | --- |
-| `IS NULL`, `IS NOT NULL` | – die Datenbanken enthalten deshalb keine fehlenden Werte |
-| `IFNULL`, `COALESCE` | – |
-| `NOT IN (…)` | Bedingung mit `<>` und `AND` umformulieren |
-| `EXISTS (…)` | `IN (Unterabfrage)` |
-| `CASE WHEN … END` | zwei Abfragen mit `UNION` |
-| `JOIN … USING (spalte)` | `JOIN … ON a.spalte = b.spalte` |
-| `substr(…)`, `CAST(…)` | `strftime`; durch `1.0` teilen statt `CAST` |
-| `GROUP_CONCAT(…)` | – |
-| `CREATE TABLE … AS SELECT` | `CREATE TABLE`, danach `INSERT … SELECT` |
-| `UNIQUE` direkt hinter einer Spalte | `UNIQUE (spalte)` als eigene Zeile |
-| `CHECK (…)` | – |
+| `spalte IS NULL`, `spalte IS NOT NULL` | prüft, ob ein Wert fehlt; `= NULL` funktioniert dafür **nicht** |
+| `COALESCE(a, b)` | der erste Wert, der nicht fehlt |
+| `NOT IN (…)` | in keiner der Zeilen enthalten |
+| `EXISTS (SELECT …)` | wahr, wenn die Unterabfrage mindestens eine Zeile liefert |
+| `CASE WHEN … THEN … ELSE … END` | Fallunterscheidung innerhalb einer Abfrage |
+| `JOIN … USING (spalte)` | kurz für `ON a.spalte = b.spalte` |
+| `substr(text, 1, 3)`, `CAST(x AS INTEGER)` | Teil eines Textes, Umwandlung des Datentyps |
+| `GROUP_CONCAT(spalte)` | alle Werte einer Gruppe als ein Text |
+| `CREATE TABLE … AS SELECT …` | neue Tabelle aus einem Abfrageergebnis |
+| `CHECK (bedingung)` | Wertebereich einer Spalte festlegen |
 
-In einem ausgewachsenen Datenbanksystem stehen all diese Möglichkeiten zur Verfügung. Merkt euch die Einschränkungen also als Eigenart dieses Werkzeugs, nicht als Eigenschaft von SQL.
+## Was SQLite anders macht
+
+| Hier | In vielen anderen Systemen |
+| --- | --- |
+| Benutzerkonten, `GRANT` und `REVOKE` gibt es nicht | Rechte werden im System vergeben |
+| Datentypen werden kaum geprüft: Text in einer `INTEGER`-Spalte ist möglich | die Anweisung wird abgelehnt |
+| ein Aliasname aus dem `SELECT` geht auch im `WHERE` | Fehlermeldung |
+| `strftime('%Y', datum)` | `EXTRACT(YEAR FROM datum)` oder `YEAR(datum)` |

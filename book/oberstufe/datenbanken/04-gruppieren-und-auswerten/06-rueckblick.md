@@ -18,9 +18,9 @@ Dieses Kapitel hat die Blickrichtung geändert: Bisher ging es um **einzelne Zei
 
 ## Gemischte Aufgaben
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Gemischte Aufgaben"}
+:::codebude{id="datenbanken-gruppieren-und-auswerten-06-rueckblick-1" db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Gemischte Aufgaben"}
 
-```mysql Uebung.sql
+```sql file="Uebung.sql"
 -- UNGEPRUEFT: Platz für deine Lösungen.
 -- a)
 

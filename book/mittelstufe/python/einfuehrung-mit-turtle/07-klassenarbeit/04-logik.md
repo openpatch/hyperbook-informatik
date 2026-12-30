@@ -33,7 +33,7 @@ a > b and (regen or b == 10)  # 6
 b) Die Ausdrücke 5 und 6 unterscheiden sich nur durch die Klammern, liefern aber verschiedene Ergebnisse. Erkläre das mit den Vorfahrtsregeln.
 :::
 
-:::pyide{height="400px" dock="Python: Aufgabe 1: Ausdrücke auswerten"}
+:::codebude{id="0aedc78c487c91aa4e99f137ce7b4310ad2255e098e42ff5cb1f77097088a42a" height="400px" dock="Python: Aufgabe 1: Ausdrücke auswerten"}
 
 ```python
 a = 5
@@ -107,7 +107,7 @@ b) Ein Kind schreibt die Bedingung ohne Klammern: `groesse >= 140 and alter >= 1
 Klicke auf **Testen**, um deine Funktion zu prüfen.
 :::
 
-:::pyide{height="450px" dock="Python: Aufgabe 3: Darf ich mitfahren?"}
+:::codebude{id="3bbdff2326fec71e1929aaa22b09486e774abf31361737277821e2b19036ed0b" height="450px" dock="Python: Aufgabe 3: Darf ich mitfahren?"}
 
 ```python
 def darf_fahren(alter, groesse, begleitung):
@@ -119,43 +119,43 @@ print(darf_fahren(13, 150, False))
 ```
 
 ```python file="test_1.py" role="test" hidden
-#SCRIPT#
-if darf_fahren(13, 150, False) == True:
-    print("Bestanden: 13 Jahre und 150 cm reichen")
-else:
-    print("Nicht bestanden: Mit 13 Jahren und 150 cm darf man fahren")
+from main import *
+
+
+def test_1_13_jahre_und_150_cm_reichen():
+    assert darf_fahren(13, 150, False) == True, "Mit 13 Jahren und 150 cm darf man fahren"
 ```
 
 ```python file="test_2.py" role="test" hidden
-#SCRIPT#
-if darf_fahren(10, 150, False) == False:
-    print("Bestanden: Mit 10 Jahren ohne Begleitung geht es nicht")
-else:
-    print("Nicht bestanden: Mit 10 Jahren ohne Begleitung darf man nicht fahren")
+from main import *
+
+
+def test_2_mit_10_jahren_ohne_begleitung_geht_es_nicht():
+    assert darf_fahren(10, 150, False) == False, "Mit 10 Jahren ohne Begleitung darf man nicht fahren"
 ```
 
 ```python file="test_3.py" role="test" hidden
-#SCRIPT#
-if darf_fahren(10, 150, True) == True:
-    print("Bestanden: Mit Begleitung darf auch ein 10-Jähriger fahren")
-else:
-    print("Nicht bestanden: Mit 10 Jahren, 150 cm und Begleitung darf man fahren")
+from main import *
+
+
+def test_3_mit_begleitung_darf_auch_ein_10_jaehriger_fahren():
+    assert darf_fahren(10, 150, True) == True, "Mit 10 Jahren, 150 cm und Begleitung darf man fahren"
 ```
 
 ```python file="test_4.py" role="test" hidden
-#SCRIPT#
-if darf_fahren(15, 130, True) == False:
-    print("Bestanden: Unter 140 cm hilft auch keine Begleitung")
-else:
-    print("Nicht bestanden: Mit 130 cm darf man nie fahren – auch nicht mit Begleitung")
+from main import *
+
+
+def test_4_unter_140_cm_hilft_auch_keine_begleitung():
+    assert darf_fahren(15, 130, True) == False, "Mit 130 cm darf man nie fahren – auch nicht mit Begleitung"
 ```
 
 ```python file="test_5.py" role="test" hidden
-#SCRIPT#
-if darf_fahren(12, 140, False) == True:
-    print("Bestanden: Genau 12 Jahre und genau 140 cm reichen")
-else:
-    print("Nicht bestanden: Mit genau 12 Jahren und genau 140 cm darf man fahren")
+from main import *
+
+
+def test_5_genau_12_jahre_und_genau_140_cm_reichen():
+    assert darf_fahren(12, 140, False) == True, "Mit genau 12 Jahren und genau 140 cm darf man fahren"
 ```
 
 :::

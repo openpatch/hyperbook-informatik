@@ -10,7 +10,7 @@ Bisher standen alle Werte fest im Quelltext. Ein Programm wird erst dann richtig
 
 ## Text einlesen
 
-:::onlineide{height="360px" dock="Java: Text einlesen"}
+:::codebude{id="fbf62f93860622c0587797d9bed87c235cf05c9c28ead7a08fc7d34621951661" height="360px" dock="Java: Text einlesen"}
 
 ```java Main.java
 void main() {
@@ -27,7 +27,7 @@ void main() {
 
 Weil `IO.readln` immer eine Zeichenkette liefert, musst du sie in eine Zahl **umwandeln**, bevor du damit rechnen kannst.
 
-:::onlineide{height="400px" dock="Java: Zahlen einlesen"}
+:::codebude{id="816ae8b9d4fb1d47da8ae2734dcda0c1413715b7ac8dc1639ccd333784c285e6" height="400px" dock="Java: Zahlen einlesen"}
 
 ```java Main.java
 void main() {
@@ -89,7 +89,7 @@ Umfang:  22 cm
 ```
 :::
 
-:::onlineide{height="420px" id="aufgabe-1" dock="Java: Aufgabe 1: Rechteck"}
+:::codebude{id="aufgabe-1" height="420px" dock="Java: Aufgabe 1: Rechteck"}
 
 ```java Main.java
 void main() {
@@ -130,7 +130,7 @@ Baue die Sekundenumrechnung aus Kapitel 1 so um, dass die Anzahl der Sekunden **
 Teste dein Programm mit 7385, mit 60 und mit 0. Notiere, ob die Ausgabe in allen drei Fällen sinnvoll ist.
 :::
 
-:::onlineide{height="420px" id="aufgabe-2" dock="Java: Aufgabe 2: Zeitrechner"}
+:::codebude{id="aufgabe-2" height="420px" dock="Java: Aufgabe 2: Zeitrechner"}
 
 ```java Main.java
 void main() {

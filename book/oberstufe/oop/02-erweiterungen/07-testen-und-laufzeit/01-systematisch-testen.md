@@ -140,11 +140,11 @@ b) Sage **anhand der Meldungen** voraus, wo die Fehler stecken – ohne den Quel
 c) Repariere sie und prüfe, dass alle Tests grün werden.
 :::
 
-:::onlineide{height="760px" speed="1000000" dock="Java: Aufgabe 1: Fehler durch Tests finden"}
+:::codebude{id="932f31938365364e2008c66f2fb08368c942856a84c1766fca2f8ee2bdb3923a" height="760px" dock="Java: Aufgabe 1: Fehler durch Tests finden"}
 
 ```java Main.java
 void main() {
-    IO.println("Führe die Tests über den Reiter Testrunner aus.");
+    IO.println("Klicke auf Tests starten.");
 }
 ```
 
@@ -184,7 +184,9 @@ public class Noten {
 ```
 
 ```java NotenTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class NotenTest {
 
     @Test
@@ -313,11 +315,11 @@ c) Die Implementierung enthält genau einen Fehler. Finde ihn mit deinen Tests.
 *(Nur Leistungskurs: Lösch das Gerüst und entwirf die Testklasse selbst – welche Testmethoden es gibt und wie du sie schneidest, entscheidest dann du.)*
 :::
 
-:::onlineide{height="760px" speed="1000000" dock="Java: Aufgabe 2: Testfälle selbst entwerfen"}
+:::codebude{id="2a745419a75c5274cce673160d9e484bc6a7cd5c02d2ef91b3c88096c77990e0" height="760px" dock="Java: Aufgabe 2: Testfälle selbst entwerfen"}
 
 ```java Main.java
 void main() {
-    IO.println("Führe die Tests über den Reiter Testrunner aus.");
+    IO.println("Klicke auf Tests starten.");
 }
 ```
 
@@ -357,7 +359,9 @@ public class Kalender {
 ```
 
 ```java KalenderTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class KalenderTest {
 
     @Test

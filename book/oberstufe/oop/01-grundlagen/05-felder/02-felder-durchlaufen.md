@@ -10,7 +10,7 @@ Felder und Schleifen gehören zusammen. Fast alles, was du mit einem Feld tust, 
 
 ## Das Grundmuster
 
-:::onlineide{height="440px" speed="1000000" dock="Java: Das Grundmuster"}
+:::codebude{id="2225b1912fda78fad20d3e118ad5ef5d9d936d6badb87d462c2eef0557307b96" height="440px" dock="Java: Das Grundmuster"}
 
 ```java Main.java
 void main() {
@@ -40,7 +40,7 @@ Diesen Kopf schreibst du von jetzt an ständig. Er beginnt bei 0 und läuft mit 
 
 Wenn du den Index gar nicht brauchst, sondern nur die Werte, gibt es eine kürzere Schreibweise.
 
-:::onlineide{height="440px" speed="1000000" dock="Java: Die verkürzte Form"}
+:::codebude{id="f90dc5f64c9d91057039445666a3c8aa98d7f10fa27610fc964ab72a4bf8da59" height="440px" dock="Java: Die verkürzte Form"}
 
 ```java Main.java
 void main() {
@@ -78,7 +78,7 @@ Fast jede Feldaufgabe ist eine Abwandlung von einer dieser drei.
 
 ### 1. Summieren (Akkumulator)
 
-:::onlineide{height="440px" speed="1000000" dock="Java: 1. Summieren (Akkumulator)"}
+:::codebude{id="909ad7c39ec0cdf390dc7c37efcdb2eb7585ea7683a6d29fdcb56dfeafd15ce2" height="440px" dock="Java: 1. Summieren (Akkumulator)"}
 
 ```java Main.java
 void main() {
@@ -98,7 +98,7 @@ void main() {
 
 ### 2. Extremwert suchen
 
-:::onlineide{height="470px" speed="1000000" dock="Java: 2. Extremwert suchen"}
+:::codebude{id="61414cfa73c8e1b57858c64b0e8642c5f2b398bf3a02c2576116167af09be1bc" height="470px" dock="Java: 2. Extremwert suchen"}
 
 ```java Main.java
 void main() {
@@ -137,7 +137,7 @@ b) Bei einem Feld mit lauter negativen Werten, etwa `{-5, -3, -9}`. Dann bliebe 
 
 ### 3. Zählen
 
-:::onlineide{height="470px" speed="1000000" dock="Java: 3. Zählen"}
+:::codebude{id="6bb1a004f9feefbf26f99d16af3f8ea0be125bad1dcaa7b88a66e8bed8f2af7a" height="470px" dock="Java: 3. Zählen"}
 
 ```java Main.java
 void main() {
@@ -158,9 +158,11 @@ void main() {
 
 ## Felder in der Grafik
 
-:::onlineide{libraries="scratch" height="540px" dock="Java: Felder in der Grafik"}
+:::codebude{id="d2f12686fa12b1f7742a2c16dc665a04043dfa6d17efb4aebfe9f71a1a7dbe07" height="540px" dock="Java: Felder in der Grafik"}
 
 ```java Main.java
+import org.openpatch.scratch.Window;
+
 void main() {
     Window fenster = new Window(480, 360);
     fenster.setStage(new Buehne());
@@ -168,6 +170,9 @@ void main() {
 ```
 
 ```java Buehne.java
+import org.openpatch.scratch.Pen;
+import org.openpatch.scratch.Stage;
+
 public class Buehne extends Stage {
 
     public Buehne() {
@@ -259,11 +264,11 @@ public class Buehne extends Stage {
 Ergänze die vier Methoden so, dass alle Tests grün werden. Sie sind die Werkzeuge, die du im Rest des Lernpfads immer wieder brauchst.
 :::
 
-:::onlineide{height="620px" speed="1000000" dock="Java: Aufgabe: Getestete Feldmethoden"}
+:::codebude{id="92fbd6e2dba72424d7f7d8dcb41627940bf4be6a7687b27e45fcff8404259acf" height="620px" dock="Java: Aufgabe: Getestete Feldmethoden"}
 
 ```java Main.java
 void main() {
-    IO.println("Führe die Tests über den Reiter Testrunner aus.");
+    IO.println("Klicke auf Tests starten.");
 }
 ```
 
@@ -293,7 +298,9 @@ public class Felder {
 ```
 
 ```java FelderTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class FelderTest {
 
     @Test

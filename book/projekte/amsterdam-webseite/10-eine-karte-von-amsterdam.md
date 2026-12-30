@@ -15,7 +15,7 @@ Auf deiner Seite liegt eine Karte, und darauf sitzen Marker an den richtigen Ste
 
 Zieh den Übungsbereich schmaler – die Marker bleiben an ihrem Platz auf der Karte.
 
-:::webide{id="ams-10-karte" height="640px" dock="Web: So könnte das aussehen"}
+:::codebude{id="ams-10-karte" height="640px" dock="Web: So könnte das aussehen"}
 
 ```html
 <!DOCTYPE html>
@@ -96,6 +96,54 @@ body {
 .pin:hover::after {
   border-top-color: hsl(15 70% 45%);
 }
+```
+
+```html file="orte/rijksmuseum.html" hidden
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>Rijksmuseum</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <h1>Rijksmuseum</h1>
+  <p>Das bekannteste Museum der Stadt.</p>
+  <p><a href="../index.html">Zurück</a></p>
+</body>
+</html>
+```
+
+```html file="orte/hafen.html" hidden
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>Hafen</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <h1>Hafen</h1>
+  <p>Einer der größten Häfen Europas.</p>
+  <p><a href="../index.html">Zurück</a></p>
+</body>
+</html>
+```
+
+```html file="orte/grachten.html" hidden
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>Grachten</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <h1>Grachten</h1>
+  <p>Die Kanäle der Altstadt.</p>
+  <p><a href="../index.html">Zurück</a></p>
+</body>
+</html>
 ```
 
 :::

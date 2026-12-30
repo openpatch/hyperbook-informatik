@@ -21,7 +21,7 @@ Im Kapitel [Algorithmen: Suchen und Sortieren](../../oberstufe/oop/01-grundlagen
 - Wo soll etwas **geordnet** angezeigt werden?
 :::
 
-Die **MVPs** sind kleine, eigenständig lauffähige Beispiele. Starte ein Beispiel mit ▶ und klicke für die Tastensteuerung in seine Ausgabe. Im Reiter `Beispiel.java` steht die jeweilige Idee. Falls ein Reiter `Baukasten.java` dabei ist, enthält er vorbereitete Hilfen für Figuren, Texte und Steuerung. Probiere zuerst die angegebene Änderung aus und übertrage dann die Idee in [deine Werkstatt](./00-werkstatt).
+Die **MVPs** sind kleine, eigenständig lauffähige Beispiele. Klicke auf **Starten** und für die Tastensteuerung einmal in die Ausgabe. In `Beispiel.java` steht die jeweilige Idee. Liegt unter **Dateien** (Ordnersymbol) auch `Baukasten.java`, enthält sie vorbereitete Hilfen für Figuren, Texte und Steuerung. Probiere zuerst die angegebene Änderung aus und übertrage dann die Idee in [deine Werkstatt](./00-werkstatt).
 
 ## Mechaniken
 
@@ -47,13 +47,22 @@ Aufwand: ★★☆
 
 **MVP zum Ausprobieren:** Sammle dreimal mit Leertaste. Erst danach startet die nächste Leertaste neu.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-08-neue-runde" dock="Java: Neue Runde"}
+::::codebude{id="spielwerkstatt-mvp-08-neue-runde" assets="assets" height="560px" dock="Java: Neue Runde"}
 
 ```java Beispiel.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Text;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/08-neue-runde.java"}}}
 ```
 
 ```java Baukasten.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/Baukasten.java"}}}
 ```
 
@@ -91,7 +100,7 @@ Aufwand: ★★☆
 
 **MVP zum Ausprobieren:** Starte die vorbereiteten sechs Einträge. Welche Zeit fällt aus der Top 5?
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-08-bestenliste" dock="Java: Eine Bestenliste"}
+::::codebude{id="spielwerkstatt-mvp-08-bestenliste" assets="assets" height="560px" dock="Java: Eine Bestenliste" libraries="scratch nrw junit"}
 
 ```java Beispiel.java
 {{{rfile "/book/projekte/spielwerkstatt/mvp/08-bestenliste.java"}}}
@@ -115,13 +124,22 @@ Aufwand: ★★★
 
 **MVP zum Ausprobieren:** Bewege dich mit den Pfeiltasten. Die Textzeile zeigt die Richtung zur nächsten noch vorhandenen Münze.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-08-kompass" dock="Java: Ein Kompass"}
+::::codebude{id="spielwerkstatt-mvp-08-kompass" assets="assets" height="560px" dock="Java: Ein Kompass"}
 
 ```java Beispiel.java
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Text;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/08-kompass.java"}}}
 ```
 
 ```java Baukasten.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/Baukasten.java"}}}
 ```
 
@@ -143,13 +161,21 @@ Aufwand: ★★★
 
 **MVP zum Ausprobieren:** Laufe mit den Pfeiltasten herum. Nur die jeweils nächste Kiste bewegt sich.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-08-naechster-gegner" dock="Java: Der nächste Gegner greift an"}
+::::codebude{id="spielwerkstatt-mvp-08-naechster-gegner" assets="assets" height="560px" dock="Java: Der nächste Gegner greift an"}
 
 ```java Beispiel.java
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/08-naechster-gegner.java"}}}
 ```
 
 ```java Baukasten.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/Baukasten.java"}}}
 ```
 
@@ -171,7 +197,7 @@ Aufwand: ★★☆
 
 **MVP zum Ausprobieren:** Ergänze einen Namen im Feld und beobachte die alphabetische Ausgabe.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-08-rucksack" dock="Java: Ein sortierter Rucksack"}
+::::codebude{id="spielwerkstatt-mvp-08-rucksack" assets="assets" height="560px" dock="Java: Ein sortierter Rucksack" libraries="scratch nrw junit"}
 
 ```java Beispiel.java
 {{{rfile "/book/projekte/spielwerkstatt/mvp/08-rucksack.java"}}}
@@ -195,7 +221,7 @@ Aufwand: ★☆☆
 
 **MVP zum Ausprobieren:** Vergleiche die gemessenen Vergleiche für 10, 100 und 1000 Werte.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-08-aufwand" dock="Java: Wie schnell ist schnell genug?"}
+::::codebude{id="spielwerkstatt-mvp-08-aufwand" assets="assets" height="560px" dock="Java: Wie schnell ist schnell genug?" libraries="scratch nrw junit"}
 
 ```java Beispiel.java
 {{{rfile "/book/projekte/spielwerkstatt/mvp/08-aufwand.java"}}}
@@ -219,6 +245,6 @@ Wo sucht oder ordnet dein Spiel etwas? Vielleicht eine Rangliste von Monstern na
 
 Im Checkpoint nach diesem Kapitel startet die Leertaste nach dem Ende eine neue Runde, und eine Bestenliste hält die fünf schnellsten Zeiten sortiert. Wie du ihn lädst, steht auf der [Startseite der Werkstatt](./#checkpoints).
 
-:download[Checkpoint: Suchen und Sortieren (Online-IDE)]{src="./checkpoints/spielwerkstatt-ef-07-suchen-und-sortieren.json"}
+:download[Checkpoint: Suchen und Sortieren]{src="./checkpoints/spielwerkstatt-ef-07-suchen-und-sortieren.zip"}
 
 Weiterbauen kannst du in [deiner Werkstatt](./00-werkstatt).

@@ -28,7 +28,7 @@ cube(30);
 - Probiere `20` oder `100` aus
 - Die Vorschau aktualisiert sich automatisch
 
-:::openscad{height="400px" dock="OpenSCAD: Schritt 2: Einen Würfel erstellen"}
+:::codebude{id="b4cbd69b16f0cf5ad82d7c1570929c8f89431b88e846ee7b648492531f122093" height="400px" dock="OpenSCAD: Schritt 2: Einen Würfel erstellen"}
 
 ```scad
 cube(30);
@@ -53,7 +53,7 @@ Ersetze `sphere(20);` durch `translate([40,0,0]) sphere(20);`
 Hinweis: `translate([x,y,z])` bewegt das Objekt um x, y und z Millimeter.
 ::::
 
-:::openscad{height="400px" dock="OpenSCAD: Schritt 3: Zweites Objekt hinzufügen"}
+:::codebude{id="eba45a5da9ffff72b5b10ddbca18cb496c8ade6b284951e354a4d591e457d32b" height="400px" dock="OpenSCAD: Schritt 3: Zweites Objekt hinzufügen"}
 
 ```scad
 cube(30);

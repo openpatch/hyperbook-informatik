@@ -10,9 +10,9 @@ Jede Abfrage besteht aus mindestens zwei Teilen: **was** du sehen willst und **w
 
 ## Die Projektion
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="530px" dock="SQL: Die Projektion"}
+:::codebude{id="aa3fc3ed3fc9dbd92df4d96bb816d410b0f02f4180d54af3e8b0d17f3b34968d" db="/datenbanken/klangwiese.sqlite" height="530px" dock="SQL: Die Projektion"}
 
-```mysql Auswahl.sql
+```sql file="Auswahl.sql"
 SELECT * FROM band;
 
 SELECT name, herkunftsland FROM band;
@@ -60,9 +60,9 @@ Der Grund ist praktischer Natur: Doppelte zu entfernen kostet Rechenzeit, und me
 
 Die Spaltenüberschrift im Ergebnis lässt sich ändern:
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="530px" dock="SQL: Spalten benennen"}
+:::codebude{id="352edd1042a3ba82d08027bb589af0032bd66c44cdca0c6b52a88cb3be517095" db="/datenbanken/klangwiese.sqlite" height="530px" dock="SQL: Spalten benennen"}
 
-```mysql Benennen.sql
+```sql file="Benennen.sql"
 SELECT name AS bandname, gruendungsjahr AS gegruendet
   FROM band;
 
@@ -88,17 +88,17 @@ Die **Semantik** legt fest, was eine gültige Anweisung **bedeutet**, also welch
 
 Der Unterschied wird an einem Beispiel klar:
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="420px" dock="SQL: Syntax und Semantik"}
+:::codebude{id="6d9818fb3d159ff72cb8d37218a518247e00fd723fee188106d074c8cb241156" db="/datenbanken/klangwiese.sqlite" height="420px" dock="SQL: Syntax und Semantik"}
 
-```mysql Syntax.sql
--- Diese Abfrage scheitert absichtlich. Lies die Meldung im Reiter Fehler.
+```sql file="Syntax.sql"
+-- Diese Abfrage scheitert absichtlich. Lies die Meldung in der Ausgabe.
 SELECT name, herkunftslamd FROM band;
 ```
 
 :::
 
 :::snippet{#aufgabe}
-a) Die Abfrage oben enthält einen Tippfehler. Öffne den Reiter *Fehler* und lies die Meldung. Handelt es sich um einen Syntax- oder um einen Semantikfehler?
+a) Die Abfrage oben enthält einen Tippfehler. Führe sie aus und lies die Meldung. Handelt es sich um einen Syntax- oder um einen Semantikfehler?
 
 b) Repariere den Tippfehler.
 

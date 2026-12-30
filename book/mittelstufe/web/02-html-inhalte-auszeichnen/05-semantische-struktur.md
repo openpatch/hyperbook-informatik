@@ -21,7 +21,7 @@ graph TD
     MAIN --> ASIDE["aside: Randbemerkung"]
 ```
 
-:::webide{id="web-2-5-struktur" height="640px" dock="Web: Der Bauplan einer Seite"}
+:::codebude{id="web-2-5-struktur" height="640px" dock="Web: Der Bauplan einer Seite"}
 
 ```html
 <!DOCTYPE html>
@@ -92,6 +92,22 @@ footer { outline-color: hsl(0 60% 50%); }
 nav ul { display: flex; gap: 1rem; list-style: none; padding: 0; }
 ```
 
+```html file="impressum.html" hidden
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>Impressum</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Impressum</h1>
+  <p>Hier steht, wer für die Seite verantwortlich ist.</p>
+  <p><a href="index.html">Zurück</a></p>
+</body>
+</html>
+```
+
 :::
 
 :::snippet{#definition}
@@ -141,7 +157,7 @@ c) Die **Bedeutung**. Für den Browser sind sechs `<div>` sechs namenlose Kisten
 
 ## div und span
 
-:::webide{id="web-2-5-div-span" height="310px" dock="Web: div und span"}
+:::codebude{id="web-2-5-div-span" height="310px" dock="Web: div und span"}
 
 ```html
 <!DOCTYPE html>
@@ -208,7 +224,7 @@ Der Übungsbereich enthält eine Seite ohne jede Gliederung – alles hängt dir
 Gliedere sie mit `<header>`, `<nav>`, `<main>`, `<article>`, `<aside>` und `<footer>`. Am Text selbst änderst du nichts.
 :::
 
-:::webide{id="web-2-5-uebung" height="460px" dock="Web: Aufgabe: eine Seite gliedern"}
+:::codebude{id="web-2-5-uebung" height="460px" dock="Web: Aufgabe: eine Seite gliedern"}
 
 ```html
 <!DOCTYPE html>
@@ -242,6 +258,21 @@ html, body {
 
 <p>Verantwortlich: Garten-AG · <a href="impressum.html">Impressum</a></p></body>
 
+```
+
+```html file="impressum.html" hidden
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>Impressum</title>
+</head>
+<body>
+  <h1>Impressum</h1>
+  <p>Hier steht, wer für die Seite verantwortlich ist.</p>
+  <p><a href="index.html">Zurück</a></p>
+</body>
+</html>
 ```
 
 :::

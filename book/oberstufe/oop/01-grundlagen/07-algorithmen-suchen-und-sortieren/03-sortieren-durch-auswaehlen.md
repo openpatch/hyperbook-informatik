@@ -104,7 +104,7 @@ Die **innere** Schleife ist die Suche nach dem Minimum – das Muster aus Kapite
 
 ## In Java
 
-:::onlineide{height="620px" speed="1000000" dock="Java: In Java"}
+:::codebude{id="c125898dfa07ac7069ea85dadf458c76af0fb62777ba3a670bca10770605c70b" height="620px" dock="Java: In Java"}
 
 ```java Main.java
 void main() {
@@ -215,11 +215,11 @@ Deshalb quadratisch: Verdoppelt sich die Seitenlänge, vervierfacht sich die Fl�
 Ergänze die Methoden so, dass alle Tests grün werden.
 :::
 
-:::onlineide{height="640px" speed="1000000" dock="Java: Aufgabe: Selbst implementieren"}
+:::codebude{id="24444e374effba4e36f6175d2d08ea8a9d79efeef334f50b737be32c7af8116d" height="640px" dock="Java: Aufgabe: Selbst implementieren"}
 
 ```java Main.java
 void main() {
-    IO.println("Führe die Tests über den Reiter Testrunner aus.");
+    IO.println("Klicke auf Tests starten.");
 }
 ```
 
@@ -247,7 +247,9 @@ public class Sortierer {
 ```
 
 ```java SortiererTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class SortiererTest {
 
     @Test

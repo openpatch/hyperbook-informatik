@@ -48,7 +48,7 @@ flowchart TD
     C -->|nein| E["warten"]
 ```
 
-Die **MVPs** sind kleine, eigenständig lauffähige Beispiele. Starte ein Beispiel mit ▶ und klicke für die Tastensteuerung in seine Ausgabe. Im Reiter `Beispiel.java` steht die jeweilige Idee. Falls ein Reiter `Baukasten.java` dabei ist, enthält er vorbereitete Hilfen für Figuren, Texte und Steuerung. Probiere zuerst die angegebene Änderung aus und übertrage dann die Idee in [deine Werkstatt](./00-werkstatt).
+Die **MVPs** sind kleine, eigenständig lauffähige Beispiele. Klicke auf **Starten** und für die Tastensteuerung einmal in die Ausgabe. In `Beispiel.java` steht die jeweilige Idee. Liegt unter **Dateien** (Ordnersymbol) auch `Baukasten.java`, enthält sie vorbereitete Hilfen für Figuren, Texte und Steuerung. Probiere zuerst die angegebene Änderung aus und übertrage dann die Idee in [deine Werkstatt](./00-werkstatt).
 
 ## Mechaniken
 
@@ -90,13 +90,22 @@ Aufwand: ★★☆
 
 **MVP zum Ausprobieren:** Steuere den Hasen zur Wache und entferne dich wieder. Die Wache nennt ihre Entscheidung.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-14-entscheidung" dock="Java: Ein Gegner, der sich entscheidet"}
+::::codebude{id="spielwerkstatt-mvp-14-entscheidung" assets="assets" height="560px" dock="Java: Ein Gegner, der sich entscheidet"}
 
 ```java Beispiel.java
+import nrw.BinaryTree;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/14-entscheidung.java"}}}
 ```
 
 ```java Baukasten.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/Baukasten.java"}}}
 ```
 
@@ -118,13 +127,23 @@ Aufwand: ★★☆
 
 **MVP zum Ausprobieren:** Antworte mit J oder N. R beginnt das Gespräch erneut.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-14-dialogbaum" dock="Java: Ein Gespräch mit Abzweigungen"}
+::::codebude{id="spielwerkstatt-mvp-14-dialogbaum" assets="assets" height="560px" dock="Java: Ein Gespräch mit Abzweigungen"}
 
 ```java Beispiel.java
+import nrw.BinaryTree;
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Text;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/14-dialogbaum.java"}}}
 ```
 
 ```java Baukasten.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/Baukasten.java"}}}
 ```
 
@@ -146,9 +165,12 @@ Aufwand: ★★★
 
 **MVP zum Ausprobieren:** Ergänze ein Monster und ändere den gesuchten Namen.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-14-monsterlexikon" dock="Java: Ein Monsterlexikon"}
+::::codebude{id="spielwerkstatt-mvp-14-monsterlexikon" assets="assets" height="560px" dock="Java: Ein Monsterlexikon" libraries="scratch nrw junit"}
 
 ```java Beispiel.java
+import nrw.BinarySearchTree;
+import nrw.ComparableContent;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/14-monsterlexikon.java"}}}
 ```
 
@@ -170,13 +192,23 @@ Aufwand: ★★☆
 
 **MVP zum Ausprobieren:** Leertaste kauft die aktuelle Fähigkeit. Danach geht J zum linken und N zum rechten Kind. R führt zur Wurzel.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-14-faehigkeiten" dock="Java: Ein Fähigkeitenbaum"}
+::::codebude{id="spielwerkstatt-mvp-14-faehigkeiten" assets="assets" height="560px" dock="Java: Ein Fähigkeitenbaum"}
 
 ```java Beispiel.java
+import nrw.BinaryTree;
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Text;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/14-faehigkeiten.java"}}}
 ```
 
 ```java Baukasten.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/Baukasten.java"}}}
 ```
 
@@ -200,9 +232,14 @@ Aufwand: ★★★
 
 **MVP zum Ausprobieren:** Entferne eine Kante. Welche Orte sind vom Dorf aus noch erreichbar?
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-14-weltkarte" dock="Java: Eine Weltkarte mit Wegen"}
+::::codebude{id="spielwerkstatt-mvp-14-weltkarte" assets="assets" height="560px" dock="Java: Eine Weltkarte mit Wegen" libraries="scratch nrw junit"}
 
 ```java Beispiel.java
+import nrw.Edge;
+import nrw.Graph;
+import nrw.List;
+import nrw.Vertex;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/14-weltkarte.java"}}}
 ```
 
@@ -235,6 +272,6 @@ Wo verzweigt sich etwas in deinem Spiel? Wo würdest du gern nach einem Namen na
 
 Im Checkpoint nach diesem Kapitel steht oben rechts eine Wache. Sie entscheidet mit einem Entscheidungsbaum, ob sie den Spieler verfolgt, zu ihrem Posten zurückkehrt oder wartet, und sagt es. Wie du den Checkpoint lädst, steht auf der [Startseite der Werkstatt](./#checkpoints).
 
-:download[Checkpoint: Bäume (Online-IDE)]{src="./checkpoints/spielwerkstatt-q-05-baeume.json"}
+:download[Checkpoint: Bäume]{src="./checkpoints/spielwerkstatt-q-05-baeume.zip"}
 
 Weiterbauen kannst du in [deiner Werkstatt](./00-werkstatt).

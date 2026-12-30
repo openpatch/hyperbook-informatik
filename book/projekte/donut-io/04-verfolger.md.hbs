@@ -11,9 +11,11 @@ Bisher ist das Spiel friedlich. Jetzt kommen Gegner dazu: `VerfolgerDonut`s,
 die irgendwo in der Welt starten und auf den Spieler zurollen. Ist ein
 Verfolger stärker, frisst er dich – ist er schwächer, frisst du ihn.
 
-:::onlineide{libraries="scratch" height="640px" outputWidth="60%" speed="1000000" id="donut-io-4-gegner" dock="Java: Verfolger"}
+:::codebude{id="donut-io-4-gegner" height="640px" dock="Java: Verfolger"}
 
 ```java Main.java
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/donut-io/quelle/4-gegner/Main.java"}}}
 ```
 
@@ -22,6 +24,11 @@ Verfolger stärker, frisst er dich – ist er schwächer, frisst du ihn.
 ```
 
 ```java Donut.java
+import org.openpatch.scratch.Ellipse;
+import org.openpatch.scratch.Random;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Vector2;
+
 {{{rfile "/book/projekte/donut-io/quelle/4-gegner/Donut.java"}}}
 ```
 
@@ -30,10 +37,17 @@ Verfolger stärker, frisst er dich – ist er schwächer, frisst du ihn.
 ```
 
 ```java Welt.java
+import org.openpatch.scratch.Camera;
+import org.openpatch.scratch.Random;
+import org.openpatch.scratch.Stage;
+
 {{{rfile "/book/projekte/donut-io/quelle/4-gegner/Welt.java"}}}
 ```
 
 ```java Gitter.java
+import org.openpatch.scratch.Pen;
+import org.openpatch.scratch.Stage;
+
 {{{rfile "/book/projekte/donut-io/quelle/4-gegner/Gitter.java"}}}
 ```
 

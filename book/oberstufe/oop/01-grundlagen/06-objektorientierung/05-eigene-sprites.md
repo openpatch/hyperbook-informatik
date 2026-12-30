@@ -10,9 +10,11 @@ Jetzt kommt alles zusammen. `Sprite` ist eine Klasse aus der Bibliothek – und 
 
 ## Eine Figur mit eigenem Verhalten
 
-:::onlineide{libraries="scratch" height="560px" dock="Java: Eine Figur mit eigenem Verhalten"}
+:::codebude{id="6adef68211f3384d9a32f1f5c13c34f63dad063482fa7333aeefb69be563d457" height="560px" dock="Java: Eine Figur mit eigenem Verhalten"}
 
 ```java Main.java
+import org.openpatch.scratch.Window;
+
 void main() {
     Window fenster = new Window(480, 360);
     fenster.setStage(new Buehne());
@@ -20,6 +22,8 @@ void main() {
 ```
 
 ```java Buehne.java
+import org.openpatch.scratch.Stage;
+
 public class Buehne extends Stage {
 
     public Buehne() {
@@ -29,6 +33,9 @@ public class Buehne extends Stage {
 ```
 
 ```java Hase.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+
 public class Hase extends Sprite {
 
     public Hase() {
@@ -82,9 +89,11 @@ b) Der Hase erscheint, bewegt sich aber nicht mehr. `run()` ist in `Sprite` bere
 
 ## Mehrere Figuren derselben Klasse
 
-:::onlineide{libraries="scratch" height="580px" dock="Java: Mehrere Figuren derselben Klasse"}
+:::codebude{id="d726df2eaf4529c2d4c08bba35750c7f71409b05a24dc40fc1bdf5ca2e745f0c" height="580px" dock="Java: Mehrere Figuren derselben Klasse"}
 
 ```java Main.java
+import org.openpatch.scratch.Window;
+
 void main() {
     Window fenster = new Window(480, 360);
     fenster.setStage(new Buehne());
@@ -92,6 +101,8 @@ void main() {
 ```
 
 ```java Buehne.java
+import org.openpatch.scratch.Stage;
+
 public class Buehne extends Stage {
 
     public Buehne() {
@@ -104,6 +115,8 @@ public class Buehne extends Stage {
 ```
 
 ```java Muenze.java
+import org.openpatch.scratch.Sprite;
+
 public class Muenze extends Sprite {
 
     private int drehrichtung;
@@ -164,9 +177,11 @@ classDiagram
     Sammelbar <|-- Edelstein
 ```
 
-:::onlineide{libraries="scratch" height="700px" dock="Java: Vererbung in der Grafik"}
+:::codebude{id="e612a37b99d54d40402fc7c850452537e63e1f3866b9cf86b289be71a3dd7a89" height="700px" dock="Java: Vererbung in der Grafik"}
 
 ```java Main.java
+import org.openpatch.scratch.Window;
+
 void main() {
     Window fenster = new Window(480, 360);
     fenster.setStage(new Buehne());
@@ -174,6 +189,8 @@ void main() {
 ```
 
 ```java Buehne.java
+import org.openpatch.scratch.Stage;
+
 public class Buehne extends Stage {
 
     public Buehne() {
@@ -187,6 +204,8 @@ public class Buehne extends Stage {
 ```
 
 ```java Sammelbar.java
+import org.openpatch.scratch.Sprite;
+
 public class Sammelbar extends Sprite {
 
     protected int punktwert;
@@ -253,9 +272,11 @@ Baue aus den Bausteinen ein kleines Spiel:
 4. Die Punktzahl wird auf der Bühne angezeigt.
 :::
 
-:::onlineide{libraries="scratch" height="700px" dock="Java: Aufgabe 1: Ein Sammelspiel"}
+:::codebude{id="7dd0d09980ebd1c6ed03981b1120d85b4830ea0bbce4b1f3c7f9c7b27d040dbb" height="700px" dock="Java: Aufgabe 1: Ein Sammelspiel"}
 
 ```java Main.java
+import org.openpatch.scratch.Window;
+
 void main() {
     Window fenster = new Window(480, 360);
     fenster.setStage(new Buehne());
@@ -263,6 +284,9 @@ void main() {
 ```
 
 ```java Buehne.java
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+
 public class Buehne extends Stage {
 
     private int punkte;
@@ -288,6 +312,9 @@ public class Buehne extends Stage {
 ```
 
 ```java Spieler.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+
 public class Spieler extends Sprite {
 
     public Spieler() {
@@ -316,6 +343,8 @@ public class Spieler extends Sprite {
 ```
 
 ```java Sammelbar.java
+import org.openpatch.scratch.Sprite;
+
 public class Sammelbar extends Sprite {
 
     protected int punktwert;

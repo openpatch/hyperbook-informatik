@@ -11,7 +11,7 @@ keywords:
 
 # Das Startgerüst
 
-Hier beginnt dein Spiel: ein Abenteuer von oben gesehen, wie in vielen Rollenspielen. Eine Figur läuft über eine Wiese, stößt an Bäume und Felsen und sammelt Münzen. Starte es in deiner Werkstatt mit ▶ und steuere die Figur mit den **Pfeiltasten**. Über den Knopf oben rechts in der Ausgabe spielst du im Vollbild.
+Hier beginnt dein Spiel: ein Abenteuer von oben gesehen, wie in vielen Rollenspielen. Eine Figur läuft über eine Wiese, stößt an Bäume und Felsen und sammelt Münzen. Starte es in deiner Werkstatt mit **Starten** und steuere die Figur mit den **Pfeiltasten**. Über den Knopf oben rechts in der Ausgabe spielst du im Vollbild.
 
 :::snippet{#merken}
 Dein Spiel liegt auf der Seite **[Deine Werkstatt](./00-werkstatt)**. Öffne sie in einem eigenen Tab und lass sie offen, während du hier liest.
@@ -46,7 +46,7 @@ Die anderen Dateien sind für dich vorbereitet. Du musst sie noch nicht verstehe
 
 Unten in `Welt` stehen außerdem zwei leere Blöcke, `wennMuenzeEingesammelt()` und `run()`. Sie funktionieren wie Ereignisblöcke in Scratch. Du brauchst sie ab dem Kapitel über Variablen, bis dahin lässt du sie einfach leer.
 
-Die **MVPs** sind kleine, eigenständig lauffähige Beispiele. Starte ein Beispiel mit ▶ und klicke für die Tastensteuerung in seine Ausgabe. Im Reiter `Beispiel.java` steht die jeweilige Idee. Falls ein Reiter `Baukasten.java` dabei ist, enthält er vorbereitete Hilfen für Figuren, Texte und Steuerung. Probiere zuerst die angegebene Änderung aus und übertrage dann die Idee in [deine Werkstatt](./00-werkstatt).
+Die **MVPs** sind kleine, eigenständig lauffähige Beispiele. Klicke auf **Starten** und für die Tastensteuerung einmal in die Ausgabe. In `Beispiel.java` steht die jeweilige Idee. Liegt unter **Dateien** (Ordnersymbol) auch `Baukasten.java`, enthält sie vorbereitete Hilfen für Figuren, Texte und Steuerung. Probiere zuerst die angegebene Änderung aus und übertrage dann die Idee in [deine Werkstatt](./00-werkstatt).
 
 ## Ideen für deinen Anfang
 
@@ -62,9 +62,13 @@ Aufwand: ★☆☆
 
 **MVP zum Ausprobieren:** Verschiebe einen Baum mit setPosition. Wo entsteht ein Durchgang?
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-01-landschaft" dock="Java: Deine Landschaft"}
+::::codebude{id="spielwerkstatt-mvp-01-landschaft" assets="assets" height="560px" dock="Java: Deine Landschaft"}
 
 ```java Beispiel.java
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/01-landschaft.java"}}}
 ```
 
@@ -84,9 +88,13 @@ Aufwand: ★☆☆
 
 **MVP zum Ausprobieren:** Ersetze boy im Bildpfad durch princess oder knight und starte neu.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-01-figur" dock="Java: Deine Figur"}
+::::codebude{id="spielwerkstatt-mvp-01-figur" assets="assets" height="560px" dock="Java: Deine Figur"}
 
 ```java Beispiel.java
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/01-figur.java"}}}
 ```
 
@@ -106,9 +114,13 @@ Aufwand: ★☆☆
 
 **MVP zum Ausprobieren:** Vergleiche das Kostüm mit tileset-floor.png, Ausschnitt (240, 192, 16, 16).
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-01-deko" dock="Java: Deko, die nicht im Weg steht"}
+::::codebude{id="spielwerkstatt-mvp-01-deko" assets="assets" height="560px" dock="Java: Deko, die nicht im Weg steht"}
 
 ```java Beispiel.java
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/01-deko.java"}}}
 ```
 
@@ -128,9 +140,14 @@ Aufwand: ★★☆
 
 **MVP zum Ausprobieren:** Ändere den Hinweis und die Sprechblase.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-01-schilder" dock="Java: Schilder und Figuren, die sprechen"}
+::::codebude{id="spielwerkstatt-mvp-01-schilder" assets="assets" height="560px" dock="Java: Schilder und Figuren, die sprechen"}
 
 ```java Beispiel.java
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/01-schilder.java"}}}
 ```
 
@@ -150,9 +167,13 @@ Aufwand: ★★☆
 
 **MVP zum Ausprobieren:** Ergänze die beiden fehlenden Ecksteine bei (-48, -48) und (48, 48).
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-01-rahmen" dock="Java: Ein Rahmen aus Steinen"}
+::::codebude{id="spielwerkstatt-mvp-01-rahmen" assets="assets" height="560px" dock="Java: Ein Rahmen aus Steinen"}
 
 ```java Beispiel.java
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/01-rahmen.java"}}}
 ```
 
@@ -164,7 +185,7 @@ Aufwand: ★★☆
 
 ## Auf deinem Rechner
 
-Das Projekt läuft auch ohne Browser, am einfachsten in [Scratch for Java Studio](https://github.com/openpatch/scratch-for-java-ide/releases). Klicke in der Entwicklungsumgebung deiner [Werkstatt](./00-werkstatt) auf **„Exportieren“** und bei „In Scratch for Java Studio öffnen“ auf **„Für Studio speichern“**. Ein Doppelklick auf die gespeicherte Datei öffnet dein Spiel in Studio, mit den Bildern und Klängen, die es benutzt. Studio bringt die Bibliothek selbst mit. Einen [Checkpoint](./#checkpoints) bringst du genauso auf den Rechner: erst in die Werkstatt laden, dann exportieren. Meldet Studio beim Öffnen, dass `List.java` fehlt, ergänzt du die Abiturklassen über **Projekt → Abiturklassen**.
+Das Projekt läuft auch ohne Browser, am einfachsten in [Scratch for Java Studio](https://github.com/openpatch/scratch-for-java-ide/releases). Klicke in deiner [Werkstatt](./00-werkstatt) unten links auf **„Als ZIP exportieren“** und importiere die Datei in Studio über **Projekt → Projekt importieren (ZIP / Workspace-JSON)…**. Studio bringt die Bibliothek selbst mit. Einen [Checkpoint](./#checkpoints) importierst du genauso. Mehr dazu steht unter [In Studio weiterarbeiten](./00-werkstatt#in-studio-weiterarbeiten).
 
 ### Ohne Studio
 
@@ -184,11 +205,11 @@ Im Archiv liegt alles, was das Projekt braucht:
 
 | Was | Wofür |
 | --- | --- |
-| deine Klassen | derselbe Quelltext wie hier, mit einer `import`-Zeile am Anfang. Die Entwicklungsumgebung im Browser kennt die Klassen schon. |
+| deine Klassen | derselbe Quelltext wie hier. Statt einzelner `import`-Zeilen steht am Anfang `import org.openpatch.scratch.*;`, das holt alle Klassen der Bibliothek auf einmal. |
 | `assets/` | alle Grafiken und Klänge der Werkstatt, auch zum Austauschen von Figuren und Landschaften |
 | `+libs/scratch-7.1.1-nrw-all.jar` | Scratch for Java. In dieser Fassung liefern `find`, `getAll` und `getTouchingSprites` eine `List` der Abiturklassen. Der Rechner braucht OpenGL 3.3 (auf dem Mac 4.1). |
-| `List.java`, `Queue.java`, `Stack.java`, `BinaryTree.java`, `BinarySearchTree.java`, `ComparableContent.java`, `Graph.java`, `Vertex.java`, `Edge.java` | die Abiturklassen des Landes NRW, unverändert. Du brauchst sie erst in der Qualifikationsphase. Im Browser sind sie schon eingebaut. |
+| `List.java`, `Queue.java`, `Stack.java`, `BinaryTree.java`, `BinarySearchTree.java`, `ComparableContent.java`, `Graph.java`, `Vertex.java`, `Edge.java` | die Abiturklassen des Landes NRW, unverändert. Du brauchst sie erst in der Qualifikationsphase. Im Browser sind sie eingebaut, dort holst du sie mit `import nrw.List;` dazu. |
 
 :::alert{info}
-Das Archiv enthält nur das Startgerüst. Wenn du in VS Code weiterarbeitest, kopiere deine geänderten Klassen aus dem Browser in das Projekt. Die `import`-Zeile `import org.openpatch.scratch.*;` brauchst du dort in jeder Datei, die Klassen von Scratch for Java benutzt.
+Das Archiv enthält nur das Startgerüst. Wenn du in VS Code weiterarbeitest, kopiere deine geänderten Klassen aus dem Browser in das Projekt. Zeilen, die mit `import nrw.` beginnen, löschst du dort: Die Abiturklassen liegen im Projektordner und brauchen keinen Import.
 :::

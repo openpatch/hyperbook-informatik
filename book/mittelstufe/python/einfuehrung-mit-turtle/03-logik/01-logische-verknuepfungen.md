@@ -14,7 +14,7 @@ Gib **zuerst ohne Rechner** an, welche Ergebnisse die folgenden Ausgaben liefern
 Überprüfe dein Ergebnis danach am Rechner.
 :::
 
-:::pyide{dock="Python: Aufgabe 1: Wahrheitswerte verknüpfen"}
+:::codebude{id="56c31d48251dcceefb53c5fe2de558911812261c93114ad76492999d1beecbc1" dock="Python: Aufgabe 1: Wahrheitswerte verknüpfen"}
 
 ```python
 print(True and True)     # Ergebnis:
@@ -64,7 +64,7 @@ Beim `and` gibt es also nur **eine** Zeile mit dem Ergebnis wahr, beim `or` nur 
 Skizziere **zuerst auf Papier**, welches Bild sich hier ergibt. Überprüfe dein Ergebnis danach am Rechner.
 :::
 
-:::pyide{canvas dock="Python: Aufgabe 2: Ein Beispiel mit der Turtle"}
+:::codebude{id="a68b1a0b07259fa352ccc3ac7a8477bd1a4245a5b6b5b9500e175a935f151c3c" dock="Python: Aufgabe 2: Ein Beispiel mit der Turtle"}
 
 ```python
 from turtle import *
@@ -121,7 +121,7 @@ a) Skizziere wieder zuerst, welches Bild sich hier ergibt. Überprüfe dein Erge
 b) Modifiziere das Programm anschließend so, dass sich die weiter unten abgebildeten Zeichnungen ergeben. **Ändere dabei nur die Bedingung!**
 :::
 
-:::pyide{canvas dock="Python: Aufgabe 3: Ein Punktequadrat"}
+:::codebude{id="880d5ce0b866f63f8a6c96b2d44f43012ec4a0e7e7bce5472a29a04f83ff9923" dock="Python: Aufgabe 3: Ein Punktequadrat"}
 
 ```python
 from turtle import *

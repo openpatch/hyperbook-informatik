@@ -10,9 +10,9 @@ Eine Aggregatfunktion allein liefert **eine** Zahl für die ganze Tabelle. Meist
 
 ## Die Idee
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="610px" dock="SQL: Die Idee"}
+:::codebude{id="ee50bb8d8c45d10c5572e766f84e0798448399520a399549ec3d393efa426a08" db="/datenbanken/klangwiese.sqlite" height="610px" dock="SQL: Die Idee"}
 
-```mysql Gruppieren.sql
+```sql file="Gruppieren.sql"
 SELECT COUNT(*) AS auftritte FROM auftritt;
 
 SELECT buehne_id, COUNT(*) AS auftritte
@@ -54,9 +54,9 @@ Jede Spalte in der `SELECT`-Liste muss entweder
 Der Grund ist derselbe wie in der letzten Lektion: Eine Gruppe steht für viele Zeilen. Ein einzelner Spaltenwert daneben wäre nicht eindeutig – es sei denn, nach dieser Spalte wurde gerade gruppiert, dann ist er in der ganzen Gruppe gleich.
 :::
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Die goldene Regel"}
+:::codebude{id="37674a183f5a10d3c0af8b783c3eb4cc1cd288bcbd9786af98996c759e2377c2" db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Die goldene Regel"}
 
-```mysql Regel.sql
+```sql file="Regel.sql"
 -- Erlaubt: buehne_id steht im GROUP BY, alles andere ist aggregiert.
 SELECT buehne_id,
        COUNT(*) AS auftritte,
@@ -112,9 +112,9 @@ Jetzt ist klar, was die Spalte bedeutet: der früheste Tag, an dem auf dieser B�
 
 ## Gruppieren nach mehreren Spalten
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="450px" dock="SQL: Gruppieren nach mehreren Spalten"}
+:::codebude{id="1eab66ba608c95ba6468ed8692a03c4c2a4ca765224e4b2c02d1f422c537ffe7" db="/datenbanken/klangwiese.sqlite" height="450px" dock="SQL: Gruppieren nach mehreren Spalten"}
 
-```mysql Mehrfach.sql
+```sql file="Mehrfach.sql"
 SELECT datum, buehne_id, COUNT(*) AS auftritte, SUM(dauer_min) AS minuten
   FROM auftritt
  GROUP BY datum, buehne_id
@@ -131,9 +131,9 @@ Bei mehreren Spalten bildet jede **Kombination** von Werten eine eigene Gruppe. 
 
 Das ist der Regelfall: Erst verbinden, dann gruppieren.
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Gruppieren mit Verbund"}
+:::codebude{id="39327650bcb2aaf045dae73c95327dc31f9c5c1c5654b849aeeadb384ff9a09a" db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Gruppieren mit Verbund"}
 
-```mysql MitVerbund.sql
+```sql file="MitVerbund.sql"
 SELECT s.name AS buehne, COUNT(*) AS auftritte, SUM(a.zuschauer) AS zuschauer
   FROM auftritt AS a
   JOIN buehne AS s ON a.buehne_id = s.buehne_id
@@ -157,9 +157,9 @@ SELECT g.name AS genre, COUNT(*) AS bands
 
 ## Aufgaben
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Aufgaben"}
+:::codebude{id="datenbanken-gruppieren-und-auswerten-02-gruppieren-mit-group-by-5" db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Aufgaben"}
 
-```mysql Uebung.sql
+```sql file="Uebung.sql"
 -- UNGEPRUEFT: Platz für deine Lösungen.
 -- a)
 

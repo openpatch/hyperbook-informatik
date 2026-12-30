@@ -153,7 +153,7 @@ c) Die Reihenfolge ist vertauscht. Anna wird entfernt, zurückgegeben wird Ben. 
 ## Stufe 4: Methoden schreiben
 
 :::snippet{#aufgabe}
-Implementiere die Methoden der Klasse `Uebungen`, bis alle Tests im Reiter **Testrunner** grün sind. Fang oben an – die Aufgaben werden nach unten schwieriger.
+Implementiere die Methoden der Klasse `Uebungen`, bis nach einem Klick auf **Tests starten** alle Tests grün sind. Fang oben an – die Aufgaben werden nach unten schwieriger.
 
 a) `int summe(Queue<Integer> pZahlen)` liefert die Summe aller Zahlen. Die Schlange darf dabei leer werden.
 
@@ -176,9 +176,11 @@ funktion vordraengeln(pSchlange, pName):
 ```
 :::
 
-:::onlineide{libraries="nrw" height="640px" speed="1000000" id="schlange-uebungen" dock="Java: Stufe 4: Methoden schreiben"}
+:::codebude{id="schlange-uebungen" height="640px" dock="Java: Stufe 4: Methoden schreiben"}
 
 ```java Main.java
+import nrw.Queue;
+
 void main() {
     Queue<Integer> zahlen = new Queue<Integer>();
     zahlen.enqueue(3);
@@ -187,11 +189,13 @@ void main() {
 
     Uebungen u = new Uebungen();
     IO.println("Summe: " + u.summe(zahlen));
-    IO.println("Führe die Tests über den Reiter Testrunner aus.");
+    IO.println("Klicke auf Tests starten.");
 }
 ```
 
 ```java Uebungen.java
+import nrw.Queue;
+
 public class Uebungen {
 
     public int summe(Queue<Integer> pZahlen) {
@@ -217,7 +221,10 @@ public class Uebungen {
 ```
 
 ```java UebungenTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import nrw.Queue;
+import org.junit.jupiter.api.Test;
+
 class UebungenTest {
 
     Queue<String> baue(String[] pNamen) {
@@ -421,9 +428,11 @@ Bei `kopie` ist der dritte Test der wichtigste: `return pSchlange;` würde die e
 Implementiere `String abzaehlen(Queue<String> pKinder, int pSilben)`. Für die Kinder Anna, Ben, Cem, Dora, Emil und einen Reim mit 3 Silben scheiden Cem, Anna, Emil und Ben aus – übrig bleibt **Dora**. Bei einer leeren Schlange liefert die Methode `null`.
 :::
 
-:::onlineide{libraries="nrw" height="560px" speed="1000000" id="schlange-abzaehlen" dock="Java: Stufe 5: Knobelaufgabe"}
+:::codebude{id="schlange-abzaehlen" height="560px" dock="Java: Stufe 5: Knobelaufgabe"}
 
 ```java Main.java
+import nrw.Queue;
+
 void main() {
     Queue<String> kinder = new Queue<String>();
     kinder.enqueue("Anna");

@@ -32,7 +32,7 @@ flowchart TD
     P1 -- fertig --> E([Ende])
 ```
 
-:::pyide{canvas id="pyide-1" dock="Python: Aufgabe 1: Ein Flussdiagramm analysieren"}
+:::codebude{id="python-einfuehrung-mit-turtle-variablen-und-kontrollstrukturen-06-verschachtelte-schleifen-1" dock="Python: Aufgabe 1: Ein Flussdiagramm analysieren"}
 
 ```python
 from turtle import *
@@ -91,7 +91,7 @@ Entwickle ein Programm, das eine Zeichnung wie unten abgebildet erzeugt: **10 ma
 
 ![Ein Feld aus 10 mal 10 gleich großen Punkten](./06-punktefeld.png)
 
-:::pyide{canvas id="pyide-2" dock="Python: Aufgabe 2: Das Punktefeld"}
+:::codebude{id="python-einfuehrung-mit-turtle-variablen-und-kontrollstrukturen-06-verschachtelte-schleifen-2" dock="Python: Aufgabe 2: Das Punktefeld"}
 
 ```python
 from turtle import *
@@ -154,7 +154,7 @@ Modifiziere dein Programm so, dass eine Zeichnung wie unten entsteht: Die Punkte
 
 ![Ein Feld aus 10 mal 10 Punkten, die nach rechts unten größer werden](./06-punktefeld-groesser.png)
 
-:::pyide{canvas id="pyide-3" dock="Python: Zusatzaufgabe 1: Punkte in verschiedenen Größen"}
+:::codebude{id="python-einfuehrung-mit-turtle-variablen-und-kontrollstrukturen-06-verschachtelte-schleifen-3" dock="Python: Zusatzaufgabe 1: Punkte in verschiedenen Größen"}
 
 ```python
 from turtle import *
@@ -190,7 +190,7 @@ Entwickle ein Programm, in dem eine Zeichnung wie unten erstellt wird.
 
 ![Ein Feld aus 5 mal 5 Quadraten](./06-quadratfeld.png)
 
-:::pyide{canvas id="pyide-4" dock="Python: Zusatzaufgabe 2: Ein Feld aus Quadraten"}
+:::codebude{id="python-einfuehrung-mit-turtle-variablen-und-kontrollstrukturen-06-verschachtelte-schleifen-4" dock="Python: Zusatzaufgabe 2: Ein Feld aus Quadraten"}
 
 ```python
 from turtle import *

@@ -11,17 +11,29 @@ Ein richtiges Spiel beginnt mit einem Startbildschirm und endet mit „Gewonnen�
 oder „Verloren“. Und wer gewonnen hat, will das nächste, schwerere Level
 spielen. Jede dieser Ansichten ist in Scratch for Java eine eigene **Bühne**.
 
-:::onlineide{libraries="scratch" height="640px" outputWidth="60%" speed="1000000" id="donut-io-5-bildschirme" dock="Java: Bildschirme und Level"}
+:::codebude{id="donut-io-5-bildschirme" height="640px" dock="Java: Bildschirme und Level"}
 
 ```java Main.java
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/donut-io/quelle/5-bildschirme/Main.java"}}}
 ```
 
 ```java Welt.java
+import org.openpatch.scratch.Camera;
+import org.openpatch.scratch.Random;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/donut-io/quelle/5-bildschirme/Welt.java"}}}
 ```
 
 ```java Bildschirm.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/donut-io/quelle/5-bildschirme/Bildschirm.java"}}}
 ```
 
@@ -38,6 +50,11 @@ spielen. Jede dieser Ansichten ist in Scratch for Java eine eigene **Bühne**.
 ```
 
 ```java Donut.java
+import org.openpatch.scratch.Ellipse;
+import org.openpatch.scratch.Random;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Vector2;
+
 {{{rfile "/book/projekte/donut-io/quelle/5-bildschirme/Donut.java"}}}
 ```
 
@@ -50,6 +67,9 @@ spielen. Jede dieser Ansichten ist in Scratch for Java eine eigene **Bühne**.
 ```
 
 ```java Gitter.java
+import org.openpatch.scratch.Pen;
+import org.openpatch.scratch.Stage;
+
 {{{rfile "/book/projekte/donut-io/quelle/5-bildschirme/Gitter.java"}}}
 ```
 

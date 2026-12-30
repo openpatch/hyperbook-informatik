@@ -53,7 +53,7 @@ Bevor du das Programm ausführst: Die Ausgabe ist ein Wert zwischen 0 und 1 (weg
 Die Eingabe {0.9, 0.7} könnte für einen Apfel stehen (hohes Gewicht, hohe Süßigkeit). Man würde also eine Ausgabe nahe 1 erwarten. Aber Vorsicht: Die Gewichte wurden von Hand gesetzt, nicht gelernt. Schau genau hin, was wirklich herauskommt.
 ::::
 
-:::onlineide{height="800px" speed="1000000" dock="Java: Die Netz-Klasse"}
+:::codebude{id="78777b40300a1126fb1c8a7beb994316cb151e2db138dd4a63cbd97cfe1c3811" height="800px" dock="Java: Die Netz-Klasse"}
 
 ```java Main.java
 void main() {

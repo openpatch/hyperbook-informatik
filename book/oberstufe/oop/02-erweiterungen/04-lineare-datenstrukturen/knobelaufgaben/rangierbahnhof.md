@@ -111,7 +111,7 @@ Wann weißt du sicher, dass es nicht klappt?
 
 In `Stellwerk` schreibst du `rangiere`; `Main` zeigt dir die Gleise vorher und nachher, die Tests prüfen die Methode an weiteren Zügen.
 
-:::onlineide{libraries="nrw" height="640px" speed="1000000" id="knobel-rangierbahnhof" dock="Java: Rangierbahnhof"}
+:::codebude{id="knobel-rangierbahnhof" height="640px" dock="Java: Rangierbahnhof"}
 
 ```java Main.java
 void main() {
@@ -128,6 +128,9 @@ void main() {
 ```
 
 ```java Stellwerk.java
+import nrw.Queue;
+import nrw.Stack;
+
 public class Stellwerk {
 
     private Queue<Wagen> einfahrt;
@@ -163,7 +166,9 @@ public class Stellwerk {
 ```
 
 ```java StellwerkTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class StellwerkTest {
 
     Stellwerk zug(int[] pNummern) {
@@ -235,6 +240,9 @@ public class Wagen {
 ```
 
 ```java Anzeige.java hidden
+import nrw.Queue;
+import nrw.Stack;
+
 public class Anzeige {
 
     /** Liest die Nummern aus und stellt die Schlange danach wieder her. */

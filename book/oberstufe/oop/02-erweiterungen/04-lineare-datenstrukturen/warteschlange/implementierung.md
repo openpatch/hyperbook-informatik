@@ -28,10 +28,10 @@ keywords:
 4. Implementiere die Methode isEmpty. Sie soll zurückgeben, ob die Warteschlange leer ist.
 
 :::alert{info}
-Da in der Online-IDE bereits eine Klasse Queue existiert, benennen wir die Klasse in NRWQueue um.
+Eine Klasse `Queue` gibt es schon in der NRW-Bibliothek. Damit wir die beiden nicht verwechseln, nennen wir unsere Klasse `NRWQueue`.
 :::
 
-:::onlineide{dock="Java: Aufgaben"}
+:::codebude{id="dafa2eb157a66471c241a02817a962c4a8591098ede0a347477dbad8cf4e85af" dock="Java: Aufgaben"}
 
 ```java Main.java
 void main() {

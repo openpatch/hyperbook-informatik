@@ -24,7 +24,7 @@ Farben in OpenSCAD:
 
 Du kannst englische Farbnamen verwenden:
 
-:::openscad{height="500px" dock="OpenSCAD: Farbnamen"}
+:::codebude{id="8632bac091f51d604565b361ee01afb8012708c7b39f347533030948e72b40f4" height="500px" dock="OpenSCAD: Farbnamen"}
 ```scad
 $fn = 32;
 
@@ -54,7 +54,7 @@ Eine vollständige Liste findest du unter: https://en.wikipedia.org/wiki/Web_col
 
 Als zweiten Parameter kannst du die Transparenz angeben (0 = unsichtbar, 1 = undurchsichtig):
 
-:::openscad{height="400px" dock="OpenSCAD: Transparenz"}
+:::codebude{id="43bcd9b9aa70045c0d95b0f6fa505220b9089a4e7c633ca9be4c2c79f0515466" height="400px" dock="OpenSCAD: Transparenz"}
 ```scad
 $fn = 32;
 
@@ -71,7 +71,7 @@ color("red", 0.4) sphere(r=25);
 ::::snippet{#aufgabe}
 Erstelle ein Modell aus mindestens drei Objekten, jedes in einer anderen Farbe. Verwende auch Transparenz bei einem Objekt.
 
-:::openscad{height="500px" dock="OpenSCAD: Übung"}
+:::codebude{id="c845efca0d264ed167117eb9df04c7ad39f203f25c4dc2c040cf12ccec78fa62" height="500px" dock="OpenSCAD: Übung"}
 ```scad
 cube(30);
 ```

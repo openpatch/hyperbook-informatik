@@ -159,7 +159,7 @@ Bei einer leeren Liste liefert die Methode dann `null` – wie die Dokumentation
 ## Stufe 4: Methoden schreiben
 
 :::snippet{#aufgabe}
-Implementiere die Methoden der Klasse `Uebungen`, bis alle Tests im Reiter **Testrunner** grün sind. Fang oben an – die Aufgaben werden nach unten schwieriger.
+Implementiere die Methoden der Klasse `Uebungen`, bis nach einem Klick auf **Tests starten** alle Tests grün sind. Fang oben an – die Aufgaben werden nach unten schwieriger.
 
 a) `int summe(List<Integer> pZahlen)` liefert die Summe aller Zahlen.
 
@@ -182,9 +182,11 @@ funktion vertauschen(pListe, pPos1, pPos2):
 ```
 :::
 
-:::onlineide{libraries="nrw" height="640px" speed="1000000" id="liste-uebungen" dock="Java: Stufe 4: Methoden schreiben"}
+:::codebude{id="liste-uebungen" height="640px" dock="Java: Stufe 4: Methoden schreiben"}
 
 ```java Main.java
+import nrw.List;
+
 void main() {
     List<Integer> zahlen = new List<Integer>();
     zahlen.append(3);
@@ -193,11 +195,13 @@ void main() {
 
     Uebungen u = new Uebungen();
     IO.println("Summe: " + u.summe(zahlen));
-    IO.println("Führe die Tests über den Reiter Testrunner aus.");
+    IO.println("Klicke auf Tests starten.");
 }
 ```
 
 ```java Uebungen.java
+import nrw.List;
+
 public class Uebungen {
 
     public int summe(List<Integer> pZahlen) {
@@ -223,7 +227,10 @@ public class Uebungen {
 ```
 
 ```java UebungenTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import nrw.List;
+import org.junit.jupiter.api.Test;
+
 class UebungenTest {
 
     List<String> baue(String[] pNamen) {
@@ -435,9 +442,11 @@ public void vertauschen(List<String> pListe, int pPos1, int pPos2) {
 Die Schwierigkeit: Die Liste hat nur **ein** aktuelles Element. Wer beim Prüfen „kam der Name schon vor?“ in derselben Liste sucht, verliert die eigene aktuelle Position in der Liste.
 :::
 
-:::onlineide{libraries="nrw" height="560px" speed="1000000" id="liste-doppelte" dock="Java: Stufe 5: Knobelaufgabe"}
+:::codebude{id="liste-doppelte" height="560px" dock="Java: Stufe 5: Knobelaufgabe"}
 
 ```java Main.java
+import nrw.List;
+
 void main() {
     List<String> liste = new List<String>();
     liste.append("Anna");

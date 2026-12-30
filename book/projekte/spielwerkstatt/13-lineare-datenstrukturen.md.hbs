@@ -25,7 +25,7 @@ Im Kapitel [Lineare Datenstrukturen](../../oberstufe/oop/02-erweiterungen/04-lin
 
 Du kommst in der Übungsstunde nach jeder Struktur hierher – erst nach der Schlange, dann nach dem Stapel, dann nach der Liste. Bau jedes Mal **eine** Mechanik mit der Struktur ein, die ihr gerade besprochen habt. Zu jeder Struktur gibt es ein ausführlich erklärtes Beispiel mit lauffähigem Code.
 
-Die **MVPs** sind kleine, eigenständig lauffähige Beispiele. Starte ein Beispiel mit ▶ und klicke für die Tastensteuerung in seine Ausgabe. Im Reiter `Beispiel.java` steht die jeweilige Idee. Falls ein Reiter `Baukasten.java` dabei ist, enthält er vorbereitete Hilfen für Figuren, Texte und Steuerung. Probiere zuerst die angegebene Änderung aus und übertrage dann die Idee in [deine Werkstatt](./00-werkstatt).
+Die **MVPs** sind kleine, eigenständig lauffähige Beispiele. Klicke auf **Starten** und für die Tastensteuerung einmal in die Ausgabe. In `Beispiel.java` steht die jeweilige Idee. Liegt unter **Dateien** (Ordnersymbol) auch `Baukasten.java`, enthält sie vorbereitete Hilfen für Figuren, Texte und Steuerung. Probiere zuerst die angegebene Änderung aus und übertrage dann die Idee in [deine Werkstatt](./00-werkstatt).
 
 ## Mechaniken mit einer Schlange
 
@@ -41,13 +41,23 @@ Aufwand: ★☆☆
 
 **MVP zum Ausprobieren:** Drücke mehrfach Leertaste. Jede Meldung bleibt zwei Sekunden stehen.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-13-meldungen" dock="Java: Meldungen der Reihe nach"}
+::::codebude{id="spielwerkstatt-mvp-13-meldungen" assets="assets" height="560px" dock="Java: Meldungen der Reihe nach"}
 
 ```java Beispiel.java
+import nrw.Queue;
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Text;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/13-meldungen.java"}}}
 ```
 
 ```java Baukasten.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/Baukasten.java"}}}
 ```
 
@@ -69,13 +79,24 @@ Aufwand: ★★☆
 
 **MVP zum Ausprobieren:** Leertaste besiegt die aktuelle Welle. Danach erscheint die nächste.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-13-wellen" dock="Java: Gegnerwellen"}
+::::codebude{id="spielwerkstatt-mvp-13-wellen" assets="assets" height="560px" dock="Java: Gegnerwellen"}
 
 ```java Beispiel.java
+import nrw.Queue;
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Text;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/13-wellen.java"}}}
 ```
 
 ```java Baukasten.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/Baukasten.java"}}}
 ```
 
@@ -97,13 +118,23 @@ Aufwand: ★★☆
 
 **MVP zum Ausprobieren:** Plane mit den Pfeiltasten. Leertaste startet die Ausführung mit zwei Schritten pro Sekunde.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-13-befehle" dock="Java: Befehle vorausplanen"}
+::::codebude{id="spielwerkstatt-mvp-13-befehle" assets="assets" height="560px" dock="Java: Befehle vorausplanen"}
 
 ```java Beispiel.java
+import nrw.Queue;
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/13-befehle.java"}}}
 ```
 
 ```java Baukasten.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/Baukasten.java"}}}
 ```
 
@@ -125,13 +156,24 @@ Aufwand: ★★★
 
 **MVP zum Ausprobieren:** Steuere mit den Pfeiltasten zur Münze. Beim Fressen bleibt das Schwanzende einen Schritt länger liegen.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-13-snake" dock="Java: Snake"}
+::::codebude{id="spielwerkstatt-mvp-13-snake" assets="assets" height="560px" dock="Java: Snake"}
 
 ```java Beispiel.java
+import nrw.Queue;
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Text;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/13-snake.java"}}}
 ```
 
 ```java Baukasten.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/Baukasten.java"}}}
 ```
 
@@ -153,13 +195,23 @@ Aufwand: ★★☆
 
 **MVP zum Ausprobieren:** Leertaste führt jeweils einen Zug aus.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-13-runden" dock="Java: Wer ist am Zug?"}
+::::codebude{id="spielwerkstatt-mvp-13-runden" assets="assets" height="560px" dock="Java: Wer ist am Zug?"}
 
 ```java Beispiel.java
+import nrw.Queue;
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Text;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/13-runden.java"}}}
 ```
 
 ```java Baukasten.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/Baukasten.java"}}}
 ```
 
@@ -195,13 +247,23 @@ Aufwand: ★★☆
 
 **MVP zum Ausprobieren:** Pfeiltasten gehen einen Schritt. R nimmt den letzten Schritt zurück.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-13-spur" dock="Java: Die Spur zurück"}
+::::codebude{id="spielwerkstatt-mvp-13-spur" assets="assets" height="560px" dock="Java: Die Spur zurück"}
 
 ```java Beispiel.java
+import nrw.Stack;
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/13-spur.java"}}}
 ```
 
 ```java Baukasten.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/Baukasten.java"}}}
 ```
 
@@ -223,13 +285,23 @@ Aufwand: ★★★
 
 **MVP zum Ausprobieren:** Rechts schiebt die Kiste. R nimmt einen Schiebezug zurück.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-13-kisten" dock="Java: Kisten schieben und zurücknehmen"}
+::::codebude{id="spielwerkstatt-mvp-13-kisten" assets="assets" height="560px" dock="Java: Kisten schieben und zurücknehmen"}
 
 ```java Beispiel.java
+import nrw.Stack;
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/13-kisten.java"}}}
 ```
 
 ```java Baukasten.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/Baukasten.java"}}}
 ```
 
@@ -251,13 +323,23 @@ Aufwand: ★★☆
 
 **MVP zum Ausprobieren:** Leertaste öffnet eine weitere Ebene. Escape führt zurück.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-13-menues" dock="Java: Räume und Menüs"}
+::::codebude{id="spielwerkstatt-mvp-13-menues" assets="assets" height="560px" dock="Java: Räume und Menüs"}
 
 ```java Beispiel.java
+import nrw.Stack;
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Text;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/13-menues.java"}}}
 ```
 
 ```java Baukasten.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/Baukasten.java"}}}
 ```
 
@@ -279,13 +361,23 @@ Aufwand: ★★☆
 
 **MVP zum Ausprobieren:** Ziehe mit Leertaste mehrfach. Nach drei Karten wird der Ablagestapel neu gemischt.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-13-karten" dock="Java: Ein Kartenstapel"}
+::::codebude{id="spielwerkstatt-mvp-13-karten" assets="assets" height="560px" dock="Java: Ein Kartenstapel"}
 
 ```java Beispiel.java
+import nrw.Stack;
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Text;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/13-karten.java"}}}
 ```
 
 ```java Baukasten.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/Baukasten.java"}}}
 ```
 
@@ -309,13 +401,23 @@ Aufwand: ★★☆
 
 **MVP zum Ausprobieren:** N wählt den nächsten Gegenstand, Leertaste benutzt und entfernt ihn.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-13-inventar" dock="Java: Ein Inventar mit Auswahl"}
+::::codebude{id="spielwerkstatt-mvp-13-inventar" assets="assets" height="560px" dock="Java: Ein Inventar mit Auswahl"}
 
 ```java Beispiel.java
+import nrw.List;
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Text;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/13-inventar.java"}}}
 ```
 
 ```java Baukasten.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/Baukasten.java"}}}
 ```
 
@@ -337,13 +439,22 @@ Aufwand: ★★☆
 
 **MVP zum Ausprobieren:** Beobachte die Runde und ergänze einen fünften Wegpunkt.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-13-patrouille" dock="Java: Eine Patrouille"}
+::::codebude{id="spielwerkstatt-mvp-13-patrouille" assets="assets" height="560px" dock="Java: Eine Patrouille"}
 
 ```java Beispiel.java
+import nrw.List;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/13-patrouille.java"}}}
 ```
 
 ```java Baukasten.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/Baukasten.java"}}}
 ```
 
@@ -365,13 +476,23 @@ Aufwand: ★☆☆
 
 **MVP zum Ausprobieren:** Leertaste sammelt jeweils den ersten noch fehlenden Gegenstand.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-13-offen" dock="Java: Was ist noch offen?"}
+::::codebude{id="spielwerkstatt-mvp-13-offen" assets="assets" height="560px" dock="Java: Was ist noch offen?"}
 
 ```java Beispiel.java
+import nrw.List;
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Text;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/13-offen.java"}}}
 ```
 
 ```java Baukasten.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/Baukasten.java"}}}
 ```
 
@@ -393,13 +514,23 @@ Aufwand: ★★☆
 
 **MVP zum Ausprobieren:** N wählt einen Auftrag, Leertaste erledigt ihn. A fügt einen Auftrag vor der Auswahl ein.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-13-quests" dock="Java: Ein Questlog"}
+::::codebude{id="spielwerkstatt-mvp-13-quests" assets="assets" height="560px" dock="Java: Ein Questlog"}
 
 ```java Beispiel.java
+import nrw.List;
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Text;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/13-quests.java"}}}
 ```
 
 ```java Baukasten.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/Baukasten.java"}}}
 ```
 
@@ -421,13 +552,23 @@ Aufwand: ★★★
 
 **MVP zum Ausprobieren:** Leertaste startet drei verschieden lange Effekte. Beobachte, wie Einträge aus der Mitte verschwinden.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-13-effekte" dock="Java: Mehrere Zauber gleichzeitig"}
+::::codebude{id="spielwerkstatt-mvp-13-effekte" assets="assets" height="560px" dock="Java: Mehrere Zauber gleichzeitig"}
 
 ```java Beispiel.java
+import nrw.List;
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Text;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/13-effekte.java"}}}
 ```
 
 ```java Baukasten.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/Baukasten.java"}}}
 ```
 
@@ -449,13 +590,22 @@ Aufwand: ★☆☆
 
 **MVP zum Ausprobieren:** Starte und lies die drei aufeinanderfolgenden Sprechblasen.
 
-::::onlineide{libraries="scratch,nrw" assets="assets" height="560px" outputWidth="45%" speed="1000000" id="spielwerkstatt-mvp-13-gespraech" dock="Java: Ein Gespräch der Reihe nach"}
+::::codebude{id="spielwerkstatt-mvp-13-gespraech" assets="assets" height="560px" dock="Java: Ein Gespräch der Reihe nach"}
 
 ```java Beispiel.java
+import nrw.Queue;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/13-gespraech.java"}}}
 ```
 
 ```java Baukasten.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Text;
+
 {{{rfile "/book/projekte/spielwerkstatt/mvp/Baukasten.java"}}}
 ```
 
@@ -487,6 +637,6 @@ Wo in deinem Spiel wartet etwas darauf, behandelt zu werden? Wo soll etwas rück
 
 Im Checkpoint nach diesem Kapitel stellen sich Meldungen in einer Schlange an, und ein Stapel merkt sich die Spur des Spielers, die man mit R zurückgehen kann. Wie du ihn lädst, steht auf der [Startseite der Werkstatt](./#checkpoints).
 
-:download[Checkpoint: Lineare Datenstrukturen (Online-IDE)]{src="./checkpoints/spielwerkstatt-q-04-lineare-datenstrukturen.json"}
+:download[Checkpoint: Lineare Datenstrukturen]{src="./checkpoints/spielwerkstatt-q-04-lineare-datenstrukturen.zip"}
 
 Weiterbauen kannst du in [deiner Werkstatt](./00-werkstatt).

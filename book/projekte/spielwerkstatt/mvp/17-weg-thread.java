@@ -67,7 +67,7 @@ class Wegsuche implements Runnable {
       if (z < 0 || z >= 5 || s < 0 || s >= 9 || plan[z].charAt(s) == '#' || besucht[z][s]) return 0;
       besucht[z][s] = true;
       spur[tiefe] = z * 9 + s;
-      Thread.sleep(100); // Beobachtbare Rechenzeit im Beispiel.
+      Pause.fuer(100); // Beobachtbare Rechenzeit im Beispiel.
       if (plan[z].charAt(s) == 'M') return tiefe + 1;
       int n = this.suche(z - 1, s, tiefe + 1);
       if (n > 0) return n;

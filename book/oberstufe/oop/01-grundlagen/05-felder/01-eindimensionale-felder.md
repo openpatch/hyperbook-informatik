@@ -41,7 +41,7 @@ Das ist nicht nur mühsam. Es ist prinzipiell falsch gedacht: Sobald 31 Personen
 
 ## Ein Feld anlegen
 
-:::onlineide{height="470px" speed="1000000" dock="Java: Ein Feld anlegen"}
+:::codebude{id="63dc0f33a658ddda5f99f320ceec0adb38ac081f78c054efaef001e651b5630c" height="470px" dock="Java: Ein Feld anlegen"}
 
 ```java Main.java
 void main() {
@@ -86,7 +86,7 @@ punkte
 
 ## Kürzer anlegen
 
-:::onlineide{height="440px" speed="1000000" dock="Java: Kürzer anlegen"}
+:::codebude{id="c39fa52ffc4081556a0d90d4e11e736d548de7328e61dbf91b0d6e188d491202" height="440px" dock="Java: Kürzer anlegen"}
 
 ```java Main.java
 void main() {
@@ -114,7 +114,7 @@ Diese Form geht nur bei der **Deklaration**. Später kannst du einem Feld nicht 
 Sage voraus, was das Programm macht. Führe es dann aus und lies die Fehlermeldung genau.
 :::
 
-:::onlineide{height="400px" speed="1000000" dock="Java: Die häufigste Fehlermeldung"}
+:::codebude{id="bb3f79fbcc274057d608c41b4875e310b5becf479027b6e7e499cb5dd5ac6398" height="400px" dock="Java: Die häufigste Fehlermeldung"}
 
 ```java Main.java
 void main() {
@@ -143,7 +143,7 @@ Merke: Der größte gültige Index ist immer `length - 1`.
 Verfolge das Programm **auf Papier**. Zeichne die Kiste mit den vier Fächern und trage nach jeder Zeile ein, was wo steht.
 :::
 
-:::onlineide{height="440px" speed="1000000" dock="Java: Erst denken, dann Rechner"}
+:::codebude{id="ea4e62b7540776d5ba316b7effb61120214c4b340ede7c4db1a993ec5abbe758" height="440px" dock="Java: Erst denken, dann Rechner"}
 
 ```java Main.java
 void main() {
@@ -191,7 +191,7 @@ Schreibe ein Programm, das eine Zahl von 1 bis 7 einliest und den zugehörigen W
 Löse es **ohne** `if` und **ohne** `switch` – nur mit einem Feld.
 :::
 
-:::onlineide{height="440px" speed="1000000" dock="Java: Aufgabe: Wochentage"}
+:::codebude{id="5e089ba51784323a096dd2ac473ba47f2a24b59f2bc302b4fd92ac85386f405d" height="440px" dock="Java: Aufgabe: Wochentage"}
 
 ```java Main.java
 void main() {

@@ -84,7 +84,7 @@ Der Startzustand im Konstruktor des Terminals:
 
 ![Containerterminal Situation](./containerterminal-kran-situation.png)
 
-:::onlineide{libraries="nrw" height="640px" speed="1000000" id="stapel-containerterminal-kran" dock="Java: Das Terminal in Java"}
+:::codebude{id="stapel-containerterminal-kran" height="640px" dock="Java: Das Terminal in Java"}
 
 ```java Main.java
 void main() {
@@ -106,6 +106,8 @@ void main() {
 ```
 
 ```java Terminal.java
+import nrw.Stack;
+
 /**
  * Das Containerterminal: Stapel 1 bis 3 (je hoechstens 4 Container) und die
  * Freiflaeche (Stapel 0, unbegrenzt). Container bewegt nur der Kran.
@@ -306,7 +308,9 @@ public class Container {
 ```
 
 ```java TerminalTest.java hidden
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class TerminalTest {
 
     @Test
@@ -403,7 +407,7 @@ Berücksichtige die Grenzfälle – dann ruft die Methode `fehlversuch(…)` auf
 - Stapel `pVon` ist leer,
 - Stapel `pNach` ist voll.
 
-Deine Methode stimmt, wenn im Reiter **Testrunner** die drei Tests `testUmsetzen…` grün sind.
+Deine Methode stimmt, wenn nach **Tests starten** die drei Tests `testUmsetzen…` grün sind.
 :::
 
 ::::collapsible{title="Tipp 1: Vorbild verladen" id="kran-tipp-umsetzen-1"}

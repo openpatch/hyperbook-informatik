@@ -8,9 +8,9 @@ permaid: datenbanken-kreuzprodukt-verbund
 
 In der Tabelle `auftritt` steht nicht, welche Band spielt – dort steht nur eine Nummer:
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="420px" dock="SQL: Kreuzprodukt und Verbund"}
+:::codebude{id="4c82206a24d2cb890dd4dca7897ea8c2f2064e3e565566cacbc436cf7fa822aa" db="/datenbanken/klangwiese.sqlite" height="420px" dock="SQL: Kreuzprodukt und Verbund"}
 
-```mysql Nummern.sql
+```sql file="Nummern.sql"
 SELECT auftritt_id, band_id, buehne_id, datum, beginn FROM auftritt LIMIT 10;
 ```
 
@@ -22,9 +22,9 @@ Um aus `band_id = 16` den Namen *Elster* zu machen, muss die Datenbank in `band`
 
 Was passiert, wenn man einfach zwei Tabellen im `FROM` aufzählt?
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="420px" dock="SQL: Erst der Umweg: das Kreuzprodukt"}
+:::codebude{id="a1bc6f85975df4e0d1df477d289fc6d28bb3c8d4681c8774dd6ca5b4d5ea5b9f" db="/datenbanken/klangwiese.sqlite" height="420px" dock="SQL: Erst der Umweg: das Kreuzprodukt"}
 
-```mysql Kreuzprodukt.sql
+```sql file="Kreuzprodukt.sql"
 SELECT auftritt.auftritt_id, auftritt.band_id, band.band_id, band.name
   FROM auftritt, band;
 ```
@@ -57,9 +57,9 @@ Für sich genommen ist es selten nützlich – aber es ist die Grundlage, aus de
 
 ## Der Verbund
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="450px" dock="SQL: Der Verbund"}
+:::codebude{id="549b3acd9ad8d51f31f4aca4641e6cf5cd33064945b5256a31800fc52c8f3b01" db="/datenbanken/klangwiese.sqlite" height="450px" dock="SQL: Der Verbund"}
 
-```mysql Verbund.sql
+```sql file="Verbund.sql"
 SELECT band.name, auftritt.datum, auftritt.beginn
   FROM auftritt, band
  WHERE auftritt.band_id = band.band_id
@@ -78,9 +78,9 @@ Aus dem Kreuzprodukt bleiben genau die Zeilen übrig, in denen die Bedingung erf
 
 Dieselbe Abfrage lässt sich auf zwei Arten formulieren:
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Zwei Schreibweisen"}
+:::codebude{id="84aeb0ed3531a99db816908809beb3f2abf95ee7eb8828ad5413e0df28c834e7" db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Zwei Schreibweisen"}
 
-```mysql Schreibweisen.sql
+```sql file="Schreibweisen.sql"
 -- Alte Schreibweise: Verbundbedingung im WHERE
 SELECT band.name, auftritt.datum
   FROM auftritt, band
@@ -107,9 +107,9 @@ Im Lernpfad wird ab hier `JOIN` verwendet. Die alte Schreibweise solltest du tro
 
 Bei mehreren Tabellen wird es schnell lang. Auch Tabellen dürfen einen Alias bekommen:
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="530px" dock="SQL: Tabellen abkürzen"}
+:::codebude{id="ae20b0d770cba769eae84f9241a8e21a2d5c5841e34d248b75ee0214402abeb3" db="/datenbanken/klangwiese.sqlite" height="530px" dock="SQL: Tabellen abkürzen"}
 
-```mysql Kurz.sql
+```sql file="Kurz.sql"
 SELECT b.name, a.datum, a.beginn, a.zuschauer
   FROM auftritt AS a
   JOIN band AS b ON a.band_id = b.band_id
@@ -127,9 +127,9 @@ Gewöhne dir an, den Tabellennamen immer davorzuschreiben, auch wenn es nicht n�
 
 ## Aufgaben
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Aufgaben"}
+:::codebude{id="datenbanken-mehrere-tabellen-01-kreuzprodukt-und-verbund-6" db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Aufgaben"}
 
-```mysql Uebung.sql
+```sql file="Uebung.sql"
 -- UNGEPRUEFT: Platz für deine Lösungen.
 -- a)
 

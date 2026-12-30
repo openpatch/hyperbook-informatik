@@ -30,7 +30,7 @@ Erweitere das neuronale Netz aus Kapitel 4 um eine zweite verdeckte Schicht. Tes
 
 :::snippet{#aufgabe}
 1. Wähle eine Projektidee (oder schlage eine eigene vor).
-2. Setze sie in der Online-IDE um.
+2. Setze sie in Java um.
 3. Dokumentiere dein Vorgehen: Welche Klassen hast du geschrieben? Welche Schwierigkeiten gab es?
 4. Teste dein System und notiere die Ergebnisse.
 5. Stelle dein Projekt der Klasse vor.

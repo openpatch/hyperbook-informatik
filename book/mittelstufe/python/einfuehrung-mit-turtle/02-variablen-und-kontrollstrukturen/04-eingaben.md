@@ -24,7 +24,7 @@ flowchart TD
 Formuliere Vermutungen, wie das folgende Programm abläuft. Führe es danach aus und gib verschiedene Werte ein.
 :::
 
-:::pyide{canvas dock="Python: Eingaben mit input"}
+:::codebude{id="2bcc3e4264621cf53ad5483ae111deaf0199225725106929e0209c0f842899cb" dock="Python: Eingaben mit input"}
 
 ```python
 from turtle import *
@@ -94,7 +94,7 @@ b) Danach kann man eingeben, **wie weit** die Punkte voneinander entfernt sein s
 c) Schließlich kann man auch eingeben, **wie viele** Punkte gezeichnet werden sollen.
 :::
 
-:::pyide{canvas dock="Python: Aufgabe 1: Die Punktekette wird einstellbar"}
+:::codebude{id="71c119dd8e075d400755f07b9c5f454fb09e7dad2c9098bda87e24793b7fdb43" dock="Python: Aufgabe 1: Die Punktekette wird einstellbar"}
 
 ```python
 from turtle import *
@@ -164,7 +164,7 @@ Modifiziere auch dein Treppen-Programm mit geeigneten Eingabeaufforderungen.
 Überlege dabei selbst: **Welche Werte sind hier sinnvoll einstellbar?**
 :::
 
-:::pyide{canvas dock="Python: Aufgabe 2: Die Treppe wird einstellbar"}
+:::codebude{id="978798e8d2879bb74d5c4c02b12ebcc2a7c5310a117c92222194714a636af6d1" dock="Python: Aufgabe 2: Die Treppe wird einstellbar"}
 
 ```python
 from turtle import *
@@ -194,7 +194,7 @@ Nach dem Start wird man aufgefordert, eine Zahl einzugeben. Nach der Eingabe wir
 Gibt man also zum Beispiel 5 ein, erhält man als Ausgabe 25.
 :::
 
-:::pyide{dock="Python: Aufgabe 3: Ein Beispiel ohne Turtle"}
+:::codebude{id="708edf306b8e861099b3582c5864f8aaf2885d56340ed420cd57f5c318c68efa" dock="Python: Aufgabe 3: Ein Beispiel ohne Turtle"}
 
 ```python
 # Dein Code hier
@@ -226,7 +226,7 @@ In der letzten Lektion hast du regelmäßige Vielecke gezeichnet.
 Entwickle ein Programm, das Folgendes leistet: Nach dem Start gibt man ein, **was für ein Vieleck** man haben möchte. Gibt man zum Beispiel eine 5 ein, wird ein regelmäßiges Fünfeck gezeichnet.
 :::
 
-:::pyide{canvas dock="Python: Aufgabe 4: Vieleck nach Wunsch"}
+:::codebude{id="802c5a956b1b288ba2b9efcf9f4030ed8d1e23ea47a53f6ac035e65f6290ad1c" dock="Python: Aufgabe 4: Vieleck nach Wunsch"}
 
 ```python
 from turtle import *
@@ -273,7 +273,7 @@ for i in range(ecken):
 
 Mit `input` kann man nicht nur Zahlen einlesen:
 
-:::pyide{canvas dock="Python: Zusatzaufgabe: Auch Farben einlesen"}
+:::codebude{id="af470e0ac505ccab5339822d40f09bace36da188332861e6fc63972ce3a29a4d" dock="Python: Zusatzaufgabe: Auch Farben einlesen"}
 
 ```python
 from turtle import *

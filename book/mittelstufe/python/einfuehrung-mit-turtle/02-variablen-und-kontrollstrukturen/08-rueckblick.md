@@ -66,7 +66,7 @@ d) Was passierte im zweiten Programm, wenn dort `zahl = zahl - 1` stünde? Und w
 e) Teste deine Antworten, indem du die Quelltexte unten eingibst.
 :::
 
-:::pyide{height="400px" dock="Python: Gemischte Aufgaben"}
+:::codebude{id="829cc07ae1b35adb445cd44ea7f9c4e3195f9f993b1052c56e2ea61abc93db95" height="400px" dock="Python: Gemischte Aufgaben"}
 
 ```python
 punkte = 0
@@ -184,7 +184,7 @@ Nach jeder falschen Eingabe gibt das Programm entweder „zu warm“ oder „zu 
 **Implementiere das Programm in Python**
 :::
 
-:::pyide{canvas id="temperatur-raten" dock="Python: Gemischte Aufgaben (2)"}
+:::codebude{id="temperatur-raten" dock="Python: Gemischte Aufgaben (2)"}
 
 ```python
 
@@ -261,7 +261,7 @@ Achte auf die Einrückung: Die innere Schleife und das `left(60)` gehören beide
 
 ::::
 
-:::pyide{canvas dock="Python: Gemischte Aufgaben (3)"}
+:::codebude{id="e171914b16ec70722443a10f7ad50d9919b0b0e57ca31c36d886988fd87e10ea" dock="Python: Gemischte Aufgaben (3)"}
 
 ```python
 from turtle import *

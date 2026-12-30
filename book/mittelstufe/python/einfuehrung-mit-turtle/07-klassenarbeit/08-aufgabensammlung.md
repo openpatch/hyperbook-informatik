@@ -139,7 +139,7 @@ c) Was passiert bei r = plus_drei(5) und danach print(r * 2)?
 
 ::::
 
-:::pyide{height="450px" dock="Python: Aufgabensammlung – Aufgabe 2"}
+:::codebude{id="e0d10407629b87989eebcca6ed9f46f57e8f39db48b6eadef943e53fc35645e9" height="450px" dock="Python: Aufgabensammlung – Aufgabe 2"}
 
 ```python
 def verdoppeln(zahl):
@@ -250,7 +250,7 @@ c) Wie liest Python Ausdruck 5?
 
 ::::
 
-:::pyide{height="400px" dock="Python: Aufgabensammlung – Aufgabe 3"}
+:::codebude{id="7299e63850932f000db4ff19a9c337b2b863d343ca3e1f8b13ac348178ef95cf" height="400px" dock="Python: Aufgabensammlung – Aufgabe 3"}
 
 ```python
 a = 4
@@ -494,7 +494,7 @@ b) Welche Bedingung macht nur den ersten und den letzten Punkt groß – für je
 
 ::::
 
-:::pyide{canvas height="550px" dock="Python: Aufgabensammlung – Aufgabe 6"}
+:::codebude{id="c70ccdff27362c286f1009b082d51eccd5a6154c34d1e5a30661c3f099e1e780" height="550px" dock="Python: Aufgabensammlung – Aufgabe 6"}
 
 ```python
 from turtle import *
@@ -554,7 +554,7 @@ c) `freier_eintritt(alter, schuelerausweis)`: Im Museum ist der Eintritt frei f�
 
 :::::collapsible{title="Selbst prüfen"}
 
-:::pyide{height="450px" dock="Python: Aufgabensammlung – Aufgabe 7"}
+:::codebude{id="a1ef5373b1eaeb52fd7761a0c0c2cf886477c1f21069f724500d11497a700678" height="450px" dock="Python: Aufgabensammlung – Aufgabe 7"}
 
 ```python
 def ist_teenager(alter):
@@ -573,39 +573,39 @@ def freier_eintritt(alter, schuelerausweis):
 ```
 
 ```python file="test_1.py" role="test" hidden
-#SCRIPT#
-fehler = []
-for alter, erwartet in [(12, False), (13, True), (16, True), (19, True), (20, False)]:
-    if ist_teenager(alter) != erwartet:
-        fehler.append("ist_teenager(" + str(alter) + ") sollte " + str(erwartet) + " sein")
-if len(fehler) == 0:
-    print("Bestanden: ist_teenager stimmt, auch an den Grenzen 13 und 19")
-else:
-    print("Nicht bestanden:", fehler[0])
+from main import *
+
+
+def test_1_ist_teenager_stimmt_auch_an_den_grenzen_13_und_19():
+    fehler = []
+    for alter, erwartet in [(12, False), (13, True), (16, True), (19, True), (20, False)]:
+        if ist_teenager(alter) != erwartet:
+            fehler.append("ist_teenager(" + str(alter) + ") sollte " + str(erwartet) + " sein")
+    assert len(fehler) == 0, f"{fehler[0]}"
 ```
 
 ```python file="test_2.py" role="test" hidden
-#SCRIPT#
-fehler = []
-for x, y, erwartet in [(0, 0, False), (200, 200, False), (-200, 0, False), (201, 0, True), (0, -201, True), (-250, 300, True)]:
-    if am_rand(x, y) != erwartet:
-        fehler.append("am_rand(" + str(x) + ", " + str(y) + ") sollte " + str(erwartet) + " sein")
-if len(fehler) == 0:
-    print("Bestanden: am_rand stimmt, auch genau auf der Grenze")
-else:
-    print("Nicht bestanden:", fehler[0])
+from main import *
+
+
+def test_2_am_rand_stimmt_auch_genau_auf_der_grenze():
+    fehler = []
+    for x, y, erwartet in [(0, 0, False), (200, 200, False), (-200, 0, False), (201, 0, True), (0, -201, True), (-250, 300, True)]:
+        if am_rand(x, y) != erwartet:
+            fehler.append("am_rand(" + str(x) + ", " + str(y) + ") sollte " + str(erwartet) + " sein")
+    assert len(fehler) == 0, f"{fehler[0]}"
 ```
 
 ```python file="test_3.py" role="test" hidden
-#SCRIPT#
-fehler = []
-for alter, ausweis, erwartet in [(5, False, True), (6, False, False), (64, False, False), (65, False, True), (30, True, True), (30, False, False)]:
-    if freier_eintritt(alter, ausweis) != erwartet:
-        fehler.append("freier_eintritt(" + str(alter) + ", " + str(ausweis) + ") sollte " + str(erwartet) + " sein")
-if len(fehler) == 0:
-    print("Bestanden: freier_eintritt stimmt, auch an den Grenzen 6 und 65")
-else:
-    print("Nicht bestanden:", fehler[0])
+from main import *
+
+
+def test_3_freier_eintritt_stimmt_auch_an_den_grenzen_6_und():
+    fehler = []
+    for alter, ausweis, erwartet in [(5, False, True), (6, False, False), (64, False, False), (65, False, True), (30, True, True), (30, False, False)]:
+        if freier_eintritt(alter, ausweis) != erwartet:
+            fehler.append("freier_eintritt(" + str(alter) + ", " + str(ausweis) + ") sollte " + str(erwartet) + " sein")
+    assert len(fehler) == 0, f"{fehler[0]}"
 ```
 
 :::
@@ -675,7 +675,7 @@ b) Bei welchen Aufrufen liefert gerade_und_positiv ein falsches Ergebnis? (Mehrf
 
 ::::
 
-:::pyide{height="400px" dock="Python: Aufgabensammlung – Aufgabe 8"}
+:::codebude{id="7291bee19866acac7dec05ddb061c678e7d6eca5858822c44cbdb7942e08b466" height="400px" dock="Python: Aufgabensammlung – Aufgabe 8"}
 
 ```python
 def ist_teenager(alter):
@@ -725,7 +725,7 @@ c) Die Feldgrenze soll von 200 auf 180 geändert werden. Erkläre, warum es sich
 
 :::::collapsible{title="Selbst prüfen"}
 
-:::pyide{height="450px" dock="Python: Aufgabensammlung – Aufgabe 9"}
+:::codebude{id="e2dcf9def5db399508cab1e0c3785fd581cd662f9ecaf77073e8ebe2c700fb48" height="450px" dock="Python: Aufgabensammlung – Aufgabe 9"}
 
 ```python
 def ist_gerade(zahl):
@@ -747,19 +747,19 @@ def im_feld(x, y):
 ```
 
 ```python file="test_1.py" role="test" hidden
-#SCRIPT#
-if ist_ungerade(7) == True and ist_ungerade(8) == False and ist_ungerade(0) == False:
-    print("Bestanden: ist_ungerade stimmt")
-else:
-    print("Nicht bestanden: ist_ungerade(7) sollte True, ist_ungerade(8) und ist_ungerade(0) sollten False sein")
+from main import *
+
+
+def test_1_ist_ungerade_stimmt():
+    assert ist_ungerade(7) == True and ist_ungerade(8) == False and ist_ungerade(0) == False, "ist_ungerade(7) sollte True, ist_ungerade(8) und ist_ungerade(0) sollten False sein"
 ```
 
 ```python file="test_2.py" role="test" hidden
-#SCRIPT#
-if im_feld(0, 0) == True and im_feld(200, -200) == True and im_feld(201, 0) == False and im_feld(0, -300) == False:
-    print("Bestanden: im_feld stimmt, auch genau auf der Grenze")
-else:
-    print("Nicht bestanden: im_feld(0, 0) und im_feld(200, -200) sollten True, im_feld(201, 0) und im_feld(0, -300) False sein")
+from main import *
+
+
+def test_2_im_feld_stimmt_auch_genau_auf_der_grenze():
+    assert im_feld(0, 0) == True and im_feld(200, -200) == True and im_feld(201, 0) == False and im_feld(0, -300) == False, "im_feld(0, 0) und im_feld(200, -200) sollten True, im_feld(201, 0) und im_feld(0, -300) False sein"
 ```
 
 :::

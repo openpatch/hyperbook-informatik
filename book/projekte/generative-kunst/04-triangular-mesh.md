@@ -40,9 +40,11 @@ der Klasse `Vector2` aus der Scratch-Bibliothek:
 Alle Punkte zusammen stehen in einem zweidimensionalen Feld
 `Vector2[][] punkte` – eine Zeile im Feld ist eine Zeile auf der Leinwand.
 
-:::onlineide{libraries="scratch" height="640px" speed="1000000" dock="Java: Die Punkte"}
+:::codebude{id="12d6ee33937d635910d5d75e98742fc1e39f5d3e43ed953bd35584bafd15a3d8" height="640px" dock="Java: Die Punkte"}
 
 ```java Main.java
+import org.openpatch.scratch.Window;
+
 void main() {
    Window fenster = new Window(400, 400);
    fenster.setStage(new TriangularMesh());
@@ -50,6 +52,10 @@ void main() {
 ```
 
 ```java TriangularMesh.java
+import org.openpatch.scratch.Pen;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Vector2;
+
 public class TriangularMesh extends Stage {
 
    private static final int ABSTAND = 50;
@@ -142,9 +148,11 @@ Lücke bleibt. Ein Punkt auf der Strecke von B nach C ist
 
   B + (C − B) · anteil   mit anteil zwischen 0 und 1.
 
-:::onlineide{libraries="scratch" height="700px" speed="1000000" dock="Java: Die Dreiecke"}
+:::codebude{id="c6c2d52ac02728fa222e6c4b7c0c26e7da2ca38f8be4037dd2888de8b78fcb8c" height="700px" dock="Java: Die Dreiecke"}
 
 ```java Main.java
+import org.openpatch.scratch.Window;
+
 void main() {
    Window fenster = new Window(400, 400);
    fenster.setStage(new TriangularMesh());
@@ -152,6 +160,10 @@ void main() {
 ```
 
 ```java TriangularMesh.java
+import org.openpatch.scratch.Pen;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Vector2;
+
 public class TriangularMesh extends Stage {
 
    private static final int ABSTAND = 50;

@@ -12,25 +12,40 @@ aber riesig, und man sieht immer nur den Ausschnitt um die eigene Zelle. Genau
 das macht eine **Kamera**: Sie legt fest, welcher Teil der Welt auf dem
 Bildschirm zu sehen ist.
 
-:::onlineide{libraries="scratch" height="640px" outputWidth="60%" speed="1000000" id="donut-io-3-kamera" dock="Java: Die Kamera"}
+:::codebude{id="donut-io-3-kamera" height="640px" dock="Java: Die Kamera"}
 
 ```java Main.java
+import org.openpatch.scratch.Window;
+
 {{{rfile "/book/projekte/donut-io/quelle/3-kamera/Main.java"}}}
 ```
 
 ```java Welt.java
+import org.openpatch.scratch.Camera;
+import org.openpatch.scratch.Random;
+import org.openpatch.scratch.Stage;
+
 {{{rfile "/book/projekte/donut-io/quelle/3-kamera/Welt.java"}}}
 ```
 
 ```java Gitter.java
+import org.openpatch.scratch.Pen;
+import org.openpatch.scratch.Stage;
+
 {{{rfile "/book/projekte/donut-io/quelle/3-kamera/Gitter.java"}}}
 ```
 
 ```java Donut.java
+import org.openpatch.scratch.Ellipse;
+import org.openpatch.scratch.Random;
+import org.openpatch.scratch.Sprite;
+
 {{{rfile "/book/projekte/donut-io/quelle/3-kamera/Donut.java"}}}
 ```
 
 ```java SpielerDonut.java
+import org.openpatch.scratch.Vector2;
+
 {{{rfile "/book/projekte/donut-io/quelle/3-kamera/SpielerDonut.java"}}}
 ```
 

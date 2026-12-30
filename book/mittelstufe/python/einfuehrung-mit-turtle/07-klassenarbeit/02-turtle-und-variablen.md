@@ -34,7 +34,7 @@ c) Wie kannst du mit `%` prüfen, ob eine Zahl gerade ist? Schreibe die Bedingun
 d) Die letzten drei Zeilen verändern `a` und `b`. Lege eine Tabelle an, in der du nach jeder Zeile die Werte beider Variablen notierst.
 :::
 
-:::pyide{height="400px" dock="Python: Aufgabe 1: Rechnen und Variablen verfolgen"}
+:::codebude{id="04336fb0e70339036f740b0202e3af2a15a47e427dbaf6e81cba9656aea43988" height="400px" dock="Python: Aufgabe 1: Rechnen und Variablen verfolgen"}
 
 ```python
 a = 7
@@ -112,7 +112,7 @@ b) Wo steht die Turtle am Ende, und in welche Richtung schaut sie?
 c) Was wäre anders, wenn `penup()` fehlen würde?
 :::
 
-:::pyide{canvas height="500px" dock="Python: Aufgabe 2: Was zeichnet die Turtle?"}
+:::codebude{id="02fb30059af2a414b0388872cb536c07fd1a2df5606ee55d441c30c82f20d154" height="500px" dock="Python: Aufgabe 2: Was zeichnet die Turtle?"}
 
 ```python
 from turtle import *
@@ -158,7 +158,7 @@ Baue das Zielbild nach. Es besteht aus drei Teilen:
 Plane zuerst auf Papier, in welcher Reihenfolge die Turtle zeichnet und wo sie den Stift anhebt.
 :::
 
-:::pyide{canvas compare pass=95 height="600px" dock="Python: Aufgabe 3: Eine Ampel"}
+:::codebude{id="7a1cfaf3b96c4e291ec154814584326794d86fdc2aa9e5da98a36d12442b4bda" compare pass="95" height="600px" dock="Python: Aufgabe 3: Eine Ampel"}
 
 ```python
 from turtle import *

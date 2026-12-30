@@ -20,7 +20,7 @@ c) Begründe, warum das zweite Beispiel besser umgesetzt ist.
 
 **Erstes Beispiel – mit einzelnen Variablen**
 
-:::pyide{canvas dock="Python: Aufgabe 1: Zwei Wege zum selben Bild"}
+:::codebude{id="9a72573cc1c1b897b60ceddbbab5463687027b6b6aff104a5772bde43e96b396" dock="Python: Aufgabe 1: Zwei Wege zum selben Bild"}
 
 ```python
 from turtle import *
@@ -80,7 +80,7 @@ backward(hoehe4)
 
 **Zweites Beispiel – mit einer Liste**
 
-:::pyide{canvas dock="Python: Aufgabe 1: Zwei Wege zum selben Bild (2)"}
+:::codebude{id="d7c874eb62c63ada9710daa42a29e9f98cc2d15fd8a9fd9e16c8cd133e94cb2a" dock="Python: Aufgabe 1: Zwei Wege zum selben Bild (2)"}
 
 ```python
 from turtle import *
@@ -146,7 +146,7 @@ Beschreibe, wie man die folgenden Punkte in einem Programm jeweils umsetzen kann
 - Ein Eintrag soll einen **neuen Wert** erhalten.
 :::
 
-:::pyide{dock="Python: Aufgabe 2: Mit Listen arbeiten"}
+:::codebude{id="62fdedc400da839150d22329c08bef076aa5cc0ecfd1119ed18546b84e5fcc34" dock="Python: Aufgabe 2: Mit Listen arbeiten"}
 
 ```python
 zahlen = [40, 60, 20, 100, 80]
@@ -181,7 +181,7 @@ b) Vervollständige die Funktion `letztes(liste)`. Sie soll das **letzte** Eleme
 Klicke auf **Testen**, um deine Funktionen mit weiteren Listen zu prüfen.
 :::
 
-:::pyide{height="450px" dock="Python: Aufgabe 3: Das erste und das letzte Element"}
+:::codebude{id="a6530fea6b09aac0bf20a67f5d48ac26c56861293922efec5f2f943390e0ad99" height="450px" dock="Python: Aufgabe 3: Das erste und das letzte Element"}
 
 ```python
 def erstes(liste):
@@ -199,43 +199,43 @@ print(letztes([40, 60, 20, 100, 80]))
 ```
 
 ```python file="test_1.py" role="test" hidden
-#SCRIPT#
-if erstes([40, 60, 20, 100, 80]) == 40:
-    print("Bestanden: Das erste Element ist 40")
-else:
-    print("Nicht bestanden: erwartet 40, erhalten", erstes([40, 60, 20, 100, 80]))
+from main import *
+
+
+def test_1_das_erste_element_ist_40():
+    assert erstes([40, 60, 20, 100, 80]) == 40, f"erwartet 40, erhalten {erstes([40, 60, 20, 100, 80])}"
 ```
 
 ```python file="test_2.py" role="test" hidden
-#SCRIPT#
-if erstes(["red", "green", "blue"]) == "red":
-    print("Bestanden: Auch bei Texten stimmt das erste Element")
-else:
-    print("Nicht bestanden: erwartet red, erhalten", erstes(["red", "green", "blue"]))
+from main import *
+
+
+def test_2_auch_bei_texten_stimmt_das_erste_element():
+    assert erstes(["red", "green", "blue"]) == "red", " ".join(map(str, ("erwartet red, erhalten", erstes(["red", "green", "blue"]))))
 ```
 
 ```python file="test_3.py" role="test" hidden
-#SCRIPT#
-if letztes([40, 60, 20, 100, 80]) == 80:
-    print("Bestanden: Das letzte Element ist 80")
-else:
-    print("Nicht bestanden: erwartet 80, erhalten", letztes([40, 60, 20, 100, 80]))
+from main import *
+
+
+def test_3_das_letzte_element_ist_80():
+    assert letztes([40, 60, 20, 100, 80]) == 80, f"erwartet 80, erhalten {letztes([40, 60, 20, 100, 80])}"
 ```
 
 ```python file="test_4.py" role="test" hidden
-#SCRIPT#
-if letztes([3, 9]) == 9:
-    print("Bestanden: Auch bei einer kürzeren Liste stimmt das letzte Element")
-else:
-    print("Nicht bestanden: Bei [3, 9] erwartet 9, erhalten", letztes([3, 9]))
+from main import *
+
+
+def test_4_auch_bei_einer_kuerzeren_liste_stimmt_das_letzte():
+    assert letztes([3, 9]) == 9, f"Bei [3, 9] erwartet 9, erhalten {letztes([3, 9])}"
 ```
 
 ```python file="test_5.py" role="test" hidden
-#SCRIPT#
-if letztes([7]) == 7:
-    print("Bestanden: Bei einer einelementigen Liste ist das letzte auch das erste Element")
-else:
-    print("Nicht bestanden: Bei [7] erwartet 7, erhalten", letztes([7]))
+from main import *
+
+
+def test_5_bei_einer_einelementigen_liste_ist_das_letzte():
+    assert letztes([7]) == 7, f"Bei [7] erwartet 7, erhalten {letztes([7])}"
 ```
 
 :::
@@ -269,7 +269,7 @@ a) Die Funktion `summe(zahlen)` soll alle Zahlen der Liste zusammenzählen. Die 
 b) Ein Test prüft die **leere Liste** `[]`. Erkläre, warum deine Funktion dafür 0 liefert, obwohl du dafür nichts extra programmiert hast.
 :::
 
-:::pyide{height="450px" dock="Python: Aufgabe 4: Alle Elemente zusammenzählen"}
+:::codebude{id="3b070240cb95da1066a6affc9b4d76ca6f22e69d9f3f7e780d97e4d0c580de62" height="450px" dock="Python: Aufgabe 4: Alle Elemente zusammenzählen"}
 
 ```python
 def summe(zahlen):
@@ -285,35 +285,35 @@ print(summe([40, 60, 20, 100, 80]))
 ```
 
 ```python file="test_1.py" role="test" hidden
-#SCRIPT#
-if summe([40, 60, 20, 100, 80]) == 300:
-    print("Bestanden: Die Summe ist 300")
-else:
-    print("Nicht bestanden: erwartet 300, erhalten", summe([40, 60, 20, 100, 80]))
+from main import *
+
+
+def test_1_die_summe_ist_300():
+    assert summe([40, 60, 20, 100, 80]) == 300, f"erwartet 300, erhalten {summe([40, 60, 20, 100, 80])}"
 ```
 
 ```python file="test_2.py" role="test" hidden
-#SCRIPT#
-if summe([7]) == 7:
-    print("Bestanden: Bei einer einelementigen Liste ist die Summe das Element selbst")
-else:
-    print("Nicht bestanden: Bei [7] erwartet 7, erhalten", summe([7]))
+from main import *
+
+
+def test_2_bei_einer_einelementigen_liste_ist_die_summe_das():
+    assert summe([7]) == 7, f"Bei [7] erwartet 7, erhalten {summe([7])}"
 ```
 
 ```python file="test_3.py" role="test" hidden
-#SCRIPT#
-if summe([3, -1]) == 2:
-    print("Bestanden: Auch negative Zahlen werden richtig gezählt")
-else:
-    print("Nicht bestanden: Bei [3, -1] erwartet 2, erhalten", summe([3, -1]))
+from main import *
+
+
+def test_3_auch_negative_zahlen_werden_richtig_gezaehlt():
+    assert summe([3, -1]) == 2, f"Bei [3, -1] erwartet 2, erhalten {summe([3, -1])}"
 ```
 
 ```python file="test_4.py" role="test" hidden
-#SCRIPT#
-if summe([]) == 0:
-    print("Bestanden: Die leere Liste hat die Summe 0")
-else:
-    print("Nicht bestanden: Bei [] erwartet 0, erhalten", summe([]))
+from main import *
+
+
+def test_4_die_leere_liste_hat_die_summe_0():
+    assert summe([]) == 0, f"Bei [] erwartet 0, erhalten {summe([])}"
 ```
 
 :::

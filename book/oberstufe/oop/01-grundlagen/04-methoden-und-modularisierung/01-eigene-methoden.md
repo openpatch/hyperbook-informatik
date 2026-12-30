@@ -20,9 +20,11 @@ b) Erkläre, was man an dieser Umsetzung **in erster Linie** kritisieren sollte.
 c) Stell dir vor, alle Bäume sollen braune statt schwarze Stämme bekommen. Wie viele Stellen musst du ändern?
 :::
 
-:::onlineide{libraries="scratch" height="540px" dock="Java: Ein schlechtes Beispiel"}
+:::codebude{id="65530f864211b40f0667284be1435cee3d843822652cf003ca69053176416eca" height="540px" dock="Java: Ein schlechtes Beispiel"}
 
 ```java Main.java
+import org.openpatch.scratch.Window;
+
 void main() {
     Window fenster = new Window(480, 360);
     fenster.setStage(new Buehne());
@@ -30,6 +32,9 @@ void main() {
 ```
 
 ```java Buehne.java
+import org.openpatch.scratch.Pen;
+import org.openpatch.scratch.Stage;
+
 public class Buehne extends Stage {
 
     public Buehne() {
@@ -97,9 +102,11 @@ c) An **drei** Stellen. Bei zwanzig Bäumen an zwanzig Stellen. Und wenn man ein
 
 ## Die Lösung: eine eigene Methode
 
-:::onlineide{libraries="scratch" height="540px" dock="Java: Die Lösung: eine eigene Methode"}
+:::codebude{id="6d83e294c65090a9bdb97d13b9bc3a511f27493fda96de0f2ca1e9b22b86119f" height="540px" dock="Java: Die Lösung: eine eigene Methode"}
 
 ```java Main.java
+import org.openpatch.scratch.Window;
+
 void main() {
     Window fenster = new Window(480, 360);
     fenster.setStage(new Buehne());
@@ -107,6 +114,9 @@ void main() {
 ```
 
 ```java Buehne.java
+import org.openpatch.scratch.Pen;
+import org.openpatch.scratch.Stage;
+
 public class Buehne extends Stage {
 
     private Pen stift;
@@ -181,7 +191,7 @@ Das ist der Kern der Problemlösestrategie **Modularisierung**: Ein Sachverhalt 
 
 Auch außerhalb der Bühne schreibst du Methoden. In einer Datei mit `void main()` stehen sie einfach daneben:
 
-:::onlineide{height="470px" speed="1000000" dock="Java: Methoden ohne Grafik"}
+:::codebude{id="d28179c162294592bd9f9f8f258ea02748e8eec59c2ff34b5cd6ddd87e1ebec9" height="470px" dock="Java: Methoden ohne Grafik"}
 
 ```java Main.java
 void main() {
@@ -231,7 +241,7 @@ Schreibe eine Methode `zeichneRahmen(String pText)`, die einen Text eingerahmt a
 Die Breite des Rahmens soll sich nach der Länge des Textes richten.
 :::
 
-:::onlineide{height="470px" speed="1000000" dock="Java: Aufgabe 1: Rahmen"}
+:::codebude{id="4eb0f45957aee1efd2cf3951410c3a873edcd62b64ae0aaafa45b6212a26bc34" height="470px" dock="Java: Aufgabe 1: Rahmen"}
 
 ```java Main.java
 void main() {
@@ -300,9 +310,11 @@ void zeichneRandzeile(int pTextlaenge) {
 Erinnerst du dich an das Haus aus Kapitel 1? Baue es zu einer Methode `zeichneHaus(int pXKoord)` um und stelle damit vier Häuser nebeneinander – mit einer Schleife.
 :::
 
-:::onlineide{libraries="scratch" height="540px" dock="Java: Aufgabe 2: Eine Häuserzeile"}
+:::codebude{id="191aa4241358fe8cf7361210aaa15117070ca46158dc308e643a55eeb9e26318" height="540px" dock="Java: Aufgabe 2: Eine Häuserzeile"}
 
 ```java Main.java
+import org.openpatch.scratch.Window;
+
 void main() {
     Window fenster = new Window(480, 360);
     fenster.setStage(new Buehne());
@@ -310,6 +322,9 @@ void main() {
 ```
 
 ```java Buehne.java
+import org.openpatch.scratch.Pen;
+import org.openpatch.scratch.Stage;
+
 public class Buehne extends Stage {
 
     private Pen stift;

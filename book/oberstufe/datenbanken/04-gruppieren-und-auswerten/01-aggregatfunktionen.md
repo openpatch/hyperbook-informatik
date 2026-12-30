@@ -8,9 +8,9 @@ permaid: datenbanken-aggregatfunktionen
 
 Eine **Aggregatfunktion** fasst viele Werte zu einem einzigen zusammen.
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Aggregatfunktionen"}
+:::codebude{id="2cc5f19d9000e774f5b7f7e09a2141bb7c885d20a360c83245da10c1dbb9c12d" db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Aggregatfunktionen"}
 
-```mysql Aggregate.sql
+```sql file="Aggregate.sql"
 SELECT COUNT(*) AS anzahl_bands FROM band;
 
 SELECT SUM(dauer_min) AS gesamtdauer FROM auftritt;
@@ -40,9 +40,9 @@ Eine Abfrage mit Aggregatfunktion liefert **eine einzige Zeile** – egal wie vi
 
 ## Zählen ist nicht gleich zählen
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="450px" dock="SQL: Zählen ist nicht gleich zählen"}
+:::codebude{id="ac4e3c17005f830be11f3e62714d76f2d17baac8388ec77fdaf313d5ecc6e0a2" db="/datenbanken/klangwiese.sqlite" height="450px" dock="SQL: Zählen ist nicht gleich zählen"}
 
-```mysql Zaehlen.sql
+```sql file="Zaehlen.sql"
 SELECT COUNT(*) AS zeilen,
        COUNT(band_id) AS mit_band,
        COUNT(DISTINCT band_id) AS verschiedene_bands
@@ -83,9 +83,9 @@ SELECT COUNT(*) AS eintraege,
 
 `WHERE` wirkt **vor** der Aggregation – es entscheidet, welche Zeilen überhaupt eingerechnet werden.
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Aggregatfunktionen mit WHERE"}
+:::codebude{id="b22bbe29e02f92ca6fa71e121975565368598feae586181eec9d066e33e91d55" db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Aggregatfunktionen mit WHERE"}
 
-```mysql MitFilter.sql
+```sql file="MitFilter.sql"
 SELECT COUNT(*) AS auftritte_am_freitag
   FROM auftritt
  WHERE datum = '2026-07-17';
@@ -103,9 +103,9 @@ SELECT SUM(preis) AS umsatz_camping
 
 ## Aggregatfunktionen mit Verbund
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Aggregatfunktionen mit Verbund"}
+:::codebude{id="5a70cde6ce56ae73dca1200aa735ee073326d5e853770a84300763eae7b034c9" db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Aggregatfunktionen mit Verbund"}
 
-```mysql MitVerbund.sql
+```sql file="MitVerbund.sql"
 SELECT COUNT(*) AS auftritte_ueberdacht
   FROM auftritt AS a
   JOIN buehne AS s ON a.buehne_id = s.buehne_id
@@ -154,9 +154,9 @@ Der saubere Weg führt über eine Unterabfrage – die lernst du in [Lektion 4](
 
 ## Aufgaben
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Aufgaben"}
+:::codebude{id="datenbanken-gruppieren-und-auswerten-01-aggregatfunktionen-5" db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Aufgaben"}
 
-```mysql Uebung.sql
+```sql file="Uebung.sql"
 -- UNGEPRUEFT: Platz für deine Lösungen.
 -- a)
 

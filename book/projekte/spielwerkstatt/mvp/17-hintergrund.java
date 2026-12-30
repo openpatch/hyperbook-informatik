@@ -61,7 +61,7 @@ class Erzeuger implements Runnable {
             if (z == 0 || z == 8 || s == 0 || s == 14 || (z % 2 == 0 && s % 3 == 0)) plan[z] += "#";
             else plan[z] += ".";
          }
-         Thread.sleep(150); // Nur damit man den Ladevorgang beobachten kann.
+         Pause.fuer(150); // Nur damit man den Ladevorgang beobachten kann.
       }
       ziel.liefere(plan); // Danach verändert der Thread das Feld nicht mehr.
    }

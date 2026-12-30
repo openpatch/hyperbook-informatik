@@ -98,12 +98,12 @@ a) Nenne drei Gründe, warum dieser Prompt schlechte Ergebnisse liefern wird.
 
 b) Schreibe den Prompt so um, dass er die vier Merkmale eines guten Prompts erfüllt.
 
-c) Das LLM antwortet mit einer Methode `Arrays.sort(distanzen)`. Warum ist diese Antwort für unsere Online-IDE unbrauchbar, und was sagt das über die reflektierte Nutzung von LLMs?
+c) Das LLM schlägt vor, das Feld der Distanzen mit `distanzen.sort();` zu sortieren. Warum lässt sich das Programm damit nicht übersetzen, und was sagt das über die reflektierte Nutzung von LLMs?
 :::
 
 ::::collapsible{title="Tipp zu c)"}
 
-Schlag in den Notizen zur Online-IDE nach, welche Methoden die Klasse `Arrays` dort überhaupt kennt. Woher könnte das Modell seine Antwort haben?
+Probier es aus: Leg ein Feld `double[] distanzen` an und rufe `sort` darauf auf. In welchen anderen Programmiersprachen könnte genau diese Zeile stehen?
 ::::
 
 :::protect{password="ai-5-6-2" description="Lösung. Erfrage das Passwort bei deiner Lehrkraft."}
@@ -112,11 +112,11 @@ a) Drei Gründe:
 
 1. **Der Code fehlt.** Das Modell hat nichts, worauf es sich beziehen könnte, und wird sich etwas ausdenken.
 2. **„besser" ist nicht definiert.** Schneller? Kürzer? Lesbarer? Robuster? Ohne Kriterium optimiert das Modell irgendetwas.
-3. **Kein Kontext.** Weder Sprache noch Umgebung noch Zielgruppe sind genannt — dass es sich um die eingeschränkte Online-IDE handelt, kann das Modell nicht wissen.
+3. **Kein Kontext.** Weder Sprache noch Umgebung noch Zielgruppe sind genannt — dass es um Java im Unterricht geht, kann das Modell nicht wissen.
 
 b) Zum Beispiel:
 
-> Du bist Informatiklehrer. Hier ist eine Java-Klasse, die k-nächste Nachbarn klassifiziert (Code folgt unten). Sie läuft in einer eingeschränkten Java-Umgebung **ohne** `Arrays.sort`, ohne `import` und ohne Bibliotheken — alle Hilfsmethoden müssen selbst geschrieben sein. Nenne mir höchstens fünf Verbesserungen zu Lesbarkeit und Korrektheit, jeweils mit Zeilennummer und einer Begründung in einem Satz. Schreibe den Code nicht um. Zielgruppe ist eine Schülerin der Q1.
+> Du bist Informatiklehrer. Hier ist eine Java-Klasse, die k-nächste Nachbarn klassifiziert (Code folgt unten). Sie läuft im Browser und soll **ohne** Bibliotheken auskommen — alle Hilfsmethoden müssen selbst geschrieben sein. Nenne mir höchstens fünf Verbesserungen zu Lesbarkeit und Korrektheit, jeweils mit Zeilennummer und einer Begründung in einem Satz. Schreibe den Code nicht um. Zielgruppe ist eine Schülerin der Q1.
 >
 > ```java
 > … hier der vollständige Code …
@@ -124,9 +124,9 @@ b) Zum Beispiel:
 
 Enthalten sind damit alle vier Merkmale: klare Anweisung, Kontext, Rollenzuweisung — und mit „höchstens fünf Punkte, mit Zeilennummer und Begründung" eine Vorgabe für die Form der Antwort.
 
-c) `Arrays.sort` gibt es in der Online-IDE nicht; dort kennt `Arrays` nur `asList`. Der Vorschlag sieht trotzdem völlig richtig aus, denn in normalem Java **ist** er richtig — und normales Java ist das, was in den Trainingsdaten des Modells steht. Das Modell hat also nicht gelogen, sondern die häufigste Fortsetzung geliefert.
+c) Felder haben in Java keine Methoden, nur das Attribut `length`. Der Übersetzer bricht deshalb ab. Der Vorschlag sieht trotzdem völlig richtig aus, denn in Python oder JavaScript **ist** er richtig — und auch solche Programme stehen in den Trainingsdaten des Modells. Das Modell hat also nicht gelogen, sondern eine häufige Fortsetzung geliefert. In Java hieße es `Arrays.sort(distanzen);`. Selbst das wäre hier ein Fehler: Danach weiß niemand mehr, welche Distanz zu welchem Trainingspunkt gehört.
 
-Daraus folgt die Grundregel für den Umgang mit LLMs: Ein Vorschlag ist erst dann eine Lösung, wenn man ihn **ausprobiert oder nachgeschlagen** hat. Das Modell kennt die Besonderheiten der eigenen Umgebung nicht — und es sagt einem auch nicht, dass es sie nicht kennt. Wer die Grenzen seiner Werkzeuge kennt (Kapitel 6.1), erkennt solche Antworten sofort.
+Daraus folgt die Grundregel für den Umgang mit LLMs: Ein Vorschlag ist erst dann eine Lösung, wenn man ihn **ausprobiert oder nachgeschlagen** hat. Das Modell prüft nicht, ob sein Code sich übersetzen lässt oder zum Problem passt — und es sagt einem das auch nicht. Wer die Grenzen seiner Werkzeuge kennt (Kapitel 6.1), erkennt solche Antworten sofort.
 :::
 
 <!-- KLP EF/Q-Phase: (erläutern) die Unterschiede zwischen diskriminativen

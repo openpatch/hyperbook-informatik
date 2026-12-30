@@ -227,7 +227,9 @@ Satztest: Passt „**ist ein**“, nimm Vererbung. Passt „**hat ein**“, nimm
 ## Tests schreiben
 
 ```java RechnerTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class RechnerTest {
 
     @Test
@@ -240,15 +242,17 @@ class RechnerTest {
 }
 ```
 
-Testmethoden sind parameterlos und `void`. Die Klasse bekommt ebenfalls ein `@Test`, damit sich alle Tests gemeinsam starten lassen. Gestartet wird über den Reiter **Testrunner** unter dem Editor.
+Testmethoden sind parameterlos und `void`. Die beiden `import`-Zeilen holen `@Test` und Methoden wie `assertEquals` dazu. Die Testklasse steht in einer eigenen Datei. Gestartet werden alle Tests mit dem Knopf **Tests starten**.
 
 ## Scratch for Java
 
-Die Bibliothek wird über `libraries="scratch"` geladen. Es gibt **keine** `import`-Zeilen.
+Die Bibliothek ist hier im Buch eingebaut. Jede Datei holt sich die Klassen, die sie benutzt, mit `import` dazu.
 
 ### Aufbau
 
 ```java Main.java
+import org.openpatch.scratch.Window;
+
 void main() {
     Window fenster = new Window(480, 360);
     fenster.setStage(new Buehne());
@@ -256,6 +260,8 @@ void main() {
 ```
 
 ```java Buehne.java
+import org.openpatch.scratch.Stage;
+
 public class Buehne extends Stage {
     public Buehne() {
         this.add(new Hase());
@@ -264,6 +270,9 @@ public class Buehne extends Stage {
 ```
 
 ```java Hase.java
+import org.openpatch.scratch.KeyCode;
+import org.openpatch.scratch.Sprite;
+
 public class Hase extends Sprite {
     public Hase() {
         this.addCostume("bunny1_stand");
@@ -343,19 +352,13 @@ Die vollständige Sammlung findest du in der [Dokumentation von Scratch for Java
 
 `KeyCode.LEFT`, `KeyCode.RIGHT`, `KeyCode.UP`, `KeyCode.DOWN`, `KeyCode.SPACE`, `KeyCode.ENTER`, `KeyCode.A` bis `KeyCode.Z`, `KeyCode.DIGIT_0` bis `KeyCode.DIGIT_9`
 
-## Was hier anders ist als im „großen“ Java
+## Was hier anders ist als auf deinem Rechner
 
 :::snippet{#merken}
-Die Online-IDE ist eine Java-**ähnliche** Sprache. Die wichtigsten Abweichungen:
+In den Programmierbereichen läuft echtes Java. Nur die Bibliothek ist kleiner, weil alles im Browser läuft:
 
-| Schul-Java | hier |
-| --- | --- |
-| `Scanner` | gibt es nicht – `IO.readln(...)` |
-| `Arrays.sort`, `Arrays.equals`, `Arrays.toString` | gibt es nicht – selbst schreiben |
-| `Integer.toBinaryString` | `Integer.toBinary` |
-| `Math.round` liefert `long` | liefert `int` |
-| `import ...` | nicht nötig und nicht möglich |
-| `public static void main(String[] args)` | funktioniert, wir nehmen aber `void main()` |
-
-Wenn du später in einer richtigen Java-Entwicklungsumgebung arbeitest, fällt dir der Umstieg leicht – die Sprache ist dieselbe, nur die Bibliothek ist eine andere.
+- **Eingaben** liest du mit `IO.readln(...)`.
+- `Math.round` liefert für eine `double`-Zahl den Typ `long`. Für `int` brauchst du eine Umwandlung: `(int) Math.round(x)`.
+- **`import`** brauchst du für Klassen aus Bibliotheken, zum Beispiel `import org.openpatch.scratch.Sprite;`. Für `IO`, `String` und `Math` brauchst du keinen.
+- Fehlt ein Teil der Java-Bibliothek, steht beim Start in der Ausgabe, welcher.
 :::

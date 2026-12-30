@@ -14,7 +14,7 @@ permaid: java-modularisierung
 
 Zwei Methoden dürfen denselben Namen tragen, solange sie sich in ihrer **Parameterliste** unterscheiden. Das nennt man **Überladen**.
 
-:::onlineide{height="520px" speed="1000000" dock="Java: Überladen"}
+:::codebude{id="c51eb817b0d07bba329a0742b8ac2a8eb65e9711b37518f13ef09730a217ad24" height="520px" dock="Java: Überladen"}
 
 ```java Main.java
 void main() {
@@ -98,11 +98,11 @@ Dass ein Entwurf einen solchen Schwachpunkt hat, ist normal. Wichtig ist, ihn zu
 
 ::::
 
-:::onlineide{height="600px" speed="1000000" dock="Java: Ein größeres Problem zerlegen"}
+:::codebude{id="c3c2da8f174e58d0b34201cd083f2a5770e480b7d9f78a2a051ea6e93c64f04b" height="600px" dock="Java: Ein größeres Problem zerlegen"}
 
 ```java Main.java
 void main() {
-    IO.println("Führe die Tests über den Reiter Testrunner aus.");
+    IO.println("Klicke auf Tests starten.");
 }
 ```
 
@@ -142,7 +142,9 @@ public class Statistik {
 ```
 
 ```java StatistikTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class StatistikTest {
 
     @Test
@@ -259,7 +261,7 @@ Setze die geprüften Methoden jetzt zu einem vollständigen Programm zusammen: E
 Beachte: Du hast die Methoden **einzeln getestet**. Wenn das Gesamtprogramm trotzdem nicht stimmt, liegt der Fehler im Zusammensetzen – nicht in den Bausteinen. Genau das ist der Vorteil dieses Vorgehens.
 :::
 
-:::onlineide{height="520px" speed="1000000" dock="Java: Aufgabe: Das Programm zusammensetzen"}
+:::codebude{id="9cf1ac48b3723ae7cce1be070abc15970406e2d9d80bacf366976cd079b1f7ec" height="520px" dock="Java: Aufgabe: Das Programm zusammensetzen"}
 
 ```java Main.java
 void main() {

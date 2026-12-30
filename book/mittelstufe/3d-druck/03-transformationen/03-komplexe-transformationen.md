@@ -12,7 +12,7 @@ Mit der Minkowski-Transformation kannst du die Form eines Objekts verändern, in
 
 Beispiel: Kanten abrunden
 
-:::openscad{height="600px" dock="OpenSCAD: Minkowkski"}
+:::codebude{id="70b875fcba49e0d3dfab7e37824b3da70c6ca36d6f666bac81e9e35676a9edc4" height="600px" dock="OpenSCAD: Minkowkski"}
 ```scad
 minkowski() {
     cube([20, 20, 20]);
@@ -25,7 +25,7 @@ minkowski() {
 
 Die minimale Hülle eines Objekts ist die kleinste Form, die das Objekt vollständig umschließt. In OpenSCAD kannst du dies mit der hull-Operation erreichen:
 
-:::openscad{height="600px" dock="OpenSCAD: Minimale Hülle"}
+:::codebude{id="ed11696d19744df60ca9310cc698733eafb3c18ea5e4a73c4356340963f0e64c" height="600px" dock="OpenSCAD: Minimale Hülle"}
 ```scad
 hull() {
     translate([0, 0, 0]) sphere(r=5);
@@ -46,7 +46,7 @@ Mit der rotierenden Extrusion kannst du ein 2D-Profil um eine Achse rotieren, um
 Sie werden erst durch Extrusion zu 3D-Objekten.
 :::
 
-:::openscad{height="600px" dock="OpenSCAD: Rotierende Extrusion (Rotationskörper)"}
+:::codebude{id="477a40277eafa170a903729d446fe08f5ab9f729f9b7bf2a41d177f2d2373534" height="600px" dock="OpenSCAD: Rotierende Extrusion (Rotationskörper)"}
 ```scad
 rotate_extrude() {
     translate([10, 0, 0]) circle(r=5);
@@ -58,7 +58,7 @@ rotate_extrude() {
 
 Mit der linearen Extrusion kannst du ein 2D-Profil entlang einer geraden Linie extrudieren, um ein 3D-Objekt zu erstellen. In OpenSCAD kannst du dies mit der `linear_extrude`-Operation erreichen:
 
-:::openscad{height="600px" dock="OpenSCAD: Linear Extrusion"}
+:::codebude{id="6599d6d29ea3a6e1dd5aad9b9d06547a0d33b3ccddc9a0adf349d59d972bd6f7" height="600px" dock="OpenSCAD: Linear Extrusion"}
 ```scad
 linear_extrude(height=20) {
     circle(r=5);
@@ -68,7 +68,7 @@ linear_extrude(height=20) {
 
 Die lineare Extrusion kann auch mit einem Twist versehen werden, um eine spiralförmige Extrusion zu erstellen:
 
-:::openscad{height="600px" dock="OpenSCAD: Linear Extrusion (2)"}
+:::codebude{id="e830dde75dbc246f9d205f90458be901ece4a9020458142043ec4a816ca0d639" height="600px" dock="OpenSCAD: Linear Extrusion (2)"}
 ```scad
 linear_extrude(height=20, twist=60) {
     square(5);

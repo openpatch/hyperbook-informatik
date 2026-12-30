@@ -65,8 +65,9 @@ schon kennst. Nötig ist es nicht – die Seiten führen das ein, was sie brauch
 :::snippet{#merken}
 - Alle Programmierbereiche laufen **im Browser**. Du musst nichts installieren.
 - Jeder Bereich enthält das vollständige Programm. Du kannst darin herumändern,
-  ohne etwas kaputtzumachen – ein Neuladen der Seite stellt den Ursprung wieder her.
-- Gestartet wird mit dem kleinen Pfeil **neben `Main.java`** in der Dateiliste links.
+  ohne etwas kaputtzumachen – **Zurücksetzen** unter dem Editor stellt den Ursprung wieder her.
+- Gestartet wird mit dem Knopf **Starten** über dem Editor. Weitere Dateien öffnest du über das
+  Ordnersymbol **Dateien**.
 - Tipps sind gestuft: Der erste gibt einen Denkanstoß, der letzte ein Gerüst.
 - Die Lösungen sind mit einem Passwort geschützt. Frag deine Lehrkraft oder sieh
   auf der Seite [Lösungspasswörter](/loesungen) nach.
@@ -86,8 +87,8 @@ schon kennst. Nötig ist es nicht – die Seiten führen das ein, was sie brauch
 | [Dein eigener Filter](./08-dein-eigener-filter) | Freies Arbeiten, ohne Musterlösung |
 
 :::alert{info}
-**Woher kommt das Foto?** Die Online-IDE legt die Bilddatei als
-`fotofilter.png` im Programm ab. Die Klasse `Foto` lädt sie in ein `Bitmap`
+**Woher kommt das Foto?** Die Bilddatei liegt als
+`fotofilter.png` bei jedem Programm. Die Klasse `Foto` lädt sie
 und liest daraus die Farbwerte der 96 × 72 Bildpunkte. Du findest die Klasse
 in jedem Programmierbereich – du musst sie nie anfassen, nur benutzen.
 :::

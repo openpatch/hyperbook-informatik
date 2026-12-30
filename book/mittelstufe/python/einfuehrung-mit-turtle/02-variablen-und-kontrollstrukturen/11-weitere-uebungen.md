@@ -50,7 +50,7 @@ d) Was gäbe das erste Programm aus, wenn `produkt = 0` statt `produkt = 1` am A
 e) Teste deine Antworten, indem du die Quelltexte unten eingibst.
 :::
 
-:::pyide{height="400px" dock="Python: Werte verfolgen"}
+:::codebude{id="ffee18b1c55e8db50a318a528096abdd2cbf50b556c4d8e4d19242fc034a3bfc" height="400px" dock="Python: Werte verfolgen"}
 
 ```python
 produkt = 1
@@ -150,7 +150,7 @@ d) Im dritten Programm werden die beiden Bedingungen vertauscht: zuerst `tempera
 e) Teste deine Antworten, indem du die Quelltexte unten eingibst.
 :::
 
-:::pyide{height="400px" dock="Python: Werte verfolgen (2)"}
+:::codebude{id="838255edce2d7ae2a69409e064dd4b95d57b9d34bfaf57b6463b07760ad0b3ac" height="400px" dock="Python: Werte verfolgen (2)"}
 
 ```python
 x = 7
@@ -241,7 +241,7 @@ c) Was wird ausgegeben, wenn am Anfang `zahl = 1` steht?
 d) Probiere am Computer andere Startwerte aus, zum Beispiel 6, 7 und 27. Was fällt dir auf?
 :::
 
-:::pyide{height="400px" dock="Python: Werte verfolgen (3)"}
+:::codebude{id="8774547278e0e216d71669c6c304f1acaecbd957ec001c96294bcee511106db4" height="400px" dock="Python: Werte verfolgen (3)"}
 
 ```python
 zahl = 13
@@ -298,7 +298,7 @@ Danach gibt das Programm aus, wie viele Artikel gekauft wurden und was sie zusam
 **Implementiere das Programm in Python**
 :::
 
-:::pyide{id="e4a4a96d1a633279e841d9a575b2226fdf72e273bab277bb7641d70f6e910309" dock="Python: Programme schreiben"}
+:::codebude{id="e4a4a96d1a633279e841d9a575b2226fdf72e273bab277bb7641d70f6e910309" dock="Python: Programme schreiben"}
 
 ```python
 
@@ -359,7 +359,7 @@ Ein Beispiel für Zielstockwerk −2: Ausgegeben wird `Etage -1`, `Etage -2`, `D
 **Implementiere das Programm in Python**
 :::
 
-:::pyide{id="e4a4a96d1a633279e841d9a575b2226fdf72e273bab277bb7641d70f6e910309-2" dock="Python: Programme schreiben (2)"}
+:::codebude{id="e4a4a96d1a633279e841d9a575b2226fdf72e273bab277bb7641d70f6e910309-2" dock="Python: Programme schreiben (2)"}
 
 ```python
 
@@ -424,7 +424,7 @@ Nach jeder Antwort gibt es „richtig“ aus oder „falsch, richtig wäre …�
 **Implementiere das Programm in Python**
 :::
 
-:::pyide{id="e4a4a96d1a633279e841d9a575b2226fdf72e273bab277bb7641d70f6e910309-3" dock="Python: Programme schreiben (3)"}
+:::codebude{id="e4a4a96d1a633279e841d9a575b2226fdf72e273bab277bb7641d70f6e910309-3" dock="Python: Programme schreiben (3)"}
 
 ```python
 

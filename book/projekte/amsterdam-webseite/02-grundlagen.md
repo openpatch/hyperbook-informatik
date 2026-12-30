@@ -15,14 +15,14 @@ Im Projekt arbeitest du abwechselnd an zwei Stellen. Das ist Absicht:
 
 | Wo | Wofür |
 | --- | --- |
-| **Der Übungsbereich hier im Buch** | zum **Zusehen und Ausprobieren**. Jeder Schritt zeigt darin, wie etwas gemacht sein könnte. Du kannst herumändern; kaputt geht nichts, und beim Neuladen ist alles wie vorher. |
+| **Der Übungsbereich hier im Buch** | zum **Zusehen und Ausprobieren**. Jeder Schritt zeigt darin, wie etwas gemacht sein könnte. Du kannst herumändern; kaputt geht nichts, und mit **Zurücksetzen** ist alles wie vorher. |
 | **Dein Editor auf dem Rechner** | zum **Bauen**. Dort entsteht deine eigene Seite aus mehreren Dateien – und die bleibt. |
 
 ## So sieht der Übungsbereich aus
 
 Links die Vorschau, rechts der Quelltext. Die Vorschau aktualisiert sich, sobald du etwas änderst.
 
-:::webide{id="ams-02-demo" height="480px" dock="Web: So sieht der Übungsbereich aus"}
+:::codebude{id="ams-02-demo" height="480px" dock="Web: So sieht der Übungsbereich aus"}
 
 ```html
 <!DOCTYPE html>

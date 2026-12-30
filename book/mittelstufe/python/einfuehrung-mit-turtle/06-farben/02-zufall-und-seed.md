@@ -26,7 +26,7 @@ print(randint(1, 100))   # z.B. 88
 Führst du das Programm noch einmal aus, kommen **andere** Zahlen. Das ist meistens richtig – aber nicht immer.
 :::
 
-:::pyide{dock="Python: randint erinnert sich nicht"}
+:::codebude{id="7d0bb99b7114f9f86213779f07513cd05e50384ce75d7c20a2ee9b36e7ce1e18" dock="Python: randint erinnert sich nicht"}
 
 ```python
 from random import randint
@@ -68,7 +68,7 @@ print(randint(1, 100))   # immer 4
 Ändere die Zahl in `seed(42)`, und die Zahlen ändern sich – aber wieder **reproduzierbar**. `seed(7)` liefert eine andere Folge als `seed(42)`, aber jedes Mal dieselbe.
 :::
 
-:::pyide{dock="Python: seed: Der Zufall mit Gedächtnis"}
+:::codebude{id="6cc5b065b316d5a31c80a406452838274b66246775c51d13df2344d08fb56f89" dock="Python: seed: Der Zufall mit Gedächtnis"}
 
 ```python
 from random import randint, seed
@@ -96,7 +96,7 @@ Jeder `seed` erzeugt ein anderes Bild – aber **dasselbe** Bild, wenn man das P
 
 Alle drei Bilder stammen vom **exakt gleichen** Programm. Nur die Zahl in `seed(...)` wurde geändert.
 
-:::pyide{canvas height="650px" dock="Python: Drei Bilder, drei seeds"}
+:::codebude{id="67cb75dd055afc39f1b49818611bed626ee785dda8d8c1e0f068b8c1738c369b" height="650px" dock="Python: Drei Bilder, drei seeds"}
 
 ```python
 from turtle import *
@@ -176,7 +176,7 @@ for i in range(20):
 Würdest du `seed` **in** die Schleife schreiben, würde der Zufall bei jedem Durchlauf zurückgesetzt – und alle Punkte wären gleich. Das ist fast nie das, was man will.
 :::
 
-:::pyide{canvas dock="Python: Wo muss seed stehen?"}
+:::codebude{id="ce918ee2d8ffc3b8e4855f5a089a24e23bd340cd9283a9c1b4001b989b6336b7" dock="Python: Wo muss seed stehen?"}
 
 ```python
 from turtle import *

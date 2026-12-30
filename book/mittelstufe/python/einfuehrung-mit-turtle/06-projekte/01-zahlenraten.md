@@ -8,7 +8,7 @@ permaid: turtle-zahlenraten
 
 Ausgehend von der folgenden Vorlage soll in Projektarbeit ein kleines **Ratespiel** entwickelt werden.
 
-:::pyide{dock="Python: Projekt: Zahlenraten"}
+:::codebude{id="60bb9e04880f57f54f4f41b661342edd1117b5a94cd48f4b4f4a3cb923a5eca9" dock="Python: Projekt: Zahlenraten"}
 
 ```python
 from random import randint
@@ -60,7 +60,7 @@ Die spielende Person kann also immer wieder einen Tipp abgeben und erhält eine 
 
 ## Arbeitsbereich
 
-:::pyide{height="500px" dock="Python: Arbeitsbereich"}
+:::codebude{id="0494e02d9fd77298f58a83f422255125eb6452e5225f90780cad89db07fd5d6a" height="500px" dock="Python: Arbeitsbereich"}
 
 ```python
 from random import randint

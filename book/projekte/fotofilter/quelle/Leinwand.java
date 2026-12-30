@@ -1,3 +1,8 @@
+import org.openpatch.scratch.Color;
+import org.openpatch.scratch.Pen;
+import org.openpatch.scratch.Stage;
+import org.openpatch.scratch.Window;
+
 public class Leinwand {
 
     /* Diese Klasse gehoert zum Werkzeug, nicht zum Lernstoff. Sie nimmt
@@ -11,6 +16,8 @@ public class Leinwand {
 
     private int spalten;
     private int naechste;
+    private Stage buehne;
+    private Pen stift;
 
     /** Legt eine Buehne an, auf der pAnzahl Bilder Platz haben. */
     public Leinwand(int pAnzahl) {
@@ -22,13 +29,18 @@ public class Leinwand {
         }
         int reihen = (pAnzahl + spalten - 1) / spalten;
 
-        World welt = new World(
+        Window fenster = new Window(
             spalten * (ZELLE_BREITE + RAND) + RAND,
             reihen * (ZELLE_HOEHE + RAND) + RAND);
+        buehne = new Stage();
         // Heller Hintergrund: sonst ist ein schwarzer Bildrand, wie ihn jeder
         // Nachbarschaftsfilter hinterlaesst, vom Rand der Buehne nicht zu
         // unterscheiden.
-        welt.setBackgroundColor(0xEEEEEE);
+        buehne.setColor(new Color("#eeeeee"));
+        stift = new Pen();
+        stift.setSize(1);
+        buehne.add(stift);
+        fenster.setStage(buehne);
         naechste = 0;
     }
 
@@ -56,26 +68,36 @@ public class Leinwand {
         int links = zelleLinks + (ZELLE_BREITE - zeigeBreite) / 2;
         int oben = zelleOben + (ZELLE_HOEHE - zeigeHoehe) / 2;
 
-        Bitmap bild = new Bitmap(breite, hoehe, links, oben, zeigeBreite, zeigeHoehe);
         for (int zeile = 0; zeile < hoehe; zeile++) {
             for (int spalte = 0; spalte < breite; spalte++) {
-                bild.setColor(spalte, zeile, farbe(
-                    pRot[zeile][spalte], pGruen[zeile][spalte], pBlau[zeile][spalte]));
+                stift.setColor(
+                    begrenzt(pRot[zeile][spalte]),
+                    begrenzt(pGruen[zeile][spalte]),
+                    begrenzt(pBlau[zeile][spalte]));
+                kaestchen(
+                    links + spalte * zeigeBreite / breite,
+                    links + (spalte + 1) * zeigeBreite / breite - 1,
+                    oben + zeile * zeigeHoehe / hoehe,
+                    oben + (zeile + 1) * zeigeHoehe / hoehe - 1);
             }
         }
         naechste = naechste + 1;
     }
 
-    /** Die Farbe eines Bildpunkts aus seinen drei Anteilen. */
-    private int farbe(int pRot, int pGruen, int pBlau) {
-        int wert = Color.fromRGB(begrenzt(pRot), begrenzt(pGruen), begrenzt(pBlau));
-        // Die Zahl 0 bedeutet fuer ein Bitmap "keine Farbe": der Bildpunkt
-        // bliebe durchsichtig und man saehe den Hintergrund. Ein Hauch ueber
-        // Null sieht genauso schwarz aus und wird gezeichnet.
-        if (wert == 0) {
-            return 0x010101;
+    /**
+     * Fuellt ein Kaestchen mit der Farbe des Stifts, eine waagerechte Linie
+     * unter der anderen. Gezaehlt wird von oben links, die Buehne zaehlt aber
+     * von der Mitte aus und nach oben: Deshalb wird hier umgerechnet.
+     */
+    private void kaestchen(int pLinks, int pRechts, int pOben, int pUnten) {
+        double mitteX = buehne.getWidth() / 2.0;
+        double mitteY = buehne.getHeight() / 2.0;
+        for (int y = pOben; y <= pUnten; y++) {
+            stift.setPosition(pLinks + 0.5 - mitteX, mitteY - y - 0.5);
+            stift.down();
+            stift.setPosition(pRechts + 0.5 - mitteX, mitteY - y - 0.5);
+            stift.up();
         }
-        return wert;
     }
 
     /**

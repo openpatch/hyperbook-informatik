@@ -29,7 +29,7 @@ $fa = 45;  // Sehr eckig, schnell
 **Experiment:**
 Verändere den Wert von `$fa` und beobachte, wie sich die Oberfläche der Kugel verändert.
 
-:::openscad{height="500px" dock="OpenSCAD: $fa – Mindestwinkel für Kreissegmente"}
+:::codebude{id="4b19323c79a11e161953e4fc6dcfc9d9a46a4b3069d3c4cc2342e7d84f76f18d" height="500px" dock="OpenSCAD: $fa – Mindestwinkel für Kreissegmente"}
 ```scad
 $fa = 10; // Winkel in Grad - je kleiner, desto glatter
 sphere(r=20);
@@ -69,7 +69,7 @@ translate([$t * 100, 0, 0]) cube(20);
 **Animation erstellen:**
 Aktiviere die Animation (F5) und beobachte, wie sich der Würfel bewegt. Experimentiere mit verschiedenen Berechnungen mit `$t`.
 
-:::openscad{height="500px" dock="OpenSCAD: $t – Zeit-Parameter für Animationen"}
+:::codebude{id="de4f6a1839a4aa6545e5ab733802207bc9648c8746e2cfc5c0ec4670e1fdac4c" height="500px" dock="OpenSCAD: $t – Zeit-Parameter für Animationen"}
 ```scad
 // Würfel bewegt sich von links nach rechts
 translate([$t * 100, 0, 0]) cube(20);
@@ -94,7 +94,7 @@ Parameter werden wirklich mächtig, wenn du sie in **komplexen mathematischen Au
 
 Stell dir vor, du willst eine Platte mit Löchern erstellen, wobei die Lochgröße und -position von der Plattendicke abhängt:
 
-:::openscad{height="600px" dock="OpenSCAD: Beispiel: Dynamische Platte mit Löchern"}
+:::codebude{id="63fa74cbf7c38396993a91c82d8514a18802613567728cdb4836c971361470f3" height="600px" dock="OpenSCAD: Beispiel: Dynamische Platte mit Löchern"}
 ```scad
 // Parameter
 platten_breite = 60;
@@ -124,7 +124,7 @@ difference() {
 
 Parameter können auch in **Transformationen** wie `translate()`, `rotate()` oder `scale()` verwendet werden. Das ermöglicht dynamische Positionen und Ausrichtungen:
 
-:::openscad{height="500px" dock="OpenSCAD: Parameter in Transformationen"}
+:::codebude{id="8742fb1e97864c332b2e2c0ec8254fe21f3f634c6d071270773a5c05e7db03fb" height="500px" dock="OpenSCAD: Parameter in Transformationen"}
 ```scad
 // Parameter für Abmessungen
 abstand = 30;
@@ -147,7 +147,7 @@ for (i = [0:7]) {
 **Kreisberechnung:**
 Ersetze die for-Schleife durch einzelne translate-Aufrufe für 4 Würfel (bei 0°, 90°, 180°, 270°). Verwende weiterhin den Parameter `abstand` für den Radius.
 
-:::openscad{height="500px" dock="OpenSCAD: Parameter in Transformationen (2)"}
+:::codebude{id="19cceb670a3434eb1c8e8a5c6105d2429c7c246832f6fef54c56381cecba2247" height="500px" dock="OpenSCAD: Parameter in Transformationen (2)"}
 ```scad
 abstand = 40;
 wuerfel_groesse = 15;
@@ -245,7 +245,7 @@ translate([breite/2, hoehe/2, dicke/2]) rotate([-90, 0, 0])
 
 Jetzt kannst du alle Schritte selbst ausprobieren und die Parameter anpassen:
 
-:::openscad{height="600px" dock="OpenSCAD: Praktische Anwendung: Anpassbarer Schlüsselanhänger"}
+:::codebude{id="5d40165ec9700d78ccb46fd3f2628777186bc1caef446566fb78b21dfd294f68" height="600px" dock="OpenSCAD: Praktische Anwendung: Anpassbarer Schlüsselanhänger"}
 ```scad
 // Hauptparameter
 breite = 50;

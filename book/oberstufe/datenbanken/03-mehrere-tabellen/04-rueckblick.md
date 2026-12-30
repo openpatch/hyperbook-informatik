@@ -19,9 +19,9 @@ Ab hier wird SQL erst richtig nützlich: Die interessanten Fragen betreffen fast
 
 ## Gemischte Aufgaben
 
-:::sqlide{db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Gemischte Aufgaben"}
+:::codebude{id="datenbanken-mehrere-tabellen-04-rueckblick-1" db="/datenbanken/klangwiese.sqlite" height="760px" dock="SQL: Gemischte Aufgaben"}
 
-```mysql Uebung.sql
+```sql file="Uebung.sql"
 -- UNGEPRUEFT: Platz für deine Lösungen.
 -- a)
 

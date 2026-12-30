@@ -14,14 +14,16 @@ Hier ist eine vereinfachte Erklärung:
 1. Schrittgröße: Die Schrittgröße legt fest, wie viel sich der Zähler bei jeder Iteration erhöht oder verringert. Dies ermöglicht es, Schleifen mit einer bestimmten Schrittweite auszuführen.
 
 
-:::onlineide{id="346213" dock="Java: Zählergesteuerte Schleife"}
+:::codebude{id="346213" dock="Java: Zählergesteuerte Schleife"}
 
 ```java
-for(int i = 99; i > 0; i--) {
-    System.out.println(i + "...");
-}
+void main() {
+    for(int i = 99; i > 0; i--) {
+        System.out.println(i + "...");
+    }
 
-System.out.println("Juhu");
+    System.out.println("Juhu");
+}
 ```
 
 :::

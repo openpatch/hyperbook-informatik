@@ -99,7 +99,7 @@ Der Konstruktor bekommt die Werte von außen und schreibt sie in die Attribute. 
 
 ::::
 
-:::onlineide{height="600px" dock="Java: Gemischte Aufgaben"}
+:::codebude{id="67964d94ca7b4fb41cb21706934ec929b22ca820ba060116a4661124e55eae91" height="600px" dock="Java: Gemischte Aufgaben"}
 
 ```java Main.java
 void main() {

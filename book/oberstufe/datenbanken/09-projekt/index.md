@@ -100,20 +100,18 @@ Legt die Tabellen mit `CREATE TABLE` an und füllt sie mit Daten.
 Beachtet die Reihenfolge: Erst die Tabellen, auf die verwiesen wird.
 :::
 
-:::sqlide{db="/datenbanken/klangwiese-leer.sqlite" height="420px" dock="SQL: 4. Umsetzung"}
+:::codebude{id="db-09-projekt" db="/datenbanken/klangwiese-leer.sqlite" height="560px" dock="SQL: 4. Umsetzung"}
 
-```mysql Schema.sql
+```sql file="setup.sql"
 -- UNGEPRUEFT: Hier entsteht eure Datenbank.
--- Legt zuerst die Tabellen an, auf die verwiesen wird.
+-- 1. Tabellen: zuerst die, auf die verwiesen wird.
+
+
+-- 2. Daten: eure INSERT-Anweisungen in derselben Reihenfolge.
 
 ```
 
-```mysql Daten.sql
--- UNGEPRUEFT: Hier kommen eure INSERT-Anweisungen hin.
-
-```
-
-```mysql Abfragen.sql
+```sql file="Abfragen.sql"
 -- UNGEPRUEFT: Hier kommen eure Abfragen hin.
 
 ```
@@ -121,9 +119,9 @@ Beachtet die Reihenfolge: Erst die Tabellen, auf die verwiesen wird.
 :::
 
 :::alert{info}
-Die IDE speichert eure Arbeit im Browser. Sichert den Quelltext trotzdem regelmäßig in einer Datei – ein geleerter Browserspeicher hat schon manches Projekt gekostet.
+Die IDE speichert eure Arbeit im Browser. Sichert sie trotzdem regelmäßig mit **Als ZIP exportieren** unten links – ein geleerter Browserspeicher hat schon manches Projekt gekostet.
 
-Solange eine Tabelle noch nicht angelegt ist, markiert die IDE jeden Verweis darauf als Fehler. Das verschwindet, sobald ihr das `CREATE TABLE` einmal ausgeführt habt.
+Jeder Start beginnt mit einer leeren Datenbank. Damit eure Abfragen trotzdem Daten finden, läuft `setup.sql` **vor jeder anderen Datei** automatisch mit. Tabellen und Daten gehören deshalb in `setup.sql`, die Abfragen in `Abfragen.sql`. Zwischen den Dateien wechselt ihr über das Ordnersymbol **Dateien**.
 :::
 
 ### 5. Abfragen

@@ -12,7 +12,7 @@ Bei fast allen `while`-Schleifen der letzten Lektion sah es gleich aus: eine Zä
 
 ## Dasselbe in kurz
 
-:::onlineide{height="450px" speed="1000000" dock="Java: Dasselbe in kurz"}
+:::codebude{id="45b2defc709e29563d8bd23e5f2e63b971e56d85320e996b2fb12f7b05d157b9" height="450px" dock="Java: Dasselbe in kurz"}
 
 ```java Main.java
 void main() {
@@ -87,7 +87,7 @@ d) `while` – die Anzahl der Verdopplungen hängt vom Startwert ab und ist vorh
 
 ## Rückwärts und in Schritten
 
-:::onlineide{height="450px" speed="1000000" dock="Java: Rückwärts und in Schritten"}
+:::codebude{id="08feed544e71ecd6fb8ba178f202e060b202d53218bcbe6d45860df2b8ec0809" height="450px" dock="Java: Rückwärts und in Schritten"}
 
 ```java Main.java
 void main() {
@@ -109,7 +109,7 @@ void main() {
 Sage voraus, was dieses Programm ausgibt. Achte genau auf den Kopf der Schleife.
 :::
 
-:::onlineide{height="380px" speed="1000000" dock="Java: Rückwärts und in Schritten (2)"}
+:::codebude{id="1fc2492cbaac491c18e66e46527010bd6d9d00b958f7af30e44ba1f234eb64c5" height="380px" dock="Java: Rückwärts und in Schritten (2)"}
 
 ```java Main.java
 void main() {
@@ -154,7 +154,7 @@ Die Tabelle hat genau fünf Zeilen. Woran im Schleifenkopf kannst du diese Zahl 
 
 ## Über eine Zeichenkette laufen
 
-:::onlineide{height="420px" speed="1000000" dock="Java: Über eine Zeichenkette laufen"}
+:::codebude{id="5d6a6b1080fcef11a74a4d19686625b7da39a962363e617223267d6b433cfd2d" height="420px" dock="Java: Über eine Zeichenkette laufen"}
 
 ```java Main.java
 void main() {
@@ -188,7 +188,7 @@ Schreibe ein Programm, das ein Wort einliest und zählt, wie viele Vokale (a, e,
 Erweiterung: Zähle auch, wie viele Konsonanten es sind.
 :::
 
-:::onlineide{height="450px" speed="1000000" dock="Java: Aufgabe 1: Vokale zählen"}
+:::codebude{id="a5776f6a675d9b7a8ac5a9b8951d7ac73fba12cd87afa06ff2c555d95e173673" height="450px" dock="Java: Aufgabe 1: Vokale zählen"}
 
 ```java Main.java
 void main() {
@@ -255,9 +255,11 @@ a) Entwickle zuerst ein Flussdiagramm auf Papier.
 b) Setze es mit einer Zählschleife um.
 :::
 
-:::onlineide{libraries="scratch" height="520px" dock="Java: Aufgabe 2: Treppe zeichnen"}
+:::codebude{id="9ac6f72b7ab3687a47953fce73355d4e93328bdecaaa207a1b7a23904c278680" height="520px" dock="Java: Aufgabe 2: Treppe zeichnen"}
 
 ```java Main.java
+import org.openpatch.scratch.Window;
+
 void main() {
     Window fenster = new Window(480, 360);
     fenster.setStage(new Buehne());
@@ -265,6 +267,9 @@ void main() {
 ```
 
 ```java Buehne.java
+import org.openpatch.scratch.Pen;
+import org.openpatch.scratch.Stage;
+
 public class Buehne extends Stage {
 
     public Buehne() {
@@ -345,9 +350,11 @@ $$x_k = r \cdot \cos\left(\frac{2\pi k}{n}\right), \qquad y_k = r \cdot \sin\lef
 für $k = 0, 1, \dots, n$.
 :::
 
-:::onlineide{libraries="scratch" height="540px" dock="Java: Aufgabe 3: Vieleck"}
+:::codebude{id="0242b688bbc47ba092d5954da0c942384dcaa54e68ef5890da6ffa9ce6ed2f70" height="540px" dock="Java: Aufgabe 3: Vieleck"}
 
 ```java Main.java
+import org.openpatch.scratch.Window;
+
 void main() {
     Window fenster = new Window(480, 360);
     fenster.setStage(new Buehne());
@@ -355,6 +362,9 @@ void main() {
 ```
 
 ```java Buehne.java
+import org.openpatch.scratch.Pen;
+import org.openpatch.scratch.Stage;
+
 public class Buehne extends Stage {
 
     public Buehne() {

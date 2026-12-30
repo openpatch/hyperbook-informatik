@@ -188,7 +188,7 @@ Du musst die ganze Wartereihe durchlaufen – auch wenn du die Person schon gefu
 
 Arbeite b) zuerst auf Papier. `Main` baut genau die Belegung aus b) auf – führe es erst danach aus, um deine Tabelle zu prüfen. In `Attraktion` schreibst du `gibPosition`; die Tests prüfen sie.
 
-:::onlineide{libraries="nrw" height="640px" speed="1000000" id="rueckblick-achterbahn" dock="Java: Achterbahn"}
+:::codebude{id="rueckblick-achterbahn" height="640px" dock="Java: Achterbahn"}
 
 ```java Main.java
 void main() {
@@ -212,6 +212,8 @@ void main() {
 ```
 
 ```java Attraktion.java
+import nrw.Queue;
+
 public class Attraktion {
 
     private int mindestgroesse;
@@ -265,7 +267,9 @@ public class Attraktion {
 ```
 
 ```java AttraktionTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class AttraktionTest {
 
     Attraktion beispiel() {
@@ -372,6 +376,8 @@ public class Zug {
 ```
 
 ```java Anzeige.java hidden
+import nrw.Queue;
+
 public class Anzeige {
 
     /** Liest die Namen aus und stellt die Schlange danach wieder her. */
@@ -584,7 +590,7 @@ Du darfst `traegeEin` benutzen. Überlege, in welcher Reihenfolge du Entfernen, 
 
 Arbeite b) zuerst auf Papier – `Main` zeigt auch das Ergebnis von `erstelleEtwas`. In `Zeitnahme` schreibst du `korrigiereZeit`; die Tests prüfen sie.
 
-:::onlineide{libraries="nrw" height="640px" speed="1000000" id="rueckblick-stadtlauf" dock="Java: Stadtlauf"}
+:::codebude{id="rueckblick-stadtlauf" height="640px" dock="Java: Stadtlauf"}
 
 ```java Main.java
 void main() {
@@ -605,6 +611,8 @@ void main() {
 ```
 
 ```java Zeitnahme.java
+import nrw.List;
+
 public class Zeitnahme {
 
     private List<Laeufer> ergebnisse;
@@ -686,7 +694,9 @@ public class Zeitnahme {
 ```
 
 ```java ZeitnahmeTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class ZeitnahmeTest {
 
     Zeitnahme beispiel() {
@@ -956,7 +966,7 @@ An das unterste Element eines Stapels kommst du nur, wenn du alles darüber heru
 
 ::::
 
-:::onlineide{libraries="nrw" height="640px" speed="1000000" id="rueckblick-verlauf" dock="Java: Rückgängig und Wiederholen"}
+:::codebude{id="rueckblick-verlauf" height="640px" dock="Java: Rückgängig und Wiederholen"}
 
 ```java Main.java
 void main() {
@@ -973,6 +983,8 @@ void main() {
 ```
 
 ```java Verlauf.java
+import nrw.Stack;
+
 public class Verlauf {
 
     private Stack<String> rueckgaengig;
@@ -1030,7 +1042,9 @@ public class Verlauf {
 ```
 
 ```java VerlaufTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class VerlaufTest {
 
     Verlauf fuenf() {

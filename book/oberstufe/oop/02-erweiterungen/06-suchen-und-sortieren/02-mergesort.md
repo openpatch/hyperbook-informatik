@@ -68,7 +68,7 @@ Notiere jeden Schritt. Wie viele Vergleiche brauchst du?
 
 ## Das Verfahren
 
-:::onlineide{height="760px" speed="1000000" dock="Java: Das Verfahren"}
+:::codebude{id="6d79c97ea0706104d97c585876a4560fb2e8134000dd8780dec241d801a0e61d" height="760px" dock="Java: Das Verfahren"}
 
 ```java Main.java
 void main() {
@@ -222,11 +222,11 @@ Ergänze die Methoden so, dass alle Tests grün werden.
 Fang mit `verschmelze` an – das ist der schwierige Teil. `sortiere` ist danach in vier Zeilen geschrieben.
 :::
 
-:::onlineide{height="760px" speed="1000000" dock="Java: Aufgabe 1: Selbst implementieren"}
+:::codebude{id="9a26d1888d48b6887859bd92396bfc9d12419353e7a5adf346022d67d1c6dd20" height="760px" dock="Java: Aufgabe 1: Selbst implementieren"}
 
 ```java Main.java
 void main() {
-    IO.println("Führe die Tests über den Reiter Testrunner aus.");
+    IO.println("Klicke auf Tests starten.");
 }
 ```
 
@@ -254,7 +254,9 @@ public class Merge {
 ```
 
 ```java MergeTest.java
-@Test
+import static org.junit.jupiter.api.Assertions.*;
+import org.junit.jupiter.api.Test;
+
 class MergeTest {
 
     @Test

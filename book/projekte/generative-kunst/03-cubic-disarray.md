@@ -45,9 +45,11 @@ es, sie zu benutzen. Liegt die Mitte des Quadrats nicht bei (0, 0), sondern
 bei (mx, my), drehen wir zuerst um den Ursprung und **verschieben danach**:
 Wir zählen mx und my einfach dazu.
 
-:::onlineide{libraries="scratch" height="620px" speed="1000000" dock="Java: Einen Punkt drehen"}
+:::codebude{id="674a7b462b47286f7e7fea0afa5f29fec71fb8cc8e8a9919cdc7c080e215765f" height="620px" dock="Java: Einen Punkt drehen"}
 
 ```java Main.java
+import org.openpatch.scratch.Window;
+
 void main() {
    Window fenster = new Window(400, 400);
    fenster.setStage(new CubicDisarray());
@@ -55,6 +57,9 @@ void main() {
 ```
 
 ```java CubicDisarray.java
+import org.openpatch.scratch.Pen;
+import org.openpatch.scratch.Stage;
+
 public class CubicDisarray extends Stage {
 
    private static final double WINKEL = 20;
@@ -131,9 +136,11 @@ Oben ist `unordnung` 0, also bleibt dort alles gerade. Unten kann es bis zum
 Höchstwert gehen. Ob nach links oder rechts, entscheidet ein zufälliges
 Vorzeichen.
 
-:::onlineide{libraries="scratch" height="700px" speed="1000000" dock="Java: Ordnung, die zerfällt"}
+:::codebude{id="3768dd7a38a628883ce437de6498177da017916196c9a210bbe22d265d074b0a" height="700px" dock="Java: Ordnung, die zerfällt"}
 
 ```java Main.java
+import org.openpatch.scratch.Window;
+
 void main() {
    Window fenster = new Window(400, 400);
    fenster.setStage(new CubicDisarray());
@@ -141,6 +148,9 @@ void main() {
 ```
 
 ```java CubicDisarray.java
+import org.openpatch.scratch.Pen;
+import org.openpatch.scratch.Stage;
+
 public class CubicDisarray extends Stage {
 
    private static final int SEITE = 30;

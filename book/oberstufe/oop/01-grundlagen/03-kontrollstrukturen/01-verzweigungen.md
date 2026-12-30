@@ -34,7 +34,7 @@ flowchart TD
 
 ## Die if-else-Anweisung
 
-:::onlineide{height="420px" dock="Java: Die if-else-Anweisung"}
+:::codebude{id="2d5cdd23f9b989855775a87fb52e1049e3b8e457e7656cd6993fee64b7eba1d4" height="420px" dock="Java: Die if-else-Anweisung"}
 
 ```java Main.java
 void main() {
@@ -86,7 +86,7 @@ Bei Zeichenketten gilt weiterhin: `equals` statt `==`.
 Sage **ohne Rechner** voraus, was das folgende Programm ausgibt. Erkläre danach, warum die Ausgabe so aussieht.
 :::
 
-:::onlineide{height="400px" dock="Java: Vergleichsoperatoren"}
+:::codebude{id="5713fe4969dce366f4f8f8cdfa651d447608d1c0d28dc8b7ada572b52711e818" height="400px" dock="Java: Vergleichsoperatoren"}
 
 ```java Main.java
 void main() {
@@ -121,7 +121,7 @@ Es handelt sich um **drei einzelne, voneinander unabhängige** Verzweigungen. Je
 
 ## Mehrere Fälle: else if
 
-:::onlineide{height="470px" dock="Java: Mehrere Fälle: else if"}
+:::codebude{id="61d70fd564e2e317b25ed00c489d990cb84378921c1da29b805e999ce78b3ed5" height="470px" dock="Java: Mehrere Fälle: else if"}
 
 ```java Main.java
 void main() {
@@ -177,7 +177,7 @@ Beide Fassungen sind korrekt. Die erste liest sich für die meisten natürlicher
 
 Wenn du **einen Wert** gegen mehrere feste Möglichkeiten prüfst, gibt es eine kompaktere Schreibweise.
 
-:::onlineide{height="470px" dock="Java: Die switch-Anweisung"}
+:::codebude{id="2aa8513cc99e6cd8888b19cb83a6225f8e07a8ed000d22eb4e166e229c0dacad" height="470px" dock="Java: Die switch-Anweisung"}
 
 ```java Main.java
 void main() {
@@ -239,7 +239,7 @@ a) Entwickle **zuerst auf Papier** ein Flussdiagramm.
 b) Setze es danach um.
 :::
 
-:::onlineide{height="440px" dock="Java: Aufgabe 1: Größte von drei Zahlen"}
+:::codebude{id="ba5483d5199ad0aedfba358243b2ec56612c8373f0f6392434717ac224f152a1" height="440px" dock="Java: Aufgabe 1: Größte von drei Zahlen"}
 
 ```java Main.java
 void main() {
@@ -306,7 +306,7 @@ Schreibe ein Programm, das ein Jahr einliest und ausgibt, ob es ein Schaltjahr i
 Teste mit 2024 (ja), 1900 (nein), 2000 (ja) und 2023 (nein).
 :::
 
-:::onlineide{height="440px" dock="Java: Aufgabe 2: Schaltjahr"}
+:::codebude{id="8846b11b3013a2dd17209bbc4de34c3d4ef7cce80acff0cc494e64dc4fb62e9d" height="440px" dock="Java: Aufgabe 2: Schaltjahr"}
 
 ```java Main.java
 void main() {
