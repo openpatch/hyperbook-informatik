@@ -412,8 +412,8 @@ Die Komponente zeigt ein Byte, dessen Bits sich umschalten lassen. Sie enthält 
           .rahmen { padding: 12px; border: 1px solid var(--color-spacer, #a4a4a4); border-radius: 8px; background: var(--color-nav, #f5f5f5); }
           .titel, output { display: block; overflow-wrap: anywhere; }
           .bits { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 8px; margin: 12px 0; }
-          button { min-height: 44px; border: 2px solid var(--color-brand, #ba7720); border-radius: 6px; background: var(--color-background, white); color: var(--color-text, black); font: bold 1.25rem monospace; cursor: pointer; }
-          button[aria-pressed="true"] { background: color-mix(in srgb, var(--color-brand, #ba7720) 80%, var(--color-text, black)); color: var(--color-background, white); }
+          button { min-height: 44px; border: 2px solid var(--color-brand, #9a621a); border-radius: 6px; background: var(--color-background, white); color: var(--color-text, black); font: bold 1.25rem monospace; cursor: pointer; }
+          button[aria-pressed="true"] { background: color-mix(in srgb, var(--color-brand, #9a621a) 80%, var(--color-text, black)); color: var(--color-background, white); }
           button:focus-visible { outline: 3px solid var(--color-text, black); outline-offset: 2px; }
           @container (max-width: 420px) { .bits { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
         </style>
@@ -517,11 +517,11 @@ Der Kontrast sagt, wie deutlich sich Text von seinem Hintergrund abhebt. Er reic
 **Text braucht mindestens 4,5 : 1**, große Schrift (ab 24 Pixel, fett ab 19 Pixel) mindestens 3 : 1. Das gilt in **beiden** Modi und für **jeden** Zustand: aktiv, ausgewählt, richtig, falsch und beim Darüberfahren.
 :::
 
-- **Die Markenfarbe allein reicht nicht.** Weiß auf `--color-brand` erreicht im hellen Modus nur 3,7 : 1. Mische sie deshalb mit der Textfarbe. Dann wird sie im hellen Modus dunkler und im dunklen heller:
+- **Die Markenfarbe allein reicht nicht.** Weiß auf `--color-brand` ist nur im hellen Modus dieses Buches lesbar: Im dunklen Modus ist die Markenfarbe hell, und andere Hyperbooks haben andere Farben. Mische sie deshalb mit der Textfarbe. Dann wird sie im hellen Modus dunkler und im dunklen heller:
 
 ```css
 .knopf {
-  background: color-mix(in srgb, var(--color-brand, #ba7720) 80%, var(--color-text, black));
+  background: color-mix(in srgb, var(--color-brand, #9a621a) 80%, var(--color-text, black));
   color: var(--color-background, white);
 }
 ```

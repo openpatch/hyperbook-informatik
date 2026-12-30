@@ -101,7 +101,7 @@ Ohne Hyperbook erscheinen die Komponenten in hellen Standardfarben. Über CSS-Va
   --color-text: black;
   --color-nav: #f5f5f5;
   --color-spacer: #a4a4a4;
-  --color-brand: #ba7720;
+  --color-brand: #9a621a;
 }
 
 @media (prefers-color-scheme: dark) {
