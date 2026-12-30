@@ -211,9 +211,9 @@ c) Quicksort brauchte für dasselbe Feld weniger Vergleiche. Begründe, warum Me
 ## Aufgabe 1: Selbst implementieren
 
 :::alert{info}
-**Nur Leistungskurs.** Wie bei [Quicksort](./01-quicksort#aufgabe-1-selbst-implementieren): Ein rekursives Sortierverfahren selbst zu implementieren, ist eine zusätzliche Anforderung des Leistungskurses. Im Grundkurs genügt es, Mergesort zu erläutern und den Ablauf nachzuvollziehen.
+**Grundkurs:** Bis zum Abitur 2029 gehört es dazu, ein rekursives Sortierverfahren selbst zu implementieren, zum Beispiel [Quicksort](./01-quicksort#aufgabe-1-selbst-implementieren) oder Mergesort. Ab dem Abitur 2030 genügt es im Grundkurs, Mergesort zu erläutern und den Ablauf nachzuvollziehen.
 
-Das **Verschmelzen** zweier sortierter Folgen ist davon ausgenommen – das ist iterativ, gehört zum Grundkurs und steht als Aufgabe 2 im [Rückblick](./03-rueckblick).
+Das **Verschmelzen** zweier sortierter Folgen ist iterativ, gehört in jedem Fall zum Grundkurs und steht als Aufgabe 2 im [Rückblick](./03-rueckblick).
 :::
 
 :::snippet{#aufgabe}

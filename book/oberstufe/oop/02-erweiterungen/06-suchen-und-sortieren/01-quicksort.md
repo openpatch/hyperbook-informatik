@@ -187,9 +187,9 @@ In der Praxis ist Quicksort trotzdem eines der schnellsten Verfahren. Der schlec
 ## Aufgabe 1: Selbst implementieren
 
 :::alert{info}
-**Nur Leistungskurs.** Ein **rekursives** Sortierverfahren selbst zu implementieren, gehört zu den zusätzlichen Anforderungen des Leistungskurses. Im Grundkurs musst du Quicksort erläutern und seinen Ablauf nachvollziehen können – beides hast du in den Abschnitten oben getan. Selbst implementieren musst du nur **iterative** Verfahren; die kennst du aus der Einführungsphase.
+**Grundkurs:** Bis zum Abitur 2029 gehört es dazu, ein **rekursives** Sortierverfahren selbst zu implementieren. Ab dem Abitur 2030 musst du es im Grundkurs nur noch erläutern können; selbst implementieren musst du dann nur **iterative** Verfahren.
 
-Die Aufgabe lohnt sich trotzdem, wenn du Zeit hast: Nirgends merkt man deutlicher, wo der Basisfall sitzt.
+Die Aufgabe lohnt sich in jedem Fall: Nirgends merkt man deutlicher, wo der Basisfall sitzt.
 :::
 
 :::snippet{#aufgabe}
