@@ -9,8 +9,9 @@ const { spawnSync } = require("node:child_process");
 
 // Ab 0.131.0 gibt es den codebude-Block; aeltere Fassungen aus dem npx-Cache
 // geben ihn stillschweigend als normalen Text aus. Bis 0.131.2 oeffnet "/" im
-// Editor die Buchsuche, statt das Zeichen zu schreiben.
-const HYPERBOOK = "hyperbook@>=0.131.3";
+// Editor die Buchsuche, statt das Zeichen zu schreiben. Ab 0.131.4 sind Links
+// und fette Woerter in den Hinweiskaesten gut lesbar.
+const HYPERBOOK = "hyperbook@>=0.131.4";
 
 const root = path.resolve(__dirname, "..");
 
