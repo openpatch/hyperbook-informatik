@@ -284,9 +284,11 @@ public interface ComparableContent<ContentType> {
 | --- | --- |
 | `Vertex` | `getID()`, `isMarked()`, `setMark(boolean)` |
 | `Edge` | `getVertices()`, `getWeight(...)`, `setWeight(double)`, `isMarked()`, `setMark(boolean)` |
-| `Graph` | `addVertex`, `addEdge`, `removeVertex`, `removeEdge`, `getVertex(String)`, `getVertices()`, `getEdges()`, `getNeighbours(Vertex)`, `getEdge(Vertex, Vertex)`, `setAllVertexMarks(boolean)`, `allVerticesMarked()`, `isEmpty()` |
+| `Graph` | `addVertex`, `addEdge`, `removeVertex`, `removeEdge`, `getVertex(String)`, `getVertices()`, `getEdges()`, `getEdges(Vertex)`, `getNeighbours(Vertex)`, `getEdge(Vertex, Vertex)`, `setAllVertexMarks(boolean)`, `allVerticesMarked()`, `setAllEdgeMarks(boolean)`, `allEdgesMarked()`, `isEmpty()` |
 
 ## Scratch for Java
+
+Knöpfe, Regler und Textfelder aus dem Paket `org.openpatch.scratch.ui` lernst du im Leistungskurs in [Kapitel 10](../10-oberflaechen-und-bibliotheken) kennen.
 
 Auch sie ist eingebaut; die Klassen holst du mit `import org.openpatch.scratch.…;` dazu. Einzelne Seiten dieses Lernpfads benutzen die Bibliothek, um einen Entwurf **sichtbar** zu machen – gebraucht wird sie für den Lernpfad nicht. Wer sie aus der Einführungsphase nicht kennt, findet hier das Nötigste; ausführlich steht es in der [Referenz der Grundlagen](../../01-grundlagen/09-referenz#scratch-for-java).
 

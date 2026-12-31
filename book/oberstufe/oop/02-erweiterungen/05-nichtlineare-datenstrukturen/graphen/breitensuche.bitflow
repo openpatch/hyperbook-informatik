@@ -1,0 +1,202 @@
+{
+  "version": 1,
+  "meta": {
+    "id": "graph-breitensuche",
+    "title": "Breitensuche",
+    "description": "Der Kern der Methode als Puzzle und die Reihenfolge der Knoten.",
+    "locale": "de",
+    "askConfidence": false,
+    "askReasoning": false,
+    "navigation": "back",
+    "allowSkip": true
+  },
+  "nodes": [
+    {
+      "id": "folge",
+      "type": "task-ordering",
+      "position": {
+        "x": 0,
+        "y": 0
+      },
+      "data": {
+        "instruction": "Der Graph hat die Kanten A–C, A–D, B–D, C–E und D–E. In welcher Reihenfolge besucht die Breitensuche ab **A** die Knoten? Nachbarn werden alphabetisch besucht.",
+        "items": [
+          {
+            "id": "iA",
+            "kind": "text",
+            "label": "A"
+          },
+          {
+            "id": "iC",
+            "kind": "text",
+            "label": "C"
+          },
+          {
+            "id": "iD",
+            "kind": "text",
+            "label": "D"
+          },
+          {
+            "id": "iE",
+            "kind": "text",
+            "label": "E"
+          },
+          {
+            "id": "iB",
+            "kind": "text",
+            "label": "B"
+          }
+        ],
+        "evaluation": {
+          "mode": "auto",
+          "enableRetry": true,
+          "showFeedback": true
+        }
+      }
+    },
+    {
+      "id": "kern",
+      "type": "task-parsons",
+      "position": {
+        "x": 0,
+        "y": 120
+      },
+      "data": {
+        "instruction": "Der Startknoten ist schon markiert und eingereiht. Setze die Schleife zusammen: vorderen Knoten holen, aus der Schlange entfernen, an das Ergebnis anhängen, dann seine Nachbarn prüfen. Markiere einen Nachbarn, **bevor** du ihn einreihst. Eine Zeile gehört nicht dazu.",
+        "language": "java",
+        "lines": [
+          {
+            "id": "l0",
+            "text": "while (!schlange.isEmpty()) {",
+            "indent": 0,
+            "distractor": false
+          },
+          {
+            "id": "l1",
+            "text": "Vertex aktuell = schlange.front();",
+            "indent": 1,
+            "distractor": false
+          },
+          {
+            "id": "l2",
+            "text": "schlange.dequeue();",
+            "indent": 1,
+            "distractor": false
+          },
+          {
+            "id": "l3",
+            "text": "ergebnis.append(aktuell);",
+            "indent": 1,
+            "distractor": false
+          },
+          {
+            "id": "l4",
+            "text": "List<Vertex> nachbarn = pGraph.getNeighbours(aktuell);",
+            "indent": 1,
+            "distractor": false
+          },
+          {
+            "id": "l5",
+            "text": "nachbarn.toFirst();",
+            "indent": 1,
+            "distractor": false
+          },
+          {
+            "id": "l6",
+            "text": "while (nachbarn.hasAccess()) {",
+            "indent": 1,
+            "distractor": false
+          },
+          {
+            "id": "l7",
+            "text": "Vertex nachbar = nachbarn.getContent();",
+            "indent": 2,
+            "distractor": false
+          },
+          {
+            "id": "l8",
+            "text": "if (!nachbar.isMarked()) {",
+            "indent": 2,
+            "distractor": false
+          },
+          {
+            "id": "l9",
+            "text": "nachbar.setMark(true);",
+            "indent": 3,
+            "distractor": false
+          },
+          {
+            "id": "l10",
+            "text": "schlange.enqueue(nachbar);",
+            "indent": 3,
+            "distractor": false
+          },
+          {
+            "id": "l11",
+            "text": "} // Ende if",
+            "indent": 2,
+            "distractor": false
+          },
+          {
+            "id": "l12",
+            "text": "nachbarn.next();",
+            "indent": 2,
+            "distractor": false
+          },
+          {
+            "id": "l13",
+            "text": "} // Ende der inneren Schleife",
+            "indent": 1,
+            "distractor": false
+          },
+          {
+            "id": "l14",
+            "text": "} // Ende der äußeren Schleife",
+            "indent": 0,
+            "distractor": false
+          },
+          {
+            "id": "d1",
+            "text": "if (nachbar.isMarked()) {",
+            "indent": 2,
+            "distractor": true
+          }
+        ],
+        "indentationMatters": false,
+        "penaliseDistractors": false,
+        "evaluation": {
+          "mode": "auto",
+          "enableRetry": true,
+          "showFeedback": true
+        }
+      }
+    },
+    {
+      "id": "ende",
+      "type": "end-tries",
+      "position": {
+        "x": 0,
+        "y": 240
+      },
+      "data": {
+        "title": "Geschafft",
+        "markdown": "Übertrage die Schleife jetzt in die Methode `durchlaufe`.",
+        "showBreakdown": true,
+        "showScore": true,
+        "allowReview": true
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "source": "folge",
+      "target": "kern"
+    },
+    {
+      "id": "e2",
+      "source": "kern",
+      "target": "ende"
+    }
+  ]
+}

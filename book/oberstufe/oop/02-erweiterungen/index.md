@@ -41,7 +41,7 @@ Die Kennzeichnung steht auf drei Ebenen:
 | einzelner Abschnitt | derselbe Kasten unter der Zwischenüberschrift |
 | einzelne Aufgabe oder Teilaufgabe | ein kursiver Einschub *(Nur Leistungskurs.)*, in Checklisten ein vorangestelltes *(LK)* |
 
-Betroffen sind: 1.2 (der Abschnitt *Konstanten*), 1.6 Schnittstellen, 3.3 Backtracking, die Seiten *Implementierung* in Kapitel 4, die Aufgabe *Selbst implementieren* in 6.1 und 6.2, Teile von 7.1 und das ganze Kapitel 8.
+Betroffen sind: 1.2 (der Abschnitt *Konstanten*), 1.6 Schnittstellen, 3.3 Backtracking, die Seiten *Implementierung* in Kapitel 4, der Abschnitt [Graphen](./05-nichtlineare-datenstrukturen/graphen) in Kapitel 5, die Aufgabe *Selbst implementieren* in 6.1 und 6.2, Teile von 7.1 und die ganzen Kapitel 8 und 10.
 :::
 
 ## Die Kapitel
@@ -50,11 +50,12 @@ Betroffen sind: 1.2 (der Abschnitt *Konstanten*), 1.6 Schnittstellen, 3.3 Backtr
 2. **Felder, Referenzen und Generik** – zwei- und mehrdimensionale Felder, Referenzen, Kellerstapel und Halde, generische Klassen
 3. **Rekursion und Problemlösestrategien** – Rekursion, Teilen und Herrschen, Backtracking
 4. **Lineare Datenstrukturen** – Stapel, Schlange, Liste
-5. **Nichtlineare Datenstrukturen** – Bäume, binäre Suchbäume, AVL-Bäume
+5. **Nichtlineare Datenstrukturen** – Bäume, binäre Suchbäume, AVL-Bäume; im Leistungskurs auch Graphen mit Breitensuche, Tiefensuche und kürzesten Wegen
 6. **Suchen und Sortieren** – Quicksort, Mergesort (die binäre Suche steht in 3.2)
 7. **Testen und Laufzeit** – systematisch testen, Speicherbedarf und Zahl der Operationen beurteilen
 8. **Nebenläufigkeit** – nur Leistungskurs
 9. **Referenz** – NRW-Klassenbibliothek zum Nachschlagen
+10. **Oberflächen und fremde Bibliotheken** – nur Leistungskurs
 
 <!--
 Bezug zum Kernlehrplan (nur für Lehrkräfte, erscheint nicht im Hyperbook)
@@ -81,11 +82,11 @@ Bezug zum Kernlehrplan (nur für Lehrkräfte, erscheint nicht im Hyperbook)
 | entwickeln Testanwendungen zum systematischen Prüfen der Funktionalität (I) | 7 | ✓ |
 | beurteilen Algorithmen unter Berücksichtigung des Speicherbedarfs und der Zahl der Operationen (A) | 7 | |
 | erläutern das Prinzip der Nebenläufigkeit (A) | 8 | ✓ |
+| implementieren Klassen und Schnittstellen auch unter Nutzung selbstrecherchierter Klassenbibliotheken (I) | 10 | ✓ |
+| dokumentieren Klassen und Schnittstellen (A) | 10 | ✓ |
 
-Noch nicht geschrieben: Graphen (LK-Schwerpunkt „Graphen"; „implementieren
-Algorithmen ... unter Verwendung von Datenstrukturen (... Graph) (I)" und
-„erläutern Operationen dynamischer Datenstrukturen (... Graph) (A)"). Das
-Verzeichnis 05-nichtlineare-datenstrukturen/graphen/ ist angelegt und leer.
+Graphen (LK) stehen in 05-nichtlineare-datenstrukturen/graphen/. Dort ist auch
+die Zuordnung zum Kernlehrplan vom 07.08.2026 notiert.
 
 Wo die LK-Markierung im Text steht:
 - ganze Lektion/Kapitel: Alert "Nur Leistungskurs." direkt unter der H1,

@@ -44,6 +44,7 @@ Eine Regel begleitet dich durch den ganzen Lernpfad: **Erst denken, dann Rechner
 7. **Algorithmen, Suchen und Sortieren** – Verfahren verstehen, umsetzen und vergleichen
 8. **Projekte** – größere Vorhaben in Gruppenarbeit
 9. **Referenz** – Nachschlagewerk für Java und Scratch for Java
+10. **Programmieren mit KI** – Prompts für Quellcode schreiben, Antworten testen, die Nutzung dokumentieren (ab Kapitel 7 jederzeit möglich)
 
 <!--
 Bezug zum Kernlehrplan (nur für Lehrkräfte, erscheint nicht im Hyperbook)
@@ -64,6 +65,9 @@ Der Lernpfad entwickelt Kompetenzen in den Inhaltsfeldern
 | entwerfen Algorithmen auch unter Nutzung der Problemlösestrategie „Modularisierung“ (M) | 4, 7 |
 | stellen Algorithmen sprachlich und grafisch dar (DI) | 3, 7 |
 | implementieren Algorithmen auch unter Verwendung von Datenstrukturen (eindimensionales Feld) (I) | 5, 7 |
-| testen Programme anhand von Beispielen auch unter Berücksichtigung von Fehlermeldungen (I) | 1, 5, 7 |
+| testen Programme anhand von Beispielen auch unter Berücksichtigung von Fehlermeldungen (I) | 1, 5, 7, 10 |
 | erläutern Such- und Sortierverfahren und wenden sie auf Beispiele an (A) | 7 |
+| formulieren Prompts für ein generatives KI-System bei der Entwicklung von Quellcodes | 10 |
+| erläutern Möglichkeiten zur reflektierten Nutzung von generativen KI-Systemen | 10 |
+| erläutern Möglichkeiten und Grenzen eines KI-Systems bei der Lösung von informatischen Problemstellungen (A) | 10 |
 -->

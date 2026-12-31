@@ -21,6 +21,8 @@ und maschinelles Lernen" des Kernlehrplans Informatik SII (Entwurf, 31.07.2025)
 ab. Die Zuordnung steht am Ende dieser Datei.
 -->
 
+Du möchtest zuerst ohne Programmieren ausprobieren, wie Maschinen lernen? Dann beginne mit [KI entdecken](/oberstufe/ki-entdecken).
+
 ## Was du brauchst
 
 Diesen Lernpfad kannst du **parallel zu den Erweiterungen der Programmierung** durcharbeiten. Jedes Kapitel sagt zu Beginn, was es voraussetzt. Die konzeptionellen Kapitel 1 und 6 brauchen keine Programmierkenntnisse über die EF-Grundlagen hinaus.
@@ -64,6 +66,7 @@ Eine Regel begleitet dich durch den ganzen Lernpfad: **Erst denken, dann Rechner
 5. **Sprachmodelle** – Tokenisierung, Wahrscheinlichkeiten, Bigramm-Modell, Prompting
 6. **Chancen und Grenzen** – Möglichkeiten, Datenschutz, Ethik, Projekt
 7. **Referenz** – Nachschlagewerk für die Klassen dieses Lernpfads
+8. **Bestärkendes Lernen und Q-Lernen** – nur Leistungskurs: Lernen durch Belohnung, Q-Tabelle, Erkunden und Ausnutzen
 
 <!--
 Bezug zum Kernlehrplan (nur für Lehrkräfte, erscheint nicht im Hyperbook)
@@ -95,4 +98,11 @@ Q-Phase-GK-Kompetenzen (erläutern/bewerten-Niveau):
 | beurteilen Möglichkeiten zur reflektierten Nutzung von generativen KI-Systemen (A) | 5, 6 |
 | bewerten Auswirkungen des Einsatzes von Informatiksystemen auch unter Berücksichtigung von künstlicher Intelligenz (A) | 6 |
 | beurteilen Fallbeispiele auf Grundlage der Grundprinzipien der Datensicherheit und des Datenschutzes (A) | 6 |
+
+Zusätzlich im Leistungskurs (Wortlaut nach dem Kernlehrplan vom 07.08.2026):
+
+| Kompetenzerwartung | Kapitel |
+| --- | --- |
+| vergleichen die grundlegenden Funktionsweisen der Arten des maschinellen Lernens (A) | 8 |
+| erläutern die Funktionsweise eines konkreten Verfahrens beim bestärkenden Lernen unter Berücksichtigung einer Belohnung (A) | 8 |
 -->

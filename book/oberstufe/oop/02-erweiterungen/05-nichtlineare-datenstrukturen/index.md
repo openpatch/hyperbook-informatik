@@ -9,6 +9,8 @@ permaid: java-baeume
 
 In einem Baum hat jedes Element mehrere Nachfolger. Das macht viele Aufgaben deutlich effizienter lösbar als mit einer Liste.
 
+Nach dem Rückblick folgen die [Graphen](./graphen). Sie gehören nur zum Leistungskurs. Dort darf ein Element beliebige Nachbarn haben, wie in einem Busnetz.
+
 ## Die Objektdiagramme
 
 Die Objektdiagramme auf den folgenden Seiten kannst du direkt auf der Seite verändern: Objekte

@@ -1,0 +1,26 @@
+Einlass mit einer Oberfläche aus Swing
+======================================
+
+Voraussetzung: JDK 25 oder neuer (prüfen mit: java -version)
+
+Starten, in einem Terminal in diesem Ordner:
+
+  java EinlassStarten.java      öffnet das Fenster
+  java EinlassPruefung.java     prüft die Logik, ohne Fenster
+
+In einer Entwicklungsumgebung öffnest du den Ordner als Projekt und startest
+die Datei EinlassStarten.java.
+
+Dateien
+
+  Einlass.java             die Logik, Zeichen für Zeichen dieselbe Datei wie
+                           in Lektion 4 im Hyperbook
+  EinlassBeobachter.java   die Schnittstelle, ebenfalls unverändert
+  EinlassFenster.java      die Oberfläche mit Swing
+  EinlassStarten.java      verbindet beides und öffnet das Fenster
+  EinlassPruefung.java     Prüfungen ohne JUnit
+
+Dokumentation von Swing:
+https://docs.oracle.com/en/java/javase/25/docs/api/java.desktop/javax/swing/package-summary.html
+
+Lizenz: CC BY-SA 4.0

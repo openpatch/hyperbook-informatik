@@ -1,0 +1,36 @@
+Schere, Stein, Papier über das Netz
+===================================
+
+Voraussetzung: JDK 25 oder neuer (prüfen mit: java -version)
+
+Starten, jeweils in einem eigenen Terminal in diesem Ordner:
+
+  1. java ServerStarten.java
+  2. java ClientStarten.java      (für die erste Person)
+  3. java ClientStarten.java      (für die zweite Person)
+
+Beispiel für einen Client:
+
+  ANMELDEN Ada
+  WAHL STEIN
+  ENDE
+
+Dateien
+
+  Spielleitung.java    die Regeln des Protokolls, ohne Netzwerk
+  SspServer.java       verbindet Netzwerk und Regeln
+  SspClient.java       zeigt Nachrichten des Servers an
+  Spieler, Antwort     kleine Hilfsklassen
+  Server, Client       eigene Umsetzung für das Hyperbook mit derselben
+                       dokumentierten Schnittstelle wie die Klassen des
+                       Zentralabiturs NRW. Du kannst sie durch die
+                       offiziellen Klassen ersetzen.
+  nrw/Queue.java       Schlange mit der Schnittstelle der NRW-Klasse Queue
+
+Spielt ihr auf zwei Rechnern, muss die Firewall den Port 5555 erlauben.
+In vielen Schulnetzen dürfen sich Geräte nicht direkt verbinden. Dann startet
+ihr alles auf einem Rechner.
+
+Lizenz: CC BY-SA 4.0. Ausnahme: nrw/Queue.java stammt aus Codebude
+(https://github.com/openpatch/codebude) und steht unter der MIT-Lizenz,
+Copyright (c) 2026 OpenPatch.

@@ -132,9 +132,14 @@ Genau **ein** Kürzel je Bereich, und es wird nicht verschachtelt: `java-liste-a
 | Mittelstufe · Webentwicklung | `web` |
 | Mittelstufe · 3D-Druck | `3d-druck` |
 | Mittelstufe · Innenansichten des Computers | `rechner` |
+| Oberstufe · KI entdecken | `ki` |
 | Oberstufe · Datenbanken | `datenbanken` |
 | Oberstufe · Programmierung mit Java | `java` |
 | Oberstufe · Objektorientierte Modellierung | `oom` |
+| Oberstufe · Künstliche Intelligenz und maschinelles Lernen | `ai` |
+| Oberstufe · Automaten und formale Sprachen | `automaten` |
+| Oberstufe · Verschlüsselung | `krypto` |
+| Oberstufe · Netzwerke und Protokolle | `netzwerke` |
 | Projekte | je Projekt eines: `amsterdam`, `autorennen`, `donut-io`, `evolution`, `fangspiel`, `genkunst`, `messenger`, `smart-home`, `spielwerkstatt` |
 
 Die beiden Java-Lernpfade teilen sich das Kürzel `java`; nur ihre Startseiten unterscheiden sich (`java-grundlagen`, `java-erweiterungen`). Eine Lektion, die aus der Einführungs- in die Qualifikationsphase wandert, behält so ihren Permaid.
@@ -187,7 +192,7 @@ Einen Permaid bekommen alle Sektionen und alle Lektionen – 492 sind es zurzeit
 
 ## Lernpfade
 
-Ein **Lernpfad** ist mehr als eine Sammlung von Seiten: eine durchgehende Strecke, die man von vorne bis hinten durcharbeiten kann. Fünf gibt es zurzeit – [Turtle-Grafiken](/mittelstufe/python/einfuehrung-mit-turtle), [Webentwicklung](/mittelstufe/web), [3D-Druck](/mittelstufe/3d-druck), [Datenbanken](/oberstufe/datenbanken) und [Programmierung mit Java](/oberstufe/oop). Alle sind gleich gebaut. Wer einen neuen anlegt oder an einem bestehenden weiterarbeitet, hält sich an diesen Aufbau.
+Ein **Lernpfad** ist mehr als eine Sammlung von Seiten: eine durchgehende Strecke, die man von vorne bis hinten durcharbeiten kann. Dazu gehören zum Beispiel [Turtle-Grafiken](/mittelstufe/python/einfuehrung-mit-turtle), [Webentwicklung](/mittelstufe/web), [3D-Druck](/mittelstufe/3d-druck), [KI entdecken](/oberstufe/ki-entdecken), [Programmierung mit Java](/oberstufe/oop), [Datenbanken](/oberstufe/datenbanken), [Künstliche Intelligenz](/oberstufe/ai), [Automaten und formale Sprachen](/oberstufe/automaten), [Verschlüsselung](/oberstufe/verschluesselung) und [Netzwerke und Protokolle](/oberstufe/netzwerke). Alle sind gleich gebaut. Wer einen neuen anlegt oder an einem bestehenden weiterarbeitet, hält sich an diesen Aufbau.
 
 ### Der Aufbau im Überblick
 

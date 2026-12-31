@@ -44,6 +44,19 @@ scripts:
   - /wc/pixel-magnifier.js
   - /wc/pixel-minifier.js
   - /wc/rock-paper-scissors.js
+  - /wc/ki-entscheidungsbaum.js
+  - /wc/ki-nim.js
+  - /wc/ki-q-lernen.js
+  - /wc/ki-trainingslabor.js
+  - /wc/krypto-schluesseltausch.js
+  - /wc/krypto-werkbank.js
+  - /wc/netz-simulator.js
+  - /wc/prompt-baukasten.js
+  - /wc/protokoll-pruefer.js
+  - /wc/graph-labor.js
+  - /wc/automat-labor.js
+  - /wc/grammatik-ableitung.js
+  - /wc/regex-tester.js
 ---
 
 # Web Components
@@ -1091,3 +1104,372 @@ Zwei Fäden, eine gemeinsame Variable. Die Lernenden verschränken die Schritte 
 ```
 
 <oop-nebenlaeufig id="wc-nebenlaeufig" variable="stand" start="0" ziel="1" faden-a="lies; +1; schreib" faden-b="lies; +1; schreib"></oop-nebenlaeufig>
+
+---
+
+## KI-Entscheidungsbaum
+
+Aus einer Tabelle entsteht Frage für Frage ein Entscheidungsbaum. Die Fragen wählt man selbst oder lässt die Maschine suchen. Der fertige Baum lässt sich mit Testdaten prüfen und befragen.
+
+| Attribut | Bedeutung | Standard |
+| --- | --- | --- |
+| `id` | fester Name zum Speichern des Stands | – |
+| `titel` | Überschrift | `Entscheidungsbaum bauen` |
+| `daten` | Trainingsdaten. Zeilen durch `;`, Werte durch `,` getrennt. Die erste Zeile enthält die Überschriften, die letzte Spalte die Antwort. | – |
+| `testdaten` | Testdaten im selben Format, aber ohne Überschriften | – |
+| `namen` | Die erste Spalte ist ein Name und kein Merkmal. | aus |
+| `automatik` | Die Maschine darf Fragen suchen. | aus |
+| `eigene-daten` | zeigt ein Feld für eigene Tabellen | aus |
+
+Höchstens 200 Zeilen, 8 Merkmale und 6 verschiedene Antworten.
+
+**Beispiel:**
+
+```md
+<ki-entscheidungsbaum id="wc-ki-entscheidungsbaum" titel="Fahrrad oder Bus?" daten="Regen,Strecke (km),Antwort;nein,2,Fahrrad;ja,3,Bus;nein,12,Bus;nein,5,Fahrrad;ja,1,Fahrrad;nein,9,Bus" testdaten="nein,4,Fahrrad;ja,6,Bus" automatik></ki-entscheidungsbaum>
+```
+
+<ki-entscheidungsbaum id="wc-ki-entscheidungsbaum" titel="Fahrrad oder Bus?" daten="Regen,Strecke (km),Antwort;nein,2,Fahrrad;ja,3,Bus;nein,12,Bus;nein,5,Fahrrad;ja,1,Fahrrad;nein,9,Bus" testdaten="nein,4,Fahrrad;ja,6,Bus" automatik></ki-entscheidungsbaum>
+
+---
+
+## KI-NIM
+
+Das Spiel NIM gegen eine Maschine, die mit Bechern und Perlen durch Belohnung und Bestrafung lernt.
+
+| Attribut | Bedeutung | Standard |
+| --- | --- | --- |
+| `id` | fester Name zum Speichern des Stands | – |
+| `titel` | Überschrift | `NIM gegen die lernende Maschine` |
+| `hoelzer` | Hölzer zu Beginn | `10` |
+| `max-zug` | größter erlaubter Zug: `2` oder `3` | `3` |
+| `letzter` | Wer das letzte Holz nimmt, `gewinnt` oder `verliert`. | `gewinnt` |
+| `perlen` | Perlen je Zug am Anfang | `4` |
+| `startwert` | bestimmt den Zufall | – |
+| `belohnung`, `bestrafung` | Perlen, die dazukommen oder verschwinden | `1` |
+| `gegner` | Trainingsgegner: `selbst`, `zufall` oder `perfekt` | `selbst` |
+| `ohne-training` | Die Maschine lernt nicht und zieht zufällig. | aus |
+
+**Beispiel:**
+
+```md
+<ki-nim id="wc-ki-nim" titel="NIM mit 8 Hölzern" hoelzer="8"></ki-nim>
+```
+
+<ki-nim id="wc-ki-nim" titel="NIM mit 8 Hölzern" hoelzer="8"></ki-nim>
+
+---
+
+## KI-Q-Lernen
+
+Eine Figur lernt in einer Gitterwelt durch Belohnung (Q-Lernen). Sichtbar sind die Q-Tabelle, die vorgerechnete Aktualisierung nach jedem Schritt, der beste Weg als Pfeile und die Summe der Belohnungen je Episode. Der Zufall ist über den Startwert wiederholbar und stimmt mit `java.util.Random` überein: Ein Java-Programm mit derselben Regel und derselben Reihenfolge der Zufallszahlen liefert dieselbe Tabelle.
+
+| Attribut | Bedeutung | Standard |
+| --- | --- | --- |
+| `id` | fester Name zum Speichern des Stands | – |
+| `titel`, `aufgabe` | Überschrift und Aufgabentext | `Eine Figur lernt ihren Weg`, – |
+| `welt` | Zeilen von oben nach unten, getrennt durch `/`. Höchstens 6 Zeilen und 8 Spalten, genau ein `S` | `...Z/.#.F/S...` |
+| `aktionen` | erlaubte Aktionen und ihre Reihenfolge | `hoch,rechts,runter,links` |
+| `schritt`, `ziel`, `klein`, `falle`, `bonus` | Belohnungen der Feldarten | `-1`, `10`, `3`, `-10`, `2` |
+| `lernrate`, `abzinsung`, `erkundungsrate` | Einstellungen am Anfang, 0 bis 1 | `0.5`, `0.9`, `0.2` |
+| `startwert` | Startwert für den Zufall | `1` |
+| `ansicht` | sichtbare Teile, durch Komma getrennt: `steuern`, `schritt`, `episoden`, `tabelle`, `rechnung`, `verlauf`, `einstellungen` | alle |
+| `rechnen` | Lernende berechnen jeden neuen Q-Wert zuerst selbst (abschaltbar) | aus |
+| `bearbeitbar` | Welt und Belohnungen lassen sich verändern | aus |
+
+| Zeichen | Feld |
+| --- | --- |
+| `S` | Start |
+| `.` | frei |
+| `#` | Hindernis |
+| `Z` | Ziel (Ende) |
+| `z` | kleines Ziel (Ende) |
+| `F` | Falle (Ende) |
+| `B` | Bonus (kein Ende) |
+
+Die Belohnung hängt nur vom Feld ab, auf dem die Figur nach der Aktion steht. Nach 100 Schritten wird eine Episode abgebrochen.
+
+**Beispiel:**
+
+```html
+<ki-q-lernen id="meine-seite-flur" welt="S..Z" aktionen="rechts,links" rechnen ansicht="steuern,tabelle,rechnung" titel="Der Flur"></ki-q-lernen>
+```
+
+<ki-q-lernen id="wc-ki-q-lernen-demo"></ki-q-lernen>
+
+---
+
+## KI-Trainingslabor
+
+Ein kleines neuronales Netz lernt aus Tabellendaten. Merkmale, Netzgröße, Lernrate und Durchläufe lassen sich verändern, Trainings- und Testergebnis stehen nebeneinander. Das Versuchsprotokoll lässt sich kopieren. Gleiche Einstellungen und gleicher Startwert liefern immer dasselbe Ergebnis.
+
+| Attribut | Bedeutung | Standard |
+| --- | --- | --- |
+| `id` | fester Name zum Speichern des Stands | – |
+| `titel` | Überschrift | `Trainingslabor` |
+| `datensatz` | `songs`, `pflanzen`, `wetter` oder `baelle` | `songs` |
+| `daten` | eigener Datensatz: Zeilen durch `;`, Werte durch `,` getrennt, zuerst die Überschriften, letzte Spalte Klasse | – |
+| `daten-name` | Name des eigenen Datensatzes | `Daten dieser Aufgabe` |
+| `merkmale` | Nummern der anfangs gewählten Merkmale, etwa `1,3` | – |
+| `schichten` | Zwischenschichten, 0 bis 3 | – |
+| `neuronen` | Neuronen je Schicht: 2, 4, 8 oder 16 | – |
+| `lernrate` | 0.001 bis 1 | – |
+| `startwert` | bestimmt Anfangsgewichte und Aufteilung der Daten | `1` |
+| `testanteil` | Anteil der Testdaten in Prozent, 10 bis 60 | `30` |
+| `auswahl` | Der Datensatz lässt sich im Werkzeug wechseln. | aus |
+| `eigene-daten` | zeigt ein Feld für eigene Tabellen | aus |
+
+**Beispiel:**
+
+```md
+<ki-trainingslabor id="wc-ki-trainingslabor" datensatz="wetter" schichten="1" neuronen="4" auswahl></ki-trainingslabor>
+```
+
+<ki-trainingslabor id="wc-ki-trainingslabor" datensatz="wetter" schichten="1" neuronen="4" auswahl></ki-trainingslabor>
+
+---
+
+## Krypto-Schlüsseltausch
+
+Alice und Bob verständigen sich Schritt für Schritt über eine Leitung, an der Eve mithört. Vor jedem wichtigen Schritt steht eine Frage, erst danach zeigt sich, was Eve weiß. Beim Schlüsselaustausch lassen sich die geheimen Farben oder Zahlen selbst wählen.
+
+| Attribut | Bedeutung | Standard |
+| --- | --- | --- |
+| `id` | fester Name zum Speichern des Stands | – |
+| `titel` | Überschrift | `Was sieht Eve?` |
+| `szenario` | ein oder mehrere Szenarien, durch Komma getrennt. Bei mehreren erscheint eine Auswahl. | alle |
+
+| Szenario | Inhalt |
+| --- | --- |
+| `symmetrisch` | Der Schlüssel wird offen mitgeschickt. |
+| `farben` | Schlüsselaustausch nach Diffie und Hellman als Farbmodell |
+| `zahlen` | derselbe Austausch mit g = 5 und p = 23 |
+| `asymmetrisch` | öffentlicher und privater Schlüssel |
+| `hybrid` | Sitzungsschlüssel für ein großes Video |
+| `mitte` | Eve greift als Mann in der Mitte ein. |
+
+**Beispiel:**
+
+```html
+<krypto-schluesseltausch id="meine-seite-austausch" szenario="farben,zahlen" titel="Ein Geheimnis vor aller Augen"></krypto-schluesseltausch>
+```
+
+<krypto-schluesseltausch id="wc-krypto-schluesseltausch-demo"></krypto-schluesseltausch>
+
+---
+
+## Krypto-Werkbank
+
+Ver- und entschlüsselt Texte mit einfachen Verfahren: Caesar, Buchstabentausch (monoalphabetisch), Vigenère und XOR (auch als Einmalschlüssel). Zählt Häufigkeiten im Geheimtext und probiert beim Caesar-Verfahren alle Schlüssel durch. Nur zum Lernen, nicht für echte Daten.
+
+| Attribut | Bedeutung | Standard |
+| --- | --- | --- |
+| `id` | fester Name zum Speichern des Stands | – |
+| `titel` | Überschrift | `Krypto-Werkbank` |
+| `verfahren` | erlaubte Verfahren, durch Komma getrennt: `caesar`, `mono`, `vigenere`, `xor`. Das erste ist ausgewählt. | alle |
+| `richtung` | `verschluesseln` oder `entschluesseln` | `verschluesseln` |
+| `text` | Text am Anfang; bei `xor` zum Entschlüsseln hexadezimal | `TREFFEN UM ACHT` |
+| `schluessel` | Schlüssel für das erste Verfahren: Zahl von 0 bis 25 (`caesar`), 26 Buchstaben, Punkt für „offen“ (`mono`), Wort (`vigenere`), Hexadezimalzahlen (`xor`) | je nach Verfahren |
+| `werkzeuge` | `haeufigkeiten`, `durchprobieren` oder leer | beide |
+
+„Durchprobieren“ erscheint nur beim Entschlüsseln mit Caesar.
+
+**Beispiel:**
+
+```html
+<krypto-werkbank id="meine-seite-caesar" verfahren="caesar" richtung="entschluesseln" text="WUHIIHQ XP DFKW" schluessel="0" titel="Knacke den Geheimtext"></krypto-werkbank>
+```
+
+<krypto-werkbank id="wc-krypto-werkbank-demo"></krypto-werkbank>
+
+---
+
+## Netz-Simulator
+
+Zwei oder mehr Clients und ein Server tauschen Nachrichten nach einem Protokoll aus. Der Verlauf erscheint als Sequenzdiagramm und als Text. Störungen lassen sich einschalten: Nachrichten verspäten, verlieren oder unerlaubt senden. Mit `id` bleibt der Stand gespeichert.
+
+| Attribut | Bedeutung | Standard |
+| --- | --- | --- |
+| `titel` | Überschrift | `Netz-Simulator` |
+| `aufgabe` | Text unter der Überschrift | – |
+| `protokoll` | `spiel` (Schere, Stein, Papier ohne Fehlermeldungen), `spiel-fehler` (mit Fehlermeldungen), `raten`, `chat`, `echo` oder `eigen` | `spiel` |
+| `clients` | Namen der Clients, durch Komma getrennt, höchstens vier | `Ada, Ben` |
+| `stoerungen` | welche Schalter angeboten werden: `verspaetet`, `verloren`, `unerlaubt` oder `keine` | alle drei |
+| `an` | welche Schalter am Anfang an sind | – |
+| `geheim` | Geheimzahl bei `raten` | `37` |
+| `quelle` | bei `eigen`: die `id` eines `protokoll-pruefer`, dessen Regeln gelten | – |
+| `start`, `ende` | bei `eigen`: Startzustand und Endzustände | `NEU`, `BEENDET` |
+
+Bei `eigen` bestimmt die Spalte Antwort auch den Empfänger: `TEXT` geht an den Absender, `andere: TEXT` an alle anderen, `alle: TEXT` an alle verbundenen Clients. Mehrere Antworten trennt `+`. Das Wort `ich` wird durch den Namen des Absenders ersetzt.
+
+```html
+<netz-simulator id="wc-netz-simulator" protokoll="spiel-fehler" clients="Ada, Ben" titel="Schere, Stein, Papier"></netz-simulator>
+```
+
+<netz-simulator id="wc-netz-simulator" protokoll="spiel-fehler" clients="Ada, Ben" titel="Schere, Stein, Papier"></netz-simulator>
+
+---
+
+## Prompt-Baukasten
+
+Fünf Bausteine (Ziel, Vorgaben, Beispiele, Einschränkungen, Ausgabeform) füllen, zu einem Prompt zusammensetzen und kopieren. Es gibt **keine Verbindung zu einem Chatbot**. Die Hinweise prüfen nur, ob Felder leer sind, ob noch eine Lücke `___` darin steht und ob es mindestens zwei Zeilen mit Beispielen gibt. Das steht auch in der Komponente. Den Inhalt beurteilen die Lernenden mit der Liste „Das prüfst du selbst“.
+
+| Attribute | Type | Description |
+|---|---|---|
+| `id` | String | Eindeutiger Bezeichner zum Speichern des Stands |
+| `aufgabe` | String | Aufgabentext über dem Baukasten |
+| `ziel`, `vorgaben`, `beispiele`, `einschraenkungen`, `ausgabeform` | String | Starttext des Bausteins; mehrere Zeilen mit ` \| ` trennen (Standard: leer) |
+| `vorschlaege-<baustein>` | String | Eigene Textbausteine für die Plus-Knöpfe, getrennt durch ` \| ` |
+| `frage-<baustein>` | String | Eigene Leitfrage unter dem Namen des Bausteins |
+| `selbstcheck` | String | Eigene Punkte für „Das prüfst du selbst“, getrennt durch ` \| ` |
+
+Der Trennstrich braucht auf beiden Seiten ein Leerzeichen. Eine Lücke schreibst du als `___`; sie wird beim Einfügen gleich markiert.
+
+**Beispiel:**
+```html
+<prompt-baukasten id="mein-baukasten" aufgabe="Vervollständige den Prompt."
+  ziel="Schreibe eine Java-Methode, die das größere von zwei Ergebnissen liefert."
+  vorgaben="Der Methodenkopf lautet: int maximum(int pA, int pB)"></prompt-baukasten>
+```
+
+<prompt-baukasten id="wc-prompt-baukasten" aufgabe="Vervollständige den Prompt." ziel="Schreibe eine Java-Methode, die das größere von zwei Ergebnissen liefert." vorgaben="Der Methodenkopf lautet: int maximum(int pA, int pB)"></prompt-baukasten>
+
+---
+
+## Protokoll-Prüfer
+
+Lernende tragen Regeln in eine Tabelle ein: Zustand, Nachricht, Antwort, Folgezustand. Die Komponente zeigt Lücken, mehrdeutige Regeln, Sackgassen und nie erreichte Zustände und spielt Testabläufe durch. Regeln lassen sich als Text kopieren und einfügen. Mit `id` bleibt der Stand gespeichert.
+
+| Attribut | Bedeutung | Standard |
+| --- | --- | --- |
+| `titel` | Überschrift | `Protokoll-Prüfer` |
+| `aufgabe` | Text unter der Überschrift | – |
+| `regeln` | vorgegebene Regeln: Spalten mit `\|`, Regeln mit `;;` getrennt | eine leere Regel |
+| `nachrichten` | Nachrichten und Ereignisse, die in jedem Zustand geprüft werden, mit `;` getrennt | alle aus den Regeln |
+| `tests` | vorgegebene Testabläufe: `Name: A > B > C`, mit `;;` getrennt | – |
+| `start` | Startzustand | `NEU` |
+| `ende` | Endzustände, mit Komma getrennt | `BEENDET` |
+
+`GROSS` steht wörtlich da, `klein` ist ein Platzhalter für ein Wort, `text...` am Ende nimmt den ganzen Rest auf. Ereignisse auf dem Server stehen in eckigen Klammern. `*` steht für jeden anderen Zustand oder jede andere Nachricht, `GLEICH` lässt den Zustand unverändert. Genaue Regeln gehen vor.
+
+```html
+<protokoll-pruefer id="wc-protokoll-pruefer" titel="Ein Türschloss" nachrichten="KARTE nummer; ZU" regeln="NEU | KARTE nummer | OFFEN | OFFEN ;; OFFEN | ZU | TSCHUESS | BEENDET" tests="Rein und raus: KARTE 7 > ZU ;; Ohne Karte: ZU"></protokoll-pruefer>
+```
+
+<protokoll-pruefer id="wc-protokoll-pruefer" titel="Ein Türschloss" nachrichten="KARTE nummer; ZU" regeln="NEU | KARTE nummer | OFFEN | OFFEN ;; OFFEN | ZU | TSCHUESS | BEENDET" tests="Rein und raus: KARTE 7 > ZU ;; Ohne Karte: ZU"></protokoll-pruefer>
+
+---
+
+## Graph-Labor
+
+Einen Graphen zeichnen und bearbeiten, ungerichtet oder gerichtet, mit oder ohne Gewichte. Adjazenzmatrix und Adjazenzliste laufen mit. Breitensuche, Tiefensuche und Dijkstra laufen schrittweise, mit sichtbarer Schlange, sichtbarem Stapel oder Entfernungstabelle. Mit **Vorhersagen** ist dieser Speicher verdeckt, und die Lernenden sagen den nächsten Knoten voraus.
+
+**Reihenfolge:** Nachbarn werden immer **alphabetisch** besucht. Haben bei Dijkstra mehrere offene Knoten dieselbe Entfernung, kommt der alphabetisch erste zuerst. Bei gerichteten Graphen zählen nur die ausgehenden Kanten. Gewichte sind Zahlen von 0 bis 9999; negative werden abgelehnt.
+
+**Bedienung per Tastatur:** Knoten (und Kanten beim Löschen und Verbinden) sind mit Tab erreichbar. Enter wählt aus, die Pfeiltasten verschieben, Entf löscht einen Knoten.
+
+| Attribute | Type | Description |
+|---|---|---|
+| `id` | String | Eindeutiger Bezeichner zum Speichern des Stands |
+| `aufgabe` | String | Aufgabentext über der Zeichnung |
+| `knoten` | String | Startknoten `Name x y`, getrennt durch `;`. x und y von 0 bis 100. Namen haben 1 bis 8 Buchstaben oder Ziffern; höchstens 14 Knoten |
+| `kanten` | String | Startkanten `A-B 6`, getrennt durch `;`. Ohne Zahl ist das Gewicht 1. Bei `gerichtet` zeigt der Pfeil von A nach B |
+| `gerichtet`, `gewichtet` | Schalter | Art des Startgraphen |
+| `funktionen` | String | Was sichtbar ist, mit Komma getrennt: `bearbeiten`, `art` (gerichtet/gewichtet umschalten), `matrix`, `liste`, `breitensuche`, `tiefensuche`, `dijkstra`, `vorhersage`. Standard: alles. Leer: nur die Zeichnung |
+| `start` | String | Startknoten der Verfahren (Standard: der alphabetisch erste) |
+| `algorithmus` | String | Verfahren, das zuerst ausgewählt ist |
+| `verdeckt` | Schalter | Matrix und Liste sind anfangs zugeklappt |
+| `soll` | String | Zielgraph wie bei `kanten`; einzelne Knoten ohne Kante stehen allein. Zeigt den Knopf „Prüfen“ |
+
+**Beispiel:**
+```html
+<graph-labor id="mein-graph" gewichtet start="A" algorithmus="dijkstra" knoten="A 5 50; B 50 5; C 50 95; D 95 50" kanten="A-B 4; A-C 1; B-C 2; B-D 5; C-D 8"></graph-labor>
+```
+
+<graph-labor id="wc-graph-labor" gewichtet start="A" algorithmus="dijkstra" knoten="A 5 50; B 50 5; C 50 95; D 95 50" kanten="A-B 4; A-C 1; B-C 2; B-D 5; C-D 8"></graph-labor>
+
+---
+
+## Automat-Labor
+
+Endliche Automaten (DEA, NEA) und Kellerautomaten zeichnen, als Tabelle ansehen, Schritt für Schritt ausführen und gegen Testwörter prüfen. Bei NEAs und Kellerautomaten werden alle Wege gleichzeitig verfolgt. Der Stand wird nach der ersten Eingabe gespeichert.
+
+| Attribute | Type | Description |
+|---|---|---|
+| `id` | String | Eindeutiger Bezeichner zum Speichern des Stands |
+| `typ` | String | `dea` (Standard), `nea` oder `ka` |
+| `zustaende` | String | Zustände, getrennt durch Leerzeichen: `>` davor heißt Startzustand, `*` dahinter Endzustand, `@x,y` legt die Lage fest |
+| `uebergaenge` | String | Übergänge, getrennt durch `;`: `z0 ab z1` (von, Zeichen, nach). Kellerautomat: `z0 a,#/A# z0`, das linke Zeichen liegt danach oben |
+| `alphabet` | String | Eingabezeichen hintereinander, zum Beispiel `ab` |
+| `kelleralphabet` | String | Kellerzeichen hintereinander, zum Beispiel `#A` |
+| `tests` | String | Testwörter mit Erwartung: `ab:ja; ε:nein` |
+| `wort` | String | Voreingestelltes Wort für den Lauf |
+| `titel` | String | Überschrift |
+| `aufgabe` | String | Aufgabentext darüber |
+| `nur` | String | Sichtbare Teile, getrennt durch Leerzeichen: `diagramm tabelle lauf tests` (Standard: alle) |
+| `max-zustaende` | Number | Höchstzahl der Zustände, etwa für „möglichst wenige Zustände“ |
+| `fest` | Flag | Der Automat lässt sich nicht verändern |
+| `frei` | Flag | Das Alphabet lässt sich ändern |
+
+**Beispiel:**
+```html
+<automat-labor id="mein-automat-labor" titel="Endet auf a" alphabet="ab"
+  zustaende=">z0@0,0 z1*@160,0" uebergaenge="z0 a z1; z0 b z0; z1 a z1; z1 b z0"
+  tests="ε:nein; a:ja; ab:nein; ba:ja" wort="ba"></automat-labor>
+```
+
+<automat-labor id="wc-automat-labor" titel="Endet auf a" alphabet="ab" zustaende=">z0@0,0 z1*@160,0" uebergaenge="z0 a z1; z0 b z0; z1 a z1; z1 b z0" tests="ε:nein; a:ja; ab:nein; ba:ja" wort="ba"></automat-labor>
+
+---
+
+## Grammatik-Ableitung
+
+Regeln einer Grammatik nacheinander anwenden und dabei Ableitung und Ableitungsbaum sehen. Auf Wunsch schreiben die Lernenden eigene Regeln und prüfen sie mit Testwörtern. Links steht immer genau ein Nichtterminal.
+
+| Attribute | Type | Description |
+|---|---|---|
+| `id` | String | Eindeutiger Bezeichner zum Speichern des Stands |
+| `regeln` | String | Regeln, getrennt durch `;`: `S → aS \| ε; A → a`. Große Buchstaben sind Nichtterminale. Kommen Namen in spitzen Klammern vor (`<Satz>`), sind nur sie Nichtterminale. `_` steht für ein Leerzeichen |
+| `start` | String | Startsymbol (Standard: linke Seite der ersten Regel) |
+| `ziel` | String | Wort, das abgeleitet werden soll |
+| `tests` | String | Testwörter mit Erwartung: `ab:ja; ε:nein` |
+| `verlangt` | String | Verlangte Form: `rechtsregulaer`, `linksregulaer` oder `regulaer` |
+| `woerter` | Number | Zeigt alle Wörter bis zu dieser Länge (höchstens 10) |
+| `nur` | String | Sichtbare Teile: `ableitung baum` (Standard: beide) |
+| `titel` | String | Überschrift |
+| `aufgabe` | String | Aufgabentext darüber |
+| `aendern` | Flag | Die Regeln lassen sich bearbeiten |
+| `form-zeigen` | Flag | Zeigt, ob die Grammatik rechtsregulär, linksregulär oder keines davon ist |
+
+**Beispiel:**
+```html
+<grammatik-ableitung id="mein-grammatik-ableitung" titel="Gleich viele a und b"
+  regeln="S → aSb | ε" ziel="aabb"></grammatik-ableitung>
+```
+
+<grammatik-ableitung id="wc-grammatik-ableitung" titel="Gleich viele a und b" regeln="S → aSb | ε" ziel="aabb"></grammatik-ableitung>
+
+---
+
+## Regex-Tester
+
+Einen regulären Ausdruck gegen Beispielwörter prüfen, in der Schreibweise des Unterrichts oder in Java. Geprüft wird immer das **ganze** Wort. Der Ausdruck wird als Automat ausgewertet, deshalb kann kein Ausdruck den Browser einfrieren.
+
+| Attribute | Type | Description |
+|---|---|---|
+| `id` | String | Eindeutiger Bezeichner zum Speichern des Stands |
+| `ausdruck` | String | Regulärer Ausdruck am Anfang |
+| `schreibweise` | String | `unterricht` (Standard, der Punkt steht für sich selbst) oder `java` |
+| `tests` | String | Testwörter mit Erwartung: `ab:ja; ε:nein` |
+| `titel` | String | Überschrift |
+| `aufgabe` | String | Aufgabentext darüber |
+| `fest` | Flag | Der Ausdruck lässt sich nicht verändern |
+| `wechsel` | Flag | Zwischen beiden Schreibweisen umschalten |
+
+**Beispiel:**
+```html
+<regex-tester id="mein-regex-tester" titel="Beliebig viele a, dann b"
+  ausdruck="a*b" tests="b:ja; aab:ja; ε:nein; aba:nein"></regex-tester>
+```
+
+<regex-tester id="wc-regex-tester" titel="Beliebig viele a, dann b" ausdruck="a*b" tests="b:ja; aab:ja; ε:nein; aba:nein"></regex-tester>
