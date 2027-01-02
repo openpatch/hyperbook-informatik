@@ -1,0 +1,156 @@
+{
+ "version": 1,
+ "ports": {
+  "1": {
+   "type": "touch"
+  },
+  "2": {
+   "type": "gyro"
+  },
+  "3": {
+   "type": "color"
+  },
+  "4": {
+   "type": "ultrasonic"
+  },
+  "A": {
+   "type": "medium"
+  },
+  "B": {
+   "type": "large"
+  },
+  "C": {
+   "type": "large"
+  }
+ },
+ "drive": [
+  "B",
+  "C"
+ ],
+ "wheel": 5.6,
+ "track": 12,
+ "world": "colours",
+ "blocks": {
+  "blocks": {
+   "languageVersion": 0,
+   "blocks": [
+    {
+     "type": "ev3_start",
+     "id": "b10",
+     "next": {
+      "block": {
+       "type": "ev3_drive_speed",
+       "id": "b1",
+       "inputs": {
+        "SPEED": {
+         "shadow": {
+          "type": "ev3_number",
+          "id": "b1SPEED",
+          "fields": {
+           "NUM": 15
+          }
+         }
+        }
+       },
+       "next": {
+        "block": {
+         "type": "ev3_steer",
+         "id": "b2",
+         "inputs": {
+          "STEER": {
+           "shadow": {
+            "type": "ev3_number",
+            "id": "b2STEER",
+            "fields": {
+             "NUM": 0
+            }
+           }
+          }
+         },
+         "next": {
+          "block": {
+           "type": "ev3_forever",
+           "id": "b9",
+           "inputs": {
+            "DO": {
+             "block": {
+              "type": "ev3_if",
+              "id": "b8",
+              "inputs": {
+               "IF": {
+                "block": {
+                 "type": "ev3_is_color",
+                 "id": "b3",
+                 "fields": {
+                  "PORT": "3",
+                  "COLOR": "red"
+                 }
+                }
+               },
+               "DO": {
+                "block": {
+                 "type": "ev3_drive_stop",
+                 "id": "b4",
+                 "next": {
+                  "block": {
+                   "type": "ev3_light",
+                   "id": "b5",
+                   "fields": {
+                    "LIGHT": "red"
+                   },
+                   "next": {
+                    "block": {
+                     "type": "ev3_beep",
+                     "id": "b6",
+                     "inputs": {
+                      "FREQUENCY": {
+                       "shadow": {
+                        "type": "ev3_number",
+                        "id": "b6FREQUENCY",
+                        "fields": {
+                         "NUM": 220
+                        }
+                       }
+                      },
+                      "TIME": {
+                       "shadow": {
+                        "type": "ev3_number",
+                        "id": "b6TIME",
+                        "fields": {
+                         "NUM": 0.5
+                        }
+                       }
+                      }
+                     },
+                     "next": {
+                      "block": {
+                       "type": "ev3_stop",
+                       "id": "b7",
+                       "fields": {
+                        "WHAT": "all"
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     "x": 40,
+     "y": 40
+    }
+   ]
+  }
+ }
+}

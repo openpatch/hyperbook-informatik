@@ -47,6 +47,7 @@ Eine Regel begleitet dich durch den ganzen Lernpfad: **Erst denken, dann tippen.
 5. **Recht und Verantwortung** – :t[Urheberrecht]{#urheberrecht}, Impressum, Datenschutz, Chancen und Risiken
 6. **Projekt** – deine eigene Homepage
 7. **Referenz** – HTML und CSS zum Nachschlagen
+8. **Pixel- und Vektorgrafik** – wie Bilder gespeichert werden und wie du sie mit SVG selbst schreibst
 
 <!--
 Bezug zum Lehrplan (nur für Lehrkräfte, erscheint nicht im Hyperbook)
@@ -65,6 +66,7 @@ Konkretisierte Kompetenzerwartungen:
 | analysieren HTML-Quelltexte (A/DI) | 3 |
 | erläutern rechtliche Rahmenbedingungen für die Veröffentlichung von Inhalten (A) | 5 |
 | erstellen eine eigene Homepage (MI) | 6 |
+| beschreiben an ausgewählten Beispielen das Codierungsprinzip von Pixel- und Vektorgrafiken (KK, KLP 2023) | 8 |
 
 Inhaltsfelder und inhaltliche Schwerpunkte:
 
@@ -93,7 +95,7 @@ Inhaltsfelder und inhaltliche Schwerpunkte:
 
 Hinweis zur Zeitplanung (ca. 18 Ustd.):
 Kapitel 1: 2 - Kapitel 2: 5 - Kapitel 3: 2 - Kapitel 4: 5 -
-Kapitel 5: 2 - Kapitel 6 (Projekt): 2
+Kapitel 5: 2 - Kapitel 6 (Projekt): 2 - Kapitel 8: 3 (zusätzlich)
 
 JavaScript ist in diesem Unterrichtsvorhaben nicht vorgesehen und kommt
 deshalb nicht vor.

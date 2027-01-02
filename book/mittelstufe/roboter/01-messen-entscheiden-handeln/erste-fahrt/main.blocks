@@ -1,0 +1,93 @@
+{
+ "version": 1,
+ "ports": {
+  "1": {
+   "type": "touch"
+  },
+  "2": {
+   "type": "gyro"
+  },
+  "3": {
+   "type": "color"
+  },
+  "4": {
+   "type": "ultrasonic"
+  },
+  "A": {
+   "type": "medium"
+  },
+  "B": {
+   "type": "large"
+  },
+  "C": {
+   "type": "large"
+  }
+ },
+ "drive": [
+  "B",
+  "C"
+ ],
+ "wheel": 5.6,
+ "track": 12,
+ "world": "empty",
+ "blocks": {
+  "blocks": {
+   "languageVersion": 0,
+   "blocks": [
+    {
+     "type": "ev3_start",
+     "id": "b3",
+     "next": {
+      "block": {
+       "type": "ev3_drive_speed",
+       "id": "b1",
+       "inputs": {
+        "SPEED": {
+         "shadow": {
+          "type": "ev3_number",
+          "id": "b1SPEED",
+          "fields": {
+           "NUM": 30
+          }
+         }
+        }
+       },
+       "next": {
+        "block": {
+         "type": "ev3_drive_for",
+         "id": "b2",
+         "fields": {
+          "DIRECTION": "forward",
+          "UNIT": "cm"
+         },
+         "inputs": {
+          "AMOUNT": {
+           "shadow": {
+            "type": "ev3_number",
+            "id": "b2AMOUNT",
+            "fields": {
+             "NUM": 20
+            }
+           }
+          },
+          "STEER": {
+           "shadow": {
+            "type": "ev3_number",
+            "id": "b2STEER",
+            "fields": {
+             "NUM": 0
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     "x": 40,
+     "y": 40
+    }
+   ]
+  }
+ }
+}

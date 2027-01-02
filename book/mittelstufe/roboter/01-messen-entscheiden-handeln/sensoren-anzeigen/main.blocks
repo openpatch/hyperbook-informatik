@@ -1,0 +1,152 @@
+{
+ "version": 1,
+ "ports": {
+  "1": {
+   "type": "touch"
+  },
+  "2": {
+   "type": "gyro"
+  },
+  "3": {
+   "type": "color"
+  },
+  "4": {
+   "type": "ultrasonic"
+  },
+  "A": {
+   "type": "medium"
+  },
+  "B": {
+   "type": "large"
+  },
+  "C": {
+   "type": "large"
+  }
+ },
+ "drive": [
+  "B",
+  "C"
+ ],
+ "wheel": 5.6,
+ "track": 12,
+ "world": "colours",
+ "blocks": {
+  "blocks": {
+   "languageVersion": 0,
+   "blocks": [
+    {
+     "type": "ev3_start",
+     "id": "b9",
+     "next": {
+      "block": {
+       "type": "ev3_forever",
+       "id": "b8",
+       "inputs": {
+        "DO": {
+         "block": {
+          "type": "ev3_show",
+          "id": "b2",
+          "fields": {
+           "LINE": "1"
+          },
+          "inputs": {
+           "VALUE": {
+            "shadow": {
+             "type": "ev3_number",
+             "id": "b2VALUE",
+             "fields": {
+              "NUM": 0
+             }
+            },
+            "block": {
+             "type": "ev3_distance",
+             "id": "b1",
+             "fields": {
+              "PORT": "4"
+             }
+            }
+           }
+          },
+          "next": {
+           "block": {
+            "type": "ev3_show",
+            "id": "b4",
+            "fields": {
+             "LINE": "3"
+            },
+            "inputs": {
+             "VALUE": {
+              "shadow": {
+               "type": "ev3_number",
+               "id": "b4VALUE",
+               "fields": {
+                "NUM": 0
+               }
+              },
+              "block": {
+               "type": "ev3_reflect",
+               "id": "b3",
+               "fields": {
+                "PORT": "3"
+               }
+              }
+             }
+            },
+            "next": {
+             "block": {
+              "type": "ev3_show",
+              "id": "b6",
+              "fields": {
+               "LINE": "5"
+              },
+              "inputs": {
+               "VALUE": {
+                "shadow": {
+                 "type": "ev3_number",
+                 "id": "b6VALUE",
+                 "fields": {
+                  "NUM": 0
+                 }
+                },
+                "block": {
+                 "type": "ev3_angle",
+                 "id": "b5",
+                 "fields": {
+                  "PORT": "2"
+                 }
+                }
+               }
+              },
+              "next": {
+               "block": {
+                "type": "ev3_wait",
+                "id": "b7",
+                "inputs": {
+                 "TIME": {
+                  "shadow": {
+                   "type": "ev3_number",
+                   "id": "b7TIME",
+                   "fields": {
+                    "NUM": 0.1
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     "x": 40,
+     "y": 40
+    }
+   ]
+  }
+ }
+}

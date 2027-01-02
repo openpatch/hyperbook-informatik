@@ -1,0 +1,262 @@
+{
+ "version": 1,
+ "ports": {
+  "1": {
+   "type": "touch"
+  },
+  "2": {
+   "type": "gyro"
+  },
+  "3": {
+   "type": "color"
+  },
+  "4": {
+   "type": "ultrasonic"
+  },
+  "A": {
+   "type": "medium"
+  },
+  "B": {
+   "type": "large"
+  },
+  "C": {
+   "type": "large"
+  }
+ },
+ "drive": [
+  "B",
+  "C"
+ ],
+ "wheel": 5.6,
+ "track": 12,
+ "world": "maze",
+ "blocks": {
+  "blocks": {
+   "languageVersion": 0,
+   "blocks": [
+    {
+     "type": "ev3_start",
+     "id": "b3",
+     "next": {
+      "block": {
+       "type": "ev3_call",
+       "id": "b1",
+       "fields": {
+        "NAME": "bis zur Wand"
+       },
+       "next": {
+        "block": {
+         "type": "ev3_call",
+         "id": "b2",
+         "fields": {
+          "NAME": "rechts drehen"
+         }
+        }
+       }
+      }
+     },
+     "x": 40,
+     "y": 40
+    },
+    {
+     "type": "ev3_define",
+     "id": "b12",
+     "fields": {
+      "NAME": "rechts drehen"
+     },
+     "next": {
+      "block": {
+       "type": "ev3_gyro_reset",
+       "id": "b4",
+       "fields": {
+        "PORT": "2"
+       },
+       "next": {
+        "block": {
+         "type": "ev3_drive_speed",
+         "id": "b5",
+         "inputs": {
+          "SPEED": {
+           "shadow": {
+            "type": "ev3_number",
+            "id": "b5SPEED",
+            "fields": {
+             "NUM": 15
+            }
+           }
+          }
+         },
+         "next": {
+          "block": {
+           "type": "ev3_steer",
+           "id": "b6",
+           "inputs": {
+            "STEER": {
+             "shadow": {
+              "type": "ev3_number",
+              "id": "b6STEER",
+              "fields": {
+               "NUM": 100
+              }
+             }
+            }
+           },
+           "next": {
+            "block": {
+             "type": "ev3_wait_until",
+             "id": "b9",
+             "inputs": {
+              "IF": {
+               "block": {
+                "type": "ev3_compare",
+                "id": "b8",
+                "fields": {
+                 "OP": "GT"
+                },
+                "inputs": {
+                 "A": {
+                  "shadow": {
+                   "type": "ev3_number",
+                   "id": "b8A",
+                   "fields": {
+                    "NUM": 0
+                   }
+                  },
+                  "block": {
+                   "type": "ev3_angle",
+                   "id": "b7",
+                   "fields": {
+                    "PORT": "2"
+                   }
+                  }
+                 },
+                 "B": {
+                  "shadow": {
+                   "type": "ev3_number",
+                   "id": "b8B",
+                   "fields": {
+                    "NUM": 87
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             },
+             "next": {
+              "block": {
+               "type": "ev3_drive_stop",
+               "id": "b10",
+               "next": {
+                "block": {
+                 "type": "ev3_wait",
+                 "id": "b11",
+                 "inputs": {
+                  "TIME": {
+                   "shadow": {
+                    "type": "ev3_number",
+                    "id": "b11TIME",
+                    "fields": {
+                     "NUM": 0.2
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     "x": 440,
+     "y": 40
+    },
+    {
+     "type": "ev3_define",
+     "id": "b18",
+     "fields": {
+      "NAME": "bis zur Wand"
+     },
+     "next": {
+      "block": {
+       "type": "ev3_drive_speed",
+       "id": "b13",
+       "inputs": {
+        "SPEED": {
+         "shadow": {
+          "type": "ev3_number",
+          "id": "b13SPEED",
+          "fields": {
+           "NUM": 30
+          }
+         }
+        }
+       },
+       "next": {
+        "block": {
+         "type": "ev3_steer",
+         "id": "b14",
+         "inputs": {
+          "STEER": {
+           "shadow": {
+            "type": "ev3_number",
+            "id": "b14STEER",
+            "fields": {
+             "NUM": 0
+            }
+           }
+          }
+         },
+         "next": {
+          "block": {
+           "type": "ev3_wait_until",
+           "id": "b16",
+           "inputs": {
+            "IF": {
+             "block": {
+              "type": "ev3_is_distance",
+              "id": "b15",
+              "fields": {
+               "PORT": "4",
+               "OP": "LT",
+               "UNIT": "cm"
+              },
+              "inputs": {
+               "VALUE": {
+                "shadow": {
+                 "type": "ev3_number",
+                 "id": "b15VALUE",
+                 "fields": {
+                  "NUM": 8
+                 }
+                }
+               }
+              }
+             }
+            }
+           },
+           "next": {
+            "block": {
+             "type": "ev3_drive_stop",
+             "id": "b17"
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     "x": 840,
+     "y": 40
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,254 @@
+{
+ "version": 1,
+ "ports": {
+  "1": {
+   "type": "touch"
+  },
+  "2": {
+   "type": "gyro"
+  },
+  "3": {
+   "type": "color"
+  },
+  "4": {
+   "type": "ultrasonic"
+  },
+  "A": {
+   "type": "medium"
+  },
+  "B": {
+   "type": "large"
+  },
+  "C": {
+   "type": "large"
+  }
+ },
+ "drive": [
+  "B",
+  "C"
+ ],
+ "wheel": 5.6,
+ "track": 12,
+ "world": "colours",
+ "blocks": {
+  "blocks": {
+   "languageVersion": 0,
+   "blocks": [
+    {
+     "type": "ev3_start",
+     "id": "b13",
+     "next": {
+      "block": {
+       "type": "ev3_set",
+       "id": "b1",
+       "fields": {
+        "VAR": {
+         "id": "Streifen"
+        }
+       },
+       "inputs": {
+        "VALUE": {
+         "shadow": {
+          "type": "ev3_number",
+          "id": "b1VALUE",
+          "fields": {
+           "NUM": 0
+          }
+         }
+        }
+       },
+       "next": {
+        "block": {
+         "type": "ev3_drive_speed",
+         "id": "b2",
+         "inputs": {
+          "SPEED": {
+           "shadow": {
+            "type": "ev3_number",
+            "id": "b2SPEED",
+            "fields": {
+             "NUM": 20
+            }
+           }
+          }
+         },
+         "next": {
+          "block": {
+           "type": "ev3_drive_for",
+           "id": "b3",
+           "fields": {
+            "DIRECTION": "forward",
+            "UNIT": "cm"
+           },
+           "inputs": {
+            "AMOUNT": {
+             "shadow": {
+              "type": "ev3_number",
+              "id": "b3AMOUNT",
+              "fields": {
+               "NUM": 1
+              }
+             }
+            },
+            "STEER": {
+             "shadow": {
+              "type": "ev3_number",
+              "id": "b3STEER",
+              "fields": {
+               "NUM": 0
+              }
+             }
+            }
+           },
+           "next": {
+            "block": {
+             "type": "ev3_steer",
+             "id": "b4",
+             "inputs": {
+              "STEER": {
+               "shadow": {
+                "type": "ev3_number",
+                "id": "b4STEER",
+                "fields": {
+                 "NUM": 0
+                }
+               }
+              }
+             },
+             "next": {
+              "block": {
+               "type": "ev3_until",
+               "id": "b11",
+               "inputs": {
+                "IF": {
+                 "block": {
+                  "type": "ev3_is_distance",
+                  "id": "b5",
+                  "fields": {
+                   "PORT": "4",
+                   "OP": "LT",
+                   "UNIT": "cm"
+                  },
+                  "inputs": {
+                   "VALUE": {
+                    "shadow": {
+                     "type": "ev3_number",
+                     "id": "b5VALUE",
+                     "fields": {
+                      "NUM": 8
+                     }
+                    }
+                   }
+                  }
+                 }
+                },
+                "DO": {
+                 "block": {
+                  "type": "ev3_if",
+                  "id": "b10",
+                  "inputs": {
+                   "IF": {
+                    "block": {
+                     "type": "ev3_is_reflect",
+                     "id": "b6",
+                     "fields": {
+                      "PORT": "3",
+                      "OP": "LT"
+                     },
+                     "inputs": {
+                      "VALUE": {
+                       "shadow": {
+                        "type": "ev3_number",
+                        "id": "b6VALUE",
+                        "fields": {
+                         "NUM": 75
+                        }
+                       }
+                      }
+                     }
+                    }
+                   },
+                   "DO": {
+                    "block": {
+                     "type": "ev3_change",
+                     "id": "b7",
+                     "fields": {
+                      "VAR": {
+                       "id": "Streifen"
+                      }
+                     },
+                     "inputs": {
+                      "VALUE": {
+                       "shadow": {
+                        "type": "ev3_number",
+                        "id": "b7VALUE",
+                        "fields": {
+                         "NUM": 1
+                        }
+                       }
+                      }
+                     },
+                     "next": {
+                      "block": {
+                       "type": "ev3_show",
+                       "id": "b9",
+                       "fields": {
+                        "LINE": "1"
+                       },
+                       "inputs": {
+                        "VALUE": {
+                         "shadow": {
+                          "type": "ev3_number",
+                          "id": "b9VALUE",
+                          "fields": {
+                           "NUM": 0
+                          }
+                         },
+                         "block": {
+                          "type": "ev3_get",
+                          "id": "b8",
+                          "fields": {
+                           "VAR": {
+                            "id": "Streifen"
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               },
+               "next": {
+                "block": {
+                 "type": "ev3_drive_stop",
+                 "id": "b12"
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     "x": 40,
+     "y": 40
+    }
+   ]
+  },
+  "variables": [
+   {
+    "name": "Streifen",
+    "id": "Streifen"
+   }
+  ]
+ }
+}

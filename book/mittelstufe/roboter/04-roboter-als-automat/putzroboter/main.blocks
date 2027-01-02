@@ -1,0 +1,375 @@
+{
+ "version": 1,
+ "ports": {
+  "1": {
+   "type": "touch"
+  },
+  "2": {
+   "type": "gyro"
+  },
+  "3": {
+   "type": "color"
+  },
+  "4": {
+   "type": "ultrasonic"
+  },
+  "A": {
+   "type": "medium"
+  },
+  "B": {
+   "type": "large"
+  },
+  "C": {
+   "type": "large"
+  }
+ },
+ "drive": [
+  "B",
+  "C"
+ ],
+ "wheel": 5.6,
+ "track": 12,
+ "world": "table",
+ "blocks": {
+  "blocks": {
+   "languageVersion": 0,
+   "blocks": [
+    {
+     "type": "ev3_start",
+     "id": "b20",
+     "next": {
+      "block": {
+       "type": "ev3_set",
+       "id": "b1",
+       "fields": {
+        "VAR": {
+         "id": "Zustand"
+        }
+       },
+       "inputs": {
+        "VALUE": {
+         "shadow": {
+          "type": "ev3_number",
+          "id": "b1VALUE",
+          "fields": {
+           "NUM": 1
+          }
+         }
+        }
+       },
+       "next": {
+        "block": {
+         "type": "ev3_drive_speed",
+         "id": "b2",
+         "inputs": {
+          "SPEED": {
+           "shadow": {
+            "type": "ev3_number",
+            "id": "b2SPEED",
+            "fields": {
+             "NUM": 25
+            }
+           }
+          }
+         },
+         "next": {
+          "block": {
+           "type": "ev3_forever",
+           "id": "b19",
+           "inputs": {
+            "DO": {
+             "block": {
+              "type": "ev3_if",
+              "id": "b10",
+              "inputs": {
+               "IF": {
+                "block": {
+                 "type": "ev3_compare",
+                 "id": "b4",
+                 "fields": {
+                  "OP": "EQ"
+                 },
+                 "inputs": {
+                  "A": {
+                   "shadow": {
+                    "type": "ev3_number",
+                    "id": "b4A",
+                    "fields": {
+                     "NUM": 0
+                    }
+                   },
+                   "block": {
+                    "type": "ev3_get",
+                    "id": "b3",
+                    "fields": {
+                     "VAR": {
+                      "id": "Zustand"
+                     }
+                    }
+                   }
+                  },
+                  "B": {
+                   "shadow": {
+                    "type": "ev3_number",
+                    "id": "b4B",
+                    "fields": {
+                     "NUM": 1
+                    }
+                   }
+                  }
+                 }
+                }
+               },
+               "DO": {
+                "block": {
+                 "type": "ev3_text",
+                 "id": "b5",
+                 "fields": {
+                  "TEXT": "FAHREN",
+                  "LINE": "1"
+                 },
+                 "next": {
+                  "block": {
+                   "type": "ev3_steer",
+                   "id": "b6",
+                   "inputs": {
+                    "STEER": {
+                     "shadow": {
+                      "type": "ev3_number",
+                      "id": "b6STEER",
+                      "fields": {
+                       "NUM": 0
+                      }
+                     }
+                    }
+                   },
+                   "next": {
+                    "block": {
+                     "type": "ev3_if",
+                     "id": "b9",
+                     "inputs": {
+                      "IF": {
+                       "block": {
+                        "type": "ev3_is_reflect",
+                        "id": "b7",
+                        "fields": {
+                         "PORT": "3",
+                         "OP": "LT"
+                        },
+                        "inputs": {
+                         "VALUE": {
+                          "shadow": {
+                           "type": "ev3_number",
+                           "id": "b7VALUE",
+                           "fields": {
+                            "NUM": 10
+                           }
+                          }
+                         }
+                        }
+                       }
+                      },
+                      "DO": {
+                       "block": {
+                        "type": "ev3_set",
+                        "id": "b8",
+                        "fields": {
+                         "VAR": {
+                          "id": "Zustand"
+                         }
+                        },
+                        "inputs": {
+                         "VALUE": {
+                          "shadow": {
+                           "type": "ev3_number",
+                           "id": "b8VALUE",
+                           "fields": {
+                            "NUM": 2
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              },
+              "next": {
+               "block": {
+                "type": "ev3_if",
+                "id": "b18",
+                "inputs": {
+                 "IF": {
+                  "block": {
+                   "type": "ev3_compare",
+                   "id": "b12",
+                   "fields": {
+                    "OP": "EQ"
+                   },
+                   "inputs": {
+                    "A": {
+                     "shadow": {
+                      "type": "ev3_number",
+                      "id": "b12A",
+                      "fields": {
+                       "NUM": 0
+                      }
+                     },
+                     "block": {
+                      "type": "ev3_get",
+                      "id": "b11",
+                      "fields": {
+                       "VAR": {
+                        "id": "Zustand"
+                       }
+                      }
+                     }
+                    },
+                    "B": {
+                     "shadow": {
+                      "type": "ev3_number",
+                      "id": "b12B",
+                      "fields": {
+                       "NUM": 2
+                      }
+                     }
+                    }
+                   }
+                  }
+                 },
+                 "DO": {
+                  "block": {
+                   "type": "ev3_text",
+                   "id": "b13",
+                   "fields": {
+                    "TEXT": "AUSWEICHEN",
+                    "LINE": "1"
+                   },
+                   "next": {
+                    "block": {
+                     "type": "ev3_drive_stop",
+                     "id": "b14",
+                     "next": {
+                      "block": {
+                       "type": "ev3_drive_for",
+                       "id": "b15",
+                       "fields": {
+                        "DIRECTION": "back",
+                        "UNIT": "cm"
+                       },
+                       "inputs": {
+                        "AMOUNT": {
+                         "shadow": {
+                          "type": "ev3_number",
+                          "id": "b15AMOUNT",
+                          "fields": {
+                           "NUM": 12
+                          }
+                         }
+                        },
+                        "STEER": {
+                         "shadow": {
+                          "type": "ev3_number",
+                          "id": "b15STEER",
+                          "fields": {
+                           "NUM": 0
+                          }
+                         }
+                        }
+                       },
+                       "next": {
+                        "block": {
+                         "type": "ev3_steer_for",
+                         "id": "b16",
+                         "fields": {
+                          "UNIT": "degrees"
+                         },
+                         "inputs": {
+                          "STEER": {
+                           "shadow": {
+                            "type": "ev3_number",
+                            "id": "b16STEER",
+                            "fields": {
+                             "NUM": 100
+                            }
+                           }
+                          },
+                          "AMOUNT": {
+                           "shadow": {
+                            "type": "ev3_number",
+                            "id": "b16AMOUNT",
+                            "fields": {
+                             "NUM": 240
+                            }
+                           }
+                          },
+                          "SPEED": {
+                           "shadow": {
+                            "type": "ev3_number",
+                            "id": "b16SPEED",
+                            "fields": {
+                             "NUM": 25
+                            }
+                           }
+                          }
+                         },
+                         "next": {
+                          "block": {
+                           "type": "ev3_set",
+                           "id": "b17",
+                           "fields": {
+                            "VAR": {
+                             "id": "Zustand"
+                            }
+                           },
+                           "inputs": {
+                            "VALUE": {
+                             "shadow": {
+                              "type": "ev3_number",
+                              "id": "b17VALUE",
+                              "fields": {
+                               "NUM": 1
+                              }
+                             }
+                            }
+                           }
+                          }
+                         }
+                        }
+                       }
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     "x": 40,
+     "y": 40
+    }
+   ]
+  },
+  "variables": [
+   {
+    "name": "Zustand",
+    "id": "Zustand"
+   }
+  ]
+ }
+}

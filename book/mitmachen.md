@@ -131,6 +131,11 @@ Genau **ein** Kürzel je Bereich, und es wird nicht verschachtelt: `java-liste-a
 | Mittelstufe · Turtle-Grafiken | `turtle` |
 | Mittelstufe · Webentwicklung | `web` |
 | Mittelstufe · 3D-Druck | `3d-druck` |
+| Mittelstufe · Kryptographie | `geheim` |
+| Mittelstufe · Digitaler Fußabdruck | `datenspuren` |
+| Mittelstufe · Automaten | `zustaende` |
+| Mittelstufe · Roboter und Internet der Dinge | `roboter` |
+| Mittelstufe · Künstliche Intelligenz | `maschinen` |
 | Mittelstufe · Innenansichten des Computers | `rechner` |
 | Oberstufe · KI entdecken | `ki` |
 | Oberstufe · Datenbanken | `datenbanken` |
@@ -188,11 +193,11 @@ Zwei bereits veröffentlichte Adressen bleiben trotz ihrer Länge erhalten:
 
 Regel 2 gilt ab jetzt. Im September 2026 wurden alle Permaids einmalig nach diesem Schema neu vergeben – das ging, weil noch keiner von ihnen im Umlauf war. Ein zweites Mal geht es nicht.
 
-Einen Permaid bekommen alle Sektionen und alle Lektionen – 492 sind es zurzeit. Hilfsseiten ohne eigenen Zweck – `404`, `impressum`, `wc`, die Startseite des Buches, alles unter `_probe` – bekommen keinen, leere Platzhalterseiten erst, wenn sie Inhalt haben.
+Einen Permaid bekommen alle Sektionen und alle Lektionen – 821 sind es zurzeit. Hilfsseiten ohne eigenen Zweck – `404`, `impressum`, `wc`, die Startseite des Buches, alles unter `_probe` – bekommen keinen, leere Platzhalterseiten erst, wenn sie Inhalt haben.
 
 ## Lernpfade
 
-Ein **Lernpfad** ist mehr als eine Sammlung von Seiten: eine durchgehende Strecke, die man von vorne bis hinten durcharbeiten kann. Dazu gehören zum Beispiel [Turtle-Grafiken](/mittelstufe/python/einfuehrung-mit-turtle), [Webentwicklung](/mittelstufe/web), [3D-Druck](/mittelstufe/3d-druck), [KI entdecken](/oberstufe/ki-entdecken), [Programmierung mit Java](/oberstufe/oop), [Datenbanken](/oberstufe/datenbanken), [Künstliche Intelligenz](/oberstufe/ai), [Automaten und formale Sprachen](/oberstufe/automaten), [Verschlüsselung](/oberstufe/verschluesselung) und [Netzwerke und Protokolle](/oberstufe/netzwerke). Alle sind gleich gebaut. Wer einen neuen anlegt oder an einem bestehenden weiterarbeitet, hält sich an diesen Aufbau.
+Ein **Lernpfad** ist mehr als eine Sammlung von Seiten: eine durchgehende Strecke, die man von vorne bis hinten durcharbeiten kann. Dazu gehören zum Beispiel [Turtle-Grafiken](/mittelstufe/python/einfuehrung-mit-turtle), [Webentwicklung](/mittelstufe/web), [3D-Druck](/mittelstufe/3d-druck), [Geheim ist geheim?](/mittelstufe/kryptographie), [Mein digitaler Fußabdruck](/mittelstufe/digitaler-fussabdruck), [Automaten](/mittelstufe/automaten), [Helfer im Alltag](/mittelstufe/roboter), [Lernende Maschinen](/mittelstufe/kuenstliche-intelligenz), [KI entdecken](/oberstufe/ki-entdecken), [Programmierung mit Java](/oberstufe/oop), [Datenbanken](/oberstufe/datenbanken), [Künstliche Intelligenz](/oberstufe/ai), [Automaten und formale Sprachen](/oberstufe/automaten), [Verschlüsselung](/oberstufe/verschluesselung) und [Netzwerke und Protokolle](/oberstufe/netzwerke). Alle sind gleich gebaut. Wer einen neuen anlegt oder an einem bestehenden weiterarbeitet, hält sich an diesen Aufbau.
 
 ### Der Aufbau im Überblick
 

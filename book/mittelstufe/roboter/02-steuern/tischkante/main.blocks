@@ -1,0 +1,141 @@
+{
+ "version": 1,
+ "ports": {
+  "1": {
+   "type": "touch"
+  },
+  "2": {
+   "type": "gyro"
+  },
+  "3": {
+   "type": "color"
+  },
+  "4": {
+   "type": "ultrasonic"
+  },
+  "A": {
+   "type": "medium"
+  },
+  "B": {
+   "type": "large"
+  },
+  "C": {
+   "type": "large"
+  }
+ },
+ "drive": [
+  "B",
+  "C"
+ ],
+ "wheel": 5.6,
+ "track": 12,
+ "world": "table",
+ "blocks": {
+  "blocks": {
+   "languageVersion": 0,
+   "blocks": [
+    {
+     "type": "ev3_start",
+     "id": "b6",
+     "next": {
+      "block": {
+       "type": "ev3_drive_speed",
+       "id": "b1",
+       "inputs": {
+        "SPEED": {
+         "shadow": {
+          "type": "ev3_number",
+          "id": "b1SPEED",
+          "fields": {
+           "NUM": 30
+          }
+         }
+        }
+       },
+       "next": {
+        "block": {
+         "type": "ev3_steer_for",
+         "id": "b2",
+         "fields": {
+          "UNIT": "degrees"
+         },
+         "inputs": {
+          "STEER": {
+           "shadow": {
+            "type": "ev3_number",
+            "id": "b2STEER",
+            "fields": {
+             "NUM": 100
+            }
+           }
+          },
+          "AMOUNT": {
+           "shadow": {
+            "type": "ev3_number",
+            "id": "b2AMOUNT",
+            "fields": {
+             "NUM": 193
+            }
+           }
+          },
+          "SPEED": {
+           "shadow": {
+            "type": "ev3_number",
+            "id": "b2SPEED",
+            "fields": {
+             "NUM": 20
+            }
+           }
+          }
+         },
+         "next": {
+          "block": {
+           "type": "ev3_steer",
+           "id": "b3",
+           "inputs": {
+            "STEER": {
+             "shadow": {
+              "type": "ev3_number",
+              "id": "b3STEER",
+              "fields": {
+               "NUM": 0
+              }
+             }
+            }
+           },
+           "next": {
+            "block": {
+             "type": "ev3_wait",
+             "id": "b4",
+             "inputs": {
+              "TIME": {
+               "shadow": {
+                "type": "ev3_number",
+                "id": "b4TIME",
+                "fields": {
+                 "NUM": 4
+                }
+               }
+              }
+             },
+             "next": {
+              "block": {
+               "type": "ev3_drive_stop",
+               "id": "b5"
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     "x": 40,
+     "y": 40
+    }
+   ]
+  }
+ }
+}

@@ -57,6 +57,14 @@ scripts:
   - /wc/automat-labor.js
   - /wc/grammatik-ableitung.js
   - /wc/regex-tester.js
+  - /wc/sortier-karten.js
+  - /wc/krypto-skytale.js
+  - /wc/krypto-scheibe.js
+  - /wc/datenspur-puzzle.js
+  - /wc/zustands-automat.js
+  - /wc/smart-home-regeln.js
+  - /wc/ki-bildtrainer.js
+  - /wc/grafik-vergleich.js
 ---
 
 # Web Components
@@ -1473,3 +1481,187 @@ Einen regulären Ausdruck gegen Beispielwörter prüfen, in der Schreibweise des
 ```
 
 <regex-tester id="wc-regex-tester" titel="Beliebig viele a, dann b" ausdruck="a*b" tests="b:ja; aab:ja; ε:nein; aba:nein"></regex-tester>
+
+---
+
+## Sortier-Karten
+
+Karten in zwei bis fünf Fächer einordnen, durch Auswählen oder Ziehen. Nach dem Prüfen erscheint zu jeder richtigen Karte ihre Begründung.
+
+| Attribut | Bedeutung |
+| --- | --- |
+| `id` | fester Name zum Speichern des Stands |
+| `titel` | Überschrift |
+| `kategorien` | Fächer, getrennt durch `\|` |
+| `karten` | Karten, getrennt durch `;;`. Jede Karte: `Text => Fach => Begründung`. Mehrere richtige Fächer mit `+`: `A + B`. Die Begründung darf fehlen. |
+| `offen` | keine Prüfung, nur eigene Einschätzung |
+
+**Beispiel:**
+
+```html
+<sortier-karten id="meine-seite-karten" titel="Sensor oder Aktor?" kategorien="Sensor|Aktor" karten="Mikrofon => Sensor => Es misst Schall. ;; Motor => Aktor ;; Kamera => Sensor"></sortier-karten>
+```
+
+<sortier-karten id="wc-sortier-karten" titel="Sensor oder Aktor?" kategorien="Sensor|Aktor" karten="Mikrofon => Sensor => Es misst Schall. ;; Motor => Aktor ;; Kamera => Sensor"></sortier-karten>
+
+---
+
+## Krypto-Skytale
+
+Eine Nachricht um einen Stab wickeln. Gleiche Buchstaben auf Stab und Band werden gemeinsam hervorgehoben.
+
+| Attribut | Bedeutung |
+| --- | --- |
+| `id` | fester Name zum Speichern des Stands |
+| `titel` | Überschrift |
+| `text` | Klartext oder Geheimtext |
+| `umfang` | Buchstaben je Umwicklung am Anfang |
+| `max` | größter einstellbarer Umfang |
+| `richtung` | `entschluesseln` beginnt mit dem Band |
+
+**Beispiel:**
+
+```html
+<krypto-skytale id="meine-seite-skytale" text="TREFFEN AM ALTEN TURM" umfang="4"></krypto-skytale>
+```
+
+<krypto-skytale id="wc-krypto-skytale" text="TREFFEN AM ALTEN TURM" umfang="4"></krypto-skytale>
+
+---
+
+## Krypto-Scheibe
+
+Eine Caesar-Scheibe zum Drehen. Mit einem Schlüsselwort dreht sie sich Schritt für Schritt wie beim Vigenère-Verfahren.
+
+| Attribut | Bedeutung |
+| --- | --- |
+| `id` | fester Name zum Speichern des Stands |
+| `titel` | Überschrift |
+| `schluessel` | Verschiebung am Anfang, 0 bis 25 |
+| `wort` | Schlüsselwort; schaltet auf Vigenère um |
+| `text` | Text zum Schlüsselwort |
+| `richtung` | `entschluesseln` für die Gegenrichtung |
+
+**Beispiel:**
+
+```html
+<krypto-scheibe id="meine-seite-scheibe" wort="HUND" text="EEEEEE" titel="Sechsmal E"></krypto-scheibe>
+```
+
+<krypto-scheibe id="wc-krypto-scheibe" wort="HUND" text="EEEEEE" titel="Sechsmal E"></krypto-scheibe>
+
+---
+
+## Datenspur-Puzzle
+
+Datenquellen einer erfundenen Person ein- und ausschalten und sehen, welche Schlüsse sich daraus ziehen lassen. Vermutungen lassen sich einschätzen und auflösen.
+
+| Attribut | Bedeutung |
+| --- | --- |
+| `id` | fester Name zum Speichern des Stands |
+| `titel` | Überschrift |
+| `fall` | `juna` oder `malik` |
+| `alle` | alle Quellen sind am Anfang an |
+
+**Beispiel:**
+
+```html
+<datenspur-puzzle id="meine-seite-puzzle" fall="juna"></datenspur-puzzle>
+```
+
+<datenspur-puzzle id="wc-datenspur-puzzle" fall="juna"></datenspur-puzzle>
+
+---
+
+## Zustands-Automat
+
+Einen Automaten mit Aktionen bedienen, in einer Tabelle bauen und testen. Für Automaten, die Wörter prüfen, gibt es das [Automat-Labor](#automat-labor).
+
+| Attribut | Bedeutung |
+| --- | --- |
+| `id` | fester Name zum Speichern des Stands |
+| `titel`, `aufgabe` | Überschrift und Aufgabentext |
+| `eingaben` | mögliche Eingaben, getrennt durch `;` |
+| `zustaende` | `Name@x,y`, getrennt durch `;`. `>` davor kennzeichnet den Startzustand. |
+| `uebergaenge` | `von \| Eingabe \| nach \| Aktion`, getrennt durch `;;`. Die Aktion darf fehlen. |
+| `aktionen` | auswählbare Aktionen, getrennt durch `;` |
+| `tests` | `Eingabe, Eingabe => Zustand` oder `=> ! Aktion, Aktion`, getrennt durch `;;` |
+| `bild` | Bild je Zustand: `an=lampe:1; rot=ampel:rot; zu=🔒` |
+| `max-zustaende` | größte erlaubte Zahl von Zuständen |
+| `fest` | nur bedienen, nicht verändern |
+| `analyse` | zeigt fehlende Übergänge, Sackgassen und unerreichbare Zustände |
+
+**Beispiel:**
+
+```html
+<zustands-automat id="meine-seite-automat" titel="Ein Lichtschalter" eingaben="Taster" zustaende=">aus@170,120; an@430,120" uebergaenge="aus | Taster | an ;; an | Taster | aus" bild="aus=lampe:0; an=lampe:1"></zustands-automat>
+```
+
+<zustands-automat id="wc-zustands-automat" titel="Ein Lichtschalter" eingaben="Taster" zustaende=">aus@170,120; an@430,120" uebergaenge="aus | Taster | an ;; an | Taster | aus" bild="aus=lampe:0; an=lampe:1"></zustands-automat>
+
+---
+
+## Smart-Home-Regeln
+
+Wenn-dann-Regeln für ein Haus schreiben und an einem erfundenen Wintertag durchspielen. Zeigt Konflikte, Heizstunden und welche Daten das Haus verlassen.
+
+| Attribut | Bedeutung |
+| --- | --- |
+| `id` | fester Name zum Speichern des Stands |
+| `titel` | Überschrift |
+| `regeln` | `Sensor < Wert & Sensor = Wert -> Gerät = Zustand`, getrennt durch `;;`. Im HTML `<` als `&lt;` und `&` als `&amp;` schreiben. |
+| `ziele` | `Gerät = Zustand @ von-bis`, getrennt durch `;;` |
+| `auswertung` | `internet`: Die Regeln laufen anfangs beim Anbieter. |
+
+Sensoren: `Uhrzeit`, `Helligkeit`, `Temperatur`, `Anwesend` (ja, nein), `Bewegung` (ja, nein), `Fenster` (offen, zu). Geräte: `Licht`, `Heizung`, `Alarm` (an, aus), `Rollladen` (zu, auf).
+
+**Beispiel:**
+
+```html
+<smart-home-regeln id="meine-seite-regeln" regeln="Helligkeit &lt; 20 -> Licht = an" ziele="Licht = an @ 17-22"></smart-home-regeln>
+```
+
+<smart-home-regeln id="wc-smart-home-regeln" regeln="Helligkeit &lt; 20 -> Licht = an" ziele="Licht = an @ 17-22"></smart-home-regeln>
+
+---
+
+## KI-Bildtrainer
+
+Kleine Schwarz-Weiß-Bilder zeichnen, benennen und damit ein Modell trainieren. Rechnet nur im Browser.
+
+| Attribut | Bedeutung |
+| --- | --- |
+| `id` | fester Name zum Speichern des Stands |
+| `titel` | Überschrift |
+| `klassen` | zwei oder drei Namen, getrennt durch `\|`. Vorlagen gibt es für `Kreis`, `Kreuz` und `Pfeil`. |
+| `vorlage` | Trainingsbilder am Anfang: `gemischt`, `schief` (einseitig) oder `leer` |
+| `eigene` | Die Lernenden benennen die Klassen selbst. Fertige Testbilder gibt es dann nicht. |
+
+**Beispiel:**
+
+```html
+<ki-bildtrainer id="meine-seite-bildtrainer" klassen="Kreis|Kreuz" vorlage="gemischt"></ki-bildtrainer>
+```
+
+<ki-bildtrainer id="wc-ki-bildtrainer" klassen="Kreis|Kreuz" vorlage="gemischt"></ki-bildtrainer>
+
+---
+
+## Grafik-Vergleich
+
+Dasselbe Bild als Pixel- und als Vektorgrafik vergrößern. Der Speicherbedarf beider Fassungen läuft mit.
+
+| Attribut | Bedeutung |
+| --- | --- |
+| `id` | fester Name zum Speichern des Stands |
+| `titel` | Überschrift |
+| `motiv` | `boot` oder `gesicht` |
+| `pixel` | Auflösung am Anfang: 8, 16, 32, 64, 128 oder 256 |
+
+**Beispiel:**
+
+```html
+<grafik-vergleich id="meine-seite-vergleich" motiv="boot" pixel="32"></grafik-vergleich>
+```
+
+<grafik-vergleich id="wc-grafik-vergleich" motiv="boot" pixel="32"></grafik-vergleich>
